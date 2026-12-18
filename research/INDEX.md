@@ -64,3 +64,7 @@ grep -n -A30 "^### Tropes to avoid" research/REPORT.md
 | `escalating_scale_epics.md` | The Expanse, The Lord of the Rings, Interstellar: growing scale and most loved moments |
 | `character_growth_stories.md` | Ted Lasso, The Martian, Gladiator: growing characters and most loved moments |
 | `fresh_premises_and_rehash_sequels.md` | What makes a premise new (Pacific Rim, Avatar) and why the Avatar sequels feel rehashed |
+| `weird_web_games_unfolding.md` | Strange browser games (Candy Box, A Dark Room, Paperclips, Bitburner, Fallen London): unfolding worlds, identity flips, simulation reveals, deep layered history |
+| `grand_universes_and_layering.md` | How Dune, A Song of Ice and Fire, Harry Potter, Warhammer 40k and others grow every layer from one root; deep time, chains of wars, Clarke's third law |
+| `simulation_quantum_time_fresh.md` | Simulation, quantum physics, time travel and acceleration done freshly in hard science fiction |
+| `alien_civilisations_and_staying_human.md` | Truly alien civilisations, and what keeps stories human in an age of AI and copies |
