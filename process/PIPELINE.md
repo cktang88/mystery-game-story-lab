@@ -1,0 +1,192 @@
+# The pipeline, with ready-to-use prompts
+
+How work moves from an idea to a finished outline, and the exact prompts for each subagent. `HANDOFF.md` says which stage is live.
+
+In every prompt, replace `$REPO` with the absolute path of the clone (for example `/home/user/mystery-game-story-lab`). Paths differ between sessions.
+
+## The stages
+
+```
+Universe round (current)        Story round (after the owner picks)
+-----------------------         -----------------------------------
+1. Draw 3 roots                 5. Owner picks a universe and 1-3 story pitches
+2. 3 builders run the cascade   6. 3 outline writers per chosen story (3 starting points)
+3. Fable judge compares         7. 3 graders, one per outline
+4. Owner reads the verdict      8. Writers revise; Fable judge picks
+```
+
+Rules that hold at every stage:
+
+- **Three of everything important, graded by someone else.** Builders and writers never judge their own work against the others'.
+- **Cascade seeding.** Randomness enters only at the root and at the dice (`process/SEEDING.md`).
+- **Small, frequent commits.** Subagents commit with `scripts/commit.sh` and never run other git commands. The coordinator pushes.
+- **Writing rules.** Every subagent that writes gets told to follow "How to write" in `CLAUDE.md`.
+- **No archive.** Builders and writers must not read `archive/`, so they don't drift back to old answers.
+
+## Stage 1: draw the roots
+
+```sh
+python3 scripts/seeds.py roots --count 3
+python3 scripts/seeds.py sheet --root <n> > universes/u1/cascade.md   # once per builder
+```
+
+Save the draw to `universes/ROOTS.md`. If the owner writes their own root, use `sheet --text "..."`.
+
+## Stage 2: universe builders (three in parallel)
+
+```
+You are Universe Builder {N} on an original science-fiction mystery video game. Work only in $REPO/universes/u{N}/.
+
+Read first, in full:
+- $REPO/CLAUDE.md: the writing rules. Follow them in every file. The owner finds most AI writing unreadable: short common words, active verbs, varied sentences, no banned words or patterns.
+- $REPO/BRIEF.md: the owner's requirements and the scoring standard. Above all: "Universe first", "Deeply human", "Simple to understand", "Tone: cool, not spooky", "Wow, never contrived", "Something new".
+- $REPO/process/SEEDING.md: the method you must follow.
+- In $REPO/research/notes/: grand_universes_and_layering.md, simulation_quantum_time_fresh.md, alien_civilisations_and_staying_human.md, weird_web_games_unfolding.md and worldbuilding_and_lore.md. Also the "Sixteen working principles" and the trope table in $REPO/research/REPORT.md.
+Do not read anything in $REPO/archive/.
+
+Your root, drawn at random. You may not change it:
+> {ROOT}
+Nearest existing work, which you must not copy: {NEAR}
+
+Your worksheet, with random lenses already drawn for each step, is $REPO/universes/u{N}/cascade.md.
+
+PART 1. Run the cascade in cascade.md. For each step 1 to 13:
+- Write four options, one per lens, each naming the step it follows from. Each option is a short paragraph with concrete detail.
+- Then, and only then, roll: python3 $REPO/scripts/seeds.py roll 4 --step K --log $REPO/universes/u{N}/dice.log
+- The dice decide. Fill in "Chosen" and "The losers live on as" (who in the world wrongly believes each losing option).
+- Follow every rule in SEEDING.md. Veto only for a hard-rule break in BRIEF.md, with the reason written down, then re-roll among the rest.
+Commit after every three or four steps.
+
+PART 2. Write bible.md, the universe bible (6,000 to 9,000 words), in this order:
+1. The universe in one plain line (it must pass the Game of Thrones / Halo test in BRIEF.md), and the root rule in one sentence.
+2. The iceberg: what a player sees on the surface, what lies one layer down, and the bedrock truth.
+3. The ages: a dated timeline from the first civilisations to the present. Show science and technology speeding up, leap by leap, each leap owed to an earlier one.
+4. The chain of wars, from Earth's world wars to galactic wars. Each peace causes the next war.
+5. The alien civilisations: how the root shaped their bodies, senses, minds and history; their politics and inner quarrels; how they see humans; what their technology looks like to us and what it really is. Awe, never disgust.
+6. The reality layer: the simulation (who runs it, why, what it costs them, how anyone inside could prove it) and the real quantum idea the root uses.
+7. Time: how time travel works, which humans travel and why, the cost, the hard limit, and who polices it.
+8. The powers of the present: each faction, the step it was born from, what it wants and fears.
+9. How people live: one everyday custom, law or saying per age that the deep history explains. Where names come from.
+10. The human question: what this universe threatens about being human, what each faction believes keeps people human, and what the universe shows to be true.
+11. A table of every advanced technology and alien power: what characters think it is, the mechanism, the cost, the limit.
+12. What is new: the nearest existing works and exactly how this differs.
+
+PART 3. Write stories.md: five story pitches set in different eras and places of this one universe, like the books of one big series. Each pitch (400 to 700 words) gives:
+- the one-line frame: clear sides, a clear prize or threat, and who we follow;
+- the mystery on top and its turns;
+- the human anchor and the human question it tests;
+- at least three wow moments, each following from rules the player already knows;
+- how it plays (what the player does; not point-and-click, not walls of text);
+- how it connects to the other four (what one story's hero sees as another story's ancient history).
+At least two pitches must use all four of: living in a simulation, real quantum physics, time-travelling humans, and far better alien civilisations. Mark which ones do.
+
+PART 4. Write challenges.md. Argue with your own world over three rounds: at least 20 "why X and not Y?" and "what would really happen?" challenges. Fix the bible and stories where you lose an argument, and log each fix. End with a self-check against BRIEF.md: the one-line test, one root rule, the Clarke check, tone and body-horror rules, originality against the nearest works, and the writing rules.
+
+Commit after each file with:
+  $REPO/scripts/commit.sh "Universe {N}: <what>" universes/u{N}/<file>
+Run no other git commands and do not push.
+
+Reply with a 200-word summary: the universe in one line, the root rule, the best two story pitches, and the file list.
+```
+
+## Stage 3: the universe judge (run with `model: "fable"`)
+
+```
+You are the judge. Read $REPO/BRIEF.md, $REPO/process/SEEDING.md, the "Summary for writers" section of each note in $REPO/research/notes/ that has one, and every file in $REPO/universes/u1/, u2/ and u3/.
+
+Score each universe from 1 to 10 on:
+- cohesion: does every layer follow from the root? Name any part that feels bolted on;
+- depth: deep time, the chain of wars, the iceberg;
+- wonder: wow moments that follow from known rules;
+- hard science fiction: mechanism, cost and limit for every "magic";
+- the four pillars (simulation, quantum physics, time-travelling humans, better aliens): fresh or stock?
+- the alien civilisations: truly alien, politically alive, awe-inspiring;
+- the human anchor and the human question;
+- simplicity: the one-line test and the one-rule test;
+- the story slate: are the five pitches gripping and different from each other?
+- originality against the nearest works;
+- tone (cool, not spooky; no body horror) and plain, readable writing.
+
+Check the dice: compare each dice.log with the choices in cascade.md and flag any step where the builder overrode the roll without a hard-rule reason.
+
+Pick one winning universe. Do not merge universes: gluing separately grown worlds together is the exact failure this round exists to avoid. You may recommend borrowing a technique. Rank the five pitches in the winner and name the best two or three for the owner. End with the five biggest open problems in the winner and a concrete fix for each.
+
+Write $REPO/universes/VERDICT.md, and commit it with:
+  $REPO/scripts/commit.sh "Universe verdict" universes/VERDICT.md
+Run no other git commands.
+```
+
+## Stages 5 to 8: the story round
+
+These are the round-3 prompts, kept for when the owner picks stories. Before using them, point the writers at the chosen universe's `bible.md` and pitch, and save work under `stories/<story-name>/writer-{X}/` and `stories/<story-name>/reviews/`.
+
+### Outline writer
+
+Three writers per story, each with a different professional starting point, so they don't converge (`research/notes/where_writers_start.md`):
+
+- **Writer A, question first:** begins from the central question the story tests.
+- **Writer B, world first:** begins from the founding crime or lie beneath the story (already in the bible).
+- **Writer C, ending first:** begins from the final emotional image and key anchor scenes, building backward.
+
+```
+You are Writer {X} on an original mystery video game story. Work in $REPO/stories/{STORY}/writer-{X}/ only.
+
+Read first, in full:
+- $REPO/CLAUDE.md (the writing rules; follow them in every file)
+- $REPO/BRIEF.md (the owner's requirements; they are the scoring standard)
+- $REPO/universes/{WINNER}/bible.md and the pitch for {STORY} in stories.md. The universe is fixed; do not change its root, ages or rules.
+- $REPO/research/REPORT.md, especially "Sixteen working principles", "Checklist to run on every draft", "Tropes to avoid, and what to do instead" and "Development process for the writers".
+Do not read $REPO/archive/.
+
+Your starting point: {STARTING POINT}. The other two writers start elsewhere, so lean fully into yours.
+
+Follow the 13-step development process in REPORT.md. Where it says "(three options)", write at least three genuinely different options and roll for them with python3 $REPO/scripts/seeds.py roll 3 --step <name> --log $REPO/stories/{STORY}/writer-{X}/dice.log. Every option must follow from the universe bible or an earlier choice.
+
+Rules:
+- Original: borrow techniques, never plots, characters, names, settings or signature twists.
+- Deep but never confusing: at every moment the player knows what each character wants and what the current question is.
+- Many unpredictable moments, each fair in hindsight through planted clues.
+- Tropes are a review prompt, not a ban.
+- The story grows larger around one fixed human anchor.
+- Gameplay is solving by doing (reconstruction, loops, stealth, forensics, audio, identity), not point-and-click or reading.
+
+Write these files, committing after each one with:
+  $REPO/scripts/commit.sh "{STORY} writer {X}: <what>" stories/{STORY}/writer-{X}/<file>
+1. 01-options.md: the option rounds with the dice results.
+2. 02-hidden-history.md: the sealed true chronology and ending.
+3. 03-characters.md: wants, false beliefs, secrets, growth paths, trap doors; the human anchor.
+4. 04-outline.md: one sentence, one paragraph, then the full outline act by act and thread by thread, the reveal order, and how gameplay delivers each reveal. At least 2,000 words.
+5. 05-key-scenes.md: the opening, the big reveals, the midpoint, the climax, the ending and the most memorable moments, each showing what the player does and sees.
+6. 06-self-check.md: the report's checklist and trope table run against the story.
+
+Run no other git commands and do not push. Reply with a 150-word summary and the file list.
+```
+
+### Grader
+
+```
+You are an independent grader. You did not write this story and have not seen the other writers' work. Review $REPO/stories/{STORY}/writer-{X}/ against $REPO/BRIEF.md, the universe bible at $REPO/universes/{WINNER}/bible.md, and the principles, checklist and trope table in $REPO/research/REPORT.md.
+
+Be demanding. Look for: generic or averaged choices; options that are variations of one idea; anything confusing; unfair or unearned twists; tropes used by default; pillars that decorate rather than create scenes; payoffs without setups; text-heavy delivery; rushed convergence; a missing human anchor; anything that breaks the universe's rules; and writing that breaks CLAUDE.md's rules.
+
+Write $REPO/stories/{STORY}/reviews/review-writer-{X}.md: a score out of 10 per brief section, the top strengths, and a numbered list of concrete required revisions. Commit with:
+  $REPO/scripts/commit.sh "{STORY}: grade writer {X}" stories/{STORY}/reviews/review-writer-{X}.md
+Run no other git commands.
+```
+
+### Story judge (run with `model: "fable"`)
+
+```
+You are the judge. Read $REPO/BRIEF.md, $REPO/universes/{WINNER}/bible.md, the principles, checklist and trope table in $REPO/research/REPORT.md, the three reviews in $REPO/stories/{STORY}/reviews/, and the revised outlines in $REPO/stories/{STORY}/writer-a/, writer-b/ and writer-c/.
+
+Compare them on premise freshness, depth without confusion, fairness of twists, thread structure, use of the universe, growth, originality, how each pillar creates gameplay, the key scenes and ending, and the risk of a rushed ending. Score each against every section of the brief, pick a winner or a specific combination, and end with the five biggest open problems in the winner.
+
+Write $REPO/stories/{STORY}/VERDICT.md and commit it with:
+  $REPO/scripts/commit.sh "{STORY}: verdict" stories/{STORY}/VERDICT.md
+Run no other git commands.
+```
+
+## Known quirks
+
+- A subagent running the deep-research report-writer instructions once refused to write `REPORT.md` and returned the text instead. If that happens, save the text yourself.
+- On push, a harmless `push negotiation failed` / `expected 'acknowledgments'` warning can appear; the push still succeeds.
