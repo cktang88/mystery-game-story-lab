@@ -10,8 +10,8 @@ Constraints from the project owner, in priority order.
 ## The story
 
 - As complex and interesting as Code Geass or NieR, and then more so.
-- Built around AGI, aliens and cloning, with time travel only if it earns its place.
-- Time travel is optional. Its tropes and paradoxes are so well worn that it stays only if the story adds something genuinely new: a new rule, a new perspective, or uses readers can't predict. If it can't, drop it and use a different, more novel mechanic instead. The same test applies to any pillar that only repeats what other stories have done.
+- Built around AGI, aliens and cloning. Since December 2026, at least two stories in the universe must also use the four pillars in "Universe first" below: living in a simulation, quantum physics, time-travelling humans and far better alien civilisations.
+- Every pillar must still add something new. Time-travel and simulation tropes are so worn that each stays fresh only with a new rule, a new angle, or uses readers can't predict. A pillar that only repeats what other stories did gets reworked until it doesn't.
 - Insane and memorable underneath, but **everything must make sense**.
 - Layered like Game of Thrones: multiple character threads that run in parallel and converge.
 - Unveiled bit by bit over time.
@@ -24,6 +24,26 @@ Constraints from the project owner, in priority order.
 - Politics and economic systems that drive the plot: who controls what resource, how markets, debt, trade and power work, and how the mystery moves them.
 - It can still start small and personal (see "Growing larger"), but the world it opens onto must be this big from the start, and the small hook should already sit inside it.
 
+## Universe first (owner, December 2026)
+
+- Build one grand shared universe before any story, deep enough to hold many stories across many eras, the way Dune, A Song of Ice and Fire, Harry Potter and Warhammer 40,000 do. Deep and layered, never stock or cliché.
+- Grow it from one root. Draw one root fact, then derive every other layer from what is already decided, so each part explains the others (Dune: one resource explains the ecology, the trade, the faith and the politics). Never glue unrelated ideas together. The method is in `process/SEEDING.md`.
+- Show science and technology speeding up massively across the timeline: each leap visible, dated, and owed to what came before.
+- Many wars: Earth's world wars, then wars between worlds, then wars across the galaxy. Each war's peace causes the next one.
+- Hard science fiction, never fantasy. Any advanced enough technology looks like magic to a less advanced civilisation (Clarke's third law), so alien powers may look like magic to the characters, but the story always knows the mechanism, the cost and the limit, and the player can learn them.
+- At least two stories in the universe must use all four of these:
+  - the fact that we live in a simulation;
+  - real quantum physics (measurement, many worlds, entanglement and so on), used as rules, not as technobabble;
+  - humans who travel in time;
+  - far better alien civilisations: truly alien minds with their own history, politics and quarrels, neither humans in masks nor monsters.
+- These pillars must grow from the root like everything else, so the player still learns one rule and watches its consequences unfold (see "Simple to understand").
+
+## Deeply human (owner, December 2026)
+
+- Super deep, wild and glorious, but built on the story principles that make people care: a person we know, what they want, what it costs them, choices under pressure. See `research/REPORT.md` and `research/notes/alien_civilisations_and_staying_human.md`.
+- The core question for the universe: what keeps us human in an age of AI, copies and being replaced? Answer it through what people choose and do, never through a speech.
+- However far the technology goes, every story keeps a small human anchor the player cares about.
+
 ## Tone: cool, not spooky
 
 - No spooky, horror, gothic, occult or morbid material: no ghosts or hauntings, no death omens or shadows of the dead, no funerals, pyres, corpse rites, crypts, graves or bodies as ritual objects, no ordeals or trials by superstition.
@@ -34,8 +54,8 @@ Constraints from the project owner, in priority order.
 ## Simple to understand (owner's top priority after round 3)
 
 - The premise must be understandable in one plain sentence with no invented terms, the way Code Geass ("a boy gets the power to command anyone, and uses it to overthrow the empire") or Steins;Gate ("a guy finds he can text the past") is.
-- At most one or two sci-fi rules, each explainable in one sentence. Complexity comes from characters, factions, secrets, betrayals and twists, never from a stack of invented systems, laws or jargon.
-- Round 3's outlines were rejected as "weird" and not compelling: anklet law, sealing scans, coupons and invented terms buried the story. Random seeds that force odd specifics are no longer mandatory; use them only as optional inspiration.
+- At most one or two sci-fi rules, each explainable in one sentence. Complexity comes from characters, factions, secrets, betrayals and twists, never from a stack of invented systems, laws or jargon. In the shared universe, the root is the one rule; simulation, quantum physics and time travel must be consequences of it, not extra rules.
+- Round 3's outlines were rejected as "weird" and not compelling: anklet law, sealing scans, coupons and invented terms buried the story. Random word seeds that force odd specifics are retired; cascade seeding replaced them (see "Fighting the average").
 - New stories start as short plain-language pitches that the owner picks from before any outline is written.
 - The owner's test, in their words: Game of Thrones is "5 kingdoms fight for the crown"; Halo is "a dude and an AI fight the alien Covenant to save humanity". Easy. A pitch must name clear sides, a clear prize or threat, and who we follow, in that many words. Mysteries and twists sit on top of that simple frame and never replace it.
 - Simple on top, deep underneath: beneath the one-line frame sits a rich, genuinely interesting backstory and world (Halo's Forerunners and rings beneath "soldier and AI versus the Covenant"), uncovered bit by bit. The main story never needs the optional depth to make sense.
@@ -78,7 +98,8 @@ Constraints from the project owner, in priority order.
 - For every important element (premise, hidden history, twists, characters, names, setting, ending), generate at least three genuinely different options.
 - A separate grader reviews and revises the options, then picks one, instead of the first idea standing by default.
 - Names in particular should come from a specific culture, era and logic in the world, never from the generic sci-fi name pool.
-- Random seeds are optional inspiration (see "Simple to understand"); they were mandatory in rounds 2 and 3. Before writing, every writer draws a seed set with `python3 scripts/seeds.py` (culture/era, terrain, professions, objects, phenomena, material, relationship, ritual, creature or plant), with no seed shared between writers in a round. Every seed must visibly shape the story and may be reinterpreted but never silently dropped. Round 1 showed why: three writers with different starting points still converged on the same northern-sea template, because instructions to avoid the average make every copy of the model pick the same "non-obvious" choice.
+- Use cascade seeding (`process/SEEDING.md`, `scripts/seeds.py`). Randomness enters in two places only: one random root fact, then dice that pick among four options at each later step. Every option must follow from what is already decided, and each starts from a different random lens (money, war, faith, family...) so the options really differ. The builder never picks; the dice do. Losing options live on as things some people in the world wrongly believe.
+- Why: round 1 showed that three writers with different starting points still converged on the same northern-sea template, because instructions to avoid the average make every copy of the model pick the same "non-obvious" choice. Rounds 2 and 3 fixed that with random seed words (a culture, a profession, an object, a ritual), but the words had nothing to do with each other, so the stories felt like unrelated things glued together. The owner's fix: draw one seed first, then grow the rest from it.
 
 ## Original
 
