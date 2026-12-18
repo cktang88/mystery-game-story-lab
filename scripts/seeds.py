@@ -201,7 +201,8 @@ def cmd_roots(args):
             print(f"{i:2}. {root}\n    near: {near}")
         return
     exclude = set(args.exclude or [])
-    pool = [i for i in range(len(ROOTS)) if str(i + 1) not in exclude]
+    pool = [i for i in range(len(ROOTS)) if str(i + 1) not in exclude
+            and (args.allow_risky or "risk: high" not in ROOTS[i][1])]
     if args.count > len(pool):
         sys.exit("not enough roots left")
     for n in range(args.count):
@@ -261,6 +262,7 @@ def main():
     r.add_argument("--count", type=int, default=1)
     r.add_argument("--exclude", nargs="*", help="root numbers to skip (e.g. ones used in an earlier round)")
     r.add_argument("--list", action="store_true")
+    r.add_argument("--allow-risky", action="store_true", help="include roots marked 'copy risk: high' or 'cliche risk: high'")
     r.set_defaults(func=cmd_roots)
 
     sub.add_parser("ladder", help="print the cascade steps").set_defaults(func=cmd_ladder)
