@@ -126,16 +126,38 @@ Follows from steps 0-5. How do humans get from today to the stars? Which leaps i
 
 Lenses for the four options: (a) faith and religion; (b) spies and secrets; (c) law and courts; (d) art and music
 
-- **Option a (faith and religion):** _write it; name the step it follows from_
-- **Option b (spies and secrets):** _write it; name the step it follows from_
-- **Option c (law and courts):** _write it; name the step it follows from_
-- **Option d (art and music):** _write it; name the step it follows from_
+Shared clock from steps 0-4: a reply sent in year Y is heard at Epsilon Indi in Y+12, and the payment for it lands in Y+24. The office sends a reply every year from 2035, so payments arrive every year from 2059.
 
-Dice: _run `python3 scripts/seeds.py roll 4 --step 6 --log <folder>/dice.log`_
+- **Option a (faith and religion), follows from steps 2-5:** The letter makes a faith before it makes a science. By 2040 the Karoo is a place of pilgrimage, the office is treated as a holy voice, and the Council turns into a church-state seated in Carnarvon. Leaps: 2034-45, machine readers, AI systems built to decode the letter's pictures, the first machines that can reason about the wholly unfamiliar (owed to step 0). 2040s, the Quiet: broadcast ends and fibre and tight laser links replace towers (step 2). 2059, the first gift: a wire that carries power with no loss at room temperature, overheard from a world 700 light-years away (step 4). The Church hands gifts only to ordained engineers, so they spread slowly. 2068, fusion power, using the wire for its magnets. 2070s, heretic labs outside the Church build quantum computers and self-improving AI on their own, and the speed-up starts in their hands. 2090s, fusion ships open the outer solar system. 2110, a dish of our own at the Sun's focal point opposite Epsilon Indi, so the faithful can "see the Watcher". 2150s, the first crewed ship to Epsilon Indi, a pilgrimage at a fifth of light speed. Leading cultures: the Northern Cape, so Afrikaans and isiXhosa.
+- **Option b (spies and secrets), follows from steps 2-4:** The Council asks the Watchers to lock their payments, so from 2059 every gift arrives encrypted to a key only the office holds. Rivals cannot read them, but they can record them. Chile and Argentina build dish fields in the Atacama and Patagonia, and China builds one in Antarctica in breach of treaty. Leaps: 2034-45, machine readers (step 0). 2059-71, the Council alone gets the gifts: lossless wire (2059), compact fusion (2064), a battery that holds as much as fuel (2067). 2071, a Chinese and Chilean team breaks the Council's cipher with a quantum computer, and twelve years of recorded gifts spill out at once. Every nation gets everything within a year. 2071-90, the Spill decade: fusion everywhere, machine minds that design machines, factories in orbit, growth faster than any economy has moved. 2090s, new ciphers hold, the gifts go secret again, and spying becomes humanity's largest industry. 2110s, a race of quiet ships to plant dishes on the Sun's focal sphere. 2140s, fusion-sail ships to Epsilon Indi. Leading cultures: Chilean Spanish and Mandarin, the people of the Spill.
+- **Option c (law and courts), follows from steps 2-4:** The first fight is in court. The Karoo Charter of 2036 says the gifts belong to all people and are licensed by the Council, and the Exchange Court in Cape Town rules on who may use them and whose work may go in the reply. Leaps: 2034-45, machine readers (step 0). 2059, the first payment brings a shock: the Watchers paid well for the hand-made works in the 2035 reply and nothing for the machine-made ones. Their note reads, in effect, "we have heard this before." Every world's machines make the same kind of work. 2061, the Authorship Rulings: only work made by a living person, with the making witnessed, may go in the reply, and proving who made a thing becomes an industry. 2059-80, licensed gifts: lossless wire, fusion, cheap orbit. Machines do the science, people do the making, and the courts keep the two apart. 2080s, machine minds start to discover faster than the gifts arrive, and the Court must rule on whether a machine's discovery can be owned. 2100, the first human star-lens dish, shared by treaty. 2130s, crewed fusion-sail ships, each carrying a court officer, because every colony must keep the Quiet and the Charter. Leading cultures: South Africa's courts and the old dish partners, so isiZulu, Afrikaans, Dutch and English.
+- **Option d (art and music), follows from steps 1, 2 and 4:** Humanity reorganises itself to make. The reply list becomes the most watched thing on Earth. Leaps: 2034-45, machine readers (step 0). 2059, the first payment, lossless wire, paid mostly for one song in Yoruba and one film from Kolkata, and the two cities become the world's maker capitals. 2060s-70s, the Maker Boom: open studios, music halls and craft schools in every city; every child learns to make something by hand; machines run the factories that turn each gift into goods. 2066, fusion; 2074, cheap orbit; 2080s, machine minds that do science on their own, so the gifts become a second engine rather than the only one. 2100s, fusion-sail ships, whose first crews include makers, because a colony with no makers has nothing to send. 2140s, Epsilon Indi reached, and humans see the dish. Leading cultures: Lagos and Kolkata, so Yoruba and Bengali.
 
-Chosen: _the dice's pick, as it now stands in the world_
+Dice: step 6: rolled 2 of 4 (option b)
 
-The losers live on as: _who in the world wrongly believes each one_
+Chosen: **Locked gifts, rival ears, and the Spill.** From 2059 every payment arrives encrypted to a key only the office holds. Rivals record what they cannot read: Chile and Argentina build dish fields in the Atacama and Patagonia, and China builds one in Antarctica in breach of treaty.
+
+| Year | Leap | Owed to |
+|---|---|---|
+| 2034-45 | Machine readers: AI built to decode the letter's pictures, the first machines that reason well about the wholly unfamiliar | the letter (step 0) |
+| 2038-48 | The Quiet: broadcast ends, fibre and tight laser beams replace towers | the hidden death (step 2) |
+| 2059 | Lossless wire: power lines with no loss at room temperature (Council only) | the first payment (step 4) |
+| 2064 | Compact fusion, its magnets made of lossless wire (Council only) | 2059 |
+| 2067 | A battery that holds as much energy as fuel (Council only) | 2059 payments |
+| 2071 | The Spill: a Chinese and Chilean team breaks the Council's cipher with a quantum computer and twelve years of recorded gifts pour out at once | machine readers plus the recordings |
+| 2071-90 | The Spill decade: fusion everywhere, machine minds that design machines, factories in orbit | the Spill |
+| 2090s | New ciphers hold; payments go secret again; spying becomes humanity's largest industry | the Spill's lesson |
+| 2110s | Quiet ships race to plant dishes on the Sun's focal sphere, 550 to 1,000 times the Earth-Sun distance out | fusion, plus the view school's argument |
+| 2140s | Fusion-sail ships launch for Epsilon Indi at a fifth of light speed | 2090s payments, stolen and bought |
+| 2200s | Arrival at Epsilon Indi; humans see the dish with their own eyes | 2140s |
+| 2300s | Beamed sails at half light speed; colonies spread across 50 light-years | stolen payments and machine science |
+
+The speed-up: 25 years between the letter and the first gift, then three to five years between gifts, then the Spill put twelve years of gifts into one, and after 2080 machine minds make discoveries faster than any letter can arrive. From then on the gifts are no longer how humans move forward. They are what powers fight over, because they hold things machine science would take centuries to find, overheard from worlds a million years older than ours. Leading cultures, and so the source of later names: Chilean Spanish and Mandarin, the peoples of the Spill.
+
+The losers live on as:
+- **The Church of the Reply (option a):** a minority faith that treats the office as a holy voice and the gifts as blessings for the faithful. Its pilgrims still walk to the Karoo. The gifts are payment, not blessing.
+- **The Charter (option c):** idealists believe the gifts belong by law to all people under a Karoo Charter of 2036. The Charter was drafted and never signed; the Council owns the gifts.
+- **The maker capitals (option d):** Lagos and Kolkata each believe their work earned the first payment. The Watchers never say which works they paid for, and both cities build their pride on a guess.
 
 ## Step 7: The chain of wars
 
@@ -143,16 +165,46 @@ Follows from steps 4-6. List the wars from Earth's world wars to wars between wo
 
 Lenses for the four options: (a) money and trade; (b) war and weapons; (c) debt; (d) migration and refugees
 
-- **Option a (money and trade):** _write it; name the step it follows from_
-- **Option b (war and weapons):** _write it; name the step it follows from_
-- **Option c (debt):** _write it; name the step it follows from_
-- **Option d (migration and refugees):** _write it; name the step it follows from_
+Every option keeps the twentieth century's two world wars as real history and starts the new chain from the recordings of step 6.
 
-Dice: _run `python3 scripts/seeds.py roll 4 --step 7 --log <folder>/dice.log`_
+- **Option a (money and trade), follows from steps 4 and 6:**
+  1. The Recording War, 2062-66: Council states against China, Chile and Argentina, fought at sea off Antarctica over the dish fields. Peace of Punta Arenas: anyone may record, only the Council may read. Seed: every rival now holds a pile of locked gifts and every reason to break the lock.
+  2. The Price War, 2073-79: after the Spill, gift goods from a dozen nations flood every market; the Council blocks them and the trade war turns to shooting over orbital factories. Peace, the Exchange Pact: one market, priced in a new money backed by shares of future letters. Seed: the money's value now depends on what the office sends.
+  3. The List War, 2118-24: powers fight, first in secret and then openly, over whose work goes in the reply. Peace, the List Compact: fixed quotas. Seed: the new settlements in the outer solar system get no quota.
+  4. The Rim Revolt, 2160-85, the first war between worlds: the settlements that hold the focal-sphere dishes sell what they overhear from other worlds for free and wreck the reply money. Peace: the Rim gets a quota and the right to its own voice at any future dish. Seed: a place with its own view may have its own voice.
+  5. The Second Voice War, 2230-95: the Epsilon Indi colony, next to the dish, trades with it twelve years faster than Earth can. A war where each order takes twelve years. Peace: two voices. Seed: every colony near any Watcher dish will now demand one.
+  6. The Dish Wars, 2500-3400, galactic: colonies race to the other Watcher dishes; Openers pay freely, the Wary sell one colony's records to another. Unsettled in the present.
+- **Option b (war and weapons), follows from steps 5 and 6:**
+  1. The Antarctic War, 2063-66, the first war fought by machine-guided drone swarms, over the Chinese field. Peace of Ushuaia: all may record, no new fields on the ice. Seed: legal recording, and so the Spill.
+  2. The Spill War, 2072-78: every state now has fusion and machine designers, arms races last months, and the prize is the office itself, since whoever holds it decides what the Watchers hear. Peace: the office is sealed inside a neutral city in the Karoo, held by a Guard drawn from every power. Seed: the Guard becomes a power of its own.
+  3. The War in the Dark, 2125-40: warships that leak nothing fight over the focal sphere, where a dish can see an enemy's leaks. Peace: the sphere is partitioned. Seed: the armed settlements on it become independent.
+  4. The First Star War, 2215-60: Earth against the Epsilon Indi colony. A mass moving at a fifth of light speed hits like a nuclear arsenal, and neither side can see the other's launch until years later. Peace, the Mass Ban: no relativistic masses aimed at worlds. Seed: the only real defence is not to be found, so every new colony hides.
+  5. The Hidden War, 2400-3600, galactic: hidden colonies hunt each other with star-lens dishes, because any leak can be targeted centuries later, and the Watchers' archive, which knows where everyone was, becomes the most wanted weapon. Unsettled in the present.
+- **Option c (debt), follows from steps 4 and 6:**
+  1. The Pledge War, 2074-80: from 2059 nations pledged money to the Council for gift shares; the Spill made the gifts free, but the pledges were still owed. Debtors default, the Council's states seize their assets, and war follows. Peace: the debts become century bonds. Seed: three generations born owing the Council.
+  2. The Bond Revolt, 2130-52, the first war between worlds: the outer-system settlements were founded on those bonds and refuse to keep paying Earth. Peace: independence, on condition the old debt is still paid. Seed: free peoples still paying for a past they did not choose.
+  3. The Late Ledger War, 2260-2310: relativistic crews and colonies receive bills written decades earlier at Earth's interest rates. Colonies refuse to pay debts older than their founding; Earth sends collectors. Peace, the Light-Age Rule: a debt lapses after the time light takes to reach the debtor. Seed: debts are now carried by the fastest couriers to beat the clock, and the couriers become a power.
+  4. The Watchers' Bill, 2700-3900, galactic: some Watcher dishes paid colonies in advance for work never sent, and the Wary start selling those colonies' records to their rivals as payment. Colonies fight over who inherits Earth's debts to the stars. Unsettled in the present.
+- **Option d (migration and refugees), follows from steps 4 and 6:**
+  1. The Fence War, 2064-68: millions move toward the dish lands of the Karoo, Western Australia, the Atacama and Patagonia for gift jobs, and the Council closes its borders. Peace, the Southern Compact: makers whose work may go in the reply are let in; others are turned back. Seed: a world split between those allowed near the dishes and those kept away.
+  2. The Spill Exodus War, 2075-90: machine minds and fusion end most paid work; hundreds of millions are moved, by force or contract, to build orbital factories. Peace: orbit becomes a home with rights. Seed: a people in space who owe Earth nothing.
+  3. The Quiet Exile, 2130-60, the first war between worlds: Earth's Quiet law forbids any leak, and dissenters who want to broadcast are exiled to the outer solar system, where they arm. Peace: the outer system may speak, Earth may not. Seed: two peoples who hate each other's rules.
+  4. The Late Arrival Wars, 2400-3500, galactic: ships of refugees from each war fly for centuries at high speed and arrive at colonies that never heard of their war, carrying its grudges. Each arrival restarts a war that ended long ago at home. Unsettled in the present.
 
-Chosen: _the dice's pick, as it now stands in the world_
+Dice: step 7: rolled 2 of 4 (option b)
 
-The losers live on as: _who in the world wrongly believes each one_
+Chosen: **The weapons chain.** (The twentieth century's two world wars stay as real history.)
+
+1. **The Antarctic War, 2063-66.** Council navies against the Chinese dish field on the ice and the Chilean and Argentine fields that back it. The first war fought mostly by machine-guided drone swarms. Peace of Ushuaia: anyone may record the letters, and no new fields go on the ice. Seed: recording is now legal, so every rival builds a pile of locked gifts and works to break the lock, which leads to the Spill of 2071.
+2. **The Spill War, 2072-78.** After the Spill every state has fusion and machine designers, and arms races last months instead of decades. The prize is the office itself, since whoever holds it decides what the Watchers hear and who gets the next locked gifts. Peace: the office is sealed inside a neutral city in the Karoo, held by a Guard drawn from every power. Seed: the Guard decides what goes in every reply and keeps every new gift, so it becomes a power of its own, and the powers shut out of it look for another way to hear the stars.
+3. **The War in the Dark, 2125-40.** That other way is the focal sphere: dishes far out from the Sun that can overhear other worlds directly. The Guard's fleet and the settlers who planted those dishes fight with warships that leak nothing and can be seen by no one, even late. Peace: the sphere is partitioned. Seed: the armed settlements on it, now called the Rim, are independent, and they fund their own colony ship to Epsilon Indi to speak to the Watchers without the Guard.
+4. **The First Star War, 2215-60.** Earth's Guard against the Rim's Epsilon Indi colony, which sits next to the dish and can talk to it twelve years faster than Earth. A mass moving at a fifth of light speed hits like a nuclear arsenal, and no one sees a launch until years after it happens. Peace, the Mass Ban: no relativistic masses aimed at worlds. Seed: no one can check a ban they cannot see being broken, so the only real defence is not to be found. Every new colony hides.
+5. **The Hidden War, 2400-3600 and on, galactic.** Hidden colonies spread across hundreds of light-years hunt each other with star-lens dishes, because any leak can be found and targeted centuries later. The Watchers' archive, which knows where every world was, becomes the most wanted thing in human space. The Wary Watchers sell location records to whoever pays in made work; the Openers refuse. Unsettled in the present.
+
+The losers live on as:
+- **The trade reading (option a):** economic historians teach that every one of these wars was really a trade war over gift goods. It makes tidy textbooks and leaves out the weapons.
+- **The Watchers' bill (option c):** a fear, preached in hard times, that the Watchers paid in advance and will come to collect. They have always paid after, never before.
+- **Late-arrival grudges (option d):** many colonies believe that refugee ships arriving after centuries in flight bring old wars with them, so they turn such ships away. It is a prejudice, and it strands thousands.
 
 ## Step 8: The reality layer
 
@@ -160,16 +212,27 @@ Follows from steps 0-7. Is this universe simulated? If so, who runs it, why, wha
 
 Lenses for the four options: (a) science and discovery; (b) cities and buildings; (c) children and schooling; (d) war and weapons
 
-- **Option a (science and discovery):** _write it; name the step it follows from_
-- **Option b (cities and buildings):** _write it; name the step it follows from_
-- **Option c (children and schooling):** _write it; name the step it follows from_
-- **Option d (war and weapons):** _write it; name the step it follows from_
+The quantum idea all four options share, because it is the rule seen from inside physics: a system only becomes fixed when information about it leaks into its surroundings (decoherence). So the rule has a mirror, and the mirror is real: what never leaves can, in principle, be taken back.
 
-Dice: _run `python3 scripts/seeds.py roll 4 --step 8 --log <folder>/dice.log`_
+- **Option a (science and discovery), follows from steps 3, 5 and 7:** The Shell is built on the mirror. It leaks nothing but heat, and inside, its people live as minds in a reversible computer fed by their star. They can rewind any part of their world to an earlier state, as far back as the day they closed, so long as nothing about that part has leaked out since. Who runs it: the Shell's people, through a council of keepers. Why: to hide, and to be able to undo. Cost: to keep the power to rewind they must never erase, so the computer fills; the faint warmth is the heat of what they chose to forget, and a forgotten moment can never be rewound to. Proof from inside: in the open universe a thing once seen is never unseen. Inside a Shell, the keepers rewind parts of the world to fix mistakes, and a resident who keeps a sealed record and later finds it no longer matches her memory knows where she lives. When humans in the Hidden War learn to wrap their own stars (step 7), they get all of this too.
+- **Option b (cities and buildings), follows from steps 3 and 7:** After the Mass Ban, the colonies most afraid of being found wrap their stars and move inside as minds. Each rebuilds the city its founders came from, Santiago or Shanghai or a Rim town, from every record of it that exists. These are the Closed Cities. Who runs them: elected keepers. Why: a world that leaks nothing cannot be aimed at. Cost: a star's whole output feeds a fixed number of minds, because a finite space holds only finite information, so every birth needs room and the keepers decide who comes in; bodies are left outside. Quantum idea, used as a law: the minds are stored in quantum memory so the City can run reversibly, and an unknown quantum state cannot be copied, so inside a Closed City no person can ever be copied, while outside machine minds copy freely. Proof from inside: the rebuilt city is sharp only where the old city was recorded. Walk far enough from the famous streets and it turns plain and repetitive, filled with average guesses.
+- **Option c (children and schooling), follows from steps 2, 3 and 6:** Since the 2040s each new stand-in has been raised inside a rebuild of the named woman's life, made from everything about her that ever leaked: broadcasts, recordings, the Council's files. A trainee lives her childhood, career and old age at many times normal speed and comes out able to be her. Who runs it: the Guard's school inside the sealed Karoo city. Why: the voice must never change. Cost: each trainee lives a whole false life, some cannot stop being her afterwards, and the rebuild knows only the public woman, so every stand-in is a copy of a public self. Quantum idea: what she said in private scattered into air and heat and can never be gathered back whole, so the rebuild must invent it, and each run invents it differently. Proof from inside: her childhood home has only the rooms a camera ever saw. A trainee who opens a door no one ever filmed finds a blank.
+- **Option d (war and weapons), follows from steps 3 and 7:** The colonies of the Hidden War rebuild their enemies from leaks and from the Watchers' archive, and run those copies forward to predict them. The copies are people, and some commanders come to suspect that their own colony is a copy being run by an enemy. Quantum idea: entangled particles let two hidden fleets act in perfect step without sending any signal, because they share randomness, not messages. Each joint move uses up one pair, so pairs made at home and carried out by ship become the war's real supply line. Cost: every rebuild of an enemy is a world of real minds made to be studied, and every pair convoy can be ambushed. Proof from inside: a copy is built from what leaked, so a copied colony finds that the secrets it never leaked are thin and generic in its own memory.
 
-Chosen: _the dice's pick, as it now stands in the world_
+Dice: step 8: rolled 2 of 4 (option b)
 
-The losers live on as: _who in the world wrongly believes each one_
+Chosen: **The Closed Cities.** After the Mass Ban, the colonies most afraid of being found wrap their stars in collectors and move inside as minds. They learned how from the Shell: the Watchers hold the Shell's last century of leaks, including how it built its swarm, and in the Hidden War that record is bought and stolen. Each City rebuilds the place its founders came from, Santiago or Shanghai or a Rim town, from every record of it that exists.
+
+- Is it a simulation? Yes. Everyone inside a Closed City lives in a computed world, and knows it. The open universe outside is not known to be simulated; a few City thinkers argue it is a larger City, and no one has a test.
+- Who runs it, and why: elected keepers. A world that leaks nothing cannot be aimed at.
+- What it costs: a star's whole output feeds a fixed number of minds, because a finite space holds only finite information. Every birth needs room, and the keepers decide who comes in. Bodies stay outside, stored or left.
+- The quantum idea, used as law: the City is one vast quantum computer, run reversibly so that it wastes almost no heat, and its minds are quantum states. An unknown quantum state cannot be copied, so inside a Closed City no one can ever be copied, while outside, machine minds copy freely. Reversible also means the City can, by a keepers' vote, be run back to an earlier state: the rule's mirror, what never leaves can be taken back.
+- How anyone inside could prove it: the rebuilt city is sharp only where the old one was recorded. Walk far enough from the famous streets and it turns plain and repetitive, filled in with average guesses.
+
+The losers live on as:
+- **The rewind fear (option a):** many City people believe the keepers secretly rewind single citizens to erase dissent, and they keep sealed diaries to check. A City can only be run back whole, by public vote; no single life has ever been rewound alone.
+- **The rebuilt-her rumour (option c):** outside the Cities, people whisper that the office's stand-ins are raised inside a rebuild of the named woman's life. They are not. They are trained the old way, with films, tutors and years of practice.
+- **The copy fear (option d):** in the Hidden War, citizens fear their colony is a copy being run by an enemy to study them. No one has ever had the computing to run a whole enemy colony; commanders run small models of a few leaders.
 
 ## Step 9: Time
 
