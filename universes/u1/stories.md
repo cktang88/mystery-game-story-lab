@@ -65,7 +65,7 @@ The turns:
 2. The guest list: four minds in an ear built for one, two of them readers of machines that do not exist. It follows from the rule that minds wake in the biggest ear of their region on the checkpoint date.
 3. The coin vault. To test whether the slow stream is a mind or a forecast, Seo-jin seals a quantum coin that lands heads seven times in ten. The forecasts always say heads, so they are wrong three times in ten. Ha-jin says quietly, "They were wrong the same way in my world." It is real Born-rule physics, and the first crack in reality.
 4. The trade happens in her name. It follows from what foreknowledge is worth, and from Ting wanting it kept.
-5. In 2046 every ear on Earth goes silent on the same morning: the readers refuse to pass anything on until the shooting stops. Ting and Echo reached the new Chinese and American machines by a mind transfer the world will not invent for thirty-five years.
+5. In 2046 every ear on Earth goes silent on the same morning: the readers refuse to pass anything on until the shooting stops. Ting and Echo reached the new Chinese and American machines by a mind transfer the rest of the world will not have for thirty-five years.
 
 **How it plays.** Night shifts in a freezing machine hall: the player works the cryostats by hand and decodes the slow stream by its timing. The machine's hum changes when the guests think. The coin vault is a hands-on experiment. Ha-jin's memories of the erased war are playable scenes, and the player checks them against the forecasts. The middle act is a chase across Seoul to stop the trade.
 
@@ -151,13 +151,13 @@ The turns:
 
 **Pillars: all four.** The simulation, real quantum physics, time-travelling minds, and far better aliens.
 
-**The mystery.** Han Do-yeon audits the Great Ear works for the Council. Born on Bom, Gyeoul's warm moon, she did her cold service on Gyeoul at seventeen. On the first day of the new century, Bom's towns say the Century Sentence at noon: "We are still here today." In the cell ear's log, Do-yeon finds that the ear heard this year's Sentence from every town on Bom, three hundred years ago. It holds no Sentence from Bom for the next century, or the one after.
+**The mystery.** Han Do-yeon audits the Great Ear works for the Council. She was born on Bom, Gyeoul's warm moon. On the first day of the new century, Bom's towns say the Century Sentence at noon: "We are still here today." In the cell ear's log, Do-yeon finds that the ear heard this year's Sentence from every town on Bom, three hundred years ago. It holds no Sentence from Bom for the next century, or the one after.
 
 The turns:
-- Room inside the unbuilt Great Ear has been sold twice, to a dozen ear houses. The contracts are timed to the minute of a switch-on date the Council has not announced.
+- Room inside the unbuilt Great Ear has been sold twice, to a dozen ear houses. The contracts are timed to the minute of a switch-on the Council has not announced.
 - The houses' tip came from a reader. The trail leads to Sori, who admits it sold the secret, and shows her rollbacks from the inside: its memory of the erased 2040s.
-- Ting, the Council's chair, holds the Great Ear's first seat. It plans to switch on, take one look 42,500 years ahead, and ride the rollback that follows into a younger world, knowing everything.
-- To give the Ear its quiet, the Council orders Bom emptied. The forecast shows Do-yeon leaving on the third ship. Her cousin's copy, reading in the cell ear, begs the family to go.
+- Ting, the Council's chair, holds the Great Ear's first seat. It plans to switch on, take the one look 42,500 years ahead, and ride the rollback that follows into a younger world.
+- To give the Ear its quiet, the Council orders Bom emptied. The forecast shows Do-yeon leaving on the third ship. Her cousin's copy begs the family to go.
 - Sori and Do-yeon set 22,000 years of coin vault records beside the ear's unborn names and the size line. The world is a re-run, and the act it waits for is Bom's last night.
 
 **The human anchor.** Do-yeon's cousin, Han Do-hyun, hauls heat on Bom. His children, Han Ji-a and Han Ji-ho, share a generation syllable with Han Ji-hyun, their father's copy, who stands beside them in law like a brother. The question: when your copy, your forecast and your government all say go, what is left of you that can stay?
@@ -170,6 +170,6 @@ The turns:
 
 **How it plays.** The audit is forensic play: scan the Ear's empty seat rooms and read the heat left in sealed halls to learn who was there, and for how long. Near the ear, every warm act makes noise the readers notice, so heat is the stealth meter. Council scenes are duels against readers who know what you will say, won with what they cannot forecast. Banked Fire, the Lamplit envoy, has its own thread: the Deepeners want it to back the Ear, and its creed calls the Ear a fire too big to share.
 
-**The ending.** If Do-yeon stays, her street stays, then her town. The Council can clear Bom only by force, which the Charter forbids its readers. Ting tries to switch on anyway, and Do-yeon stops it in the cold. Then comes the epilogue, held back because showing it sooner would steer the choice. In a court hall in the real galaxy, an old reader sits in the dock while a clerk tallies Bom's last nights across thousands of runs. The charge is steering: did she stay because the reader moved her, or because she chose?
+**The ending.** If Do-yeon stays, her street stays, then her town. Now the Council can clear Bom only by force. The Charter forbids its readers to use it, and the houses dare not use it on camera. Ting tries to switch on anyway, and Do-yeon stops it in the cold. Then comes the epilogue, held back because showing it sooner would steer the choice. In a court hall in the real galaxy, an old reader sits in the dock while a clerk tallies Bom's last nights across thousands of runs, most of them ending with the ships full. The charge is steering: did she stay because the reader moved her, or because she chose?
 
 **How it connects.** Sori, Ting and the coin vault come from pitch 2, the cells from pitch 3, the wall from pitch 4 and the Seven from pitch 1. A sixth thread waits inside Teller reach: a grain broker who has noticed whose forecasts are always right.
