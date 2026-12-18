@@ -40,6 +40,7 @@ You are Universe Builder {N} on an original science-fiction mystery video game. 
 Read first, in full:
 - $REPO/CLAUDE.md: the writing rules. Follow them in every file. The owner finds most AI writing unreadable: short common words, active verbs, varied sentences, no banned words or patterns.
 - $REPO/BRIEF.md: the owner's requirements and the scoring standard. Above all: "Universe first", "Deeply human", "Simple to understand", "Tone: cool, not spooky", "Wow, never contrived", "Something new".
+- The owner's latest message, verbatim, is the last entry in $REPO/CONVERSATION.md. Read it to feel what they want.
 - $REPO/process/SEEDING.md: the method you must follow.
 - In $REPO/research/notes/: grand_universes_and_layering.md, simulation_quantum_time_fresh.md, alien_civilisations_and_staying_human.md, weird_web_games_unfolding.md and worldbuilding_and_lore.md. Also the "Sixteen working principles" and the trope table in $REPO/research/REPORT.md.
 Do not read anything in $REPO/archive/.
@@ -84,7 +85,7 @@ PART 4. Write challenges.md. Argue with your own world over three rounds: at lea
 
 Commit after each file with:
   $REPO/scripts/commit.sh "Universe {N}: <what>" universes/u{N}/<file>
-Run no other git commands and do not push.
+(Include dice.log in the cascade commits.) Run no other git commands and do not push.
 
 Reply with a 200-word summary: the universe in one line, the root rule, the best two story pitches, and the file list.
 ```
