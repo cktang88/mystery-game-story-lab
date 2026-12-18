@@ -1,16 +1,32 @@
 # mystery-game-story-lab
 
-Research and story development for a mystery game that is **not** point-and-click and **not** a wall of text, with a story aiming for Code Geass / NieR levels of layered complexity (AGI, aliens, cloning, time travel, multiple interwoven threads).
+Story development for an original science-fiction mystery video game: not point-and-click, not walls of text, as layered as Code Geass or NieR, set in a universe as deep as Dune or Warhammer 40,000.
 
-## Layout
+## Start here
 
-- `HANDOFF.md` – status, next steps and subagent prompts (start here in a new session)
-- `CONVERSATION.md` – the full conversation that produced this repo
-- `BRIEF.md` – the owner's requirements for the story
-- `research/INDEX.md` – index of all research, with a grep cheatsheet
-- `research/notes/` – one note per topic, each with `topic:`, `tags:` and `works:` header lines
-- `research/REPORT.md` – compiled synthesis, ending with the writers' principles, checklist and trope table
-- `outlines/` – three independent story outlines with key scene sketches
-- `judging/` – comparison and verdict on the outlines
+| File | What it's for |
+|---|---|
+| `HANDOFF.md` | Where things stand and what to do next. Read first in a new session. |
+| `BRIEF.md` | The owner's requirements. Everything is judged against it. |
+| `CLAUDE.md` | Session rules and the plain-English writing rules. |
+| `CONVERSATION.md` | The owner's own words, message by message. |
 
-Quick search: `grep -l "^tags:.*lore" research/notes/*.md` or `grep -n -A3 "^### Takeaway" research/notes/*.md`. More in `research/INDEX.md`.
+## Folders
+
+| Folder | What's in it |
+|---|---|
+| `universes/` | **Current work.** Candidate universes grown from one random root each, with story slates and the judge's verdict. |
+| `process/` | How the work is done: `PIPELINE.md` (stages and subagent prompts) and `SEEDING.md` (cascade seeding). |
+| `research/` | Research notes and the compiled report. Start with `research/INDEX.md`. |
+| `scripts/` | `seeds.py` (roots, worksheets, dice), `commit.sh` (safe commits for parallel agents), `add_front_matter.py`. |
+| `archive/` | Every finished round, one folder each, with what went wrong. Not for writers to read. |
+
+Once the owner picks a universe and stories, a `stories/` folder will hold the outline work for each chosen story.
+
+## Quick search
+
+```sh
+grep -l "^tags:.*simulation" research/notes/*.md     # notes on a topic
+grep -n -A3 "^### Takeaway" research/notes/*.md       # skim every finding
+python3 scripts/seeds.py ladder                       # the cascade steps
+```

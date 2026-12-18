@@ -9,7 +9,8 @@ When starting a session, read these first:
 
 Conventions:
 - Work on `main`. Commit small and often with `scripts/commit.sh "subject" path ...`, then `git push origin main`.
-- Research is in `research/` (see `research/INDEX.md`). Current work is in `pitches/`. Old rounds are in `outlines/archive/` and `judging/archive/`.
+- Current work is in `universes/`. Research is in `research/` (see `research/INDEX.md`). The pipeline and subagent prompts are in `process/PIPELINE.md`. Old rounds are in `archive/`, one folder per round; writers and builders must not read it.
+- Grow worlds and stories with cascade seeding (`process/SEEDING.md`): one random root, then dice among options that each follow from what is already decided. Never glue unrelated random ideas together.
 - Never plagiarize: borrow techniques, never content. Tropes are a prompt to look for something better, not a ban.
 
 ## How to write
