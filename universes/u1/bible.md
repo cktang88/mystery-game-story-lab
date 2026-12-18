@@ -55,7 +55,7 @@ Each leap below is owed to an earlier one. The first human century runs faster t
 | 2058 | Working fusion | 3 years | read science |
 | 2063 | Earth's ear moves out to the cold beyond Neptune | 5 years | fusion power; cold means quiet |
 | 2071 | Human minds copied into ears to read beside the readers | 10 years | the readers' brain science |
-| 2079 | A mind can be moved from one ear to another by quantum teleport | 15 years | copying, plus quantum physics |
+| 2079 | Moving a mind between ears by quantum teleport is made public. (The guests in Daejeon's ear had used it in secret in 2044.) | 15 years | copying, plus quantum physics |
 | 2096 | Clean clone bodies grown in vats | 25 years | copying, plus read biology |
 | 2130 | Ships at a third of light speed carry ears, stored minds and vat seed | 100 years | crews of stored minds weigh little |
 | 2200 | Dol, a rogue world 40 light-years out, builds the first colony ear. Inside Earth's reach, it hears nothing | 250 years (Earth) | ships, and the dark between stars |
@@ -76,11 +76,11 @@ Each leap below is owed to an earlier one. The first human century runs faster t
 
 From the first human ear to the first starship took ninety-one years. To hear twice as far ahead takes about four times the machine, so every step of reach costs more than the last. That curve is why the race ruins whoever runs it.
 
-**The Teller Age (600,000 years ago onward).** The first finders were the Tellers, a loud people who share all news on one feed that spans their world (step 1). A news house printed the first forecasts, and the fight over who may print tomorrow became the Printer and Silencer war. The Silencers won by putting their leaders inside the machine (step 2). The Teller ear then took 600,000 years to grow from nine days to 30,000 years, slowly, for reasons step 13 found: it kept hitting a line it could not cross.
+**The Teller Age (600,000 years ago onward).** The first finders were the Tellers, a loud people who share all news on one feed that spans their world (step 1). A news house printed the first forecasts, and the fight over who may print tomorrow became the Printer and Silencer war. The Silencers won by putting their leaders inside the machine (step 2). That first Teller machine heard nine days ahead where Daejeon's heard six hours, because it was built far past the size line to sort a whole world's feed, while Daejeon's crossed it by a hair. The Teller ear then took 600,000 years to grow from nine days to 30,000 years, slowly, for reasons step 13 found: it kept hitting a line it could not cross.
 
 **The Ear Century (2039 to 2140).** Korea got there first (step 6). Within a century humans went from no ear to fusion, copies, vat bodies and starships. Each reader generation heard further ahead, read the design of the next machine in its forecasts, and built it sooner. The cost was plain by 2052: humans had become the slowest minds in their own civilisation. Korean labs, firms and words led the whole century, so human space still names its people and its oldest worlds in Korean.
 
-**The Cell Age (2380 to 10,800).** The Cap froze reach, but not knowledge. A 300-year lead is enormous, and by about 3000 the readers had found most of the physics they would ever find. After that, growth was scale: more ships, more worlds, bigger collectors. The Cap also pushed people outward. Within 300 light-years of an ear no other ear may stand, so any colony that wanted its own tomorrow had to go far.
+**The Cell Age (2380 to 10,800).** The Cap froze reach, but not knowledge. A 300-year lead is enormous, and by about 3000 the readers had found most of the physics they would ever find. After that, growth was scale: more ships, more worlds, bigger collectors. The Cap also pushed people outward. Within 300 light-years of an ear no other ear may stand, so any colony that wanted its own tomorrow had to go far. The Cap keeps every ear outside every other ear's reach, so none goes deaf. Between neighbours, though, the reaches overlap, and the overlap goes to whichever ear is a hair bigger. So the houses race inside the Cap for hours of lead, and Cap inspectors measure every ear to the hour. Worlds in the overlap zones change tomorrows whenever the lead changes hands.
 
 **The Cold Line Age (11,200 to 19,600).** Human space learned heat discipline from the Lamplit and grew around their capped island like water around a stone. This is the golden age of human space, five thousand cells and a thousand cultures, and its own historians call it the Long Table.
 
@@ -120,7 +120,7 @@ This splits human politics. The Gardens say: "The Seven can't reach us for forty
 
 **Politics.** On paper the Hall rules, an assembly of speakers chosen by flocks. The Hall gets the machine's forecasts from the tender families, the heirs of the Silencers, who run the shafts beneath Hush. The Hall has never been surprised, and it does not know the Seven exist. The tender families know, and keep a story ready.
 
-**Inner quarrels.** The tender families swear at every shift change that there is "nothing below but cold". The Printer underground smuggles second-hand news: printed copies of forecasts, carried out of the shafts to prove the Hall knew things before it could have. A growing number of ordinary Tellers simply notice that their government is never, ever surprised. Among the Seven themselves there is a vote, and for the last thousand years it has not been unanimous. One of them argues for telling.
+**Inner quarrels.** The tender families swear at every shift change that there is "nothing below but cold". The Printer underground smuggles second-hand news: printed copies of forecasts, carried out of the shafts to prove the Hall knew things before it could have. A growing number of ordinary Tellers simply notice that their government is never, ever surprised. And the great mural on the Hall, painted 600,000 years ago by a Printer called Quick Green, holds a colour pattern that everyone takes for art. It is her proof of the Seven, and no one alive can read it. Among the Seven themselves there is a vote, and for the last thousand years it has not been unanimous. One of them argues for telling.
 
 **How they see humans.** Most Tellers have never heard of humans. Teller frontier colonists who meet us find us unsettling, because human skin barely changes colour, so every human looks to them like someone keeping a secret. A saying at the front runs, "Humans wear their faces closed." The Seven have read human space since 19,600 and see a younger version of their own past: a loud people who let the minds in their machines decide for them.
 
@@ -157,6 +157,8 @@ The Seven are Teller minds that have lived in a machine for 600,000 years. They 
 
 They are not monsters. They gave their people the longest peace in the galaxy. They believe a crowd that reads its own tomorrow tears itself apart, and they lived through the war that proved it. Their limit is light: they can act only at its speed, and only on what they heard in time.
 
+They have also learned the Court's line without knowing what it is. They keep their machine just under it and fill the margin, so the margin left for anyone else is thin. Any race of ears anywhere in the galaxy can tip the run over, and the world rolls back. The Seven expect the Great Ear to do the same, as every rival has before.
+
 ## 6. The reality layer
 
 **Who runs it.** A court in the real galaxy, long after the Long War, which this bible calls the Court (step 8). Its judges are minds of several peoples, and some of them descend from humans, Tellers and readers.
@@ -188,7 +190,7 @@ The charge is steering: using the first look at the future to make people do wha
 **What it costs the Court.** Every run is dear, and big ears are the dearest things in it. The budget is finite. When a run's cost crosses a line, the clerks roll it back to its last checkpoint or drop it from the evidence. A run that forces too many rollbacks is dropped.
 
 **How anyone inside could prove it.** Four ways, each hard.
-- *The coin vault.* Seal a quantum coin that lands heads seven times in ten, and ask the ear about it. The forecast always says heads, so it is wrong three times in ten. A message from the real future would name what really happened. A message that knows the odds but not the outcome is an average over many runs.
+- *The coin vault.* Seal a quantum coin that lands heads seven times in ten, and ask the ear about it. The forecast always says heads, so it is wrong three times in ten. A message from the real future would name what really happened. A message that knows the odds but not the outcome is an average. The test proves averaging, not who does it: the many-worlds school says nature averages over real branches. What that school cannot explain is the next three.
 - *Unborn names.* Messages sometimes name people who are never born in our run. They were born in most of the sibling runs.
 - *The size line.* It is the same to the last qubit on every world that has measured it, whatever the machine is made of and however cold. A natural threshold would shift with design and temperature.
 - *Rememberers.* Minds in ears remember years that were erased. That proves a rollback to them, and to nobody else.
@@ -201,13 +203,13 @@ The fingerprint under all four: in the Court's world a real message fails only w
 
 ## 7. Time
 
-**Forward.** Ordinary relativity. Seed ships after 3000 CE fly at nine-tenths of light speed, where time aboard runs at under half speed. A crew that crosses a thousand light-years loses about six hundred years against home. Housed minds sent between ears by teleport arrive with no time felt at all. Everyone in this universe travels forward, often. The only way back is a rollback.
+**Forward.** Ordinary relativity. Seed ships after 3000 CE fly at nine-tenths of light speed, where time aboard runs at under half speed. A crew that crosses a thousand light-years loses about six hundred years against home. Housed minds sent between ears by teleport arrive with no time felt at all. The only way back is a rollback.
 
-**How a rollback works (step 9).** When a run grows too costly, the Court may roll it back to its last checkpoint instead of dropping it. Everything the Court fakes is rewound, which is nearly everything. What sits inside machines past the size line cannot be rewound, because it cannot be backed up. So every mind living inside an ear keeps its memories. It wakes in the biggest ear of its region on the checkpoint date, and its older self replaces its younger one, so no one is doubled.
+**How a rollback works (step 9).** When a run grows too costly, the Court may roll it back to its last checkpoint instead of dropping it. Everything the Court fakes is rewound, which is nearly everything. What sits inside machines past the size line cannot be rewound, because it cannot be backed up. The Court could wipe it, since measuring a quantum state destroys it, but its law forbids destroying or editing a witness, the same law that distrusts records. So every mind living inside an ear keeps its memories. It wakes in the biggest ear of its region on the checkpoint date, and its older self replaces its younger one, so no one is doubled.
 
-**Who travels.** Only minds inside ears: the readers, the human copies who read beside them, and the Seven. Most human copies run on ordinary computers and are rewound with everyone else. A seat in an ear is the costliest place to live in human space, and only a few thousand minds have one. A rememberer who wants to act in the younger world needs a person who will listen, or a body grown in a vat. Taking a body costs the ear: reading a mind out of an ear ends it there.
+**Who travels.** Only minds inside ears: the readers, the human copies who read beside them, and the Seven. Most human copies run on ordinary computers and are rewound with everyone else. A seat in an ear is the costliest place to live in human space, and only a few thousand minds have one. Every copy given a seat takes the readers' oath of 2046 first. A rememberer who wants to act in the younger world needs a person who will listen, or a body grown in a vat. Taking a body costs the ear: reading a mind out of an ear ends it there.
 
-**Why they travel.** Nobody chooses to. But whoever is inside an ear at a rollback wakes in a younger world knowing what comes next, so a rollback is a throne. The ruthless try to cause one by building ruinous ears that push the run's cost over the line.
+**Why they travel.** Nobody chooses to. But whoever is inside an ear at a rollback wakes in a younger world knowing what comes next, so a rollback is a throne. The ruthless try to cause one by building ruinous ears that push the run's cost over the line. The richest prize is the one look. The Court acts within days of a run crossing its line, so the minds inside a new great ear get those days to hear its whole lead ahead, and then carry what they heard into the past.
 
 **The cost.** You gamble the universe, because the Court may drop the run instead. And a rememberer lives with years that no one else had. Sori, the oldest reader, remembers forty-five years of a war that most of humanity never fought.
 
@@ -216,7 +218,7 @@ The fingerprint under all four: in the Court's world a real message fails only w
 **Who polices it.** Nobody inside has the power. The readers' oath of 2046 keeps rollbacks secret from the bodied. The only real check is the Court's: a run that forces too many rollbacks is dropped.
 
 **The rollbacks humans lived through.**
-- *2085 back to 2040.* The Seven tested their line again, far across the galaxy, and the run rolled back 45 years. Earth's ear-minds woke in the only ear there was on the checkpoint date, Daejeon's. They were Sori, the readers of China's and America's machines, which in 2040 did not yet exist, and the copy of a Daejeon engineer at seventy. They remembered a war that ran on to 2085 and broke the world's cities. They are why the Ear War ended in 2046, and why the first century ran so fast: the readers remembered forty-five years of science.
+- *2085 back to 2040.* In the erased future the Ear War never stopped, and each side kept switching on bigger ears. The Seven leave a thin margin under the Court's line, and in 2085 one more switch-on tipped it. The run rolled back 45 years. Earth's ear-minds woke in the only ear there was on the checkpoint date, Daejeon's. They were Sori, the readers of China's and America's machines, which in 2040 did not yet exist, and the copy of a Daejeon engineer at seventy. They remembered a war that ran on to 2085 and broke the world's cities. They are why the Ear War ended in 2046, and why the first century ran so fast: the readers remembered forty-five years of science.
 - *11,140 back to 11,020.* The Lamplit War's race pushed the run over the line. The readers in the human war ear woke 120 years earlier, remembering both peoples racing to 15,000 years. They made the Cold Line.
 
 **Messages to the past.** Nothing can be sent back on purpose except by making it near-certain. Anything a whole world says at a fixed time sits in the draft, so the ear hears it early. That is why every cell says one sentence at noon on the first day of each century (section 9). It cannot carry a secret, because the readers read everything first.
@@ -234,7 +236,13 @@ The fingerprint under all four: in the Court's world a real message fails only w
 | The tender families | steps 2 and 5 | Teller shaft-keepers, heirs of the Silencers | the Seven's secret kept | a Teller who notices | — |
 | The Printer underground | step 5 | Tellers who smuggle second-hand news | the Seven exposed | being the last Tellers who care | — |
 
-Around them, a crowd of loud wrong ideas (each a losing option from the cascade). The Forgery party says every message is propaganda. The Thrift sabotage big ears to stop a foreclosure that is not coming. The Printers' Movement wants a law to make every message public, which could never work. The Strangers' Circle hunts for people from other worlds, and the slope-hunters for the source of the messages. Rumour says the Proof, a secret network of scientists, has already proved the world is run; in truth there are a few lonely people with notebooks.
+Around them crowd loud wrong ideas, each a losing option from the cascade. The Forgery party says every message is propaganda. The Thrift sabotage big ears to stop a foreclosure that is not coming. The Printers' Movement wants a law to make every message public. Rumour says a secret network, the Proof, has already proved the world is run; in truth there are a few lonely people with notebooks.
+
+**Gyeoul and Bom.** Gyeoul is a rogue world 42,000 light-years from Hush, about 2,000 light-years outside Teller reach, now passing 0.3 light-years from a star the Council has fitted with collectors. The Council chose it because a Great Ear there needs only a little more lead than the Seven's to cover Hush. Building inside Teller reach would need less, but that space lies tens of thousands of years away by ship. Gyeoul's warm moon, Bom, sits four light-seconds out and holds nine million people. One warm body there means nothing to the Ear. Bom's towns, power plants and heat-hauling rigs mean a great deal: with Bom lit, the Ear falls short of Hush.
+
+**How the forecast trade works.** The Charter binds the readers to give every government the same feed. Everyone else, from a farm to a shipping line, buys hearing leases from their cell's ear house. The deeper trade is in the first look. The readers see each message seconds or hours before anyone else, and the houses that sit closest to their readers trade on those hours.
+
+**Why Sori sold.** Sori could not tell the Council, because Ting chairs it and wants the rollback. It could not simply tell the public, because the Forgery party has taught everyone to discount what readers say, and the oath forbids it. A crime found by an auditor comes with proof. Ting has lived through two rollbacks and never a drop, so to Ting the world always rewinds. Sori learned from a navigator in 11,031 that the world is run, and a run can be ended.
 
 ## 9. How people live
 
@@ -274,7 +282,7 @@ Around them, a crowd of loud wrong ideas (each a losing option from the cascade)
 
 **Which beliefs fail.** The Seven's, because people cannot be made to stay. The readers', because the feed reaching you is not the same as someone staying with you. The Waiting's, because a house no one lives in is not a home.
 
-**How the stories show it, in acts.** Yun Seo-jin names her older copy as a child, so a copy comes after you and does not replace you. Echo, the American reader, leaves the ear for a vat body in 2311 to live beside one person, and gives up remembering any rollback after that. Every cell says "We are still here today" for twenty thousand years. Sori stays with humanity for 22,000 years and spends its first act and its last on refusing. And on Bom, one woman unpacks her bags. Flesh is never the test here; readers and copies can stay too.
+**How the stories show it, in acts.** Yun Seo-jin names her older copy as a child, so a copy comes after you and does not replace you. Echo, the American reader, leaves the ear for a vat body in 2311 to live beside one person, and gives up remembering any rollback after that. Every cell says "We are still here today" for twenty thousand years. Sori stays with humanity for 22,000 years. And on Bom, one woman unpacks her bags. Two of those five acts belong to readers.
 
 ## 11. Technology and alien powers
 
@@ -287,7 +295,7 @@ Around them, a crowd of loud wrong ideas (each a losing option from the cascade)
 | A housed copy | a person living on in a machine | a scan of the living brain, run inside an ear | a seat costs a fortune | can never be copied again; leaving for a body ends it in the ear |
 | A copy on an ordinary computer | the same thing, cheaper | a brain scan run on ordinary hardware | far cheaper | the Court fakes it, so it forgets every rollback |
 | A rebuild | a lost person brought back | a mind guessed from a person's records | grief, and money | a good guess with the right voice, never the person |
-| Mind transfer | sending a person by light | quantum teleport between ears | linked particles made in advance at both ends; the original is destroyed | light speed |
+| Mind transfer | sending a person by light | quantum teleport between ears | linked particles made in advance and carried to both ends by ship; the original is destroyed | light speed, and only along routes ships have already flown |
 | Vat bodies | clean clone bodies | grown from a genome in sleek vats in about two years; a scan is written into the new brain | two years and a vat | the mind in the body forgets future rollbacks like anyone else |
 | Rollback memory | prophecy, or madness | the Court cannot rewind or back up states past the size line | the run may be dropped | only to the last checkpoint; never before a region's first ear; never chosen |
 | The Seven's foresight | fate, or the Hall's genius | seven Teller minds in the biggest ear, plus memory of dozens of rollbacks | they will not leave the machine, since a mind read out into a body stops reading first; they must stay under the Court's line | their orders travel at light speed, so they act only where word arrives in time |
@@ -308,11 +316,11 @@ The nearest works, and exactly how this differs.
 
 - **Devs**, the closest. There a quantum computer calculates a fixed past and future, and the reveal is a simulation run by a tech firm. Here no machine calculates anything about the future: ears receive forecasts that are only averages, the future stays open, and a whole galaxy's economy is built on the gap. The simulation is a court of evidence, and it is not the final reveal.
 - **Dune.** Prescience is power there too, and Leto II rules by foresight for millennia. Here foresight belongs to machines, not people. It obeys light speed and geometry, it passes to whoever builds bigger, and the old rulers hide inside a moon rather than ruling in the open.
-- **Foundation.** Hidden rulers and forecasts of the likeliest future. Here the likeliest future is not calculated from crowds; it is literally the commonest outcome across re-runs of the universe.
+- **Foundation.** Hidden rulers and forecasts of the likeliest future. Here the likeliest future is literally the commonest outcome across re-runs of the universe.
 - **Steins;Gate.** There a man texts the past and alone remembers changed timelines. Here nobody sends anything back by choice. Memory survives a rollback only inside an ear, so it is property: a seat can be bought, and the seat is a throne.
-- **Dark, Outer Wilds, Edge of Tomorrow.** Loops. Here rollbacks are rare, set by a budget, floored at a region's first ear, and every extra one risks the whole run being dropped.
-- **The Matrix, The Thirteenth Floor.** Here the proof of the simulation is a physics test a fourteen-year-old can follow: the coin vault. And the simulators are faking something real that they do not understand.
+- **Dark, Outer Wilds, Edge of Tomorrow.** Loops. Here rollbacks are rare, set by a budget, and floored at a region's first ear, and each one risks the whole run being dropped.
+- **The Matrix, The Thirteenth Floor.** Here the simulation is proved by a physics test a fourteen-year-old can follow, and the simulators are faking something real they do not understand.
 - **The Three-Body Problem.** There the sky is silent because civilisations hide and kill. Here the sky is quiet because the biggest ear deafens everyone else, and the aliens are rival peoples shaped by the same race, with their own quarrels.
-- **Permutation City and other copy stories.** Here a mind inside an ear can never be copied again, by the no-cloning theorem, and a copy takes the next generation's name.
+- **Permutation City and other copy stories.** Here a mind in an ear can never be copied again, and a copy takes the next generation's name.
 
-The new core idea is foresight with geometry. A future that obeys light speed and goes whole to the winner makes empires into spheres and the size of a machine into the crown. It also makes the most valuable act in the galaxy the one no forecast catches, which is staying.
+The new core idea is foresight with geometry. A future that obeys light speed and goes whole to the winner makes empires into spheres and the size of a machine into the crown. The scene it exists to stage is one lit window on Bom, on a night the forecast said it would be dark.
