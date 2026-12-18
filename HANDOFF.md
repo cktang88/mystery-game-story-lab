@@ -13,8 +13,8 @@ A science-fiction mystery video game that is not point-and-click and not walls o
 | Research | 14 notes and a compiled report; 4 new notes for the universe round (grand universes, fresh simulation/quantum/time travel, aliens and staying human, the owner's weird-web-games PDF) | `research/` |
 | Rounds 1 to 4 | Archived. Each failed for a reason now built into the brief and the method | `archive/README.md` |
 | Seeding | Rebuilt. One random root, then dice among derived options (owner's request: "first gen one seed and then gen the other seeds based off that seed") | `process/SEEDING.md`, `scripts/seeds.py` |
-| Universe round | Three roots drawn; three builders growing a universe each; then a Fable judge | `universes/` |
-| Next | Owner reads `universes/VERDICT.md` and picks a universe and one to three story pitches. Then the story round in `process/PIPELINE.md` (stages 5 to 8) | |
+| Universe round | Done. Three universes grown by cascade (about 96,000 words). Fable judge: U1 "The Biggest Ear" 88/110, U3 "The One Who Answered" 86, U2 "The Tenth" 82. Every dice roll checked and honoured | `universes/`, verdict in `universes/VERDICT.md` |
+| Next | Owner picks a universe (judge recommends U1) and one to three pitches (judge: *Six Hours*, *The Empty Seat*, *The Bond*). Then a revision pass on the winner for the judge's five open problems, using the dice where options are needed. Then the story round in `process/PIPELINE.md` (stages 5 to 8) | |
 
 ## How to continue
 
