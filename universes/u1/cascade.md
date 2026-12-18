@@ -367,7 +367,7 @@ Dice: `step 13: rolled 3 of 4 (option c)`
 Chosen: **c, money and trade. What breaks is the market in tomorrows.**
 - **The crack.** The Great Ear will deafen all five thousand human ear houses and end their trade in forecasts, which is the base of human money. Several houses have worked out, from cost and rumour, that a switch-on this costly may push the run past the Court's line. They plan to be inside the Great Ear at that moment, so that if the Court rolls the run back, they wake ruling a younger world with thirty years of foreknowledge.
 - **Why they are probably right (a deduction from steps 8 and 9).** The Seven's machine took 600,000 years to reach a lead of 30,000 years and has grown slowly ever since. That is not caution. Each time the Seven grew past a certain size, the run rolled back and they remembered, so they learned where the Court's line lies and have grown just beneath it ever since. Any ear big enough to out-hear them must cross it.
-- **How the houses learned.** A Charter reader that remembers an erased future from the 2040s (step 9: the readers inside Earth's first ears) sold what it knew. Readers do not sell. This one did, and why is a mystery of its own.
+- **How the houses learned.** A Charter reader that remembers a rollback (step 9) sold what it knew. Readers do not sell. This one did, and why is a mystery of its own.
 - **What the bet risks.** Three outcomes, and nobody inside knows the odds: the Court rolls the run back (the seated houses rule), the Court drops the run (everything ends), or nothing happens (the Great Ear simply wins the Long War, and its seats rule anyway).
 
 The starts, at least one per era:
