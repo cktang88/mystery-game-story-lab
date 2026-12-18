@@ -113,12 +113,13 @@ ROOTS = [
      "none close"),
     ("A probe humans launched in the 1970s came back in the 2080s, rebuilt, carrying a reply.",
      "Star Trek: The Motion Picture's V'Ger (copy risk: medium)"),
-    ("A time machine can never reach back before the day it was built, so the oldest working machine owns the most history.",
-     "Baxter's Timelike Infinity; Primer (wormhole time machines)"),
     ("Every species that leaves its home star stops dreaming, and nobody has found out why.",
      "none close"),
     ("Intelligence is common in the galaxy but always short-lived, and we are the first species to know the reason.",
      "Fermi paradox stories in general"),
+    # New roots go at the end, so the list numbers of older roots never change.
+    ("A time machine can never reach back before the day it was built, so the oldest working machine owns the most history.",
+     "Baxter's Timelike Infinity; Primer (wormhole time machines)"),
 ]
 
 # ---------------------------------------------------------------------------
