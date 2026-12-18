@@ -356,16 +356,34 @@ Follows from steps 0-11. What does this universe threaten about being human (cop
 
 Lenses for the four options: (a) class and status; (b) food and farming; (c) migration and refugees; (d) travel and transport
 
-- **Option a (class and status):** _write it; name the step it follows from_
-- **Option b (food and farming):** _write it; name the step it follows from_
-- **Option c (migration and refugees):** _write it; name the step it follows from_
-- **Option d (travel and transport):** _write it; name the step it follows from_
+What every option threatens: since 2080 machines out-think people at science and work; outside the Cities a mind can be copied as often as someone pays; inside them a whole life can be run back and erased; and the most famous human voice is a trained copy of a woman gone for sixteen centuries.
 
-Dice: _run `python3 scripts/seeds.py roll 4 --step 12 --log <folder>/dice.log`_
+- **Option a (class and status), follows from steps 4, 6, 8 and 10:** The threat: replacement makes status the only thing left to fight over, and status means a place in the reply. Beliefs: the Guard says being human is having a voice the stars answer; the Concord says it is being one of a kind, which only a City guarantees; the House of the Voice says it is blood; the Couriers say it is giving up something no one can give back for you; the Wall Couples say it is being loved by one person who cannot reach you. What the universe shows: since 2059 the Watchers have paid nothing for machine-made work, which across four hundred worlds always comes out the same, and they have paid most for odd work by people of no rank. They have also paid for work made by copies, when the copy made a choice of its own. So status, blood and uniqueness are wrong answers. Being human is making the choice only you would make.
+- **Option b (food and farming), follows from steps 8, 9 and 11:** The threat: in a Closed City nothing grows and any year can be undone; outside, machines grow every crop and can grow a new mind to adulthood in days from a template. Beliefs: the Concord says safety keeps people human; the Guard says continuity; the Couriers say sacrifice; the Wall Couples say keeping a love alive by slow letter; the House says lineage. What the universe shows: minds grown fast from templates make work as average as machine work, and the Watchers pay nothing for it; minds raised slowly, by people, over years, make work the Watchers pay for. What happened to you cannot be compressed. Being human is being raised, and raising someone in turn, at the pace a life takes. Every open-world child plants something at birth and tends it until it is grown.
+- **Option c (migration and refugees), follows from steps 2, 9 and 10:** The threat: moving makes you someone else. Going into a City means leaving your body; late agents come home to strangers; the stand-ins move into another woman's life. Is the one who arrives the one who left? Beliefs: the Guard says you are whoever you are trained to be, so the stand-ins are her; the Concord says you are your pattern; the Couriers say you are what you carry; the House says you are your blood; the Wall Couples say you are who loves you. What the universe shows: the Wall Couples are right. Part of a person lives in those who know her. Proof: the Epsilon Indi Watcher heard Ximena on air for twenty-six years. It knew the voice changed in 2037, and it has written back to each new woman anyway, kindly, as someone new. The lie never fooled the one it was told to.
+- **Option d (travel and transport), follows from steps 3, 9 and 11:** The threat: no one needs to go anywhere. Minds can be copied and beamed at light speed, so copies travel and originals stay home, and the one who arrives is never the one who promised. Beliefs: the Guard says an office can keep a promise for a person; the Concord says never leave; the Couriers say only someone who goes herself can carry a thing that matters; the Wall Couples say a promise kept across a wall counts; the House says blood keeps the promise. What the universe shows: every secret and every promise sent as data has leaked or been broken somewhere in sixteen centuries, from the Spill onward, and the one secret that has held, the founding secret, was carried by people in person. The Couriers are right about this one thing. Being human is showing up yourself, at a cost.
 
-Chosen: _the dice's pick, as it now stands in the world_
+Dice: step 12: rolled 3 of 4 (option c)
 
-The losers live on as: _who in the world wrongly believes each one_
+Chosen: **You are partly held by those who know you.**
+
+The threat: moving makes you someone else. Going into a City means leaving your body. Late agents come home to strangers. The stand-ins move into another woman's life. Is the one who arrives the one who left?
+
+What each power believes keeps people human:
+- The Guard: you are whoever you are trained to be, so the stand-ins are Ximena.
+- The Concord of Closed Cities: you are your pattern, and a pattern that cannot be copied is a person.
+- The Couriers: you are what you carry.
+- The House of the Voice: you are your blood.
+- The Wall Couples: you are who loves you.
+
+What the universe shows: the Wall Couples are right. Part of a person lives in those who know her, and a copy that fools strangers does not fool them. The proof sits at the bottom of the iceberg. The Epsilon Indi Watcher heard Ximena on air for twenty-six years. It knew the voice changed in 2037. Its letter of 2061, the answer to the first stand-in's first reply, did not use Ximena's name or voice. It opened with the picture-sign the Guard's readers now call "the one who answered", and its sense was plain: you are not the one we heard, and we are glad you answered. Every letter since has written to the woman actually answering, and each time a new stand-in took over, the Watcher noticed within one reply and greeted her as someone new. The letters have been locked to the office's key since 2059, so only the Guard has ever read them, and its public versions still begin "To Ximena".
+
+So the founding secret has two layers. The outer one: Ximena has been gone since 2037. The inner one, which each new stand-in learns the day she opens her first letter: the lie never fooled the one it was told to. The Guard hides the inner layer hardest, because it means the Watcher will write to anyone who answers honestly, and then the Guard's claim to be the only voice is worth nothing.
+
+The losers live on as:
+- **The hand-made rule (option a):** since the 2100s the Guard has banned machine-aided work from the reply, believing the Watchers pay only for work made without machines. The Watchers never said so. The ban is a human guess about what the stars want.
+- **Planting-trees (option b):** open-world parents plant a tree at a child's birth and believe a child grown fast from a template will be hollow. Template-grown people are shunned for it. They turn out as particular as anyone, once they have lived.
+- **The Couriers' pride (option d):** the Couriers hold that the secret they carry in person is what keeps the gifts coming, because if the Watchers learned the truth they would stop. The Watcher knew all along and never stopped.
 
 ## Step 13: The crack
 
@@ -373,14 +391,56 @@ Follows from steps 0-12. What is about to break in the present? Where could stor
 
 Lenses for the four options: (a) migration and refugees; (b) food and farming; (c) borders and territory; (d) medicine of the mind
 
-- **Option a (migration and refugees):** _write it; name the step it follows from_
-- **Option b (food and farming):** _write it; name the step it follows from_
-- **Option c (borders and territory):** _write it; name the step it follows from_
-- **Option d (medicine of the mind):** _write it; name the step it follows from_
+- **Option a (migration and refugees), follows from steps 9, 10 and 12:** The crack: the heir who ran. In 3648 the House of the Voice heir, told the outer secret at twenty-one, refuses the marriage and escapes Earth on a courier ship bound for Epsilon Indi. At 99.9% of light speed she will arrive about twelve years later, and the Rim, which has wanted the voice for fourteen centuries, will have the secret. The Guard sends a late agent after her. Two ships race at the edge of light speed, and no one on Earth will know who won for twenty-four years. Story starts:
+  1. 2037, Carnarvon: the night Ximena dies, a young Karoo dish engineer hears the first stand-in rehearse.
+  2. 2071, the Antarctic ice and Santiago: the team that breaks the Council's cipher, and the Spill.
+  3. 2131, the focal sphere: a quiet warship in the War in the Dark, hunting a dish no one can see.
+  4. About 3400, Nuevo Valparaíso, a Closed City: a citizen falls in love across the wall.
+  5. 3648-60, Earth to Epsilon Indi: the heir's flight and the late agent's chase.
+- **Option b (food and farming), follows from steps 4, 5 and 12:** The crack: the last harvest. The Watchers' slow parliament has finally ruled on the Openers' and the Wary's long quarrel, and the ruling, made at the home star thousands of years ago, has just reached the Epsilon Indi dish. The dish is recalled. Its 3650 letter says it will send one last payment, the largest it has ever sent, in answer to the last reply it receives. Every power in human space wants to be the one whose work goes in that reply. Story starts:
+  1. 2034, Santiago: Ximena Quilodrán, seventy-one, is told the first letter from the stars has her name on it.
+  2. 2063, the Ross Sea: the Antarctic War's drone swarms over the Chinese dish field.
+  3. 2240, Epsilon Indi: a Rim colonist gets close enough to the dish to see it move.
+  4. About 3200, a Closed City under a dark star: a cook rebuilding a dish no one has tasted in a thousand years finds the recipe was edited.
+  5. 3650-74, the Karoo and the Rim: the race for the last reply.
+- **Option c (borders and territory), follows from steps 6, 7 and 12:** The crack: the Second Spill. The Rim has recorded every locked letter that passed Epsilon Indi on its way to Earth for fourteen centuries. In 3650 a Rim team breaks the Guard's cipher, as Chile and China broke the Council's in 2071. The first letter they read is the one from 2061, and it does not say "To Ximena". The Rim now holds proof that the Guard's voice is a lie and that the Watcher writes to whoever answers. It can claim the voice for itself, or publish and let every world claim one. Story starts:
+  1. 2037, Carnarvon: the death, the swap and the first night of the Quiet.
+  2. 2071, Santiago: the first Spill, told from inside the codebreaking team.
+  3. 2131, the focal sphere: the War in the Dark.
+  4. About 3500, a Closed City: a keeper who has never been outside must decide whether her City answers a call for help.
+  5. 3650, the Rim and the Karoo: the Second Spill.
+- **Option d (medicine of the mind), follows from steps 2, 9 and 12:** The crack: the voice breaks. The present stand-in has been Ximena for thirty years. She has read thirty years of letters written to her as herself. In 3650 she ends her reply with her own name, spoken in her own voice, and sends it. Nothing that leaves a world can be taken back. The Guard cannot recall it; it can only decide what to do with her before the answer comes, in 3674, addressed to her by name. Story starts:
+  1. 2034-37, Santiago and the Karoo: Ximena's three years, the first reply, her death.
+  2. 2071, Antarctica and Santiago: the Spill.
+  3. 2215, Epsilon Indi: the first mass of the First Star War is launched, and no one at home will see it for years.
+  4. About 3400, a Closed City: someone born inside proves the City is computed by walking away from the famous streets until they turn plain.
+  5. 3650, the Karoo: the stand-in who sent her own name.
 
-Dice: _run `python3 scripts/seeds.py roll 4 --step 13 --log <folder>/dice.log`_
+Dice: step 13: rolled 3 of 4 (option c)
 
-Chosen: _the dice's pick, as it now stands in the world_
+Chosen: **The Second Spill.** The Rim holds every locked letter ever sent to Earth: the old Chilean and Chinese dish fields recorded them from 2059 and the Rim inherited those archives, and since about 2215 its Epsilon Indi colony has recorded the beam itself as it passes the star. In 3650 a Rim team opens them all. They did not break the cipher by mathematics. Someone gave them the Guard's keys, and who did it is the first mystery of the present.
 
-The losers live on as: _who in the world wrongly believes each one_
+What they find hides in plain sight. Since 2061 every letter has opened with the picture-sign that the Guard renders "the One Who Answered", and for sixteen centuries the public has used it as Ximena's title, a name the stars gave her. The body of the 2061 letter can be read two ways in the Watchers' pictures: "you are not the one we heard" or "you are not as we heard you". The Council chose the second, and the 2071 Spill, which covered only 2059 to 2071, showed nothing to argue with. But in sixteen centuries of letters the Rim finds the same change in greeting about fifty times, roughly once every thirty years, each time within one reply of a new woman taking the office: "again, a new one answers." It is proof that the voice has been many women and that the Watcher knew each one. The Rim can claim the voice for itself, or publish and let every world claim one.
+
+Story starts:
+1. 2037, Carnarvon: the death, the swap, and the first night of the Quiet.
+2. 2071, Santiago: the first Spill, from inside the codebreaking team.
+3. 2131, the focal sphere: the War in the Dark.
+4. About 3500, a Closed City: a keeper who has never been outside must decide whether her City answers a call for help.
+5. 3650, the Rim and the Karoo: the Second Spill.
+
+(Polish: the option said the Rim recorded the letters at Epsilon Indi for fourteen centuries and that the first letter read was 2061's. The colony arrived about 2215, so it could not have caught 2061, and the first Spill would have exposed that letter in 2071. Fixed by the inherited Earth-side archives and by the two readings of the 2061 letter, which leave a fair clue in public for sixteen centuries.)
+
+The losers live on as red herrings in 3650:
+- **The heir who ran (option a):** Guard officers believe the House of the Voice's heir gave the Rim the keys and has fled toward Epsilon Indi. She has not; she is at home in Carnarvon.
+- **The last harvest (option b):** a rumour says the Epsilon Indi dish is being recalled and will send one last, huge payment. It sets off a frenzy of making across human space. The dish is not recalled.
+- **The voice breaks (option d):** some in the Guard believe the present stand-in signed a reply with her own name, and they spend months hunting for it. She did not.
+
+## One-line check
+
+The universe in one plain line: **human worlds fight over who gets to answer the only alien that writes to us, and the woman it first wrote to died long ago.**
+
+The root rule in one sentence: **nothing that leaves a world can be taken back; someone, somewhere, will see it late.**
+
+Simulation (the Closed Cities), quantum physics (decoherence and its mirror, no-cloning), time travel (late agents) and the elder civilisations (the Watchers, the Shell) all trace to that rule through the steps above. Nothing needed a second root.
 
