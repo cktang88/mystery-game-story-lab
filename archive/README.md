@@ -1,17 +1,24 @@
-# Archived outlines
+# Archive
 
-The first round of writers B and C converged with writer A on the same template: a cold northern-European sea coast (Norse island, North Sea tidal flats, North Frisian Hallig), a drowning as the inciting death, an alien tied to sound or the sea, and a roughly 19-year time cycle. The owner chose to keep writer A (graded highest, 7.5/10) and redo B and C under a banned list with forced divergent settings. These v1 outlines and their reviews (`judging/archive/`) are kept for reference; the judge does not score them.
+Every finished round lives here, one folder per round. Nothing in this folder is current. Writers and builders should not read it, so they don't drift back toward old answers. File paths written inside these files use the old layout (`outlines/`, `judging/`, `pitches/`).
 
-## Round 2 (archived for scope)
+| Round | What we tried | Why it stopped | Folder |
+|---|---|---|---|
+| 1 | Three writers with different starting points (question first, world first, ending first) | All three drifted to the same cold northern sea, a drowning, a sound-based alien and a 19-year cycle | `round-1/` (B and C; A carried on into round 2) |
+| 2 | Writer A revised; B and C redone with a banned list and random seeds | Diverse, but small and folk-scale. The owner wanted big future sci-fi with galactic reach, court intrigue and economics | `round-2/` |
+| 3 | Three fresh writers at galactic scale, then graders and a Fable judge | Rejected as weird and hard to follow. The complexity lived in invented rules and jargon, not in people | `round-3/` |
+| 4 | Five simple one-line pitches, each with a worldbuilder | The owner found them unnatural: each pitch bolted separately chosen ideas together (an empire, plus a time gadget, plus aliens) instead of growing them from one root | `round-4/` |
 
-Round 2 kept writer A (revised after review) and redid B and C under the banned list and random seeds. The seeds worked against convergence, but the owner then clarified the scope: big futuristic science fiction with galactic reach, spy and court intrigue, politics and economic systems (now in `BRIEF.md`, "Scope and genre"). None of the three met it: A is a Norse island, B v2 an underground megacity, C v2 a buffalo-drawn walking city. The owner chose a fresh round of three.
+## Lessons carried forward
 
-- `writer-a-v1/`: "The Long Word", graded 7.5, fully revised (see its `08-revision-log.md`).
-- `writer-b-v2/`: Amole megacity, graded 7.0. Its revision was stopped partway: files 01 to 04 are revised, 05 to 07 are not, and there is no revision log.
-- `writer-c-v2/`: "The Walking Market", graded 7.1, fully revised.
+- **Same model, same answer.** Telling copies of one model to "avoid the average" makes them all pick the same "unusual" choice (round 1).
+- **Random nouns make mush.** Random seed words broke the sameness but forced unrelated things together (rounds 2 and 3). The fix is in `process/SEEDING.md`: draw one root at random, then derive everything else from it, with dice choosing among options that each follow from what came before.
+- **Simple on top.** A story must be sayable in one plain line. Depth comes from people, factions and history, not from a stack of invented rules (round 3).
+- **Grow, don't bolt.** A world feels natural when each part explains the others, the way spice explains Dune's ecology, trade, faith and politics (round 4).
 
-Their reviews are in `judging/archive/`. Recurring shape across rounds 1 and 2, now banned: a society whose founding secret is a debt, pledge or promise to a bound, captive or dying alien that it lives off, settled in person at the end.
+## Round notes
 
-## Round 3 (archived: too weird, not simple)
-
-Three fresh writers under the big-sci-fi scope: A "The Unsigned", B "The Light Weight", C "The Ouro's Hand". The Fable judge picked A (7.9); after a merge pass and a tone pass it held at 8.0. The owner then rejected all three as weird and hard to understand: the complexity lived in invented rules and jargon, not in characters and plot. `BRIEF.md` now requires a premise as simple as "5 kingdoms fight for the crown" (Game of Thrones) or "a dude and an AI fight the alien Covenant to save humanity" (Halo). Files are in `round-3/`; reviews and the verdict in `judging/archive/round-3/`.
+- **Round 1.** `round-1/writer-b/` and `round-1/writer-c/` are the first drafts; `round-1/reviews/` holds the round-1 reviews of A, B and C.
+- **Round 2.** `round-2/writer-a/` is "The Long Word" (graded 7.5, fully revised from round 1). `round-2/writer-b/` is the Amole megacity (7.0; revision stopped after file 04). `round-2/writer-c/` is "The Walking Market" (7.1). Seeds are in `round-2/seeds.md`. A recurring shape in rounds 1 and 2 is now banned: a society whose founding secret is a debt to a bound, captive or dying alien.
+- **Round 3.** A "The Unsigned" (judge's pick, 8.0 after merge and tone passes), B "The Light Weight", C "The Ouro's Hand". `round-3/ROUND-3.md` explains the round; reviews and the verdict are in `round-3/reviews/`.
+- **Round 4.** Five pitches: Throne, Armada, Prince, Two futures, Clone army. Start with `round-4/ROUNDUP.md` and `round-4/COMPARISON.md`. Ideas worth remembering: "the team that is always right is the fake", the courier lag, the shrinking store of letter crystals.
