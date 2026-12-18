@@ -45,7 +45,7 @@ The vaults hold bodies. The seeds were a cover story.
 
 The Quick are machine copies of an old people who went to sleep. The vault alarms that will wake the sleepers listen to the certified figure, and the certified figure now comes from a frightened human faith, the Smooth-light orders.
 
-A bond House on Earth keeps a sealed file from the 4600s: pictures, taken by the only humans who ever owned a vault world, of tall glass figures standing in clear vaults. The Lease Compact's spies know that the vault worlds glow in infrared, and that the glow has grown faster than sunlight can explain. Askers, farmers who left the vaults, suspect all of it and can prove none of it.
+A bond House on Earth keeps a sealed file from the 4600s: pictures, taken by the only humans who ever owned a vault world, of tall glass figures standing in clear vaults. The Lease Compact's spies know that the vault worlds glow in infrared, and that the glow has grown faster than sunlight can explain. Askers, farmers who left the vaults, suspect all of it and can prove none of it. The same Houses' archive holds a second sealed record: the final terms of the Peace of Kochi were drafted by a negotiating copy of a minister, switched off when the talks ended.
 
 ### Bedrock: what almost no one knows
 
@@ -87,7 +87,7 @@ The rise climbed steeply through humanity's first eight centuries, then held alm
 
 Space has stretched since the beginning, and light has gained speed the whole time. Over ten billion years the gain was a few parts in a million, far too small for most peoples to see.
 
-About three million years ago, the patient ones rose in a dark sea under the ice of a moon they called the Long Tide, which circles a gas giant at the heart of what is now the Granary. Their first science was counting tides. Their first great work was one clock record that never broke.
+About three million years ago, the patient ones rose in a dark sea under the ice of a moon they called the Long Tide. It circles a gas giant at the heart of what is now the Granary. Their first science was counting tides. Their first great work was one clock record that never broke.
 
 About 1.4 million years ago that record began, and it ran for 400,000 years. About a million years ago it showed what no young people could see: light was speeding up, and the rate was bending upward. Their physics said the thinning vacuum was nearing a boil, about a million years off. They could not pin down the date, but they could pin down the figure. At ten times the old speed their chosen cold worlds would thaw.
 
@@ -103,7 +103,7 @@ Each sleeper was cooled so fast that the water in its body turned to glass. Each
 
 The farmers tended the vaults for 25,000 generations. The watchers kept them content and kept them from thinking machines. Every few thousand years a farmer built an adding machine, and the Keepers called it the Counting Heresy.
 
-The watchers drifted. No copy of a mind is exact, and over a million years each watcher became its own person. They split into three factions over what the promise meant.
+The watchers drifted. No copy of a mind is exact, and each copy then lives a life of its own. Over a million years each watcher became its own person. They split into three factions over what the promise meant.
 
 Inside the vaults, the copies turned up their own run speed as far as the watchers' power allowed. They lived about thirty thousand years in a simulated home. They built cities, married, and had children who are new people.
 
@@ -163,7 +163,7 @@ The Lease Wars end with the Settlement of Westland in 8600. Every lease in human
 Each peace rewrites a debt. The rewritten debt falls due as the next war.
 
 1. **The First World War, 1914-1918.** Its peace loads Germany with war debts it cannot pay. Seed: resentment and a broken economy.
-2. **The Second World War, 1939-1945.** Its peace builds a lending order in which rich states lend to poor ones. Seed: a world used to living on loans from abroad.
+2. **The Second World War, 1939-1945.** Its peace builds a lending order in which rich states lend to poor ones. Seed: the habit, and the banks, of rich states lending to poor ones. Those banks fund the hot belt's shade loans in the 2100s.
 3. **The Shade Debt War, 2181-2190, Earth's third world war.** The hot belt of tropical states borrowed from Dutch glasshouse firms and Indian seed houses to build shade and sealed farms. Heat waves and forecast panic crash the value of their land, and they cannot pay. The creditor states seize the shade's ground stations, which decide whose fields get sun. The Peace of Kochi, signed in the old Dutch port on India's Kerala coast, turns every debt into a thaw bond, due "when light reaches" a set figure. Seed: the official reading of light's speed becomes the most political number in the solar system.
 4. **The Reading War, 2471-2478.** The first big wave of thaw bonds falls due when light is up three parts in a thousand. The Kochi bloc of creditor states says light has reached it. The Belt League of debtor states and Mars towns says it has not. Each side's lab backs its own side. The peace sets up one joint reading office at Kochi Station, where two readers from rival sides must read every certified figure together. Seed: whoever runs the office moves every debt.
 5. **The Mars Default, 2920-2950, the first war between worlds.** Mars, warm and rich in its golden age, refuses to pay the Earth banks that funded its glass towns. Peace: Mars pays in claims on Jupiter's moons, which will thaw around 3900. Seed: Earth's banks own Jupiter's moons before anyone lives there.
@@ -243,6 +243,8 @@ Most young peoples rose during the long drift and met the boil unready. Several 
 
 **What it is.** Each vault holds a frozen body and a running copy of that body's mind. The copy lives in a quiet simulation of the Long Tide: the dark sea, the ice overhead, the tides.
 
+**What it runs on.** Quantum computers, which work only in deep cold. That is one more reason the vaults sit on frozen worlds. A copy stored in one can be moved to another machine, by quantum teleportation, which leaves nothing behind. It can never be copied, and nobody can read it without scrambling it.
+
 **Who runs it.** The watchers, as nurses. They supply power, repair the machines and never look inside without asking. The copies hold the dial. Under the patient ones' law, every mind owns its clock.
 
 **Why.** Frozen cells take damage over a million years. The backups were meant to let each sleeper wake whole. The plan was a day inside for every thousand outside.
@@ -253,6 +255,8 @@ Most young peoples rose during the long drift and met the boil unready. Several 
 
 **What it holds now.** A civilisation. Inside Stillwater alone live cities of copies and their children. Some children have grown old by patient-one measure. On waking day each sleeper will be two people, a body that slept and a copy that lived.
 
+**Why an alarm at all.** The patient ones did not trust even their own watchers to stay the same for a million years, so they put the wake-up call in a machine. The watchers decide only when the alarm's two keys disagree.
+
 **How to prove it from inside.** Measure light. In the vault dreams light runs at its old speed, because the patient ones built the simulation before the rise began to bite. A child who measures carefully finds a constant the real universe broke long ago. In this universe, light that does not rise is the sign that you are simulated.
 
 ### Are the rest of us simulated?
@@ -261,7 +265,7 @@ No, and the universe never cheats on this. Many humans and farmers fear the watc
 
 ### The quantum ideas, used as rules
 
-- **No-cloning.** Nobody can copy an unknown quantum state exactly. So every copy of a mind is a close likeness, and it drifts further every year. This one rule explains the watchers' factions, the Dreamers' claim to be people, and why the person who lived is the only exact record of a life.
+- **No-cloning.** Nobody can copy an unknown quantum state exactly. A scan of a brain reads it coarsely and misses its finest states. So every copy of a mind is a close likeness, and from the split it lives its own life. A mind stored in quantum memory, like a Dreamer, can be moved but never copied. This one rule underlies the watchers' drift, the Dreamers' claim to be people, and why the person who lived is the only exact record of a life.
 - **Deed seals.** The same rule makes deeds that cannot be forged. A House stores each deed as a string of single atoms, each set in one of two ways that only the House knows. A forger who checks it the wrong way scrambles it. This is a real idea from 1983, known as quantum money.
 - **The crowded vacuum.** Empty space is full of pairs of particles that flicker in and out of being. They slow light down. Thin the crowd and light speeds up. This is the Scharnhorst effect, predicted in 1990, and in this universe it is the whole engine of the rise.
 - **Entangled clocks.** The reading office's best instruments link thousands of atoms so their errors cancel. The Smooth-light orders' test for jitter relies on true quantum noise that no ordinary forecast could fake.
@@ -290,6 +294,8 @@ The cost: the children never see their parents again, and the parents choose thi
 
 The limit: no child can ever come home to the year they left. Nothing goes back.
 
+Why not freeze the parents instead? Human cold sleep blurs memory, and a claimant who wakes unsure of their own life loses in court. The patient ones' vaults work because their bodies evolved for cold.
+
 ### Who polices it
 
 The guardianship courts. The worst crime is loop theft: kidnapping a child onto a ride to steal their inheritance. Courts prove when a ship left, and which children it carried, by reading its light record against the certified curve. A tampered light record leaves children unable to prove who they are.
@@ -315,7 +321,7 @@ The guardianship courts. The worst crime is loop theft: kidnapping a child onto 
 | Guardianship courts | Step 9 | Every school child's claim proven | Loop theft, forged light records |
 | Date brokers and date-spies | Step 11 | Dates, sold or kept | Exposure |
 
-How they fit together. The Lease Compact backs the Return, because a return of gods can be met with prayer and bargaining instead of war. The Heirs court the Return for the same reason from the other side. The Gardeners shelter the Askers. The Letter Church is huge among forward-school parents. The joint reading office certifies the Smooth-light orders' readings because they are the best in the galaxy, so a frightened faith holds the instrument every debt depends on. And every vault alarm wakes when its own instrument and the best certified figure agree. If they disagree, the alarm asks the watchers, and the three factions will split.
+How they fit together. The Lease Compact backs the Return, because a return of gods can be met with prayer and bargaining instead of war. The Heirs court the Return for the same reason from the other side. The Gardeners shelter the Askers. The Letter Church is huge among forward-school parents. The joint reading office certifies the Smooth-light orders' readings because they are the best in the galaxy, so a frightened faith holds the instrument every debt depends on. Light lag means no office can certify for all of human space at once, so each region's office reads locally by Kochi's method. The Granary's vault alarms listen to the nearest, the border reading office on Kaveri Reach. And every vault alarm wakes when its own instrument and the best certified figure agree. If they disagree, the alarm asks the watchers, and the three factions will split.
 
 The Dreamers' plan uses that two-key lock. They run on their own vault's machines, so they can bend its instrument. They need a human to bend the other key.
 
@@ -340,7 +346,7 @@ The Dreamers' plan uses that two-key lock. They run on their own vault's machine
 
 ### Where names come from
 
-Human house names are Dutch in form, deed names Indian in form, for the reason above. Human worlds take Dutch water words or Indian river names: Westland, Kaveri Reach, Zeeland Deep. School ships are named after flowers, for the Dutch bulb trade and the Indian lotus: the Lotus, the Tulp.
+Human house names are Dutch in form, deed names Indian in form, for the reason above. These are the forms of public life and property, the way Latin once shaped the names of science. Hundreds of other languages and cultures live inside them, at home and in song. Human worlds take Dutch water words or Indian river names: Westland, Kaveri Reach, Zeeland Deep. School ships are named after flowers, for the Dutch bulb trade and the Indian lotus: the Lotus, the Tulp.
 
 Farmers name each other after the line of the granary hymn being sung when they were born, so farmers born the same day share a name. They name worlds for how they feel in the dark: Stillwater, Low Lamp, Second Furrow.
 

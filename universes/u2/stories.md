@@ -47,7 +47,7 @@ Third turn: every delegation negotiates through models, copies of each minister'
 
 **Wow moments.**
 - At noon on the last day, the creditors tilt their shade fleet and the sky over Kochi goes dim. It is a threat any child in the hot belt understands.
-- The copy is more loyal than the man, and the clue was there from the first round: the model always asked for Murugan's district by name, and Mensah never once did.
+- The copy is more loyal than the man, and the clue was there from the first round: the model always named the districts Mensah had promised to protect, Murugan's among them, and Mensah himself never once did.
 - The player watches the thaw bond being invented, and realises it is the system that will rule the next six thousand years.
 
 **How it plays.** Social stealth through crowded talks. Audio puzzles: who said what behind the translation booth glass. Lift and forge badges. A heist on the archive warehouse at night under shade glass. Run the negotiation models yourself, round by round, to find where the man and his copy split.
@@ -64,14 +64,14 @@ Third turn: every delegation negotiates through models, copies of each minister'
 
 First turn: both labs are lying, and both are lying by about the same amount.
 
-Second turn: the true figure was reached eleven months before the war began. Both blocs knew, and both were secretly buying the other's bonds before admitting it. The war is about when to tell.
+Second turn: the true figure was reached in the war's first spring. Insiders on both sides knew within weeks, and kept the war going while they quietly bought the other side's bonds. The war is now about when to tell.
 
 Third turn: Anouk's captors release a video of her reading the figure aloud for their side. She never recorded it.
 
 **Human anchor and question.** Anouk and Pieter have never met, and each is the other's guarantee. The question: how do you trust a person you cannot check? They design an answer together over the link. Entangle many atoms across two sites, half at Kochi and half at Arsia. Neither half means anything alone. Anyone who tampers with one half scrambles the correlation, and the joint reading shows it.
 
 **Wow moments.**
-- Anouk proves the video is a copy of her. A copy can imitate her face and voice, but it cannot know the random results her half of the instrument showed that morning. The fake reads out a number her atoms never gave.
+- Anouk proves the video is a copy of her. Every morning she and Pieter test a prototype link, and each picks the settings for their own half in their head. A copy can imitate her face and voice, but it cannot know what she chose. The fake reads out a check code her settings never gave.
 - At the public trial of the new instrument, the Kochi lab head cheats on his half, sure the physics is a bluff. The correlation breaks on screen in front of both delegations.
 - Anouk and Pieter meet in person at Kochi Station and read the first certified figure together, one from each side. That is where the two-reader law comes from.
 
@@ -131,7 +131,7 @@ Fourth turn: the date-broker who carries the plan belongs to the broking house t
 Hanna can stop the forgery, and the Dreamers will be switched off. Or she can win Jet's case first. If the court rules that Mam's word counts, a copy who lived a life is a person in law, and the Dreamers have somewhere to go. She chooses the case. The court rules for Mam, and the Dreamers stop bending their key. The broker has already sold the plan to a Lease State that wants chaos, and the forged figure is read anyway. Stillwater's alarm finds its two keys disagree and asks the watchers. The Faithful refuse to wake anyone early.
 
 **Wow moments.**
-- Mam kept a photograph of Jet at launch, wearing her grandmother's bangle. The gold in it is a shade of yellow that dates the picture to within ten years. Gold has been going pale since story 1.
+- Mam kept a photograph of Jet at launch, wearing her grandmother's gold bangle next to a silver one. Gold has been going pale since story 1, and the colour of one metal against the other survives any filter. It dates the picture to within ten years. The forgers live where light never rises, so they have never seen gold change colour.
 - The flat patch in the forged record means the forger is simulated.
 - The Dreamers cannot escape their thawing vault by copying themselves, only by moving, because no quantum state can be copied. They need somewhere the law calls them people. Jet's case is that law.
 - When the true Tenth comes, a sleeper wakes and meets its copy across a clear vault wall: one slow body of glass, and one fast mind made of light.
