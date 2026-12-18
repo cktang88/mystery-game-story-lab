@@ -18,11 +18,11 @@ The third turn: Ximena knew a double was coming. She left her own last reply to 
 
 #### The human anchor
 
-Teresa wrote to *Cartas de la noche* when she was eight. Ximena answered her on air. Teresa is not doing this for the money. She owes the woman an answer. The question it tests: can you become someone else and still be yourself? The Council says you are whoever you are trained to be.
+Teresa wrote to *Cartas de la noche* when she was eight. Ximena answered her on air. Teresa says yes for one reason: she owes the woman an answer. The question it tests: can you become someone else and still be yourself? The Council says you are whoever you are trained to be.
 
 #### Wow moments
 
-- The first scene plays the letter's address: eleven seconds of Ximena's own voice saying her name, cut from a 1994 broadcast. The stars learned her name by listening to her show. Later, in Ximena's tape archive, Teresa finds her own childhood letter being answered in that same voice.
+- The first scene plays the letter's address: eleven seconds of Ximena's own voice, the sign-off from every show she ever made. "Write to me. I always answer." The stars took her at her word. Later, in Ximena's tape archive, Teresa finds her own childhood letter being answered in that same voice.
 - The night before the Quiet begins, Hernán tries to broadcast the death toward Epsilon Indi from a Karoo dish. Anything that leaves Earth tonight reaches the Writer in twelve years and can never be recalled. The player realises the Quiet was never about hunters. It exists to stop this one broadcast.
 - The epilogue jumps to 2061, the first moment anything can answer Teresa's reply. Teresa is 78. She opens the letter. It does not use Ximena's voice. It opens with a new sign, and says: you are not the one we heard, and we are glad you answered.
 
@@ -32,7 +32,7 @@ Voice work as play: in timed recording sessions the player shapes Teresa's breat
 
 #### Ending
 
-Teresa stops Hernán's broadcast and keeps Ximena's last reply hidden. She sends her own, in Ximena's voice. At the end she says "esto fue *Cartas de la noche*" and leaves out "soy Ximena". No human notices.
+Teresa stops Hernán's broadcast. She keeps Ximena's last reply hidden, because if she sent it the Council would replace her within a day with a woman who never would. She sends her own reply, in Ximena's voice. At the end she says "esto fue *Cartas de la noche*" and leaves out "soy Ximena". No human notices.
 
 #### Connections
 
@@ -58,7 +58,7 @@ Antonia, who loved a grandmother who forgot her birthday, and has been loved for
 
 #### Wow moments
 
-- The Spill itself. The Council's lock was strong in 2035, but the locked payments were recorded as they arrived. The cipher did not have to hold for a year. It had to hold forever.
+- The Spill itself. The Council's lock was strong in 2035, but the locked payments were recorded as they arrived. A cipher on a recorded message has to hold forever, and this one held for thirty-six years.
 - The birthday tell. Nothing in the video gives the stand-in away. The only proof is a fault the real woman had, and only family could know it.
 - Antonia pushes all twelve years of gifts to every network on Earth at once, so no state owns the Spill. Every Spill Day for 1,600 years remembers this hour.
 
@@ -96,7 +96,7 @@ Yasmín, who has lived unseen for three years, and the brother on the other side
 
 - Reading a ship's path from the winks of stars it crossed weeks ago, then realising someone did the same to your wingmate.
 - The Gate. The most valuable place in the solar system is an empty line in the dark, pointing at a star twelve light-years away. Every letter comes in along it and every reply goes out.
-- Inside the Gate Yasmín hears a reply go out: "Ximena's" voice, plain and close. She has heard the 2030s tapes all her life, and this woman breathes differently. She tells no one.
+- Inside the Gate Yasmín hears a reply go out: "Ximena's" voice, plain and close. She has heard the 2030s tapes all her life. The voice is perfect, but this woman pauses where Ximena never did. She tells no one.
 
 #### How it plays
 
@@ -118,11 +118,11 @@ The Spill's machines from story 2. The wink-net becomes the main weapon of the H
 
 Closed Santiago is a rebuild of 2030s Santiago computed inside a wrapped red dwarf, 140 light-years from Earth. Ninety million minds live there, and all of them know it. Keeper Javiera Painemal Cid, 31, was born inside and has never seen a real sky. She lives out in the plain blocks at the city's edge, where every fourth door repeats.
 
-A call comes in. A courier, Wen Huenchullán Soto, is falling toward the star at 99.9% of light speed. Her turning station has gone dark. Closed Santiago has never turned a ship, but it is the only star close enough to brake her, and without it she will shoot past and be lost.
+A call comes in. A courier, Wen Huenchullán Soto, is falling toward the star at 99.9% of light speed. Her turning station has gone dark. Closed Santiago has never turned a ship, but it is the only star close enough to brake her. Without it she is lost.
 
 Braking her means a beam. Only she would see it, but then she would know where the City is, and so would whoever she works for. Her call begins: "Second call." The City's records hold only one.
 
-The first turn: Javiera reads the swarm's heat log and finds a night when the City grew warmer. Erasing information always gives off heat. Someone erased a great deal, and the City has been run back. The keepers heard the first call, voted, and erased the call, the vote and their own memory of it.
+The first turn: Javiera reads the swarm's heat log and finds a night when the City grew warmer. Erasing information always gives off heat. Someone erased a great deal, and the City has been run back. The keepers heard the first call, voted, and ran the City back three hours, erasing the call, the vote and their own memory of it.
 
 The second turn: Wen will not repeat what the first call said until she is braked. The only way to learn what the City chose to forget is to answer. The third turn: the senior keeper, Ignacio Ma Arancibia, believes the call is bait from the Hidden War, and wants a second run-back.
 
@@ -135,13 +135,13 @@ Javiera and her little brother Benja, an edge-walker who dares the plain streets
 #### Wow moments
 
 - The heat clue. The player knows from the start that erasing costs heat. The City's glow kept the record of a night its people cannot remember.
-- Javiera blocks a second run-back without winning the vote. She sends a single Wall letter out. A leak pins the past, so from that moment no vote can ever run the City back past it.
+- Javiera blocks a second run-back without winning the vote. Her mother's Wall letter to a man outside was approved last year and is waiting for its window. Javiera sends it early. A leak pins the past, so no vote can ever run the City back past that moment.
 - A dark star flares along one hair-thin line, and a ship at 99.9% of light speed slows into its beam.
 - Wen brings a Wary record of the sale, written in Watcher past tense: "Closed Santiago, eight hundred years back, goes dark." The Wary believe they sold history. The buyers used it to aim.
 
 #### How it plays
 
-Walking a computed city whose plain edges are clues. Thermal forensics on the swarm's heat log. Winning keepers to a vote with evidence, not speeches. Aiming a star's light at a near-light ship across hours of light lag, a timing puzzle. Moving the City's computing core across the swarm before the masses land.
+Walking a computed city whose plain edges are clues. Thermal forensics on the swarm's heat log. Winning keepers to a vote by showing them evidence. Aiming a star's light at a near-light ship across hours of light lag, a timing puzzle. Moving the City's computing core across the swarm before the masses land.
 
 #### Ending
 
