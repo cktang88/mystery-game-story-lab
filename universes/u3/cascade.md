@@ -240,16 +240,31 @@ Follows from steps 0-8. How does time travel work because of steps 0-8? Which hu
 
 Lenses for the four options: (a) borders and territory; (b) law and courts; (c) spies and secrets; (d) power and succession
 
-- **Option a (borders and territory):** _write it; name the step it follows from_
-- **Option b (law and courts):** _write it; name the step it follows from_
-- **Option c (spies and secrets):** _write it; name the step it follows from_
-- **Option d (power and succession):** _write it; name the step it follows from_
+Fixed by earlier steps: in the open universe, anyone can travel forward in time by flying near light speed (a crew ages one year while home ages twenty), and no one can go back, because the open past has leaked and is fixed (step 3). Inside a Closed City, the whole City can be run back by vote (step 8). The options differ in what is built on those two facts.
 
-Dice: _run `python3 scripts/seeds.py roll 4 --step 9 --log <folder>/dice.log`_
+- **Option a (borders and territory), follows from steps 3, 7 and 8:** Backward travel exists inside Closed Cities, and its border is a leak. A City can be run back to any moment since the last time anything about it left, because only what left is fixed. To travel, a citizen's mind is set aside while the City runs back, then put in at the earlier moment with her memories whole. She alone remembers the future she came from. Every leak, a message out, a ship leaving, a flash of light, is a border post in time that the City can never be run back past, so a City's rewindable past is its territory, and it guards it. Who travels: a few citizens a century, sent back by vote to undo disasters. Cost: every year after the arrival point is lived again differently, and the old version is gone. Limit: never before the last leak, never in the open universe, and nothing she learns can be carried out of the City without leaking, which pins it. Police: each City's border keepers. The war it invites: enemies plant agents who leak on purpose, pinning a City's past and stealing its time.
+- **Option b (law and courts), follows from steps 6, 7 and 8:** Backward travel works as in option a, and the law has had to catch up. The Cities' courts call the traveller a Returner and the years she undid the Unlived. The hardest question in City law is whether the people of the Unlived years were people, and whether what they did can be judged. A Returner is the only witness to crimes that no longer happened. Who travels: Returners licensed by a City's Court of Returns, and outside, forward travellers by the thousand: couriers, soldiers, debtors waiting out a debt. Cost: a Returner carries a life no one else remembers; a forward traveller loses everyone she knew. Limit: never before the last leak, never back in the open universe. Police: each City's Court of Returns. Forward travel needs no police, only patience.
+- **Option c (spies and secrets), follows from steps 2, 6 and 7:** A City run back whole remembers nothing, so it is not really travel, and the only human time travel that matters is forward. Spies have made it the safest vault there is. Any record kept on a world will leak in the end; a person on a near-light ship is outside every world. So the deepest secrets travel as late agents, people who carry a secret in memory on long fast loops and arrive decades or centuries later, skipping the years in which it could have been stolen. The Guard keeps the founding secret this way: the truth about the stand-ins rides a line of late agents, each looping twenty Earth-years for every ship-year, so only a few people alive at any time have ever known it. Cost: every loop takes everyone they love, and they come home each time to a world that has leapt ahead. Limit: forward only. Police: the Guard, which hunts rival late agents when their ships come in.
+- **Option d (power and succession), follows from steps 2, 7 and 8:** The voice rides a loop. From 2110 the Guard puts each stand-in on a ship that flies a fast loop through the outer solar system and comes home every twenty years, when she has aged one. She reads the letters that came in, writes the replies, and leaves again. One stand-in can serve three centuries, so the Watchers hear one steady voice. Inside the Cities the same wish to rule unchanged runs backward: a ruler at the end of her term can be set aside while the City is run back, then put in at the start, and so rule for centuries, reliving her term with foreknowledge. Cost: the stand-in loses every friend at every loop; a returning ruler must win her term again against people who do not know what she knows. Limit: forward only in the open universe, and back only to a City's last leak. Police: the Guard for the loop; in the Cities, a law that any ruler sent back must say so.
 
-Chosen: _the dice's pick, as it now stands in the world_
+Dice: step 9: rolled 3 of 4 (option c)
 
-The losers live on as: _who in the world wrongly believes each one_
+Chosen: **Forward only, and the late agents.**
+
+- How it works: a ship near light speed ages slowly. At 99.9% of light speed a crew lives one year while twenty pass at home. That is the only human time travel. No one can go back.
+- Why no one can go back, even in a Closed City: a City can be run back whole (step 8), but no mind can be held aside to remember. Taking one mind out of the run-back means reading it, and reading it fixes everything it touched, which breaks the reversal for the rest. So a City run back forgets it was ever run back. Run-backs are almost never used; the threat of one ("we could make it never have happened") is a weapon in City politics.
+- Who travels: couriers, soldiers, debtors waiting out a debt, and late agents. Any record kept on a world leaks in the end, but a person on a near-light ship is outside every world. So the deepest secrets travel as people who carry them in memory on long, fast loops, arriving decades or centuries later and skipping the years in which the secret could have been stolen.
+- The founding secret: until the 2300s the truth about the stand-ins was held by the Guard's inner circle. Since then it has ridden a line of late agents, each looping twenty Earth-years per ship-year, so that only a handful of people alive at any time have ever known it.
+- Cost: every loop takes everyone a traveller loves, and each time she comes home the world has leapt ahead and she must learn it again.
+- Limit: forward only. Nothing and no one goes back.
+- Police: the Guard, which hunts rival late agents when their ships come in.
+
+(Clarke check: mechanism, relativistic time dilation; cost, lost years at home and the energy of near-light flight; limit, one direction only. This is time travel nobody needs to explain, so the freshness lives in its use: a person as a vault, and a secret that is younger than the people it is kept from.)
+
+The losers live on as:
+- **The Returner legend (option a):** City people tell stories of Returners, citizens held aside while their City ran back, who woke in the past with memories of the future. Physics forbids it, but the stories are loved, and charlatans claim to be Returners.
+- **The Unlived (option b):** many City people believe that when they feel they have lived a moment before, a run-back has left a trace. A run-back leaves nothing.
+- **The Eternal Voice (option d):** many outside the Guard believe the voice is one woman who has ridden a near-light loop for centuries. The truth is many women, each trained to be the same one.
 
 ## Step 10: The powers of the present
 
@@ -257,16 +272,53 @@ Follows from steps 0-9. Name the factions of the present era. Each must be born 
 
 Lenses for the four options: (a) honour and shame; (b) the media and the news; (c) love and marriage; (d) exploration
 
-- **Option a (honour and shame):** _write it; name the step it follows from_
-- **Option b (the media and the news):** _write it; name the step it follows from_
-- **Option c (love and marriage):** _write it; name the step it follows from_
-- **Option d (exploration):** _write it; name the step it follows from_
+The present, in every option: about 3650. Human space is a sphere about 600 light-years across, with Earth near its middle. The Hidden War (step 7) has gone cold but not ended.
 
-Dice: _run `python3 scripts/seeds.py roll 4 --step 10 --log <folder>/dice.log`_
+- **Option a (honour and shame), follows from steps 2, 5, 7, 8 and 9:**
+  - *The Guard of the Voice* (step 7). Its motto is "She has never been silent." It holds the office and, through its late agents, the founding secret. Wants: the voice to go on unchanged, and the gifts that come only to it. Fears: the truth of 2037, and above all a letter that asks something only the real woman could answer.
+  - *The Lit Worlds* (step 7). Colonies that refuse to hide, on principle: "do nothing you would not want seen." Wants: each world its own voice to the Watchers. Fears: masses from hidden enemies, since they are easy to find.
+  - *The Concord of Closed Cities* (step 8). To its keepers, leaking is a shameful danger to neighbours. Wants: every human world closed. Fears: being found, and its own citizens voting to open.
+  - *The Rim houses* (step 7). Epsilon Indi and the focal-sphere families, still carrying the shame of firing first in the First Star War. Wants: to replace the Guard as Earth's voice. Fears: the dish turning away from them.
+  - *The Wary* (step 5). Watcher dish-minds who sell location records for made work. Wants: new work. Fears: being named as the cause of the masses.
+- **Option b (the media and the news), follows from steps 4, 5, 7, 8 and 9:**
+  - *The Guard* (step 7). It owns the only news the stars ever get of humanity. Wants and fears as in option a.
+  - *The Lens Houses* (steps 4 and 7). Families who own star-lens views of other worlds and of hidden colonies' leaks, and sell what they see. All their news is old, and all of it is also targeting data. Wants: more views. Fears: the Watchers' archive opened to everyone, which would make their views worthless.
+  - *The Couriers* (step 9). The late-agent lines, who carry news that must not leak. Wants: to stay the only safe channel. Fears: a Lens House catching their ships' exhaust.
+  - *The Open Archive* (step 5). Humans allied with the Watcher Openers, who want the Watchers to send their whole archive to everyone at once and end every secret in human space. Fears: the Guard, which would be the first to fall.
+  - *The Closed Cities* (step 8). No news goes in or out unless the keepers choose; they edit the rebuilt sky their citizens see. Wants: never to be news. Fears: being reported.
+- **Option c (love and marriage), follows from steps 2, 7, 8 and 9:**
+  - *Her family* (step 2). The named woman had children. To bind them to the secret, the Guard has married one of its officers into her line every generation since 2078. They are the House of the Voice, the only family that knows from childhood. Wants: their place. Fears: a generation that refuses the marriage.
+  - *The Treaty House* (step 7). The Mass Ban was sealed by a marriage between the Rim's first family and the Guard's. Their heirs claim both, and both distrust them. Wants: to rule both. Fears: a second marriage that cuts them out.
+  - *The Wall Couples* (step 8). People who love someone inside a Closed City, by slow letter, since a mind inside can touch no one outside. Wants: the Cities opened. Fears: the keepers.
+  - *The Couriers* (step 9). Late agents give up love to carry secrets, and their guild is built on that loss. Wants: respect, and pay. Fears: an agent who falls in love and talks.
+  - *The Wary* (step 5). As in option a.
+- **Option d (exploration), follows from steps 1, 5, 7, 8 and 9:**
+  - *The Reachers* (steps 5 and 7). Rim-born explorers who want ships sent to the Watchers' home, 3,000 light-years away, and to the Shell. Wants: to meet the elders in person. Fears: the Closed Cities, who say a ship is a leak.
+  - *The Closers* (step 8). They want every human world closed, the Sun wrapped first. Fears: exposure.
+  - *The Guard* (step 7). Wants the voice. Fears: explorers who find other Watcher dishes that might answer other humans and end its monopoly.
+  - *The Dish Seekers* (step 1). Three other Watcher dishes lie inside human space, each watching some other world. The Seekers want each colony near one to have its own voice.
+  - *The watched people* (step 1). One of those dishes watches a young alien world 340 light-years from Earth, a people at about our 1930s, newly leaking radio. Its existence is the most guarded fact in human space. Wants: nothing yet; they do not know we exist. Feared by everyone as the next Earth.
 
-Chosen: _the dice's pick, as it now stands in the world_
+Dice: step 10: rolled 3 of 4 (option c)
 
-The losers live on as: _who in the world wrongly believes each one_
+Chosen: **The present, about 3650, seen through love and marriage.**
+
+The great powers stand where earlier steps left them: the Guard on Earth, holding the office in the sealed Karoo city (step 7); the Rim, Epsilon Indi and the focal-sphere settlements (step 7); the Concord of Closed Cities (step 8); and the open colonies hiding across human space (step 7). Running through and between them:
+
+- **The House of the Voice** (step 2). The named woman had children. To bind them, the Guard has married one of its officers into her line every generation since 2078. Each generation's heir is told the truth at twenty-one, by the late agent who carries it (step 9), so the House is one of the handful who know. Wants: its place beside the voice. Fears: a generation that refuses the marriage, or an heir who talks.
+- **The Treaty House** (step 7). The Mass Ban of 2260 was sealed by a marriage between the Rim's first family and the Guard's. Their heirs claim both sides, and both sides distrust them. Wants: to rule both. Fears: a second marriage that cuts them out.
+- **The Wall Couples** (step 8). People who love someone inside a Closed City. A mind inside can touch no one outside, and every letter across the wall is a leak, so they write rarely and briefly. Wants: the Cities opened. Fears: the keepers, who can refuse any letter.
+- **The Couriers** (step 9). The late agents give up love to carry secrets, and their guild is built on that loss. Wants: respect and pay. Fears: an agent who falls in love and talks.
+- **The Wary** (step 5). Watcher dish-minds who sell location records for made work. Wants: new work. Fears: being named as the cause of the masses.
+
+(Polish: option c said the House knows "from childhood". That contradicts step 9, where only a handful alive know, so only each heir is told, at twenty-one.)
+
+What the public believes about the voice in 3650: that the named woman still lives, sealed in the Karoo, kept alive by gifted medicine or, some say, by riding a near-light loop (step 9's losers). The Guard's machine-made video shows her ageing very slowly. People want to believe it, and that is half of why it holds.
+
+The losers live on as:
+- **The Lit creed (option a):** open colonies that say "if you have nothing to be ashamed of, you have nothing to fear" and leak freely. A mass does not care what you are ashamed of.
+- **The Open Archive (option b):** a movement that believes the Openers would send the whole Watcher archive to everyone if humans only asked. No Watcher gives records except as payment for made work.
+- **The watched people (option d):** a rumour that one of the three Watcher dishes inside human space watches a young alien people at about our 1930s, and that the Guard hides it. The three dishes watch worlds where life is growing but no one yet thinks.
 
 ## Step 11: How people live
 
@@ -274,16 +326,29 @@ Follows from steps 6, 7, 10. Daily life, work, belief, art, food and names. Name
 
 Lenses for the four options: (a) love and marriage; (b) exploration; (c) debt; (d) records and memory
 
-- **Option a (love and marriage):** _write it; name the step it follows from_
-- **Option b (exploration):** _write it; name the step it follows from_
-- **Option c (debt):** _write it; name the step it follows from_
-- **Option d (records and memory):** _write it; name the step it follows from_
+Names in every option come from Chilean Spanish and Mandarin, the cultures of the Spill (step 6), worn down and mixed over sixteen centuries. Place names on Earth keep their old local forms (Carnarvon, the Karoo).
 
-Dice: _run `python3 scripts/seeds.py roll 4 --step 11 --log <folder>/dice.log`_
+- **Option a (love and marriage), follows from steps 6, 7 and 10:** A promise counts when you let it leave. Since nothing that leaves a world can be taken back, couples seal a marriage by beaming their vows into space together, one short burst toward an empty patch of sky. "Sent" means sworn. In the Closed Cities, where every leak pins the City's past and risks its hiding place, a sent vow needs the keepers' leave, so City weddings are rare and brave. Work: most people tend machines that do the real work, and make things by hand for the reply. Belief: no one is sure of the stars, but everyone is sure of the record. Food: grown in habitat drums; the great feast dish is a rebuilt empanada de pino from a 2030s Santiago recipe. Names: two surnames, father's then mother's, in the Chilean way, and a couple who marry across a City wall add a third, the name of the wall.
+- **Option b (exploration), follows from steps 6, 7 and 10:** Most of humanity lives on the move: ships, habitats, comet camps at the edge of systems, where crews mine ice to build collector swarms. A child grows up on three or four craft. Work: swarm-building, quiet piloting, and long courier runs. Belief: "Go far, stay dark." Art: songs made to carry, because a crew may carry a song for a century of home time. Food: whatever the habitat drum grows; kelp noodles and dried fish from the Mandarin-speaking drum ships, flatbreads from the Chilean ones. Names: a given name, then the name of the ship you were born on, then the star your family left.
+- **Option c (debt), follows from steps 4, 6 and 10:** Every adult owes the Guard one made thing a year, by hand, for the reply: a song, a cup, a page, a dance recorded once. The best go to the stars; the rest are kept. People who cannot or will not make run up a making-debt that their children inherit. Work: the machines do the work that feeds people; humans do the making that pays the debt. Belief: "Make it yourself, or it doesn't count." Food: plentiful and machine-grown, and the only food anyone boasts about is cooked by hand. Names: a given name and a debt-name, the name of the house that holds your making-debt, which you may change only when it is paid.
+- **Option d (records and memory), follows from steps 6, 7 and 10:** Every home has a quiet room, shielded so that nothing said inside can ever leak. Every person has two names: an open name for anything that might leave the world, and a quiet name said only in quiet rooms, so that whoever hears them late, the Watchers or an enemy's lens, never learns it. Work: tending machines, making for the reply, keeping records honest. Belief: "The stars will see it." Food: grown in drums and shared at quiet-room meals, where you can say what you mean. Names: open names are Chilean Spanish and Mandarin forms, often shortened; quiet names are given by grandparents and never written down.
 
-Chosen: _the dice's pick, as it now stands in the world_
+Dice: step 11: rolled 1 of 4 (option a)
 
-The losers live on as: _who in the world wrongly believes each one_
+Chosen: **A promise counts when you let it leave.** Since nothing that leaves a world can be taken back, couples seal a marriage by beaming their vows into space together, one short burst aimed at an empty patch of sky. "Sent" means sworn, and "I'd send it" means "I mean it". In the Closed Cities, where every leak pins the City's past and risks its hiding place, a sent vow needs the keepers' leave, so City weddings are rare and brave.
+
+- Work: machines do the work that feeds and builds. People tend the machines, and make things by hand for the reply.
+- Belief: few are sure about gods; everyone is sure about the record. Someone, somewhere, will see it.
+- Art: made to be sent. A piece is finished when it leaves.
+- Food: grown in habitat drums. The feast dish everywhere is a rebuilt empanada de pino from a 2030s Santiago recipe, because the named woman was from Santiago (see below). In the Closed Cities food is computed, and the Cities' cooks compete to rebuild dishes no one has tasted in a thousand years.
+- Names: Chilean Spanish and Mandarin forms, worn and mixed. Two surnames, father's then mother's, in the Chilean way. A couple who marry across a City wall add a third: the name of the wall.
+
+(Polish, to anchor the names: the named woman is Ximena Quilodrán Aravena of Santiago, born 1963. From 1986 to 2012 she hosted a late-night FM radio show, *Cartas de la noche* (Letters at Night), on which she read out listeners' letters and answered them. FM leaks into space; at Epsilon Indi it was one of the clearest human voices. A letter to Earth has no one to answer it, so the Watchers wrote to the woman whose job was answering letters from strangers. This follows from steps 1, 2 and 4 and explains why Chile, shut out of the reply by the Karoo Council, became the Council's bitterest rival in step 6.)
+
+The losers live on as:
+- **"Go far, stay dark" (option b):** the saying of the ship-born, who believe distance is safety. Distance only delays being seen.
+- **The making-ledger (option c):** in poor colonies people believe every person owes the stars one made thing a year and that the Guard keeps a ledger of who has paid. There is no ledger.
+- **Quiet names (option d):** some colonies give children a second name that is never written down, believing a leaked name helps an enemy find you. Names do not help anyone aim.
 
 ## Step 12: The human question
 
