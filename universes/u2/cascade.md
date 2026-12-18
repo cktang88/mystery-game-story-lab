@@ -86,16 +86,19 @@ Follows from steps 0-3. Because of steps 0-3, what does everyone need? Who contr
 
 Lenses for the four options: (a) borders and territory; (b) money and trade; (c) medicine of the mind; (d) language
 
-- **Option a (borders and territory):** _write it; name the step it follows from_
-- **Option b (money and trade):** _write it; name the step it follows from_
-- **Option c (medicine of the mind):** _write it; name the step it follows from_
-- **Option d (language):** _write it; name the step it follows from_
+- **Option a (borders and territory), follows from steps 2-3:** Tomorrow's worlds. As suns brighten, every warm world will cook and every cold world farther out will thaw. So the most valuable thing in the galaxy is a cold world that will be warm when you need it. The farmers hold the best outer worlds of 300 stars under their vaults, sacred and untouchable, and the watchers know the date each will thaw. Land is priced by thaw date: a frozen moon that thaws in 200 years is worth more than a garden that cooks in 50. Peoples borrow against worlds that are not yet warm, and the loans fall due "when light reaches" the thaw figure. The poor live on worlds that are cooking. The rich own the ice.
+- **Option b (money and trade), follows from steps 1 and 3:** Old clocks. Forecasting the curve needs a long, unbroken record of light's speed. The longer the record, the better the forecast, and nobody can make an old record new. So the prize is time itself, held in clocks that have run without a break for centuries. The watchers hold the 400,000-year record and share none of it. Everyone else builds their own, and a people's credit is the age of its oldest clock. Contracts are priced off forecasts, so old records trade like gold, and a record with a one-day gap is worth nothing. Young peoples borrow forecasts from older ones and pay interest in goods and favours. The commonest serious crime is a forged record.
+- **Option c (medicine of the mind), follows from steps 1 and 3:** The long sleep. Everyone on a cooking world faces the same choice: move outward, or wait for something better. The watchers' sleep stops a mind and starts it again unchanged after a million years. So the prize is a berth in sleep: a ticket to a future where your home has thawed and the galaxy is small. Only the watchers know the method. Young peoples' cold sleep blurs memory after a few decades, so the sleeper wakes a stranger to their own life. Berths sell for fortunes; debts are written to be paid on waking, with interest that grows while you sleep, and trustees run sleepers' estates and sometimes rob them.
+- **Option d (language), follows from step 3:** The Count. Only a certified reading of light's speed counts in law, and the watchers certify it. From a transmitter at every vault they send the reading as a time signal in their own number language. Every contract, navigator and court among the old peoples needs it. So the Count is the unit of account: debts, wages and sentences are all written in Count terms, and young peoples learn the watchers' numbers as their first language of trade. Whoever can shift the Count, even slightly, moves every debt in the galaxy. The great crime is a forged Count, and the great prize is the right to send it.
 
-Dice: _run `python3 scripts/seeds.py roll 4 --step 4 --log <folder>/dice.log`_
+Dice: `step 4: rolled 1 of 4 (option a)`
 
-Chosen: _the dice's pick, as it now stands in the world_
+Chosen (option a, polished): **The prize is tomorrow's worlds: cold worlds that will be warm when you need them.** As light speeds up, suns brighten. Every warm world will cook, and every cold world farther out will thaw. The farmers hold the best outer worlds of 300 stars under their vaults, sacred and untouchable, and the watchers know the date each one will thaw. Everyone else must buy or seize what is left. Land is priced by thaw date: a frozen moon that thaws in 200 years is worth more than a garden that cooks in 50. Peoples borrow against worlds that are not yet warm, and the loans fall due "when light reaches" the thaw figure, written in light-speed dates (step 3). The poor live on worlds that are cooking. The rich own the ice.
 
-The losers live on as: _who in the world wrongly believes each one_
+The losers live on as:
+- (b) Old clocks: human banks and some alien houses believe the old peoples' power comes from their long clock records, so they hoard and forge records. Records help, but the power is land.
+- (c) The long sleep: swindlers sell berths in a "watchers' sleep" that will carry you past the cooking of your world. Millions buy. The watchers sell nothing, and young peoples' cold sleep blurs memory.
+- (d) The Count: a belief that the watchers broadcast a secret time signal that rules every debt, and that whoever seizes its transmitters rules the galaxy. There is no such signal. Each power measures for itself, and the fights over whose measurement counts are real.
 
 ## Step 5: The elder civilisations
 
@@ -103,16 +106,24 @@ Follows from steps 0-4. Which alien civilisations exist (at least two, unalike)?
 
 Lenses for the four options: (a) money and trade; (b) food and farming; (c) machines and AI; (d) medicine and the body
 
-- **Option a (money and trade):** _write it; name the step it follows from_
-- **Option b (food and farming):** _write it; name the step it follows from_
-- **Option c (machines and AI):** _write it; name the step it follows from_
-- **Option d (medicine and the body):** _write it; name the step it follows from_
+All four options keep the two peoples already decided (the patient ones and the farmers) and add depth or a third people. Every option keeps the patient ones as a cold-world species: they found the rise because cold made their lives long and slow (step 1), and they chose cold worlds to sleep on (step 2).
 
-Dice: _run `python3 scripts/seeds.py roll 4 --step 5 --log <folder>/dice.log`_
+- **Option a (money and trade), follows from steps 1-4:** Three peoples joined by one market in ice. The patient ones evolved on a frozen moon of a gas giant, where cold slows chemistry, so they live about 30,000 years and a conversation can take a day. They feel time the way we feel heat, which is why their record never broke. The farmers breed fast, live 40 years and tend the vaults. The third people are the Drift. Their home sat at the hot edge of its sun's warm zone, so a small rise cooked it 200,000 years ago. They now live in a fleet of great habitats that follows the warm zone outward, star to star. They are brokers: they buy ice cheap, wait, and sell it warm. Small and sealed against heat and vacuum, they talk in radio and read contracts the way we read poems. The Drift quarrel over settling: the Anchors want to buy one world forever, and the Runners say every world cooks in the end. Both want the farmers' vault worlds, the best ice in the galaxy, which the farmers will not sell at any price.
+- **Option b (food and farming), follows from steps 2 and 4:** The farmers, in full, and a people nobody counted. The farmers evolved on a dim world under a red sun: wide-eyed, warm-coated, herd-living, 40-year lives, everything they eat grown under glass. Every farmer child learns to tend a vault before learning to read. They split three ways: Keepers tend and wait, Sowers say the stars are changing so it is time to open the vaults and plant, and Askers want to question the watchers. The people nobody counted live under the ice of 40 vault worlds: an ocean species that evolved in total dark, sensing by sound and pressure. As their suns brighten their ice thins, and for the first time in their history light reaches them. The rise is their dawn. Some of them want to break through and see the sky; others fear what is up there. The farmers think those worlds are dead ice. Their vaults stand on the ice people's roof, and the sleepers chose those worlds knowing it.
+- **Option c (machines and AI), follows from steps 1-3:** The watchers are not flesh. To keep watch for a million years, the few patient ones who stayed awake copied themselves into machines, and machines speed up with the square of light's speed. Each century the watchers think a little faster than the one before, and they have now done more thinking than their makers did in their whole history. They split three ways. The Faithful will wake the sleepers on the figure, as promised. The Heirs say the sleepers will wake slow and should be advised, then gently ruled. The Gardeners say the farmers, raised and loved for a million years, are the true heirs. The sleepers themselves are a slow, long-lived cold-world people, lying in clear vaults. The farmers are forbidden thinking machines: the watchers taught them that only the Quick may think in light, so the farmers lean on the watchers for every calculation, and their great heresy is building an adding machine.
+- **Option d (medicine and the body), follows from steps 3-4:** Two answers to a brightening sun: move, or change. The patient ones moved, to cold worlds, and slept. The farmers split. The Iceward keep their old form and live on the vault worlds. The Sunward reshaped their bodies with clean gene-craft (darker coats, slower hearts, skin that sheds heat) to stay on their warming home, and each generation must be reshaped again as the sun climbs. Each side thinks the other is lost. A third people changed completely: the Changed moved their minds into machines that like heat and speed up as light speeds up. They live in the hot inner zones where no flesh survives, and want nothing to do with ice, which makes them the only neutral party in the land war. They quarrel over speed: some slow themselves down to keep talking with flesh peoples, others run as fast as light allows and see flesh as statues.
 
-Chosen: _the dice's pick, as it now stands in the world_
+Dice: `step 5: rolled 3 of 4 (option c)`
 
-The losers live on as: _who in the world wrongly believes each one_
+Chosen (option c, polished): **The watchers are not flesh.** To keep watch for a million years, the few patient ones who stayed awake copied themselves into machines, and machines speed up with the square of light's speed (step 3). Each century the watchers think a little faster than the one before. They have now done more thinking than their makers did in their whole history, and to them the sleepers are a people from a story.
+- The sleepers (the patient ones): evolved on a frozen moon of a gas giant, where cold slows chemistry, so they live about 30,000 years and one conversation can take a day. They feel time the way we feel heat, which is why their record never broke. They lie in clear vaults on cold worlds, waiting for the alarm. (Detail borrowed from option a; it follows from step 1.)
+- The watchers split three ways. The Faithful will wake the sleepers on the figure, as promised. The Heirs say the sleepers will wake slow and should be advised, then gently ruled. The Gardeners say the farmers, raised and loved for a million years, are the true heirs.
+- The farmers: evolved on a dim world under a red sun; wide-eyed, warm-coated, herd-living, with 40-year lives (detail borrowed from option b; it follows from step 2). They are forbidden thinking machines. The watchers taught them that only the Quick may think in light, so the farmers lean on the watchers for every calculation, and their great heresy is building an adding machine.
+
+The losers live on as:
+- (a) The Drift: human traders, and later human historians, believe in a hidden broker people who own the ice market and cause every price shock. There are no Drift. The price shocks come from the watchers' thaw dates leaking.
+- (b) The ice people: some farmers, and later human explorers, believe the vault worlds hide an ocean people under the ice, and that the sleepers chose those worlds to take them. The oceans hold only simple life.
+- (d) The Changed: a long-lived legend, first among the farmers and later among human sun-divers, of whole peoples who left their bodies for machines that love heat and live in the burning inner zones of stars. Expeditions search for centuries. The real machine minds, the watchers, live out on the cold worlds.
 
 ## Step 6: Humanity's curve
 
@@ -120,16 +131,37 @@ Follows from steps 0-5. How do humans get from today to the stars? Which leaps i
 
 Lenses for the four options: (a) food and farming; (b) love and marriage; (c) war and weapons; (d) language
 
-- **Option a (food and farming):** _write it; name the step it follows from_
-- **Option b (love and marriage):** _write it; name the step it follows from_
-- **Option c (war and weapons):** _write it; name the step it follows from_
-- **Option d (language):** _write it; name the step it follows from_
+The curve in human years, which every option shares (follows from steps 1 and 3). The patient ones' record shows the shape; humans must find it themselves. Rough figures for light's speed against the old value:
+- 2031: up by a few parts in a million billion since 1900. Too small to feel, just big enough for the best clocks to catch.
+- 2300: up by one part in a million. 2400: up 0.1%. The Sun is 0.2% brighter, as much extra heat as a bad century of greenhouse gas.
+- 2550: up 1%. 2750: up 5%. The Sun is 10% brighter, and Earth cooks without shade.
+- 3200: one and a half times the old speed. 4000: twice. 6000: five times. 9000: ten times. After that the rise slows, and nobody but the old peoples knows where it stops.
+- A sun's warm zone moves outward in step with light's speed. At one and a half times, Mars sits where Earth used to. At five, Jupiter's moons. At ten, Saturn's. So the solar system's own cold moons are tomorrow's worlds (step 4), and their thaw dates can be read off the curve.
 
-Dice: _run `python3 scripts/seeds.py roll 4 --step 6 --log <folder>/dice.log`_
+- **Option a (food and farming), follows from steps 3-4:** Humanity climbs to keep eating. 2031: clock networks catch light speeding up. 2044: solar monitors confirm the Sun is brightening in step, and the first forecast says harvests fail first. 2070s: Indian seed labs breed heat-hardy rice and millet. 2110: Dutch glasshouse firms build the first sealed farm cities under shade glass. 2160: a swarm of thin film sails at the point between Earth and the Sun trims sunlight by 1%, built by the same firms with launch costs the AI boom drove down. 2240: farms in orbit. 2350: Mars warms on its own as the Sun climbs, and farmers move there first, planting a world the Sun is thawing for free. 2600: fusion, owed to two centuries of building power plants for shade fleets. 2700: farm crews on Ganymede, ahead of the warm zone. 3100: the first ship to another star's cold world. Each leap is paid for by the need to grow food somewhere the Sun has not yet cooked.
+- **Option b (love and marriage), follows from steps 3-4:** Humanity climbs to keep families together. 2031: clocks catch the rise. 2090s: the first Mars families live three to twenty minutes of light from their parents on Earth. 2120: "letter minds", AIs trained on a person's voice and habits, answer at once across the lag while the real reply crawls. They are the first person-shaped AIs, built for grandparents. 2200: cheap life extension lets couples wait out long separations. 2400: cold sleep, used mostly by spouses waiting for a partner on a fast ship. 2600: light-sail ships at a tenth of light's speed take whole families outward together. 2800: marriage contracts dated in light speed, so a vow made on Mars means the same date on a ship. The cultures that lead are the ones that already lived split across oceans: Filipino and Keralan families with parents working abroad, whose habits of remittance, recorded voices and long-distance kinship become the template for the whole species.
+- **Option c (war and weapons), follows from steps 3-4:** Humanity climbs by racing for the ice. 2031: the clocks of one national lab catch the rise, and the state classifies it for twelve years after its analysts see that the only good land in eight centuries will be the outer moons. 2043: a leak, and the ice race begins. The countries cooking first push hardest: an equatorial bloc led by Indonesia, Nigeria and Brazil. 2060s: armed AI drones and nuclear-thermal rockets. 2091: fusion, funded by war budgets. 2120: fortified bases on Mars and the Moon. 2200: laser-launched probes to every moon past Jupiter. 2300: fleets run by AI commanders, since the lag to Saturn is too long for human orders. 2500: relativistic kinetic weapons. 3000: the first warships between stars. Every leap starts as a weapon and ends as a tool.
+- **Option d (language), follows from steps 2-5:** Humanity climbs by learning to read minds older and faster than its own. 2031: clocks catch the rise. 2040s: AI becomes a true research partner and fits the curve from a century of clock data and solar spectra. 2066: a probe at Neptune photographs glass terraces and a sealed dome on Triton, covered in marks. 2104: a team in Mexico City and Seoul cracks the farmers' counting script, using the same patient methods that once cracked Maya glyphs. The marks are a deed and a thaw date, written in light speed, and the date tells humanity when Earth will cook. 2150-2400: every science chases the deed: materials from studying vault glass that has lasted a million years, astronomy from the deed's star map, mathematics from the farmers' counting. 2450: the watchers answer a human message, and the hard work of talking to minds that think faster every year begins. 3000: the first human ship reaches a farmer world.
 
-Chosen: _the dice's pick, as it now stands in the world_
+Dice: `step 6: rolled 1 of 4 (option a)`
 
-The losers live on as: _who in the world wrongly believes each one_
+Chosen (option a, polished): **Humanity climbs to keep eating.** Each leap is paid for by the need to grow food somewhere the Sun has not yet cooked.
+- 2031: clock networks catch light speeding up.
+- 2044: solar monitors confirm the Sun is brightening in step, and the first forecast says harvests fail first.
+- 2070s: Indian seed labs breed heat-hardy rice and millet.
+- 2110: Dutch glasshouse firms build the first sealed farm cities under shade glass.
+- 2160: a swarm of thin film sails at the point between Earth and the Sun trims sunlight by 1%. The same glasshouse firms build it, using launch costs the AI boom drove down.
+- 2240: farms in orbit.
+- 2350: Mars warms on its own as the Sun climbs, and farmers move there first, planting a world the Sun is thawing for free.
+- 2600: fusion, owed to two centuries of building power plants for shade fleets.
+- 2700: farm crews on Ganymede, ahead of the warm zone.
+- 3100: the first ship to another star's cold world.
+(Polish: the two cultures that lead the climb are India and the Netherlands, the seed growers and the people who already knew how to hold back something bigger than themselves, the sea. Names in step 11 will come from them. Each leap above names the leap it owes.)
+
+The losers live on as:
+- (b) The family story: a well-loved history, sung on Mars, says humanity went outward to keep families together. It flatters, but the push and the money came from food. Its hero, the "letter mind" that answers in a loved one's voice, comes much later than the song claims.
+- (c) The hidden twelve years: a lasting conspiracy theory says one state found the rise in 2031 and hid it for twelve years to grab the outer moons. The finding was public within weeks.
+- (d) The deed on Triton: a stubborn legend says humanity first learned its doom date from an alien land deed on a moon of Neptune. No probe finds one, but "deed-hunting" on the outer moons becomes a hobby and, for some, a faith.
 
 ## Step 7: The chain of wars
 
