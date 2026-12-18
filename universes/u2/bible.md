@@ -16,7 +16,7 @@ Shorter, for the Halo test: humans race their brightening Sun outward, and the b
 
 The story keeps the electron's charge, the mass of matter and the quantum of action fixed. Only light's speed moves. Everything below follows from that, and the player can learn it one piece at a time.
 
-- Chemistry barely changes. Atoms keep their size and bonds keep their strength, because ordinary chemistry depends on charge, mass and the quantum, not on light. A brain in 8846 thinks at the same speed as a brain in 2026.
+- Chemistry barely changes. Atoms keep their size and bonds keep their strength, because ordinary chemistry depends on charge, mass and the quantum, not on light. A brain in 8849 thinks at the same speed as a brain in 2026.
 - Suns burn hotter. Light escapes a star's core faster when light is faster, so a star's output grows with the square of light's speed. Each fusion reaction also releases more energy (E = mc²), so stars burn through their fuel no faster than before. They get brighter and bluer, and stay that way.
 - Warm things shed heat more slowly. A warm body's glow carries less energy when light is faster. Worlds, people and machines all find it harder to cool down.
 - Both effects push every sun's warm zone outward with the square of light's speed. At twice the old speed, the band where water stays liquid sits four times farther out. At ten times, a hundred times farther.
@@ -24,16 +24,16 @@ The story keeps the electron's charge, the mass of matter and the quantum of act
 - Machines that think in light speed up. The fastest any computer can run grows with light's speed squared. Brains do not speed up. But fast machines make heat they can barely shed, so minds need cold: ice, cold seas, the far worlds.
 - Fusion grows stronger. The same fuel gives more energy each century.
 - Magnets weaken. Magnetism is the push between moving charges, and its strength falls with the square of light's speed. Each age redesigns its motors.
-- Gold goes pale. Gold is yellow because of an effect of relativity in its heaviest electrons, and that effect fades as light speeds up. Gold in 8846 looks like silver.
+- Gold goes pale. Gold is yellow because of an effect of relativity in its heaviest electrons, and that effect fades as light speeds up. Gold in 8849 looks like silver.
 - Light already in flight speeds up too, so no ship can outrun a warning sent before it. A ship keeps its launch speed, so ships launched later go faster. And the time-stretch of a fast ship leaks away as light outruns it.
 
 ---
 
 ## 2. The iceberg
 
-### The surface: what everyone knows in 8846
+### The surface: what everyone knows in 8849
 
-Light runs at almost ten times its old speed. The Ninth came in 8775, and the Tenth is due in about four years. Every sun is a blue-white glare. Every world that was warm in 2026 is cooked, and people live in a moving band of worlds that are warm for now. The rich own the ice: the cold worlds that will thaw next.
+Light runs at almost ten times its old speed. The Ninth came in 8775, and the Tenth is due within a year, around 8850. Every sun is a blue-white glare. Every world that was warm in 2026 is cooked, and people live in a moving band of worlds that are warm for now. The rich own the ice: the cold worlds that will thaw next.
 
 Debts and leases fall due "when light reaches" a figure. Nobody says their family's thaw date aloud.
 
@@ -152,7 +152,7 @@ Human light minds move out to cold moons for cooling. Minds and farms split: fle
 
 Three thousand years of human star-states fighting over leases, with watcher factions quietly backing sides. Forward schools become common. Cold-mind farms spread through the ice of every system. Light minds reach eighty times the speed of 2026. Humanity spreads across about three thousand light-years.
 
-### The eve of the Tenth (8600 to 8846, the present)
+### The eve of the Tenth (8600 to 8849, the present)
 
 The Lease Wars end with the Settlement of Westland in 8600. Every lease in human space now sits in one register and falls due by one certified figure. The Ninth comes in 8775 with festivals on every world. About 400 billion people wait for the Tenth.
 
@@ -346,7 +346,7 @@ Farmers name each other after the line of the granary hymn being sung when they 
 
 Watchers have no names. They are known by faction and world: the Faithful of Stillwater. Patient ones are named for the tide they were born on, a number. Dreamer children took names from the simulated Long Tide's currents and caves.
 
-### Daily life in 8846
+### Daily life in 8849
 
 Most people live in sealed towns on worlds in the warm band, under glass that turns harsh ultraviolet into soft red light for crops. Noon is dim, and every town is lit. The best-paid trade is date-spying. Most work is glass farming and shade building. On Earth, under its parasol, noon is as bright as an old winter dusk, and the shade boards argue over every hour of light.
 
