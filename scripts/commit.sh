@@ -7,10 +7,14 @@ cd "$(dirname "$0")/.."
 subject="$1"
 shift
 
+# The session line names the Claude Code session that made the commit.
+# Set CLAUDE_SESSION_URL to override it; it defaults to the current session.
+session="${CLAUDE_SESSION_URL:-https://claude.ai/code/session_01BpmvtVenXK5KyJU71GrHJH}"
+
 msg="$subject
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_01BpmvtUycaEsNxR45eZcGc3"
+Claude-Session: $session"
 
 for attempt in $(seq 1 20); do
   if git add -- "$@" 2>/dev/null && git commit -q -m "$msg" --only -- "$@" 2>/tmp/commit_err.$$; then
