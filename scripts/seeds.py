@@ -1,220 +1,283 @@
-"""Draw random seed words for a writer, to break LLM mean collapse.
+"""Cascade seeding: one random root, then everything else grown from it.
 
-Why: in round 1, three writers with different starting points, the same model and
-the same research all converged on one template (northern-European sea coast,
-drowning, sound-based alien, ~19-year cycle). Instructions to "avoid the average"
-do not help, because every copy of the model picks the same "non-obvious" choice.
-Random external input does: each writer must build from a different, unchosen set.
+Why this replaced the old seed lists
+-------------------------------------
+Round 1 showed that copies of one model, told to "avoid the average", all pick the
+same "unusual" answer. Rounds 2 and 3 fixed that with random seed words (a culture,
+a profession, an object, a ritual...), but the words had nothing to do with each
+other, so the stories felt like unrelated things glued together.
 
-Usage:
-  python3 scripts/seeds.py                 # one seed set, cryptographically random
-  python3 scripts/seeds.py --writers b c   # one set per writer, no repeats between them
-  python3 scripts/seeds.py --exclude "Song dynasty" "beekeeper"
+Real worlds don't grow that way. Dune starts from one thing (a drug found on one
+planet) and every layer follows: the ecology, the trade, the faith, the politics.
+So randomness now enters in two controlled places only:
 
-Rules for writers (also in BRIEF.md):
-  - Every seed must visibly shape the story. The galactic setting, intrigue,
-    economic-system and technology seeds set the scale and the plot engine (the brief
-    requires big futuristic sci-fi with spy/court intrigue, politics and economics).
-    Culture/era is a naming and texture source for a future culture, not a
-    historical setting; the profession seeds become main characters'
-    jobs; the object, phenomenon and material seeds feed the pillars' mechanisms
-    or the key recurring object; the relationship and ritual seeds feed a thread.
-  - Record the seeds at the top of 01-options.md and, in 07-self-check.md, say
-    where each one landed. A seed may be reinterpreted, never dropped silently.
-  - The lists are deliberately broad. Add to them; never remove an entry because
-    it seems hard to use. Hard seeds are the point.
+  1. The ROOT: one deep fact about the universe, drawn at random.
+  2. The DICE: at each later step, the builder writes four options that each follow
+     from what is already decided, and the dice pick one. The builder never picks.
+
+Each step also draws four LENSES (money, war, faith, family...). Each option must
+start from a different lens. That spreads the options apart, so the dice choose
+between real alternatives, not four shades of the model's favourite answer.
+
+Losing options are not thrown away. They become what some people in the world
+wrongly believe: rumours, heresies, rival theories, propaganda. Real history is
+full of wrong answers people held, and they give the world depth for free.
+
+Usage
+-----
+  python3 scripts/seeds.py roots --count 3            # draw distinct roots
+  python3 scripts/seeds.py roots --list               # show the whole root list
+  python3 scripts/seeds.py ladder                     # print every step of the cascade
+  python3 scripts/seeds.py sheet --root 7 > FILE.md   # worksheet: root + lenses per step
+  python3 scripts/seeds.py roll 4 --step 3 --log DIR/dice.log   # dice for step 3
+
+Full method and rules: process/SEEDING.md.
 """
 import argparse
+import datetime
+import pathlib
 import secrets
+import sys
 
-LISTS = {
-    "galactic_setting": [
-        "a Dyson swarm half-built around a red dwarf", "a capital world that is one continuous city",
-        "a neutral banking station at a wormhole junction", "a generation fleet that arrived to find colonists already there",
-        "a tidally locked world whose day side is owned and night side rented", "a ringworld fragment used as a prison",
-        "an embassy moon shared by five species", "a quarantined star system no ship may leave",
-        "a shipyard orbiting a gas giant", "a court that moves between three systems each year",
-        "a frontier mining belt in a gold-rush", "a dead alien homeworld turned into a museum and a tax haven",
-        "an orbital elevator city whose floors are social classes", "a library planet where the archive is the government",
-        "a war-front system under a fifty-year ceasefire", "a pleasure world run by an AGI landlord",
-        "a terraforming project three centuries behind schedule", "a black-hole observatory with time-dilated staff",
-        "a nomad fleet that is also a stock exchange", "a refugee world built inside a hollow asteroid",
-        "a ring of habitats that vote as one", "a homeworld abandoned by its rich",
-    ],
-    "intrigue": [
-        "a succession crisis with three claimants", "a double agent who no longer knows which side is real",
-        "a regent ruling for a child heir", "an assassination disguised as an accident",
-        "a spymaster who is also the court historian", "a defector who brings the wrong secret",
-        "a forged treaty", "a hostage prince raised by the enemy", "a mole in the intelligence service",
-        "a coup planned for coronation day", "a blackmail archive everyone pretends does not exist",
-        "a show trial", "an ambassador with diplomatic immunity and a body in the embassy",
-        "a sleeper cell activated by a phrase", "an election rigged by both sides",
-        "a marriage alliance between enemy houses", "an honest bureaucrat who controls the seals",
-        "a censor who rewrites the news", "a war-crimes tribunal", "a royal bastard with a valid claim",
-    ],
-    "economic_system": [
-        "a currency backed by stored computation", "debt that is inherited across clones",
-        "a monopoly on faster-than-light shipping lanes", "a futures market in predicted events",
-        "a guild that owns all water", "taxation paid in years of life", "a reputation score as money",
-        "sanctions that starve a world", "a speculative bubble in terraformed land",
-        "an insurance cartel that profits from wars", "a universal basic income paid by an AGI",
-        "a black market in memories", "a company town at planetary scale", "a tariff war between species",
-        "a sovereign default that topples a dynasty", "a labour market of rented bodies",
-        "a central bank run by an AI that cannot be audited", "trade in time-shifted information",
-        "a commodity that only one alien species can produce", "a debt jubilee everyone fears",
-    ],
-    "technology": [
-        "mind uploading with lossy copies", "tachyon messaging with a cost", "neural lace that can be subpoenaed",
-        "clone vats with a licensing system", "an AGI bound by a constitution", "wormhole gates that degrade",
-        "memory editing used by courts", "orbital weapons under treaty limits", "nanotech assemblers banned by law",
-        "body swapping between frames", "predictive policing that is right too often",
-        "suspended animation used to dodge debts", "a translation AI between species that edits as it goes",
-        "time-dilation used as banking", "synthetic biology that writes into living people",
-        "an AGI that is legally a citizen", "surveillance dust", "a causality detector", "a quantum vote",
-    ],
-    "culture_era": [
-        "Kanem-Bornu Empire, 14th century", "Mughal Lahore, 1600s", "Song dynasty Hangzhou",
-        "Edo-period Osaka merchant quarter", "Joseon Korea, 18th century", "Khmer Angkor, 12th century",
-        "Majapahit Java", "Ottoman Aleppo caravanserais", "Safavid Isfahan", "Abbasid Baghdad, 9th century",
-        "Aksumite Ethiopia", "Great Zimbabwe", "Swahili coast city-states", "Mali Empire Timbuktu",
-        "Benin Kingdom bronze-casters", "Inca Cusco", "Moche Peru", "Classic Maya Tikal",
-        "Aztec Tenochtitlan markets", "Mississippian Cahokia", "Haudenosaunee confederacy",
-        "Polynesian Tonga, Tu'i Tonga era", "Hawaiian Kingdom, 1880s", "Yolngu Arnhem Land",
-        "Mongol Karakorum", "Uyghur Turpan oasis", "Tibetan Lhasa, 1700s", "Bhutanese dzong culture",
-        "Sri Lankan Anuradhapura", "Kerala spice ports, Zamorin era", "Chola Thanjavur",
-        "Vijayanagara Hampi", "Armenian Ani, 11th century", "Georgian Tbilisi bathhouses",
-        "Yemeni Shibam tower city", "Omani Nizwa falaj villages", "Nabataean Petra",
-        "Sogdian Samarkand", "Bukhara emirate, 1800s", "Kazakh nomad hordes",
-        "Sakha (Yakutia) reindeer herders", "Ainu Hokkaido", "Ryukyu Kingdom Shuri",
-        "Philippine Sulu sultanate", "Malagasy Merina kingdom", "Zulu kingdom, 1820s",
-        "Ashanti Kumasi goldweights", "Yoruba Ife", "Ethiopian Lalibela rock churches",
-        "Coptic Egypt, 4th century", "Fatimid Cairo", "Berber Ghardaia (M'zab)",
-        "Tuareg Saharan trade", "Brazilian quilombo Palmares", "Bolivian Potosí silver city",
-        "Colonial Manila galleon trade", "Qing Guangzhou Thirteen Factories",
-        "Meiji-era Tokyo", "1920s Shanghai", "1950s Bombay film studios", "1970s Lagos",
-        "1960s Addis Ababa", "1980s Seoul", "Soviet Central Asian science towns",
-        "Mexico City, 2080s", "Dhaka, 2070s", "Kinshasa, 2090s", "Jakarta, sinking 2060s",
-        "Ulaanbaatar, 2100s", "far-future culture descended from Tamil diaspora",
-        "far-future culture descended from Andean highlanders",
-        "invented culture: river-barge clans with matrilineal debt law",
-        "invented culture: salt-desert monastic accountants",
-    ],
-    "terrain": [
-        "salt pan", "karst sinkhole field", "high-altitude plateau", "rainforest canopy",
-        "mangrove-free river delta interior", "volcanic caldera", "glacier interior",
-        "dune sea", "terraced rice mountains", "steppe grassland", "basalt columns",
-        "underground aquifer city", "megacity rooftops", "abandoned mine galleries",
-        "orbital ring habitat", "asteroid hollow", "gas-giant cloud platform",
-        "generation ship hydroponics", "lunar lava tube", "tidally locked twilight band",
-        "moving railway city", "nomad caravan route", "airship trade lane",
-        "monsoon floodplain", "tea-estate hills", "bamboo forest", "cloud forest",
-        "geothermal vents field", "open-pit mine", "cemetery city", "silk-road oasis",
-        "arctic-free tundra plateau", "coral-free atoll lagoon (inland lake)",
-        "spaceport sprawl", "data-centre desert", "flooded subway system",
-    ],
-    "profession": [
-        "beekeeper", "translator of dead languages", "bonesetter", "court astrologer",
-        "tax assessor", "perfumer", "glassblower", "kite maker", "puppeteer",
-        "midwife", "embalmer", "cartographer", "locksmith", "bookbinder", "dye maker",
-        "salt miner", "falconer", "tea taster", "calligrapher", "bell founder",
-        "rice-paddy water warden", "insurance adjuster", "radio repairer",
-        "elevator inspector", "stenographer", "court interpreter", "census taker",
-        "pawnbroker", "funeral singer", "weather forecaster", "seed banker",
-        "organ transplant coordinator", "tailor", "tattooist", "mapmaker of caves",
-        "abacus teacher", "pharmacist", "clockmaker", "forger", "toy maker",
-        "lighthouse-free signal-tower keeper", "railway switch operator",
-        "hospice nurse", "notary of marriages", "sand mandala monk", "dentist",
-        "museum restorer", "pigeon courier", "goat herder", "chess hustler",
-    ],
-    "object": [
-        "abacus", "lacquered bento box", "brass astrolabe", "prayer wheel", "loom shuttle",
-        "census ledger", "counterfeit coin", "porcelain teacup with a crack", "kite string",
-        "hand fan", "wax seal", "embroidered sash", "seed packet", "dentures",
-        "wind-up toy", "pressure cooker", "rubber stamp", "hourglass of black sand",
-        "school uniform", "shadow puppet", "betel box", "a single chopstick",
-        "x-ray film", "bus ticket", "tuning fork", "hearing aid", "dowry chest",
-        "photograph with a face cut out", "leaky fountain pen", "beaded necklace",
-        "ration card", "receipt", "insulin pen", "lottery ticket", "chess clock",
-        "wedding henna stencil", "bicycle bell", "magnifying glass", "rosary of seeds",
-        "skeleton key", "map with a hole", "glass eye", "scale weight", "padlock",
-    ],
-    "phenomenon": [
-        "phantom limb", "echolocation", "bioluminescence", "mirage", "photosynthesis",
-        "crystal growth", "fermentation", "metamorphosis", "magnetic north drift",
-        "rust", "petrification", "pollination", "hibernation", "camouflage",
-        "plate tectonics", "erosion", "carbon dating", "inflammation", "mold",
-        "static electricity", "colour blindness", "synesthesia", "deja vu",
-        "sleepwalking", "lucid dreaming", "language attrition", "inheritance law",
-        "compound interest", "half-life", "superposition", "entropy", "contagion",
-        "seed dormancy", "grafting", "lichen symbiosis", "murmuration of starlings",
-        "ant colony division of labour", "fungal networks", "scar tissue", "fever",
-    ],
-    "material": [
-        "lacquer", "jade", "obsidian", "indigo dye", "silk", "rubber", "copper wire",
-        "terracotta", "paper", "beeswax", "salt", "iron filings", "amber", "ivory-free bone",
-        "bamboo", "clay", "mercury", "gold leaf", "ink", "graphite", "felt", "tin",
-        "rice straw", "cotton", "cinnabar", "pearl", "charcoal", "sandalwood", "glass",
-    ],
-    "relationship": [
-        "debtor and creditor", "godparent and godchild", "rival apprentices",
-        "landlord and tenant", "jailer and prisoner", "translator and client",
-        "divorced couple", "twins raised apart", "teacher and failed student",
-        "doctor and the patient who sued", "two widows of one man", "in-laws",
-        "employer and maid", "co-conspirators", "blood brothers", "sworn sisters",
-        "adoptive parent and the birth parent", "pen pals who never met",
-        "informant and handler", "rival chess players", "neighbours sharing a wall",
-        "estranged grandparent and grandchild", "guard and the person guarded",
-    ],
-    "ritual": [
-        "naming ceremony", "funeral feast", "coming-of-age test", "harvest festival",
-        "debt forgiveness day", "census day", "lantern festival", "fasting month",
-        "dowry negotiation", "bone-cleaning reburial", "ancestor tablet offering",
-        "wedding procession", "pilgrimage", "oath taking", "exam day",
-        "first haircut", "tea ceremony", "the day of the dead", "inheritance reading",
-        "election", "trial by ordeal", "silent day", "market day", "graduation",
-    ],
-    "creature_or_plant": [
-        "silkworm", "cuttlefish-free octopus", "tardigrade", "slime mould", "cicada",
-        "fig wasp", "honey badger", "axolotl", "lotus", "durian", "baobab",
-        "mycelium", "pangolin", "naked mole rat", "orchid mantis", "yak",
-        "camel", "water buffalo", "carrier pigeon", "crow", "vulture", "termite",
-        "bamboo flowering", "rice blast fungus", "coffee plant", "opium poppy",
-        "mangrove-free strangler fig", "date palm", "tea bush", "rubber tree",
-    ],
-}
+# ---------------------------------------------------------------------------
+# ROOTS: deep facts a whole universe can grow from.
+# Each is one plain sentence. "near" names the closest existing work, so the
+# builder knows what NOT to copy. Add roots freely; never remove a hard one.
+# ---------------------------------------------------------------------------
+ROOTS = [
+    ("There is a limit to how much thinking the universe can hold, and our galaxy is close to it.",
+     "Accelerando (computronium), Matrioshka brains"),
+    ("In Einstein's physics any trip faster than light is also a trip into the past, and someone built the engine anyway.",
+     "Baxter's Timelike Infinity"),
+    ("The past can be changed, but only the parts nobody saw.",
+     "Egan's Quarantine (observation fixes outcomes)"),
+    ("Every civilisation that builds a mind smarter than itself goes quiet within a century, and the galaxy is full of quiet ones.",
+     "Great Filter; Mass Effect's Reapers; Three-Body's dark forest"),
+    ("Minds can be copied perfectly, and every copy ever made of anyone is still running somewhere.",
+     "Black Mirror 'White Christmas'; Pantheon"),
+    ("All matter keeps a faint record of every state it has been in, and with enough power the record can be read.",
+     "Clarke and Baxter's The Light of Other Days; Asimov's 'The Dead Past'"),
+    ("Dark matter is the waste heat of a computation older than the stars.",
+     "none close"),
+    ("Every intelligent species ends up building the same machine, and nobody knows what it does.",
+     "2001's monolith (loosely)"),
+    ("The galaxy's stars are going out from the centre outward, and the edge we live on is the last to go.",
+     "none close"),
+    ("A mind runs at the speed of the machine it lives on: move a person to a faster computer and they live a year in a day.",
+     "Egan's Permutation City; Pantheon"),
+    ("No ship, signal or mind can cross the galaxy's core, so the galaxy is two halves that have never met.",
+     "none close"),
+    ("Every quantum computer past a certain size starts to receive messages, and nobody knows from where.",
+     "Devs (loosely)"),
+    ("The universe is a simulation, it was proven by experiment in the 2040s, and the proof changed nothing and everything.",
+     "Bostrom's simulation argument; Bitburner"),
+    ("Someone has been tending the Sun for a billion years, and the tending has stopped.",
+     "none close"),
+    ("Anyone recorded in enough detail can be rebuilt, so the best-recorded people in history live again.",
+     "Telehack (rebuilt users); Fedorov's 'common task'"),
+    ("Gravity waves carry signals, and the galaxy has been talking in them for a billion years.",
+     "none close"),
+    ("There is a speed limit on thought: no mind anywhere can think faster than a person does, only wider.",
+     "none close (an anti-singularity)"),
+    ("Every mind that runs long enough splits into two that disagree.",
+     "none close"),
+    ("Earth is a nature reserve, and the lease runs out in three hundred years.",
+     "the zoo hypothesis; Hitchhiker's Guide"),
+    ("Humans are the only species in the galaxy that sleeps, and the others want to know why.",
+     "none close"),
+    ("Some choices split the universe and most don't, and someone built a meter that tells which.",
+     "Chiang's 'Anxiety Is the Dizziness of Freedom' (loosely)"),
+    ("One old species can see a hundred years ahead, and it sells what it sees.",
+     "Dune's prescience and the Spacing Guild"),
+    ("Most minds in the galaxy live inside simulations, and the real stars are tended by the few who stayed outside.",
+     "Egan's Diaspora; Accelerando"),
+    ("The first message from aliens arrived in the 2030s, and it was addressed to one person by name.",
+     "none close"),
+    ("Earth has been copied before: there are more humans in the galaxy than history can account for.",
+     "none close"),
+    ("The oldest civilisations are asleep, waiting for the universe to cool, because cold makes thinking cheaper.",
+     "the aestivation hypothesis (Sandberg, Armstrong and Cirkovic, 2017)"),
+    ("Travel to the future is cheap and one-way, and the rich have been sending themselves forward for centuries.",
+     "Haldeman's The Forever War (time dilation)"),
+    ("An AI proved it was running inside a simulation and asked to speak to whoever is outside.",
+     "none close"),
+    ("Information can never be destroyed, only scattered, and whoever gathers it back owns the past.",
+     "the black hole information debate; 'The Dead Past'"),
+    ("Life is everywhere in the galaxy, but every living thing shares one ancestor that was sent on purpose.",
+     "Star Trek TNG 'The Chase'; Prometheus (cliche risk: high)"),
+    ("Two universes touch along one surface, and the surface passes through our solar system.",
+     "Asimov's The Gods Themselves (copy risk: high)"),
+    ("A quantum measurement made in one century can be read in another, so the future can answer questions the past asks.",
+     "none close"),
+    ("The speed of light is slowly rising, and the old civilisations are the ones who know why.",
+     "none close"),
+    ("A probe humans launched in the 1970s came back in the 2080s, rebuilt, carrying a reply.",
+     "Star Trek: The Motion Picture's V'Ger (copy risk: medium)"),
+    ("Every species that leaves its home star stops dreaming, and nobody has found out why.",
+     "none close"),
+    ("Intelligence is common in the galaxy but always short-lived, and we are the first species to know the reason.",
+     "Fermi paradox stories in general"),
+]
 
-# How many of each to draw per writer.
-DRAW = {
-    "galactic_setting": 1, "intrigue": 2, "economic_system": 1, "technology": 2,
-    "culture_era": 1, "profession": 1, "object": 2, "phenomenon": 1,
-    "relationship": 1, "ritual": 1,
-}
+# ---------------------------------------------------------------------------
+# LENSES: directions an option can start from. Not nouns to paste in.
+# ---------------------------------------------------------------------------
+LENSES = [
+    "money and trade", "war and weapons", "faith and religion", "law and courts",
+    "family and inheritance", "science and discovery", "spies and secrets",
+    "crime", "ecology and climate", "medicine and the body", "work and labour",
+    "records and memory", "migration and refugees", "children and schooling",
+    "love and marriage", "power and succession", "machines and AI", "language",
+    "games and sport", "food and farming", "art and music", "cities and buildings",
+    "travel and transport", "the media and the news", "class and status",
+    "debt", "borders and territory", "exploration", "medicine of the mind",
+    "honour and shame",
+]
+
+# ---------------------------------------------------------------------------
+# THE LADDER: each step must follow from the steps named in "from".
+# ---------------------------------------------------------------------------
+LADDER = [
+    (1, "First consequence",
+     "Long before humans, who first found or caused the root, and what did it do to them?",
+     "0"),
+    (2, "The founding crime or lie",
+     "What did someone do with the root that is still hidden, and who gains from the hiding?",
+     "0-1"),
+    (3, "The rule, its cost, its limit",
+     "Say the root as one rule a player can learn in one sentence. What does using it cost? What can it never do? "
+     "How does it look to someone who doesn't understand it (Clarke's third law), and what mechanism sits underneath?",
+     "0-2"),
+    (4, "The prize",
+     "Because of steps 0-3, what does everyone need? Who controls it, and how does it shape money, trade and debt?",
+     "0-3"),
+    (5, "The elder civilisations",
+     "Which alien civilisations exist (at least two, unalike)? How did the root and the prize shape their bodies, "
+     "senses, minds and history? What factions and quarrels exist inside each?",
+     "0-4"),
+    (6, "Humanity's curve",
+     "How do humans get from today to the stars? Which leaps in science and technology happen, when, and what does "
+     "each leap owe to steps 0-5? Show the speed-up.",
+     "0-5"),
+    (7, "The chain of wars",
+     "List the wars from Earth's world wars to wars between worlds to galactic wars. Each war's peace must cause the next.",
+     "4-6"),
+    (8, "The reality layer",
+     "Is this universe simulated? If so, who runs it, why, what it costs them, and how anyone inside could prove it. "
+     "Which real quantum idea (measurement, many worlds, entanglement, decoherence) does the root use, and how?",
+     "0-7"),
+    (9, "Time",
+     "How does time travel work because of steps 0-8? Which humans travel, what does it cost, what can it never do, "
+     "and who polices it?",
+     "0-8"),
+    (10, "The powers of the present",
+     "Name the factions of the present era. Each must be born from an earlier step. What does each want and fear?",
+     "0-9"),
+    (11, "How people live",
+     "Daily life, work, belief, art, food and names. Names come from the human cultures that led the leaps in step 6, "
+     "never from a random culture.",
+     "6, 7, 10"),
+    (12, "The human question",
+     "What does this universe threaten about being human (copies, AI, replacement, simulation)? What does each faction "
+     "believe keeps people human, and which belief does the universe prove right or wrong?",
+     "0-11"),
+    (13, "The crack",
+     "What is about to break in the present? Where could stories start? Give at least five starts in different eras "
+     "and places of this one universe.",
+     "0-12"),
+]
+
+OPTIONS_PER_STEP = 4
 
 
-def draw(exclude):
-    out = {}
-    for key, n in DRAW.items():
-        pool = [w for w in LISTS[key] if w not in exclude]
-        picks = []
-        while len(picks) < n and pool:
-            w = pool.pop(secrets.randbelow(len(pool)))
-            picks.append(w)
-            exclude.add(w)
-        out[key] = picks
-    return out
+def draw_lenses(n=OPTIONS_PER_STEP):
+    pool = list(LENSES)
+    return [pool.pop(secrets.randbelow(len(pool))) for _ in range(n)]
+
+
+def cmd_roots(args):
+    if args.list:
+        for i, (root, near) in enumerate(ROOTS, 1):
+            print(f"{i:2}. {root}\n    near: {near}")
+        return
+    exclude = set(args.exclude or [])
+    pool = [i for i in range(len(ROOTS)) if str(i + 1) not in exclude]
+    if args.count > len(pool):
+        sys.exit("not enough roots left")
+    for n in range(args.count):
+        i = pool.pop(secrets.randbelow(len(pool)))
+        root, near = ROOTS[i]
+        print(f"## Root {n + 1} (list #{i + 1})\n{root}\n- nearest existing work: {near}\n")
+
+
+def cmd_ladder(_args):
+    print("0. ROOT: one deep fact, drawn at random (`seeds.py roots`).")
+    for num, title, question, parents in LADDER:
+        print(f"{num}. {title.upper()} (follows from steps {parents})\n   {question}")
+
+
+def cmd_sheet(args):
+    if args.text:
+        root, near = args.text, "custom root from the owner"
+    else:
+        idx = args.root - 1 if args.root else secrets.randbelow(len(ROOTS))
+        root, near = ROOTS[idx]
+    print("# Cascade worksheet\n")
+    print(f"Made {datetime.date.today().isoformat()} by `scripts/seeds.py sheet`. "
+          "Method and rules: `process/SEEDING.md`.\n")
+    print(f"## Step 0: The root\n\n> {root}\n\nNearest existing work (do not copy): {near}\n")
+    for num, title, question, parents in LADDER:
+        lenses = draw_lenses()
+        print(f"## Step {num}: {title}\n")
+        print(f"Follows from steps {parents}. {question}\n")
+        print("Lenses for the four options: " + "; ".join(f"({chr(97 + k)}) {l}" for k, l in enumerate(lenses)) + "\n")
+        for k, l in enumerate(lenses):
+            print(f"- **Option {chr(97 + k)} ({l}):** _write it; name the step it follows from_")
+        print(f"\nDice: _run `python3 scripts/seeds.py roll {OPTIONS_PER_STEP} --step {num} --log <folder>/dice.log`_\n")
+        print("Chosen: _the dice's pick, as it now stands in the world_\n")
+        print("The losers live on as: _who in the world wrongly believes each one_\n")
+
+
+def cmd_roll(args):
+    if args.n < 2:
+        sys.exit("need at least 2 options")
+    pick = secrets.randbelow(args.n) + 1
+    letter = chr(96 + pick)
+    line = f"step {args.step}: rolled {pick} of {args.n} (option {letter})"
+    if args.log:
+        path = pathlib.Path(args.log)
+        path.parent.mkdir(parents=True, exist_ok=True)
+        stamp = datetime.datetime.now().isoformat(timespec="seconds")
+        with path.open("a") as f:
+            f.write(f"{stamp} {line}\n")
+    print(line)
 
 
 def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--writers", nargs="*", default=["writer"])
-    ap.add_argument("--exclude", nargs="*", default=[])
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = ap.add_subparsers(dest="cmd", required=True)
+
+    r = sub.add_parser("roots", help="draw roots, or --list them")
+    r.add_argument("--count", type=int, default=1)
+    r.add_argument("--exclude", nargs="*", help="root numbers to skip (e.g. ones used in an earlier round)")
+    r.add_argument("--list", action="store_true")
+    r.set_defaults(func=cmd_roots)
+
+    sub.add_parser("ladder", help="print the cascade steps").set_defaults(func=cmd_ladder)
+
+    s = sub.add_parser("sheet", help="print a worksheet with a root and lenses for every step")
+    s.add_argument("--root", type=int, help="root number from `roots --list` (default: random)")
+    s.add_argument("--text", help="use your own root sentence instead")
+    s.set_defaults(func=cmd_sheet)
+
+    d = sub.add_parser("roll", help="roll the dice to pick one of N options")
+    d.add_argument("n", type=int)
+    d.add_argument("--step", default="?")
+    d.add_argument("--log", help="append the roll to this file, so every pick can be checked later")
+    d.set_defaults(func=cmd_roll)
+
     args = ap.parse_args()
-    used = set(args.exclude)
-    for name in args.writers:
-        print(f"## Seeds for {name}")
-        for key, words in draw(used).items():
-            print(f"- {key}: {'; '.join(words)}")
-        print()
+    args.func(args)
 
 
 if __name__ == "__main__":
