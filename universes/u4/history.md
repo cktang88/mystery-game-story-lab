@@ -490,9 +490,9 @@ The flare of 2231 had erased much of Earth's own record. So the best account of 
 
 **Tests.** T2: Sol gains power and science; colonies gain trade; the paused gain cheap waiting. T4: courier guilds, forged key boxes, reconstruction-court lawyers, merchant slang that survives centuries. T5: near-light travel is for the rich and for couriers; most people never leave their system. T6: courts limit how long a reconstruction can run, because the modelled people in it start to act like people. T7: within a century, people forget that the reconstruction courts were borrowed from the Islanders.
 
-### Historian's summary: the first stars, by Ines Haldane-Mbeki
+### Historian's summary: the first stars, by Ines Haldane
 
-*From "Ninety Light Years" (2905), a textbook used at Sol for two centuries. Haldane-Mbeki was a Compact judge's daughter. Her bias: Sol as the patient parent of the colonies.*
+*From "Ninety Light Years" (2905), a textbook used at Sol for two centuries. Haldane was a Compact judge's daughter. Her bias: Sol as the patient parent of the colonies.*
 
 > Sol gave the colonies their ships, their science and their freedom, in that order. The Debt War was a family quarrel settled by wise law, and no shot was fired at Alpha Centauri. When our envoys came home from the Islanders, they brought us back our own childhood, and we were grateful. Humanity's story from the Closing to the Return is a story of patience rewarded.
 
@@ -557,35 +557,35 @@ The library is huge: science more than a million years old, written for Night mi
 
 **Shock: a split in ideology.** The offer splits humanity. The Goers want to send copies of themselves to the Sleep: a way to see the far future, billions of years forward, at no cost to the original who stays. The Stayers say a copy sent is not you, that the Night People want human minds as a rare good, and that sending billions of humans to an alien archive gives the Night People a human population to speak for.
 
-**The Library War.** The beam arrives at Sol. Sol, weaker than the colonies but holding the receiver, sells the library slowly and controls who may send copies back. The colonies, led by Alpha Centauri, find a way round. Real physics: the Sun's gravity bends light, and a receiver on the line opposite the source, 550 astronomical units or more from the Sun, hears a distant beam with enormous gain. Whoever holds the focal line opposite the Night People's star hears the library better than Sol itself.
+**The Library War.** The beam arrives at Sol, and keeps arriving: the library is so large that it takes more than two centuries to send. Sol, weaker than the colonies but holding the receiver, sells the library slowly and controls who may send copies back. The colonies, led by Alpha Centauri, find a way round. Real physics: the Sun's gravity bends light, and a receiver on the line opposite the source, 550 astronomical units or more from the Sun, hears a distant beam with enormous gain. Whoever holds the focal line opposite the Night People's star hears the library better than Sol itself.
 
 From 4880 the colonies send hole-driven ships to the focal line. Sol sends its own. For eighty years the war is fought over a thin line of empty space far beyond Pluto, mostly by ships at half light speed that can wreck each other without warning. Both sides run Night and Islander envoys as advisers, and the envoys take sides. The Far Watch copy, still running on Alpha Centauri, backs the colonies against "the home faction" one more time. Real analogue: the foreign advisers on both sides of the Spanish Civil War.
 
 **Moves.** No side can hold the line, because a ship at half light speed is hard to stop and easy to lose. The Treaty of the Focal Line (4961) ends it. The focal line becomes neutral, run by a joint staff from every signatory world. Everything heard there is published to every human world the moment it arrives, the same rule India forced on the Moon in 2174. And any person on any world may send a copy of themselves to the Sleep.
 
-**Residue.** By 6000, about three billion human copies have gone to the Night People. The originals stayed. So a large human population now exists 1,100 light years away, paused in an alien archive, waking for a month every few centuries to vote in the Night People's councils under the Sleepers' Rule. Humans have become a voting bloc inside an alien civilisation. The library pours out science as it's decoded, and progress jumps again: by 5500, people at Sol live in bodies grown in clean tanks and swapped like clothes, and uploads run a thousand times faster than a brain.
+**Residue.** By 6000, about three billion human copies have been beamed to the Night People. The originals stayed. The first copies reach the Night home around 6060, and will wake at the Sleep's councils as sleepers among sleepers, with the voice the Sleepers' Rule gives every sleeper. Whatever they say there, human space won't hear of it until about 7200. The library pours out science as it's decoded, and progress jumps again: by 5500, people at Sol live in bodies grown in clean tanks and swapped like clothes, and uploads run a thousand times faster than a brain.
 
 **Tests.** T2: the colonies gain the library; Sol loses its monopoly; the Goers gain a far future; the Night People gain minds. T4: sending clinics, fraud copies sent without consent, Stayer protests, "sent-ahead" as a name for families with a copy in the Sleep. T5: every world, cheap. T6: rules on proof of consent for sending, using quantum-sealed consent records so a clinic can't forge them. T7: within two centuries, children learn that the Night People asked for humans to "join" them. The library was the first half of the deal.
 
 ## Tick H14: 6000 to 6400 (shock: a split in a faith or an ideology)
 
-**Actors.** About 140 human systems in a bubble 200 light years across. Sol, Alpha Centauri, the Tau Ceti league. The Matched and the Singles. The focal-line staff. The Night People, via their envoys and their new human voters. The Islanders, still sending every few centuries.
+**Actors.** About 140 human systems in a bubble 200 light years across. Sol, Alpha Centauri, the Tau Ceti league. The Matched and the Singles. The focal-line staff. The Night People, via their envoys. Three billion human copies in flight to the Sleep. The Islanders, still sending every few centuries.
 
 **Shock: a split in ideology.** After four thousand years of Islander influence, many uploads run the Islander way: as three or five copies that check each other and act only when they agree. A Matched person rarely makes a mistake, can't be bribed in one copy, and can be in several places at once. The Matched now hold most judgeships, most banks and most fleet commands. The Singles, people who run as one copy or live in one body, say the Matched have stopped being people and become committees.
 
-**Moves.** Matched worlds make matching a condition for high office. Single worlds ban it in their courts. Each side runs reconstructions of the other's history to prove its case. The Night People's human voters, waking at their council, back the Matched, because the copies sent to the Sleep were mostly Matched. A cold war sets in, with no shots yet, and dozens of worlds forced to pick.
+**Moves.** Matched worlds make matching a condition for high office. Single worlds ban it in their courts. Each side runs reconstructions of the other's history to prove its case. The Matched claim the Sleep as their ally, since most copies sent there were Matched. Nobody can check: any word from the Sleep takes 1,100 years. Both sides campaign on a guess about what their own copies will say. A cold war sets in, with no shots yet, and dozens of worlds forced to pick.
 
 **Residue.** The present. A bubble of human space split along a line nobody would have predicted in 2026: not left and right, not rich and poor, but how many of you there should be. Underneath it, the oldest institutions still run on habits from the start: the signer, the matching of records, the Waking Month, the open publication rule, the fifty-year debt.
 
 **Tests.** T2: the Matched gain offices; Singles lose them and can't stop it on Matched worlds. T4: forged agreement between copies, "one-voice" as an insult, matched marriages. T5: matching costs computing, so poor uploads run single. T6: Single courts test witnesses for hidden copies. T7: both sides claim the Islanders as their founders.
 
-### Historian's summary: the long view, by Sefa Lindqvist-Arun
+### Historian's summary: the long view, by Sefa Lindqvist
 
 *From "What the Light Remembers" (6377), a popular history written by a Single on Tau Ceti. Her bias: suspicion of the Matched and of anything Sol says.*
 
 > Every age of our history thought it was the first to meet the stars. Every age was wrong. The Islanders were sending to Earth when Rome was a village. The Night People had fought their great war before anyone on Earth wrote. And the 21st century, which thought it was a beginning, is best preserved in an alien computer. We have always been late to our own history. The Matched think five voices make a truth. The Islanders taught us that two halves of a tally make one. They never said a person was a tally.
 
-What she leaves out: the Islanders themselves run as matched sets, and Lindqvist-Arun relies on reconstructions made by Matched courts for half her sources.
+What she leaves out: the Islanders themselves run as matched sets, and Lindqvist relies on reconstructions made by Matched courts for half her sources.
 
 ---
 

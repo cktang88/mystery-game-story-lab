@@ -45,7 +45,7 @@ Every big institution has a humbler origin than the one in the schoolbooks.
 3. **The Night People humanity trusted for twelve centuries were the losers.** Their copy came from a faction that lost a war around 2500 BCE and didn't know it, because its message left before the end.
 4. **Your century survives best in an alien computer.** A superflare in 2231 wiped much of Earth's stored data. The best surviving copy of the 21st century is the one humanity beamed to the Islanders in 2199, and the Islanders' reconstruction of it is more complete than anything left at Sol.
 5. **The 21st century is still running.** The Islanders' model of Earth, full of modelled people living ordinary lives, has never been switched off. The Night People run a second one. In 6400, at least three versions of the 2020s and 2030s exist in the galaxy, two of them running. None matches the original, which is gone.
-6. **Humans now vote inside an alien civilisation.** Three billion human copies sent to the Night People's archive wake every few centuries to vote in its councils.
+6. **Humans are joining an alien civilisation.** Three billion human copies have been sent to the Night People's archive since 4961. The first arrived around 6060. Under the Night People's own law, every sleeper gets a voice when the Sleep's council wakes, so they may already have spoken. Nobody in human space will hear what they said until about 7200.
 
 The player in 2026 should leave with one thought: *the era I live in is the most copied, most modelled and most argued-over moment in the record of my species, and I took it for an ordinary Tuesday.*
 
@@ -80,7 +80,7 @@ Each peace plants the next war.
 | The Ice War | 2061 to 2063 | Russia against the Nordic states, Canada and Greenland | an ice-free Arctic, a weakened America, tolls on the polar route | Treaty of Tromsø: the Arctic Settlement, open to all signatories, no bases | It covered the Arctic but not space, so rivals moved to the Moon and asteroids. Its open door drew 400 million migrants and built the North. The ferry sinking led to the Signature Laws. |
 | The Lag War | 2205 to 2231 | Earth against the off-world settlements | the off-world side sent the First Reply without Earth; power debts; the closed orbit | the superflare of 2231 broke Earth's grid; the Ceres Compact treaty (2232) | The Compact won the right to found colonies on credit. Every colonist signed a two-century debt. |
 | The Debt War | 2431 to 2470 | Sol's Ceres Compact against Alpha Centauri and the colonies | the Compact's bonds failed; it squeezed the colonies and beamed steward copies to collect | the Lag Accords: debts expire after fifty years; a copy is a citizen where it runs; deleting a copy is murder | The Accords said nothing about alien copies or modelled people, and gave Alpha Centauri a navy. When the Night library came, it landed in that gap. |
-| The Library War | 4880 to 4961 | Sol against the colony league led by Alpha Centauri, with Night and Islander envoys advising both | Sol held the only receiver for the Night library and the only way to send copies to the Sleep | Treaty of the Focal Line: the listening point is neutral, everything is published at once, anyone may send a copy | Three billion copies, mostly Matched, went to the Sleep and became voters there. That gave Matching an alien ally and set off the cold war of the present. |
+| The Library War | 4880 to 4961 | Sol against the colony league led by Alpha Centauri, with Night and Islander envoys advising both | Sol held the only receiver for the Night library and the only way to send copies to the Sleep | Three billion copies, mostly Matched, were sent to the Sleep. The Matched claim them as allies, though no answer can come back for over a thousand years. That claim, and the Matched's rise in offices, set off the cold war of the present. |
 
 "Wars across the galaxy" are, honestly, wars across a bubble 200 light years wide, with alien peoples 300 and 1,100 light years away taking part as advisers and as voices. Light speed allows nothing bigger, and the scale still dwarfs anything on Earth: the Library War's orders took decades to arrive.
 
@@ -181,7 +181,7 @@ Three real ways, all forward, all costly.
 | The Singles | people who run as one | to stay one | votes, bodies, most of the poor |
 | The focal-line staff | the Treaty of 4961 | to stay neutral | the ear on the Night People |
 | The courier guilds | the need to carry keys | their monopoly | every key that links two stars |
-| The Night People | their own long history | the Sleep's safety; new minds | the library; three billion human voters |
+| The Night People | their own long history | the Sleep's safety; new minds | the library; three billion human copies on their way or arrived |
 | The Islanders | their own long history | trade and matched truth | the best record of Earth; a running model of it |
 
 ## An ordinary Tuesday in each age
@@ -309,4 +309,4 @@ Each dice roll left losing options behind. In the world they live on as things s
 
 ## How the player learns all this
 
-The two rules come in the first hour of any story, through action, not text: a sealed record that shows it was opened, a message that arrives years late. The rest comes the way history comes to anyone: through objects, places, arguments and sources that disagree. A codex of in-world histories (Okafor-Lind, Ivalo, Haldane-Mbeki, Lindqvist-Arun, the Far Watch, the Islander keepers) is optional. Each source is biased, and the player can match them against each other the way the Islanders do. Where two sources match, the player can trust it. Where they don't, there is a story.
+The two rules come in the first hour of any story, through action, not text: a sealed record that shows it was opened, a message that arrives years late. The rest comes the way history comes to anyone: through objects, places, arguments and sources that disagree. A codex of in-world histories (Okafor-Lind, Ivalo, Haldane, Lindqvist, the Far Watch, the Islander keepers) is optional. Each source is biased, and the player can match them against each other the way the Islanders do. Where two sources match, the player can trust it. Where they don't, there is a story.
