@@ -297,7 +297,7 @@ What's new at the root: faster-than-light travel as farming. It must be dug slow
 
 **The Iyer line.** Meenakshi Iyer located the source in 2058. Her granddaughter, Revathi, designs the chips' ranging lasers in 2090. A descendant, Kiran Iyer, sits on the Board in 3000 and votes against the Reopening, citing the 2041 printout on his office wall.
 
-**The Wirawan copies.** Ni Luh Ayu Wirawan's copy led the Harvest crew. Her daughter Kadek was eleven when the crew went in and twenty-four when it came out. Kadek became the Office's first silt auditor. The copy stayed on as a crew chief at Sol's stations for three centuries, and served at the Hare when Sol bought it.
+**The Wirawans.** Ni Luh Ayu Wirawan, a Balinese water engineer who went over to software at forty, led the Harvest crew. Her daughter Kadek was eleven when the crew went in and twenty-four when it came out. Kadek became the Office's first silt auditor. Ayu stayed on as a crew chief at Sol's stations for three centuries, and served at the Hare when Sol bought it.
 
 **The two logs.** The Tenders' second log, unofficial for 600,000 years, became the Board's official one in 2741.
 
@@ -314,7 +314,7 @@ What's new at the root: faster-than-light travel as farming. It must be dug slow
 | Votes by hours (2124) | the first government of the workers | a dodge so rich states could buy their quotas | the rich states |
 | The Harvest Proof (2174) | the Office's audit | the Tenders' second log and one slow village | the Office |
 | Varuna (2318) | a revolution | a move from one landlord to many | colonial pride; the Heirs |
-| The reroute (2431) | the flare's fault | an order nobody on the crew gave | the Heirs |
+| The reroute (2431) | the flare's fault | an order nobody on the crew gave: the Office's director begged for a harder push, and an Heir official sent it knowing a drop would suit his board | the Heirs and the Office |
 | The Charter of Shares (2741) | won by negotiation | won by the flash of a tilted road | the Board |
 | The fast flu (2847) | a colony's carelessness | a market every world traded with | every other world |
 
