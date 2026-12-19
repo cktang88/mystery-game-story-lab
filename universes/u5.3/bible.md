@@ -10,7 +10,7 @@ The Game of Thrones and Halo test:
 
 - **Sides:** Sol and its colonies; the Climbers, a cliff-dwelling people whose harbour is humanity's door to the galaxy, split between the Range at home and the Harbour Trust of foreign houses; the Cluster People, nine million years old, split between the Outside, who keep the galaxy's roads, and the Inside, who live in towns built inside machines.
 - **Prize:** the roads, called links, and above all the few gates where separate networks touch. Whoever holds a gate holds the toll on everything that crosses.
-- **Who we follow:** in each story, someone standing where a road breaks: a Mars inspector, a ship's engineer, a young Whole who has never been copied, a teenager in a fast town and the Ringer hunting its bomber, and a Whole crossing into a colony's past to save the heir to a gate.
+- **Who we follow:** in each story, someone standing where a road breaks: a Mars inspector, a ship's engineer, a young Whole who has never been copied, a teenager in a fast town and the Ringer hunting its bomber, and a Whole crossing into a colony's past to save the heir and take the gate.
 
 ## The two surface rules, and what lies under them
 
@@ -168,7 +168,7 @@ Simulations here come from two causes: minds copy, and space can be woven.
 | Pockets | the Inside, the rich of every people; humans from 2262 | land you can make, time you can buy | is a pocket person simulated? the courts say no: it's a place |
 | Fast pockets | Sol's rich, from the 2600s | decades of schooling or research in a year | children who grow up faster than their parents can visit |
 | Slow pockets | the Keeper; the old | waiting cheaply for the future | people who skip centuries and come out strangers |
-| Pocket courts | the Harbour Trust; Sol's high courts | judges go in at dawn, think for a month, and come out at the next dawn | a court that still took six years |
+| Pocket courts | the Harbour Trust; Sol's high courts | judges go in at dawn, think for a month, and come out at the next dawn | a court that has sat eight years on one will |
 | Our universe | unknown | unknown | the Seekers say it's a pocket. Nobody can prove it either way. |
 
 **"We live in a simulation."** For anyone in a pocket, this is literally true, and it isn't the twist. In this universe a pocket is a computer and a real place at once, so "simulated" and "real" stop being opposites. The bigger question the player meets late is about their own space: it's woven by the same code. That stays open.
@@ -228,18 +228,18 @@ Real effects, used as rules the player learns.
 | The Inside | the Cluster People who moved into pockets | threads, and quiet | its own tree; two hundred million years of thought |
 | The Wards | the Body Banks | funding | forty stations, a million spare bodies, a million stranded minds |
 | The Whole | Liu Shaoqing's refusal (2201); Two Tides; the Partition | to stay unbought | the Thirty: any gate must pass them warm; the final word in three trees' courts; 1,400 hearts |
-| The Ringers | the Tau Ceti burn (2641) | to burn every hidden ring, and to be paid for it | a few hundred lines each; the only lawful burns in the galaxy |
+| The Ringers | the Tau Ceti burn (2641) | to burn every hidden ring, and to be paid for it | a few hundred lines a ring; the only lawful burns in the galaxy |
 | The Out-sent | the Contraction | to be the Inside's hands without being its servants | folds; two hundred million lived years of rehearsal |
 | The clock officers | Tree Law | their licences | the right to tune rings and pocket doors |
 | Burners | the Open Ledger | money | the knowledge of where any ring would close, and off-speed refills |
 
 ## The three kinds of person everyone has to deal with
 
-Machines and copies fly, carry and guard. But a copied mind can be caught, sent home through a link in a second and run against you in a fast pocket overnight, so the decisive move in any fight goes to someone whose mind exists once. The Partition's Named Hand rule (2871) made it law: a road act counts only if a named body did it at the mouth. Three classes live on that rule (`classes.md`).
+Machines and copies fly, carry and guard. But a copied mind can be caught, sent home through a link in a second and run against you in a fast pocket overnight. Nor can anyone drive a drone from home at a mouth: its control link closes a ring with the roads it came by, and so close to another mouth the ring has nanoseconds of margin, so it burns in the pilot's hands. A drone caught with its link whole hands the enemy a live thread into its pilot's base. So the decisive move at a mouth goes to someone whose mind exists once. The Partition's Named Hand rule (2871) made it law: a road act counts only if a named body did it at the mouth. Three classes live on that rule (`classes.md`).
 
-- **The Whole.** Never copied. A palm-size heart in the chest opens a fist-wide door home, for a frozen drone swarm or twelve million minds. Any gate in three trees must pass them warm, and their word ends a court case. They can really die.
+- **The Whole.** Never copied. A palm-size heart in the chest opens a fist-wide door home, for a frozen drone swarm or twelve million minds. Any gate in three trees must pass them warm, a Whole who walks into a mouth room with its key holds that mouth for a day, and their word ends a court case. They can really die.
 - **The Ringers.** Gunslingers of the road war since 2641. A frosted vial snapped into a socket burns a road a thousand light years away, and every shot is called an hour ahead so the mouth room can clear. They split in the Burn War and still fight about it.
-- **The Out-sent.** Nine-foot Inside runners with a pocket on their backs. They step aside out of the world, live a month a night, and come to every meeting having already had it.
+- **The Out-sent.** Inside runners twice a human's height, with a pocket on their backs. They step aside out of the world, live a month a night, and come to every meeting having already had it.
 
 Fans argue whether a Whole or a Ringer would win. The Out-sent have rehearsed it.
 
@@ -326,13 +326,13 @@ Like Game of Thrones, the universe has lines that run through many eras and meet
 
 **The Keeper.** She wakes in 2171, meets the first human crew in 2179, works for the Thread Office through the Hired Years, sleeps through most of the Burn War, and in 3190 sits as the oldest witness at the Trust's court, because she is the only living person who remembers how the Count was meant to work. Each story shows her a little older and a little less loyal to the orders that woke her.
 
-**Kavya Raman.** Engineer on the post crew in 2179. Her copy crosses to the harbour, arrives 32 years early, lives there 49 years and writes the book every Sol schoolchild reads. Her original stays at Sol and marries. Two lives from one person, and two readings of contact.
+**Kavya Raman.** Engineer on the post crew in 2179. Her copy crosses to the harbour, arrives 32 years early, is nearly deleted by the Trust, is run to the Range by an Out-sent defying its own house, lives there 49 years and writes the book every Sol schoolchild reads. Her original stays at Sol and marries. Two lives from one person, and two readings of contact.
 
 **The Zhou-Iyers.** Mira Zhou-Iyer, the Mars inspector who proved the 2168 burn was the treaty's fault, founds a family of clock officers. A Zhou-Iyer trains Rosa Ferreira-Lund, who keeps Garden's door in 2652. A Zhou-Iyer keeps the clock at a Ward in the Burn War, and another, Wen, becomes the Ringer who cut off Hadar. Another is Seaward's clock officer in 3170, the morning Weshet fell.
 
 **The House of the Seventh Shelf.** A Climber range family on the Trust. It frames the Rahimi copies in its 2254 to set Sol against the Range, holds the foreign votes through the Harbour War, then switches sides to end it, for a hereditary chair. Weshet, its last member, crosses into Seaward's past in 3176.
 
-**The Whole.** Liu Shaoqing climbs the Ninth Shelf in the harbour's 2169. Soraya Rahimi crosses into its 2254 to save her father's copies. Sagar's Whole fly the Range its roads. Saanvi Halvorsen carries four million minds out of Ward Nine in 2843. Meera Solberg is kept out for six hours in 3170 and goes back in 3190.
+**The Whole.** Liu Shaoqing climbs the Ninth Shelf in the harbour's 2169. Soraya Rahimi crosses into its 2254 to save her father's copies. Sagar's Whole fly the Range its roads. Saanvi Halvorsen carries four million minds out of Ward Nine in 2843. Meera Solberg, booked to take the Hidden Moon gate, is kept out for six hours in 3170, and takes it in 3190.
 
 **Yusuf Rahimi, nine times.** A Mars-born welder who sold nine copies of himself to houses at the Climbers' harbour in 2271. One of them comes home in 2290 under the Hired Accords. One is still running in a Ward in 3190.
 
@@ -353,7 +353,7 @@ Like Game of Thrones, the universe has lines that run through many eras and meet
 | The Open Ledger (2581) | the reform that made rings safe | the map that made rings weapons | Sol's reformers |
 | The Burn War (2810) | the Inside started it | everyone grew too fast for the Count | the Outside |
 | The Food Law (3200 BCE) | a foreign plot | the coasts asked for it | the Range |
-| Weshet's death (3170) | a fall; Sol "wants neither" claimant | Seaward's governor held the road shut and had her killed | Sol |
+| Weshet's death (3170) | a fall; Sol "wants neither" claimant | Seaward's governor held the road shut so the Whole she booked couldn't take her key, had her killed, and kept the key | Sol |
 | The Count's two million years | one unbroken office | the same house names over many captures and refoundings | the Keepers |
 
 ## Rumours left by the dice
