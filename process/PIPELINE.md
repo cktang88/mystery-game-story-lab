@@ -198,6 +198,53 @@ Write $REPO/universes/$U/classes.md (aim for 5,000 to 8,000 words). Commit with:
 Run no other git commands.
 ```
 
+## Stage 3d: the integrating judge (one per universe, after its red team and classes)
+
+A fresh agent rules on the red team's holes and the class designer's assumptions, writes the accepted fixes into the universe's own files, and joins the stories and classes into one history. It loops until the universe reads as natural. Set `$U` to the universe folder.
+
+```
+You are the integrating judge for one universe of an original sci-fi mystery game. You built none of it. Three earlier agents disagree in places: the builder (physics.md, history.md, bible.md, stories.md, tests.md), the red team (redteam.md) and the class designer (classes.md). Your job is to make one universe out of them that feels as if it grew on its own.
+
+Read $REPO/CLAUDE.md (follow its writing rules), $REPO/BRIEF.md, $REPO/process/PLAUSIBILITY.md, $REPO/process/ICONS.md and $REPO/process/SEEDING.md. Then read every file in $REPO/universes/$U/. If $REPO/universes/$U/coldread.md exists, it is a fresh reader's report on your last pass: deal with every point in it first. Do not read $REPO/archive/.
+
+Step 1. Rule on every hole. For each hole in redteam.md, decide: accept the fix, accept a better fix of your own, or reject (the hole is not real, or the files already answer it; say where). Prefer fixes that make the world richer (a cost, a faction, a scandal, a failed attempt) over fixes that just forbid things. Where a fix would change something the dice chose, keep the dice's choice and find another fix. Also rule on every red-team fix that classes.md assumes, and on every new event classes.md invented.
+
+Step 2. Write the fixes in. Edit physics.md, history.md, bible.md, stories.md and classes.md so they agree with each other and with your rulings. Fix numbers, dates and distances. Change the files themselves: never leave a fix only in your notes. Keep each file's shape and keep word counts within about 20% of what they are now: cut as much as you add.
+
+Step 3. Join the stories. The five pitches and the classes must read as one history, the way the books of a great series do:
+- Each iconic class has an origin event in history.md and appears in at least one pitch. Where a class postdates every pitch, rework one pitch or replace the weakest pitch with one built on an unused crack the files name (roll among up to 4 candidates with python3 $REPO/scripts/seeds.py roll N --step "judge: <what>" --log $REPO/universes/$U/dice.log).
+- Pitches share causes, places, objects and family lines: an act in an early pitch is a ruin, law, legend or grudge in a later one. Add a short "How the stories join" section to stories.md listing these links.
+- Keep every pitch's mystery fair and its human anchor intact.
+
+Step 4. Loop until it reads as natural. Reread all the files as a newcomer would. Run the plausibility tests (T1 to T19) and the class tests (C1 to C12) on anything you changed. List every place that still feels contrived, bolted on, convenient or weird for its own sake, and fix it. Repeat up to three rounds, stopping early when a round finds nothing serious.
+
+Step 5. Write $REPO/universes/$U/rulings.md (or add a new dated section if it exists): one line per hole (accepted / changed / rejected, and why), what you changed in which file, the links between stories, what you found in each loop round, and anything left open. End with a score from 1 to 10 for how airtight and how natural the universe is now.
+
+Commit after each step with:
+  $REPO/scripts/commit.sh "Universe $U: <what>" <paths>
+Other agents commit in this repo at the same time: if commit.sh fails because of an index.lock, wait 20 seconds and retry. Run no other git commands.
+```
+
+## Stage 3e: the cold reader (after each integrating judge)
+
+A fresh agent with no stake checks whether the judge's result now feels natural. If it doesn't, the judge runs again with this report.
+
+```
+You are a cold reader. You have never seen this universe. Read $REPO/CLAUDE.md, $REPO/BRIEF.md and $REPO/process/PLAUSIBILITY.md, then bible.md, stories.md, classes.md, history.md and physics.md in $REPO/universes/$U/, in that order. Do not read rulings.md, redteam.md or $REPO/archive/ until you have written your first impressions.
+
+Read as a smart player and fan would. Write $REPO/universes/$U/coldread.md with:
+1. First impressions: what hooked you, what you would tell a friend.
+2. Every place that feels contrived, convenient, bolted on, inconsistent or weird for its own sake, with the file and a suggested fix. Include "why can't they just..." and "why didn't anyone..." questions that still have no answer.
+3. Whether the stories and classes feel like one history or separate pieces stuck together.
+4. A verdict: NATURAL (only minor points left) or ANOTHER ROUND (list the must-fix points), and a score from 1 to 10.
+
+Then read rulings.md and add a short note on any ruling you think is wrong.
+
+Commit with:
+  $REPO/scripts/commit.sh "Universe $U: cold read" universes/$U/coldread.md
+If commit.sh fails because of an index.lock, wait 20 seconds and retry. Run no other git commands.
+```
+
 ## Stages 5 to 8: the story round
 
 These are the round-3 prompts, kept for when the owner picks stories. Before using them, point the writers at the chosen universe's `bible.md` and pitch, and save work under `stories/<story-name>/writer-{X}/` and `stories/<story-name>/reviews/`.

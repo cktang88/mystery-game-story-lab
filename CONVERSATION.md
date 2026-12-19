@@ -286,3 +286,7 @@ The four research threads (worldbuilding and Halo, expansion methods, where writ
 **Owner (December 19, 2026):** Can we pls try to have cool characters or classes of people eg everyone loves spacemarines in warhammer or the spartans in halo etc we gotta have something way better and cooler bht also not hopelessly low tech
 
 *[Wrote `process/ICONS.md` (what makes a class iconic, the "why a person?" question, tests C1 to C12), added "Iconic classes" to the brief, added Stage 3c, the class designer, to the pipeline, and launched class designers for the finished universes.]*
+
+**Owner (December 19, 2026):** have a spearate judge agent read through each universe and adjudicate and integrate hte fixes and the stories joining them together until they seem natural
+
+*[Added Stage 3d (the integrating judge) and Stage 3e (the cold reader) to `process/PIPELINE.md`. For each of Universes 5, 5.1, 5.2, 5.3 and 6, a fresh judge rules on every red-team hole, writes the accepted fixes into the files, joins the stories and classes into one history, and loops; then a fresh cold reader checks the result, and the judge runs again if it says ANOTHER ROUND.]*
