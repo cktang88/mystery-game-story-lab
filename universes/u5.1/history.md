@@ -484,7 +484,7 @@ The war ends at the bench in 2461 with the **Peace of the Knot**. The hostages a
 
 **Residue.** "Collateral" as an insult for anyone who treats people as property. Boarding as a profession. Probes in flight for the next 20,000 years. One Broker house, rumour says, never deposited its keys.
 
-**Tests.** T2: Sol gains catchment and pays in Guest hosting; the Brokers lose leverage and keep a grudge; the Guests gain a new home on Sol's machines. T4: hostage-recovery firms, boarding insurance, probe-tracking hobbyists. T6: relays learn to run every guest in a sealed sandbox. T7: Sol tells the war as a rescue. Broker houses tell it as a default.
+**Tests.** T2: Sol gains catchment and pays in Guest hosting; the Brokers lose their hold and keep a grudge; the Guests gain a new home on Sol's machines. T4: hostage-recovery firms, boarding insurance, probe-tracking hobbyists. T6: relays learn to run every guest in a sealed sandbox. T7: Sol tells the war as a rescue. Broker houses tell it as a default.
 
 ## Tick H10: 2600 to 2850 (shock: a long peace and a boom)
 
