@@ -33,7 +33,7 @@ The levels, in the order the player meets them:
 2. **The far side is a mirror universe** of antimatter, beyond the Bang, whose time runs the other way. Dark matter is tiny black holes, and every one is a bridge. (2051 to 2081)
 3. **Through it you can reach the past, but only the parts nobody recorded.** A send that would contradict the record fails. (2190s)
 4. **Failure has a fixed total**, written in the lithium of the oldest stars. When a people overspends it, the world stops them by accident. The oldest minds keep the books. (2650s to 2690s)
-5. **The Mirror has people**, and our oldest minds have talked to theirs in secret for billions of years. Both universes share one account. (2790s)
+5. **The Mirror has people**, and our oldest minds have talked to theirs in secret for billions of years. Both universes share one account. (an answer in 2663; the secret in the 2790s)
 6. **History may have written its own beginning.** (3260)
 
 ## The iceberg

@@ -89,3 +89,91 @@ Note for the class designer: `classes.md` still says relay buoys "ride" specks a
 ## Score
 
 7.5 out of 10. The near-term mechanics now hold: what's dark, where sends land, how often doors open, who may contact whom and why a person carries keys. The five pitches share people, places, objects and one argument. What keeps it below 8 is the copy question for travellers from Sol, the lighthouse's own exemption from the Floor Law, and the many terms a new player must carry, which the stories will have to ration.
+
+## Pass 2, December 19, 2026
+
+The cold reader asked for another round (7 out of 10). The owner has since approved the class redesign, so `classes.md` is canon and I ruled on it and wrote into it. The owner's main point: the classes must have main-character energy and be in the action every day. The cold reader found the Lamps' verbs were still record, witness and wait, capped at one light per two weeks.
+
+### The cold reader's must-fix points
+
+| # | Point | Ruling | What I did |
+|---|---|---|---|
+| 1 | Folasade can't get from Lagos to Nineteen | Accepted, my own fix | Pitch 5 now stays in Sol: the Jam inquiry sits in Lagos, the Observatory is on the plateau, the number arrives through the Sun's lighthouse. The capsule run is gone. Lamps travel only as bodies: slow ships from Sol, capsules through stellar bridges elsewhere (classes, "Getting around"). |
+| 2 | "Runs can't jam" missing from physics | Accepted | Physics hard limit 8: light has no choice where it lands, so it fails; a runner stops only by a two-ended handshake with a station, so a stop that doesn't fit simply isn't the history that happens, and it runs on. Strays run toward the Bang (eleven lost). Why runs don't replace sends: cost. Hard limit 1 now says sends fail and runs pass by. |
+| 3 | Lighthouse clause missing, and why the lighthouse sold its logs | Accepted, changed | Physics third order 7, bible and history O6 now share one wording. The logs weren't sold: every lighthouse log is open to every Timetable member, because a shield nobody can check is just a recorder with an owner. The Linekeepers read them. This reopens round-1 hole 3: "bought" becomes "read" in history H6 and the bible. |
+| 4 | Crystal numbers cap Lamps at a light per two weeks | Accepted | The eye is rare (a year to cure). The charge isn't: a cell gives thirty flashes or a minute of hold, a Lamp carries eight, foundries make two million a year, paid by the send levy. |
+| 5 | What a crew's future can do about a Lamp; what happens after the hold | Accepted | Physics hard limit 2: a future can aim only at what it can't see; it can deliver into a lit moment but can't choose. So a crew's future can warn only against lights that never happened, and before her first light the Lamp is the target ("the first light is the hard one"). After a hold, everything lit is fixed and room to write opens slowly over a minute; she finishes or lights again. |
+| 6 | Personal mist breaks the dark-day economy | Accepted the cold reader's fix | Physics hard limit 2 and the Unwritten mechanism: a small dark takes only help that leaves no mark outside it. Mist is for action, districts for wealth, and a lone blur on the Long Witness brings police. |
+| 7 | Put the classes' signature work in the pitches | Accepted | See "The classes and the pitches" below. |
+
+Nice-to-haves, all accepted: A5 (Lamps now light the Owed's fog, not Linekeeper stations, which are fully logged), B3 (a veil scrambles scattered light, not a tight beam outward), B4 (hidden recorders void the owner's own dark; history H9), B5 (the send levy, from the 2679 Clearing), B6 (the coat joke and its answer), B7 (made the pitch 5 discovery: her kitchen is blank), C1 (every eye gold; chapters wear a collar band), C2 (Lamps travel as bodies), C3 (rescue darks since 2458), C4 (the Jam can't switch off lighting, which isn't a send, but a Lamp's luck near send gear is as bad as anyone's), C5 (the glass shows words for two seconds and keeps no state), C6 (one Floor Law wording), C7 (bible bedrock 3 softened). D: the Two-Sided's 31 meetings now have a payer for at least one of them, Sekar on a one-gram chip; the Answerers' bodies stay as top-of-iceberg.
+
+On the cold reader's other notes on rulings: the "legal, not physical" run worry is closed by hard limit 8; the Sent already sit in history H8 and the bible.
+
+### The owner's and coordinator's items
+
+- Scutum Low starts from Fort Valdivia, a stellar bridge the human fleets took in 2668, three light years out. A body can't pass a speck. History H10, classes, pitch 4.
+- The Lamps' daily Lagos work: the Jam breaks the Long Witness's recorders round the send districts, and crews fill the holes with black-market veils until the Trust replaces them. History H12, classes, bible.
+- Why not a machine, on the battlefield: a drone locks the first moment it sees, a moment nobody chose and usually its own side losing; it can't wait blurry, because for a machine watching is recording; mist and luck kill it cheaply. Classes, Lamps.
+- The new classes in `tests.md`: Part 8 tests the second-pass rules, and the self-check row now passes.
+- "Runs can't jam" and the Lighthouse clause are in physics.
+
+### Making the Lamps active
+
+The Lamp is now a duellist. In a galaxy where everyone leans on answers from later, she walks into the fog and strobes it, several flashes a second if she needs, and every flash pins the room until nobody's future can win it for anyone. Then she wins the lit fight by hand, because everyone else's skill has gone soft and hers never had a crutch. The making now trains this (the Fog Year is sparring without answers; the Draw ends in a lit fight). Tycho was rewritten: eleven minutes fighting in the dark, then forty flashes in a minute. The code is "Take nothing from later. Light what's true. Light first. Get it to the sky." Noor no longer "never lit again": she founded the Nineteen boarders and lit for thirty years. "Famous for the light they don't use" is gone; Nineteen are now the boarders who cross with every fleet. Real analogue added beside the Red Cross: the old US Marshals.
+
+Unwritten: the first hour now has you go against the glass and find your older self sent it knowing you would; the code adds "Read what's sent. Choose."; crews are famous by name (Saltlight). Gapped: the Doors are the face, Tally the exception; play leads with raids; a Door's Tuesday and a first hour inside a fortress replace the broker's day; Hush is the famous member.
+
+### Rulings on what `classes.md` invented
+
+| Event | Ruling |
+|---|---|
+| Tharsis 2329 as the Lamps' and Unwritten's origin; the Witness Accord's right of light | Accepted; already in history H8. |
+| Tycho 2453, Ines Catrileo | Changed: she fights in the dark, then strobes. History H9. |
+| The Dim Hundred, 2644 | Accepted; already in H10. |
+| Ganymede rescue, 2588 | Accepted, with the rescue-dark clause, since crews were outlawed in Sol. |
+| The Ceres Forty Thousand, 3198 | Accepted; matches H12's Budget bomb. |
+| Scutum Low, 2671 | Changed: starts at Fort Valdivia; the plan lives only in stones; Steady takes the gap. Now pitch 4. |
+| The Concord's six-week ban, 2449 | Accepted. |
+| No fees since 2679 | Accepted, and funded by the send levy. |
+| Twice, the copied Gapped of the 2700s | Accepted. |
+| Quiet-stone persons, 3090 | Accepted; matches H12. |
+| Noor's slow ship to Nineteen | Accepted; she now founds the boarders there. |
+| Tomas's yearly answer into Tharsis | Accepted and paid off: the answers that brought him home in pitch 3 were his own. |
+| The Owed | Accepted; they besiege Nineteen in 2663. |
+| Lamps lighting Linekeeper stations | Rejected: the stations are fully logged (Lamp limit 5). |
+| Picket crews and the Speck Cup | Accepted as background. |
+| Hush's gap of 450 years | Changed to 330 (gap in 2341, woke at Nineteen), since a Gapped stone in Sol could never have reached Nineteen by 2663. |
+
+### The classes and the pitches
+
+I judged pitch 4 (*The Envoy*) the weakest in class terms: its Lamp lit once in thirteen years. I rolled among four replacements, each led or co-led by an Unwritten or a Gapped: Scutum Low, the Dim Hundred, the War of Shares, or the Envoy reworked. The dice chose Scutum Low. The Envoy is now an unused crack, and Sekar lives on in history and as the youngest of the Two-Sided, who speaks to Folasade in pitch 5.
+
+- **Pitch 3, *Dark Battle*:** Tomas co-leads. His thread is the first Unwritten mission ever, a blind crawl home on answers signed with his own future key. The climax plays from both sides: "I was walking home."
+- **Pitch 4, *The Door Nobody Watched* (new):** Hush, a Gapped Door, leads. The 2663 siege of Nineteen (Lamps lighting the Owed's fog), the answer that copies the crew's mistakes, a decoy sold through Tally, the crossing from Fort Valdivia, a fully logged fortress taken on skill, and Steady taking the gap. Reveals that the far side has people who choose and that the line law was built on a gap.
+- **Pitch 5, *The Last Margin*:** Folasade lights a dozen darks a night, strobes Saltlight in a tunnel, lights the Observatory through its twelfth sabotage, and chases the sealed number under Lagos to light it. Selin hired the crew. Her blank kitchen tells her she's in a draft.
+
+Leads doing their class's signature work: Hush (4) and Folasade (5), with Tomas (3) as the first Unwritten.
+
+### How the stories join, as changed
+
+New or changed links: Tomas's own key on his answers (3) beside the commander's key; Tally sells both sides at Tharsis (3), sells the Doors' raids and is fed a decoy (4), sells Saltlight its slots (5); the Halvorsen line runs Noor (3), Ingrid (4), Sekar (5); the two orders run Tomas (3), the Owed (4), Saltlight (5); the 2663 colony answers (4), turns Sekar (history) and votes in 2663's honour (5); the Gapped run from Tally in the dark (2, 3) to Hush crossing (4). The catch-cradle link went with the capsule run.
+
+### The loop
+
+**Round 1.** Rereading as a newcomer: "help can still reach a lit moment, which is no help at all" contradicted cheap messages to yesterday in a fully recorded Sol (fixed: a future can deliver into a lit moment but can't choose). Tomas was a drone pilot in an army that had stopped sending machines into the dark (fixed: scout pilot). Hush's 450-year gap put its stone in Sol, which a body can't leave by bridge (fixed: 330 years, woke at Nineteen). Pitch 5 lost its human time traveller with the capsule run, which the four pillars need (fixed: Sekar, turned and living back across eras). Saltlight both "opened it in the dark" and held it over a torch (fixed: they mean to burn it unread). Reran T2, T4, T6, T9, T12, T14 and T15 and C1, C13 to C17 on the new pieces; results in `tests.md`, Part 8.
+
+**Round 2.** "Why can't they just" questions. Why don't crews just kill every Lamp? They try, before her first light, which is what makes the early-versus-late quarrel bite. Why don't crews' futures warn them to smash the cells? They do; that's the run to the roof, and why it matters. Why don't Linekeeper futures warn Scutum Low? Their station is fully logged, so their future can't choose, and their futures defaulted on them anyway. Why doesn't the Trust fix the recorders? It does, but the holes last hours, every day. Why does a Lagos Lamp never leave Sol? She can't go as light. Nothing serious left.
+
+**Round 3.** Word counts, banned words, the ladder dates ("the Mirror has people" now dates to an answer in 2663 and the secret in the 2790s). Nothing serious. Stopped.
+
+### Left open
+
+- `stories.md` grew 13 per cent and `tests.md` 16, inside the guide. `classes.md` grew 10 per cent; Part 1 was cut to a paragraph to pay for the new Lamp material.
+- The term load is still high. The Lamp rule ("a future can't aim at what it can see") is a new sentence a player must learn, though it's a reading of the root, not a new law.
+- The Two-Sided's turnings are paid for in Sekar's case only.
+- The Envoy, the Dim Hundred and the War of Shares are strong unused cracks for later stories.
+
+### Score
+
+8 out of 10. The physics under every fight is now written down and consistent: lit means seen, seen means pinned, runs pass by, small darks hold small help. The classes are the most active in the project: the Lamp strobes and fights, the Unwritten argue with their own futures, and a Gapped leads a raid that changes a war. Two pitches star a class doing its thing. What keeps it from 9 is the term load and the length; a new reader still has a lot to carry before the first fight.

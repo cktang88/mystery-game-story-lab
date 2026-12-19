@@ -325,5 +325,5 @@ From that sentence and the 2026 rule "you can't change the past", every other ef
 2. The far side is a mirror universe on the other side of the Bang (2051).
 3. Through it you can reach the past, but only the parts nobody recorded (2190s).
 4. Failure has a fixed total, written in the lithium, and the oldest minds keep the books (2650s).
-5. The Mirror has people, and our oldest minds have been talking to theirs in secret (2790s).
+5. The Mirror has people, and our oldest minds have been talking to theirs in secret (an answer in 2663; the secret in the 2790s).
 6. History may have written its own beginning (3260).
