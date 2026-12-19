@@ -1,138 +1,102 @@
-# Universe 5: cold read
+# Universe 5: cold read (second pass)
 
-A cold read by a reader who had never seen this universe. I read `CLAUDE.md`, `BRIEF.md`, `process/PLAUSIBILITY.md`, then `bible.md`, `stories.md`, `classes.md`, `history.md` and `physics.md`, in that order. I wrote sections 1 to 4 before opening `rulings.md`. I also judged the classes against the owner's "Main character energy" complaint in `process/ICONS.md`.
+A fresh reader with no stake, after the judge's second revision. I read `CLAUDE.md`, `BRIEF.md`, `process/PLAUSIBILITY.md`, the "Main character energy" section of `process/ICONS.md`, then `bible.md`, `stories.md`, `classes.md`, `history.md` and `physics.md`, in that order. Sections 1 to 4 were written before I opened `rulings.md` or the first cold read.
 
 ## 1. First impressions
 
-The hook is the one line. A black hole the size of a grapefruit sits where real astronomers look for Planet Nine, and it's a door to five galaxies. I'd tell a friend that before anything else, because it's real-sounding and it's in our Solar System.
+**What hooked me.** The one-liner works: a grapefruit-sized black hole past Pluto is a door to five far galaxies, and everyone fights over it. It's real (the Planet Nine black-hole paper), it's simple, and the bedrock under it pays off: dark matter is other people's galaxies, a hair's width away, and we are their dark matter. The line "the dark matter in my galaxy is someone's home, and they have been watching my planet's past the whole time" is the thing I'd tell a friend first.
 
-The second thing I'd tell a friend: dark matter is other people's galaxies, ten microns away, and some of them are in our own sky photos. That's the line that lands the "how naive was I" feeling the brief asks for. It's well earned. The physics file explains thirteen real anomalies and admits four it can't, which makes me trust it.
+**What I'd tell a friend second.** The galaxy across Side One is a faint smudge in a 2030s photo of our own sky. An alien weather service has run ten thousand Earths since 1100 BCE and fed the nearest one our whole internet, so its people noticed the edit. A tiny probe door opened onto an antimatter fold and the post that should have stopped it had gone untuned for 3,000 years because two alien offices never talked. Those are "of course" reveals, not "out of nowhere" ones.
 
-What hooked me after that:
+**The classes.** The Quick land in one image: a white shell on a rack, the glass disc in its chest lights up, it walks past the queue, a Tide clerk lays a hand on the glass and says "Heavy". That scene alone sells the class. The Sun-Chaser's bar scene (beads trembling in a tube, "it rings like a cracked bell", a man leaves fast) is the second-best scene in the files. The Answerers' count of tree-ring lines is a great silhouette and a great quiet beat.
 
-- **The forecast numbers add up.** The Nearest Earth runs ten times fast from 100 CE light, gets fed the human record in 2193 to 2195, shows a mark in its 2240s, and is slowed to land at 2265 in real 2198. Ibrahim is 42 in 2231. I checked. It works, and a fan who checks will love that.
-- **The wrong history books.** Every institution has a humbler, sharper origin. The Lanterns "found" the post; "found" now means stolen. That's the kind of detail fans quote.
-- **The chain of wars.** Each peace really does plant the next war. The Shore Accords' first-finder clause turning into the Old Weight's forfeit claim is the best link.
-- **The Quick.** A white shell, a glass disc that shows whether anyone has read your mind, the drop out of a dying body, landing a door by hand. The first hour of playing one is the best page in the class file. "Did it hold?" is a line people would put on a poster.
-- **The Sun-Chasers' net.** Throwing glitter at a dead star and watching a battle arrive 110 years late is a new image. I haven't seen it anywhere else.
+**The history** reads like history. Debt crises, a Treasury auction failing, thorium sands, a "Kuafu bubble", the Dark Door as a monument to waste, "burst title" and "found" as slang. Each war's peace plants the next, and the chain holds. The wrong-history-books table is the best tool in the bible.
 
-What I'd warn a friend about: the stories still mostly star ordinary people, and the classes that the class file sells as action heroes mostly show up in the pitches as envoys, messengers and a voice saying "ask the light". The world is ahead of its stories.
+**What tired me.** Vocabulary. A player meets folds, the stack, sides, creases, pinholes, doors, winding, landing, snapping, the swing, the stillness, posts, the Wall, the damper, the lock, pair stocks, shells, the glass, the drop, Tethered, Carried, the Near and the Deep. Each one is plain English, and each follows from the one rule, but the total is heavy. The stories survive it because each pitch uses only a handful.
 
-## 2. What feels contrived, inconsistent or unanswered
+## 2. What still feels contrived, convenient, inconsistent or weird
 
-Ordered from most to least serious.
+Ordered by how much a sharp fan would complain. Must-fix points are marked **(must)**.
 
-### A. The Quick aren't apex against machines, and nobody says why (`classes.md`, `history.md` H8, H12)
+### Physics and mechanism
 
-A machine mind is software. It can go through a pinhole as plain data, at once, with no pair stock, no stillness and no capture rig. So in this universe machines always get there first, not the Quick. The class test C14 says "nobody gets anywhere first", and that's false on the world's own rules.
+1. **(must) Joining nets across a pinhole to a partner at Second Harbour can't work.** `classes.md` (Sun-Chasers, power 3), `bible.md` (quantum rule 6), `stories.md` (*Burst Title*, first wow) and `history.md` (H11). Combining two telescopes into one sharper instrument needs both to catch light from the *same* source. Ama's net is at a dead star 110 light years from the Sun on our fold, watching the rim. Her partner is at Second Harbour, in a galaxy 1.6 billion light years away along the sheet, which can't see the rim at all. And the across-the-gap distance is ten microns, useless as a baseline. A fan who knows what an interferometer is will catch this, and it's the Chase's signature move. **Fix:** the partner's net must sit on *our* fold, at a second dead star that also sees the rim's light (or at another point on the same focal line), and the pinhole routes only carry the light between them. That's a real proposal: quantum-repeater telescopes (Gottesman, Jennewein and Croke, 2012). It also makes a better scene: two Chasers racing to two dead stars on one fold by two different crease routes, and the light has to arrive at both.
 
-The only thing a Quick has that a machine lacks is legal trust: elder law accepts acts only from once-run minds. That covers treaties. It doesn't cover war. In 2741, why didn't the Free Lakes send a machine into the hidden processor to land the Old Weight's door? The Old Weight was the enemy. Nobody needed its permission.
+2. **(must) Why can't a living engineer land a door?** `classes.md` (Quick, power 6 and "first hour"). Landing a door is the Quick's signature move and "the thing navies fear most". But a port full of people in bodies is full of once-run minds. In the first hour of play, the Quick is "the only once-run mind within reach who can hold its key" at a busy neutron-star dock, which can't be true. The files never say what a body-born winding engineer lacks. **Fix:** the answer is already in `history.md`: Jingwei snapped in 2176 because the pinch wobbles faster than orders can travel. Say that under load a failing door's wobble moves faster than human reflexes, so landing one by hand takes a mind running at ten times speed, in a body you can afford to lose in the ring. Living crews can *wind* doors; only a Quick can *land* a failing one in time. One paragraph fixes the class's apex claim.
 
-**Why can't they just** send a combat AI through the pinhole?
+3. **(must) Where does an Answerer's mind live?** `classes.md` (Answerers, "Cost and limit") says their minds sit in processors at Archive harbours. But Quick drive shells by radio only within a few thousand kilometres, and Answerers "come by doors, at once" and walk through the Rim Burst wreck 26,000 light years from the Centre. Either they jump into a body's own processor (like a Carried Quick) or they can't be there. **Fix:** make them Carried: the mind travels in the body. That also makes each answer a real risk, which raises them (C5: the price should make them more admirable).
 
-**Fix.** Give the once-run rule a battlefield reason from the physics already in `physics.md`. Anything that can be copied can be captured and rehearsed against. A machine mind sent as data through an enemy's relay can be copied in transit, run a thousand times in a box, and beaten by whoever learned what it does (chaos rule plus no-cloning, rule 5 and rule 2). A Quick in transit is nothing but useless random bits, and can't be copied, predicted or turned. So every navy learned the hard way: machines run the ships, but anything sent into enemy reach, or trusted with a door's gear, must run once. That makes the Quick the only thing that can safely go behind enemy lines. Put this in "Why a person" and in tick H10, the first war where it would have been learned.
+4. **The Nearest Earth runs at two and a half times real speed, and Anika can't.** `history.md` (H8) and `stories.md` (*The Nearest Earth*). A Quick's processor holds ten times speed for "a few minutes before its cooling fails". The forecast runs at 2.5 times real speed for weeks of her visit. **Fix:** the Lanterns run the Nearest Earth at real speed from the hour the envoy goes in. That turns Sadia's demand for "day for day" into a demand to keep what was done for the envoy.
 
-### B. The Answerers can't hear snaps across a galaxy (`classes.md` power 2; `physics.md` Part 3 and Part 4 row 7)
+5. **"Before any radio call for help had left the Solar System."** `bible.md` (Long Archive), `history.md` (H10). The rim is 480 AU out, already past most definitions of the Solar System, and fifty minutes of light gets a call about 6 AU. **Fix:** "before any call for help had reached Earth" (which takes 2.8 days). Stronger and correct.
 
-`physics.md` says rings show up as radio bursts, travel along the sheet like light, and that made doors "are heard only nearby". The Free Lakes lookout heard the war at the rim 110 years late, which fits. But `classes.md` says the Archive's listening posts at the Galactic Centre hear every snap in the galaxy "within hours". The rim is 26,000 light years from the Centre. That would take 26,000 years.
+6. **The Islanders' neutron star: on our fold or the next?** `bible.md` and `history.md` Part 3 put it "on a nearby fold"; H10 calls it "the nearest anchor on our own fold". **Fix:** keep it on the next fold, and add one line that its gravity still bends our light across the gap, the way dark matter lenses light (real: the Bullet Cluster). That's a lovely third-order detail, not a bug, once it's said.
 
-The same hole breaks the Rim Burst rescue. First Answer arrives in fifty minutes. Who told it?
+7. **Nearest Earth dates.** `bible.md` bedrock point 6 says that in 2193 its people were "already living in 2260". `history.md` says 2196, and the 2240s edit mark only works with 2196 (fed 2193 to 2195 at ten times speed). **Fix:** change the bible to 2196.
 
-**Fix.** It's already in the history. Every Wall post logs every door near it and "rings the alarm across the net" through pinholes. The Wall swore never to close a door to the Answerers. So make the old Wall clause two-way: the Answerers hear every post's alarm, through the posts' own pinholes. That's how one heard the Ninth's post in 2346. It also explains why Answerers turn up mostly at Wall junctions, and why the Old Weight hates and needs them.
+### Story logic ("why can't they just...", "why didn't anyone...")
 
-### C. Answerers opening and landing doors for free (`classes.md` powers 5, best feat, first hour; `history.md` H14)
+8. **(must) Why didn't Long Quiet answer the 200,000 Tides who were already asking?** `stories.md` (*The Quiet Margin*) and `classes.md` (the Answerers' oath). The oath says "take only those who ask". Two hundred thousand trapped Tides asked loudly for days. The mystery's answer (the fleet captain asked) only makes sense under a rule the files never state: an Answerer may touch a party's own doors only if that party asks, because landing someone's fleet without its ask is taking a side. **Fix:** put that clause in the oath ("Touch no door but the asker's") and plant it early, in *Burst Title* or the First Answer scene. Then the reveal lands as "of course": the Tides' asks let Long Quiet carry them, but only the fleet's own ask let it land the fleet.
 
-A door a metre wide at a black hole stores 10^17 joules, and much more at a neutron star. Door-ships wind for months. An Answerer "opens a new door beside the broken one" in minutes and lands thirty-one doors "in one breath". Where does the energy go, and where does it come from?
+9. **(must) Whose key is it?** *The Quiet Margin*. The port council hands Nilufar "its key" (a door key), later she opens the Wall post's sealed log "with the council's key", and Wall law says "any Wall officer's key can send [the Answerers] an ask". If the council held a Wall key, why didn't the council, or Nilufar, send the ask themselves? Fix 8 answers part of this (their ask couldn't cover the fleet's doors), but the keys still need names: the council holds the port's door keys *and* the post's keeper key; Nilufar sends an ask in hour one, and the Answerers come for the crews but can't touch the fleet. Show that failure on screen. It makes the thirty hours an active problem instead of a mystery hole.
 
-Then the Old Weight fleet is "stranded for thirty years". Door-ships carry reactors and winding gear. Why can't they wind a new door in four months?
+10. **(must) The Slow Colony's lie is too easy to catch, and its motive is missing.** *The Slow Colony*. The Authority's own technical annex, in the public 2302 news, says no anchor lies near Alpha Centauri, and astronomers have known it since the 1830s. A treaty body doesn't send its most trusted kind of messenger 4.4 light years to tell a lie its own press office printed. And "votes with the Authority's bloc" in which body? A 9,000-person colony nine light years round trip from Sol has no obvious vote worth lying for. **Fix:** make the lie technical and hidden in alien history: the Authority promises a sun-powered flat door at Alpha Centauri, which is real physics (`physics.md` table, 10^25 J), while knowing from Tide history (A4, "drifted") that flat doors' far ends drift away. Asha and Holm uncover it from Tide crash records, not from the news. Then name the prize: the colony's charter gives it a seat in Own Stars' party on Sol, and its endorsement swings the 2306 vote on the Moon's lasers or the tolls.
 
-**Fix.** Use the Sato-Ncube trick: a landed door's energy goes somewhere. Long Quiet landed the thirty-one doors into the fleet's own reactors, which tripped and burned out their winding gear. The fleet had to wait for new gear to be built and shipped by the slow way. For opening doors, say the Answerer opens beside the wreck using the energy the snap left ringing in the sheet, which only a mind that has listened for a hundred million years can catch. That turns the power into skill, not magic.
+11. **Why do the powers trust a model's testimony?** *The Nearest Earth*. The whole universe rests on one rule: a mind that can be re-run can be re-run until it says yes. Sadia and her world are a Lantern model. Their testimony ends the Standoff. A fan will ask why the powers believed minds the Lanterns could re-run at will. **Fix:** say it outright. Under the rule, the testimony was legally worthless, and Anika, the one once-run mind in the room, saw it given. The powers didn't trust Sadia; they trusted that a person who couldn't be re-run had watched her say it. That's also the first proof of why the Quick matter, which helps the class.
 
-### D. Long Quiet takes a side (`classes.md`, `history.md` H14)
+12. **Why do the Chasers need to go in person, when a machine net could wait at every dead star?** `classes.md` (Sun-Chasers, "Why a person"). The answer given (a machine could be re-run to report what its maker wants) is weak, because a dumb instrument with a quantum seal on its recording would do. The better answer is in the physics and unsaid: a star lens only focuses light from the one direction directly behind it, so each crime scene has its own focal line, on its own side of each star. You can't pre-place nets for every direction around millions of dead stars, and a net costs a house. The skill is guessing which line, which star and which route before the light passes. **Fix:** say that in the class file and in the first hour.
 
-The code says "take no side". Stranding an Old Weight fleet for thirty years in the Tide war is the biggest side anyone took in that war. The Old Weight would call it an act of war, and so would most readers.
+13. **The Marathe family is in every room.** Leela (2049), Anika (2191, 2198, 2225, 2346), Rhea (2340, 2360) and, through Rhea, Ama's grandmother. Small-world coincidence is a mild "the plot needs it" smell. **Fix:** make it a service family on purpose: Marathes go into the Authority's records and science offices the way real families go into a navy, with a family motto about checking first. Then the repeats feel like an institution, not luck.
 
-**Fix.** Either own it (Long Quiet broke the code, and the Silent want it punished; that's a good thread for the open Quiet Margin crack) or make the stranding the fleet's own doing (it tried to snap the crease behind the refugees and Long Quiet landed only that door, which tripped its reactors). The first is better story.
+14. **The Altered Carbon problem.** The Quick are minds beamed across interstellar distance into bodies on far worlds, with an "Envoy line", in a universe that calls its folds "the stack". *Altered Carbon*'s Envoys are elite soldiers who needlecast their minds across light years into new sleeves, and its minds live in "stacks". The Quick are different at the root (no copies, no backups, the point is that they *can't* be re-sleeved from a save), but a fan will say "Envoys" on day one. **Fix:** rename the Envoy line (the Marathe line, or the First line), find another word for "the stack" if a plain one works, and add *Altered Carbon* to the bible's "What's new" table with the difference stated: there, copies make death cheap; here, refusing copies is the whole power.
 
-### E. The Near Sun-Chasers' everyday work doesn't fit the lens physics (`classes.md` Tuesday, first hour, Arrival)
-
-To see an event late, a Chaser must sit on the far side of a heavy star from it, and get there before the light. Joon-ho sees a port snap from "a white dwarf four light-hours from the port". Real neutron stars and white dwarfs sit light years apart, not light hours. And a door at a white dwarf costs 10^22 joules per metre, fifteen years of 2026 human energy, so nobody hops to one before lunch.
-
-His Tuesday also has two crossings in one day. Every crossing ends with the stillness, which takes days.
-
-Also a number: `classes.md` says a white dwarf's focus starts "about a tenth" of the Sun's 550 AU. Worked from the same formula the file uses for neutron stars, it starts at about a tenth of one AU, near 600 times closer. A fan with a calculator will catch it.
-
-**Fix.** Three small changes. Put the Near Chase where heavy stars crowd: the Galactic Centre, globular clusters and the multiple-star ports, where anchors really are light hours apart. Make the everyday Near catch days to years old, and keep hours-old catches for crowded harbours. Give the Chase a stillness exemption (sealed one-person cutters), which also reads as status. Fix the white dwarf number.
-
-### F. "Someone read you in transit" can't happen (`classes.md`, first hour of a Quick)
-
-A Quick jumps by teleportation. In transit there is only ordinary data, which looks random and holds nothing of her. Nothing can be read in transit. The hook is great; the mechanism is wrong.
-
-**Fix.** "Someone read the pair stock at the last relay before you used it." Reading a stored pair breaks it, so a sliver of her rebuilt wrong, and the glass shows it. Same hook, real physics, and a better mystery: who was at that relay?
-
-### G. The Side Four flash has two dates
-
-`bible.md`, `stories.md` and the wrong-history table say 2191. `history.md` H8 says the message came "in January 2193, a week after the Side Four flash", and `stories.md` says the message came "a week later". So the flash is late 2192 or January 2193. *Side Four*'s "four years on" to 2198 doesn't fit either date.
-
-**Fix.** Pick one. The simplest: probes and the flash in 2191, Lantern message in January 2193 after a year of human argument, with "a week later" changed to "fourteen months later, after Earth had argued about it". Or move the flash to January 2193 and change every "2191".
-
-### H. The Far Shore War has twelve years of door fighting and no Answerer until 2346 (`history.md` H10)
-
-"Every door can be snapped", and both sides hire Quick to land doors before they snap. If doors snapped with people behind them before 2346, the Answerers should have come.
-
-**Fix.** One line: before 2346 every snap at the rim was of empty doors or crewless rigs, because both sides fought with machines and nobody risked bodies at the rim. The Rim Burst was the first snap with people behind it.
-
-### I. Why not ask the Archive for the Burst's light? (`stories.md` 5, `history.md` H10)
-
-The Archive has lookouts that have watched Earth's open-sky past for millions of years. Humans have dealt with it since 2207. During the Long Wait, why didn't anyone ask it for footage of the rim? First Answer even says "ask the light".
-
-**Fix.** One line: the Archive's nearest lookout on Sol's line is farther than 110 light years, and it trades records only for records. The Free Lakes were simply first. Better still, Landfall asked, and the Archive's price (a copy of every Landfall mind) was refused. That seeds the Senders and Keepers quarrel.
-
-### J. The once-run guarantee is witnesses, not physics (`classes.md` "Exist once")
-
-A brain scan is ordinary data. Anyone who stores the stream can capture the same person twice. The Twin Signature already shows this. It's fine as long as the files stop saying the physics guarantees it. Say plainly: the seals show *that* a stream was read, and three peoples' witnesses vouch that nobody stored it. Minor.
-
-### K. Small things
-
-- `bible.md` ordinary Tuesdays list 2738 before 2735.
-- `classes.md` says the Answerers have "every road, every crease", but they "can go only where routes go". Fine, but say creases are routes only they know.
-- The Sun-Chasers' "Why a person" is the weakest in the file. "Courts only hear nets laid by a living Chaser" doesn't stop fakery (the Painter was living). The honest reason is the one already in the file: they work alone off the network, where nobody can check on them or send help, and they decide when to shoot. Lead with that.
+15. **Minor.** Twelve-digit afterglow dates catching the Twin Signature is great. The Lanterns' "bet that humans would never meet a Tide" in 2193 is thin for a people that were Tide clients for 200,000 years; give it a reason (the Tides were in decline and hadn't come this far in a hundred thousand years). The Old Weight fleet stranded for thirty years needs one line on why no friendly door can be wound to it from across (the across-anchors are Far Column held); `history.md`'s numbers check half-says this.
 
 ## 3. One history, or pieces stuck together?
 
-One history, mostly. The Marathe line, the Brekke farm, the heartbeat, the second script and the forty-times pull all run through several pitches and land. Sadia's testimony ending the Standoff, which then makes sealed originals law, which then kills the Brekke title, is the best cross-story link I've seen in a setting file.
+Mostly one history. The best joins are causal, not decorative: the 2201 treaty's sealed-originals rule kills the Brekke title in 2346; the untuned damper causes the Side Four flash, then the 2461 scandal, then the Old Weight's forfeit claim, then the Burning Side, then the Neutrality, then Sol as the Tide refuge. The Rehearsal of 2336 is why Quick go to the front. Asha's paper at the one human world with no doors founds the Chase. Ibrahim's asylum ruling covers the Tide copies seven centuries later. Those links make the five pitches feel like chapters of one saga.
 
-The classes are woven into the history, not bolted on. The Quick come out of the Nearest Earth envoy, the Chase out of the Long Ear and Asha's letters, the Answerers out of the Wall clause and the Rim Burst. That part works.
+The classes are now woven in, not bolted on. The Quick grow from the envoy problem in 2198, the Chase from the Long Ear's afterlife, the Answerers from the Wall's oldest clause. Each has a date, a cause and a scandal.
 
-The seam is between the class file and the pitches. The class file sells door-landing commandos, bounty hunters and fleet-stranding ancients. The pitches use:
+The seams that still show are items 1, 8, 10 and 11 above: places where a story's key move works only if the reader doesn't apply a rule the universe itself taught them. That's the worst kind of seam in a mystery, because the player is being trained to apply exactly those rules.
 
-- **Anika** as an envoy carrying terms back (a courier role).
-- **Wanjiru Holm** as a messenger carrying a lie (another courier role, and the mystery is about her message, not her).
-- **Ama** as a title investigator who buys a view, reads an order and argues for a seal. Her pitch has no chase, no boarding and no hunt, the verbs her class is built on.
-- **First Answer** as a one-line cameo.
+### The classes against the owner's complaint ("Main character energy")
 
-The class war stories (the Far Shore War, the Burning Side, the Tide war) are all "open cracks". So the five pitches are the eras with the least class action in them.
+**The Quick: yes.** They choose (an ordered Quick "floats", so no state can command one), they take contracts and refuse them, they're at the front of every war from 2336, and their Tuesday is jump, quarrel, raid, truce, phone home. The first hour is a real game opening: wake twice, hear your original laughing through the wall, tap "serve", land a bomb by hand, drop, and find your glass gone amber. That's main character energy. Two cautions. In *The Slow Colony* Holm's setup is "messenger carrying the Authority's word", which is the courier role the owner banned; the sail rescue and her turn save it, but lead with the sail. In *The Nearest Earth* Anika is an envoy who talks; give her one thing only a Quick can do there besides coming back after being shot.
+
+**The Sun-Chasers: yes, strongly.** Detective, bounty hunter and astronomer in one coat. Their verbs are race, throw, fly, listen, board and publish. Ama's hunt for Iyer through junction traffic is the best class-in-action story in the set. They feel like the Witcher with a telescope.
+
+**The Answerers: mythic, but at risk of being the cavalry.** They're apex and nobody's servant. But their verb is "come when an alarm rings", their best analogue is lifeboat crews, and their oath is neutrality. In two of the five pitches (and at the Rim Burst) an Answerer arrives and does the miracle. In *The Quiet Margin* the human lead lands one door, then spends thirty hours singing in a dark tank, and the Answerer lands thirty-one doors and saves everyone. The owner's own test bans "waiting". The fix is in items 8 and 9: make the thirty hours an active fight (scrubbers failing, boarders at the tank, a failed ask she sends herself), and make Nilufar the one who works out, on the spot, that only the fleet can ask, so Long Quiet's miracle is something she sets up rather than something she waits for. Then the Quick stays the main character in her own story, and the Answerer keeps its grandeur.
+
+**Do the pitches show signature work?** *The Quiet Margin*: yes (jump, shell, land a door, drop, chase in ice towns). *Burst Title*: yes, the whole Chase toolkit. *The Slow Colony*: yes for the shell work, partly. *The Nearest Earth*: thin; it shows "comes back after being shot", not jump-and-land. *Side Four*: no class, by design, as the prologue.
 
 ## 4. Verdict
 
-**ANOTHER ROUND. Score: 7 out of 10.**
+**ANOTHER ROUND**, a short one. **Score: 7.5 out of 10.**
 
-The world is strong, plausible and coherent. The fixes are small in words but matter, because three of them touch what the owner asked for most.
+The world is strong, the bedrock is genuinely new, and the classes now have main character energy, two of them clearly. What holds it back is a handful of rule breaks at exactly the moments the stories ask the player to reason with the rules. Each fix is a paragraph or two.
 
-Must fix:
+Must-fix points:
 
-1. **The Quick's apex against machines** (A). Without a battlefield reason, a fan's first question breaks the headline class.
-2. **The Answerers' hearing and door energy** (B, C), and Long Quiet's side-taking (D).
-3. **The Near Chase's daily work** (E), so "always on" survives the lens physics and the stillness.
-4. **The Side Four date** (G).
-5. **At least one pitch where a class member is the lead and uses the class's verbs.** Best option: roll the Burning Side crack (2730s) as a Quick pitch, or rework *Burst Title* so Ama's net leads to a real hunt for the deputy who signed the troop-door order. Holm in *The Slow Colony* should act, not only carry a message.
+1. Move the Chase's joined-net partner onto our own fold (item 1).
+2. Say why only a Quick can land a failing door: reflexes at ten times speed and a body you can lose (item 2).
+3. Make Answerers carry their minds in their bodies (item 3).
+4. Add "touch no door but the asker's" to the Answerer oath, plant it early, and name the keys at Low Ice (items 8 and 9).
+5. Rebuild the Slow Colony's lie as a flat-door promise hidden in Tide crash history, and name the vote it buys (item 10).
+6. Have Anika witness Sadia's testimony and run the forecast at real speed while she's inside (items 4 and 11).
+7. Turn Nilufar's thirty hours into an active fight that she resolves (section 3).
+8. Rename the Envoy line and add *Altered Carbon* to the "What's new" table (item 14).
 
-Should fix: F, H, I, J and the small things.
+Small fixes to make in passing: items 5, 6, 7, 12, 13 and 15.
 
-## 5. Notes on `rulings.md` (written after reading it)
+## 5. Notes on `rulings.md` (written after reading it, and after the first cold read)
 
-- **Ruling 2 fixes the flash at 2191, but `history.md` H8 doesn't.** The ruling says the damper "by 2191 had drifted weak". H8 still says the message came "a week after the Side Four flash", in January 2193. The ruling is right; the history text wasn't brought in line. This is point G above.
-- **Rulings 12 and 22 disagree with each other.** Ruling 22 says made doors "ring faintly and are heard only nearby". Ruling 12 has a lookout 110 light years away hearing the rings of ordinary war doors from 2334. Either war doors at the rim ring loudly (they're big, troop-sized, near a black hole) and the physics row should say "small made doors are heard only nearby", or the lookout heard only the Burst. The first is the smaller change. The same ruling also breaks the new Answerers, who hear snaps across a galaxy (point B).
-- **Ruling 19 is the root of the Quick's apex problem.** It makes the living-signer rule a matter of law and trade: machines run "everything that needs no trust". That was fine before the classes. Now the headline class rests on it, and law doesn't stop an enemy in a war. The ruling needs a second half: anything copyable sent into enemy reach can be captured and rehearsed against, so war, not only trade, needs once-run minds (point A).
-- **The ruling's own warning came true.** It said `classes.md` disagreed with the rest. Version 2 fixed the asylum date and the lock, but its new powers (galaxy-wide hearing, free door-opening, hours-old Near catches) were written against physics the judge had already tightened. The next judge pass should rerun T9 and T10 on `classes.md` alone.
-- **I agree with the rest,** especially 1, 3, 13 and 18. Each turns a hole into someone's choice, which is why the world reads as real.
+The first cold read's must-fixes (Quick against machines, Answerer hearing and door energy, the Near Chase, the Side Four date, a class-led pitch) are all closed, and closed well. The Rehearsal, the two-way Wall clause, the swinging pinch and the captain's ask are each someone's choice or a consequence of the one rule. My points are new holes, mostly opened by those fixes.
+
+- **Pass 2, ruling D, and the Step 4 T15 note.** The captain's ask is the right answer, but the ruling says "only the council's key opens the post's log", which confirms that the council held a Wall key. Wall law (A5) says any Wall officer's key can send the Answerers an ask. So the ruling leaves open why the council's own ask didn't work. The missing piece is a rule that an Answerer touches only the asker's doors (my items 8 and 9). Without it, the ruling's own logic undoes the mystery.
+- **Pass 1, ruling 5.** It put the Islanders' neutron star "on a nearby fold". H10 later calls it "the nearest anchor on our own fold". One of them must change (my item 6). Keeping the ruling and adding the cross-fold lensing line is better.
+- **Pass 1, ruling 14.** "The Lanterns bet humans would never meet a Tide" carries a lot of weight for one clause. A people that spent 200,000 years as Tide clients would not bet lightly. Give the bet a reason (no Tide column had come this far in a hundred thousand years, and the Old Weight was at peace with them).
+- **Pass 1, ruling 15.** Right that Sadia's testimony moves the powers when the dry forecast didn't. It didn't ask why the powers believed re-runnable minds under the rule they'd just adopted (my item 11). Anika witnessing it is the fix, and it gives the Quick a reason to exist from day one.
+- **Pass 2, ruling C.** The swinging pinch is good physics-flavoured skill, not magic. But no ruling has checked the Chase's joined nets (my item 1). It went into the bible in pass 1 as quantum rule 6 and into the class as power 3, and it doesn't survive a basic interferometry question.
+- **Pass 2, the Score.** "Natural: 8.5" is generous by about one point for the reasons above. The world is ready; the mysteries need their rules stated before they're used.
+- **I agree with the rest,** especially the Rehearsal (A), the crewless snaps before 2346 (H), Landfall refusing the Archive's price (I), and replacing *The Gap* with *The Quiet Margin*.
