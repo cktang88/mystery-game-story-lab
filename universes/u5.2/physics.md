@@ -85,6 +85,8 @@ When a stretch tips, it **drops**. The energy stored in its walls flashes out at
 
 The dice decided how bad a drop is (step `u5.2-the-line`). **A drop is local and heals.** It doesn't eat the universe. It ends a stretch of road and makes a flash that people in other galaxies can see.
 
+**Running drops.** There is one way a drop spreads. A drop's flash shakes the field on either side of it. A stretch at ordinary depth shrugs that off. A stretch already pushed near the line, as a lifted trunk is (§9), may tip from the shake, and its own flash shakes the next. Each tip takes seconds to a minute while the shake builds, so the front of a running drop moves at a few hundredths to a tenth of the lifted road's own speed. News of it, carried by the flash along the live road ahead, outruns it by ten times or more. That gap is what makes a **backburn** possible: someone gets ahead of the front and drops a short gap on purpose, which the front can't jump, because a dead stretch has nothing left to tip. On ordinary roads a drop stays where it is.
+
 ### 8. One "now", unless you tilt the road
 
 The thickness has a natural rest frame. Between galaxies, it's the frame in which the Big Bang's afterglow looks the same in every direction. Inside a galaxy, the churned thickness *is* the galaxy's halo of dark matter (§2), and its rest frame is the halo's. The halo doesn't spin, so every galaxy has one clear "now", joined smoothly to the plains'. Humans couldn't see this frame, because in ordinary space every frame looks alike.
@@ -99,11 +101,34 @@ There is one exception, and it matters more than anything else in this file. A l
 
 The margin shapes every network. Trunks can't move, so they hover. Roads and threads can drift at a few hundred kilometres a second, which is about how fast stars move through the halo. So a star's spur rides with its star, and the spur's root walks slowly along the trunk like a bead on a wire. Threads between neighbouring stars ride with the stars too. Near a star, a trunk stretch is often held down to road speed, partly to save power and partly so the spurs that join it can keep the same margin.
 
+The same margin caps how deep a stretch can be pushed for a moment: **as deep as it's still**. A stretch run at 300,000 times light needs its pumps still to about 2 km/s; the record, 610,000, needed them under 1. A stretch whose pumps drift at 20 km/s, which is legal on a trunk, can't go past ordinary trunk speed at all. Roads that ride with their stars can't be pushed past their rating.
+
+**Small pockets.** Anything that carries its own thinning moves its own "now". A needle's keel (§9) holds a pocket a few tens of metres long round a ship moving at most of the local light speed. Its tilt reaches back about a ten-millionth of a second, far too little to pass anything, and the pile-up below drops it within a second. The Still Watch ignores pockets under a kilometre long: they can't send anything back and burn nothing but themselves.
+
 Such a loop never lasts. As it closes, quantum fluctuations of the vacuum pile up along it, the way Stephen Hawking guessed they must in any time machine (Hawking, Physical Review D 46, 603, 1992). The pile-up drops the whole loop, both legs, and the still leg is almost always someone else's road. If the loop reaches back less than about a year, the pile-up wins and nothing gets through: just a flash. Longer loops let one passage through before they drop: a message, or a small ship.
 
 That passage doesn't change its own past. It arrives in a past that then runs differently. Real physics: David Deutsch showed in 1991 that quantum mechanics stays consistent near a time loop if the traveller's arrival puts the receiver on another branch of a many-worlds universe (Deutsch, Physical Review D 44, 3197, 1991). The same rule runs the other way. Branches close to ours hold people much like us, and some of them tilt too. Their passages land in *our* past, near where their loops ran.
 
 So: **you can send one warning to the past, once, and it goes to someone else's world.** The sender never sees it arrive. The road burns as it's used, and so does a neighbour's.
+
+**Hold the other leg still.** While a loop is open, its still leg must stay still. Pumps drifting on it make the loop's "now" shake, and a shaking loop spreads its burn into every spur and thread that joins either leg, with whoever lives on them. So the Still Watch's oldest drill, for anyone standing on a road a loop has caught, is to hold it dead still until it drops.
+
+### 9. Needles: pushing a channel deeper, never longer
+
+A narrow channel inside a lane can be pushed much deeper than the lane for a short time. A channel ten metres wide stores little energy, so it can be held far nearer the line than a trunk's hundred-kilometre core. This is what the Line Riders do (`classes.md`).
+
+The rule that governs it is the first hard rule in small. **A pump only deepens when the order to deepen reaches it, and that order travels no faster than the lane it's in.** A needle's power beam, its lance, moves at the speed of the channel ahead of it. So a needle can push a lit channel deeper, but it can never make the channel longer. The length has to be lit, ahead of time, by a signal that went first. There are four ways.
+
+1. **The call lights the road.** Since the Unridden Drop (`history.md` tick A5), every pump keeps an open intake and stored power. A distress call travels down the trunk at trunk speed, and every station it passes lights a needle channel back toward the caller. By the time the call reaches a Rider, the road back is already lit. A rescue arrives at about 1.1 times the time the news took, where any other ship needs twice.
+2. **Pre-lit runs.** A Rider sends her run ahead, with the minute she'll reach each pump, and each station lights its stretch just before she comes. She catches up with her own request at about a ninth of the time she gave it: a day's notice buys about ninety light years of sprint. Every planned raid is a forecast, and every crew on the way can read it.
+3. **The wake.** A lit channel fades over about an hour after a needle passes. Another needle can ride it. A fugitive's road stays lit behind her, so a Hunter rides it, and the chase ends where her lit road ends, unless she cuts it first.
+4. **The lift.** A trunk's holder can trim every pump on a stretch still and light the whole core, or a needle-wide channel down it for days. The order to lift travels at trunk speed too, so lifts are planned by forecast like any run.
+
+**Ratings.** A trunk is held at up to 30,000 times light. Stations may light a needle channel to about 300,000 on a call or a licensed request, for up to two days. Past that, toward the line, is "violet", and only a Rider on the stretch may push it there: run it, ride it. The odds of tunnelling rise with depth, width and time, so violet lasts minutes.
+
+**The keel.** A needle carries a small pump that fires only when the stretch around it drops. It holds a pocket round the hull while the flash goes past, then the pocket collapses in a small flash of its own (§8, small pockets). The ship is left in natural space, light-hours from a live pump: **put out**.
+
+**The cut.** Feed one pump past the line on purpose, and its stretch drops: a short gap for a backburn, or a road cut behind you.
 
 ---
 
@@ -139,7 +164,7 @@ Three more costs:
 1. **Slow first.** No lane reaches anywhere faster than the ship that lays it. A people's fast network can never grow faster than light.
 2. **Tended or gone.** An untended lane closes. Nobody owns a road forever; they own it while they keep it.
 3. **Away from stars.** Lanes stay clear of stars and end at landings in the outskirts. Inside galaxies, the churned thickness makes lanes dearer than in the empty plains, so the cheapest roads run between galaxies.
-4. **The line.** Thin past about a million times light speed and the lane drops. Nobody sensible tends a lane past thirty thousand.
+4. **The line.** Thin past about a million times light speed and the lane drops. Nobody holds a whole lane past thirty thousand. Riders push a ten-metre channel ten or twenty times deeper for minutes, which is why the law makes them ride it (Part 3 §9).
 5. **Still roads only.** Any loop of still lanes respects one "now". A lane whose pumps move faster than its margin is tilted, and a loop through it allows one passage into another branch's past, then drops with both its legs.
 6. **The headroom is shrinking.** As the thickness settles over billions of years, the gap between natural space and the line narrows. Lanes get slowly dearer, by about a tenth of a percent every ten million years. In some tens of billions of years, nobody will be able to thin at all.
 
@@ -277,9 +302,9 @@ The ban that covers everything: matter and messages never reach their own past. 
 
 All real. None sends a signal faster than light by itself; the lanes do that.
 
-1. **Tunnelling.** Drops are the thickness tunnelling to a deeper state. The odds rise steeply near the line, which is why nobody tends past thirty thousand times light speed.
+1. **Tunnelling.** Drops are the thickness tunnelling to a deeper state. The odds rise steeply near the line, with the width of what's pushed and with time, which is why nobody holds a lane past thirty thousand times light speed, and why Riders hold a narrow channel deeper only for minutes.
 2. **No-cloning.** A quantum key can't be copied. Every pump permit, toll seal and tenancy contract rests on keys someone carried by hand.
 3. **Measurement leaves a mark.** Read a sealed quantum record and it shows *that* it was read, never by whom.
 4. **Entanglement plus a thread.** Entanglement alone sends nothing. With a classical message along a thread, a quantum state can be teleported between stars at road speed.
 5. **Branches at a loop.** Near a time loop, quantum mechanics stays consistent only if the traveller arrives on another branch (Deutsch, 1991).
-6. **The loop breaks the quantum rules, once.** In Deutsch's model, a time loop can do what nothing else can, such as copy an unknown quantum state ([Brun, Wilde and Winter, PRL 111, 190401 (2013)](https://arxiv.org/abs/1306.1795)). The test that matters uses entanglement. One half of an entangled pair can be fully entangled with only one partner. If two keys in one branch both pass the test against the same unmeasured vault half, one of them came back through a loop. It's the only proof that ever works, and the only crime that leaves it. It can still be attacked: whoever made the vault could have rigged it.
+6. **The loop breaks the quantum rules, once.** In Deutsch's model, a time loop can do what nothing else can, such as copy an unknown quantum state ([Brun, Wilde and Winter, PRL 111, 190401 (2013)](https://arxiv.org/abs/1306.1795)). The test that matters uses entanglement. One half of an entangled pair can be fully entangled with only one partner. If two keys in one branch both pass the test against the same unmeasured vault half, one of them came back through a loop. Testing measures a pair, so the vault half is many pairs, and a court tests a different random half of them against each key. It's the only proof that ever works, and the only crime that leaves it. It can still be attacked: whoever made the vault could have rigged it.

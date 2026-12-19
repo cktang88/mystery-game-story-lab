@@ -6,7 +6,7 @@ This file gives Universe 5.2 the people fans would want to be. It replaces the f
 |---|---|---|
 | Headline | **the Line Riders** | The fastest people in the galaxy: pilots who push other people's roads to a hair from breaking, ride through at three hundred thousand times light, and can cut a road behind them. |
 | Rival | **the Light Chasers** | Hunters who ride ahead of the light and watch the past happen again. Whatever you did under open sky, a Chaser can go and see. |
-| Alien | **the Inheritors** | The Warden houses' riding heads: three-metre marsh-walkers who live in their bodies aboard the great trunks, hold a road a hundred kilometres wide dead still against a turning galaxy, and can lift it into a sprint for an army. |
+| Alien | **the Inheritors** | The Warden houses' riding heads: marsh-walkers taller than a door who live in their bodies aboard the great trunks, hold a road a hundred kilometres wide dead still against a turning galaxy, lift it into a sprint for an army, and fight by forecast. |
 | Background | the Long Crews | Kept from the first set: human chiefs of slow station villages. |
 | Background | the Late Readers | Kept from the first set as the dull official version of the Chasers: sworn readers who seal a prediction and wait at home for the light to come to them. |
 
@@ -40,7 +40,9 @@ So the people who grow up doing the most dangerous thing in the galaxy are mostl
 
 ### Why not a machine, on a battlefield
 
-An enemy at war ignores law. Three things hold anyway.
+An enemy at war ignores law. Four things hold anyway.
+
+0. **You can count a body.** Software can promise to run as one instance with no backup; nobody can prove it. No-cloning protects quantum keys, not minds, and the quota fraud of 2126 showed how easily a signer forks. A body can be counted, by the Watch at licensing and by any crew at its intake. A crew opening its pump to someone who will die if the stretch drops needs that someone to be provably one.
 
 1. **The pump's crew decides.** A lance only works through a pump's intake, and every pump is run by a village of minds who can open or weld it (`bible.md`, "Station villages"). A cut drops the pump's own station, so its crew must copy out first and agree. In every war for 90 million years, villages have opened for someone who'll be on the stretch with them and shut for anything that won't. No general can change the choice of millions of crews.
 2. **Capture one machine and you have them all.** Machine pilots and readers are copies of one design. Take one dead needle or drone swarm intact and every other one is predictable: forge the ring it trusts, feed it the light it checks for. Taking one Rider teaches you about one Rider.
@@ -56,7 +58,7 @@ Both sides in the Tenants' War built dead needles anyway. The crews shut their i
 | Rival | (a) Boarders, who take pumps by key; (b) Divers; (c) Light Chasers; (d) the Many, who run as hundreds of copies | (c) |
 | Alien | (a) the Waders, Wardens who fight by forecast; (b) Those Who Ride Over, Tender riders of the thread web; (c) the Closers of the Still Watch; (d) the Inheritors, the Heir houses' trunk-holders | (d) |
 
-**One polish to the headline, logged in `dice.log`.** A pump carried on a moving ship can't speed up its own ship: the thinning moves with the ship, and past the margin it tilts. So a Line Rider's sprint works by beaming power *ahead* into the still pumps of the road, which is legal and safe. The ship's own small pump is a keel, not an engine.
+**One polish to the headline, logged in `dice.log`.** A pump carried on a moving ship can't speed up its own ship: the thinning moves with the ship, and past the margin it tilts. So a Line Rider's sprint works by beaming power *ahead* into the still pumps of the road, which is legal and safe. The ship's own small pump is a keel, not an engine. The integrating judge added the rule that keeps this honest (`physics.md` Part 3 §9): a lance can push a lit channel deeper, but never longer.
 
 **Where the losers live on.** "Boarders" is strike-era slang for a thug. Diving into a slow village is a licence the Long Crews fight over. The Many is a fantasy genre. The Waders' forecasting is how Inheritors fight. Those Who Ride Over is the Tenders' name for themselves. The Closers are the Watch inspectors who can take a Rider's licence.
 
@@ -66,7 +68,7 @@ Both sides in the Tenants' War built dead needles anyway. The crews shut their i
 
 **Pitch.** The fastest people in the galaxy: pilots who push other people's roads to a hair from breaking, ride through at three hundred thousand times light, and can cut a road behind them.
 
-**How many.** About 4,000 licensed human Riders in 3000, with about 400 Warden runners (most of them young Inheritors) and 600 Tenders in printed bodies. Four things keep the number low. Only bodies may ride, in a society where ninety-nine trips in a hundred are made as copies. A needle costs as much as a small town's power for a year. The Still Watch licenses only as many Riders as it can count. And about one Rider in fifteen dies in a career, in a world where almost nobody else dies for good.
+**How many.** About 4,000 licensed human Riders in 3000, with about 400 Warden runners in human space (most of them young Inheritors; most Warden trainees run on home trunks, far from humans) and 600 Tenders in printed bodies. Four things keep the number low. Only bodies may ride, in a society where ninety-nine trips in a hundred are made as copies. A needle costs as much as a small town's power for a year. The Still Watch licenses only as many Riders as it can count. And about one Rider in fifteen dies in a career, in a world where almost nobody else dies for good.
 
 ### The silhouette
 
@@ -79,7 +81,11 @@ A slim figure in matte black, one bright line running from the crown of a smooth
 
 They run roads at ten times trunk speed, and they can cut any road they're on.
 
-**The mechanism.** A lane is only as thin as its pumps hold it (`physics.md` Part 3 §4), and light inside a lane moves at the lane's speed. A needle carries a fusion plant and a beam, the **lance**. The Rider fires it ahead along the lane into the next pumps, a light-hour off, which spend the power deepening a channel ten metres wide toward the line. She rides that channel at nine-tenths of the local light speed. The pumps stay still, so nothing tilts. A ten-metre thread costs a megawatt a light year to tend; pushed three hundred times deeper for the minutes a needle needs, it costs a few gigawatts, which a needle's plant can give for a day.
+**The mechanism.** A lane is only as thin as its pumps hold it (`physics.md` Part 3 §4 and §9). A needle rides a channel ten metres wide, lit inside a trunk to about ten times the trunk's speed. The channel has to be lit before she gets there, because the order to light it travels no faster than the road it's on. Three things light it. A distress call lights the road back toward wherever it's heard, so a Rider answering a call finds her road already lit. A Rider planning a run sends it ahead with the minute she'll reach each pump: a day's notice lights about ninety light years. And a needle's channel stays lit for an hour behind it, so another needle can ride its wake.
+
+On the lit channel, she fires her beam, the **lance**, into the pumps ahead to push the channel deeper, toward violet. She rides at nine-tenths of the local light speed. The pumps stay still, so nothing tilts. A ten-metre thread costs a megawatt a light year to tend; lit three hundred times deeper for the minutes a needle needs, it costs a few gigawatts.
+
+The rule shapes every run. A Rider can't beat news; she beats everyone who has to hear the news first. Raids are forecasts, and every crew on the route can read them. A race is won by whoever cuts the other's lit road first.
 
 At 300,000 times light, a hundred light years takes under three hours, against 29 on the trunk. Crossing the Milky Way takes four months, against three years.
 
@@ -89,30 +95,30 @@ Warden law since the Unridden Drop says every pump keeps an **open intake** for 
 
 **The cut.** Feed one pump past the line on purpose and its stretch drops, taking the pump's station with it; its crew copies out by thread first, or dies. The road is dead until someone lays it again: years for a short gap, decades for a long one.
 
-**The keel.** The needle's own small pump holds a pocket of steady road round the hull, so when a stretch drops, the flash goes round it like a wave round a rock. Then the pocket collapses in a small flash, and the needle is left in natural space, light-hours from a live pump: **put out**. A big flash then a small one is a **spark**: a Rider lived. A small flash *before* a big one means a Rider made the cut.
+**The keel.** The needle's own small pump fires only when the stretch drops. It holds a pocket round the hull for the second the flash goes past, like a rock in a wave. The pocket is too short to send anything back in time, and it collapses in a small flash of its own (`physics.md` Part 3 §8). The needle is left in natural space, light-hours from a live pump: **put out**. A big flash then a small one is a **spark**: a Rider lived. A small flash *before* a big one means a Rider made the cut.
 
-**The backburn.** A drop's ring can tip a neighbouring stretch already near the line, so a lifted trunk can drop in a chain at nearly its own speed. Only a Rider can get ahead. She cuts a short gap the chain can't jump, as firefighters burn a break ahead of a wildfire.
+**The backburn.** A drop can tip a neighbouring stretch only if it's already near the line, as a lifted trunk is (`physics.md` Part 3 §7). Each tip takes seconds, so the chain runs at a tenth of the lifted road's speed or less, while its flash races ahead at the full speed. The lifted trunk is lit already. Only a Rider can use it to get ahead. She cuts a short gap the chain can't jump, as firefighters burn a break ahead of a wildfire.
 
 **The cost and the limit.**
 
-- **Run it as deep as it's still.** A stretch can be thinned only as far as its pumps are still. The margin in `physics.md` is about twice light speed divided by the speed-up, so 300,000 times light needs pumps still to two kilometres a second. Trunk pumps well held to a kilometre a second allow up to about 600,000. Roads that ride with their stars drift at hundreds of kilometres a second and allow nothing past their rating. So Riders sprint on trunks only. And an Inheritor who lets her pumps drift, legally, up to 20 km/s, caps any sprint on her reach at ordinary trunk speed.
+- **Run it as deep as it's still.** A stretch can be thinned only as far as its pumps are still. The margin in `physics.md` is about twice light speed divided by the speed-up, so 300,000 times light needs pumps still to two kilometres a second. Trunk pumps well held to a kilometre a second allow up to about 600,000. Roads that ride with their stars drift at hundreds of kilometres a second and allow nothing past their rating. So Riders sprint on trunks only. Since 2741 the Board's trunks, the tenth of the trunks near human space that tenants held when the war ended, are open ground. On Heir trunks, an Inheritor who lets her pumps drift, legally, up to 20 km/s, caps any sprint on her reach at ordinary trunk speed.
 - **Silt, the line and the crews.** Hard riding silts the road, so Riders pay double tolls. Misjudge the ring and you're put out, or dead. A crew that won't open stops a Rider cold.
 
 ### Their best feat
 
-**As a 2026 human would see it.** In 2588 a woman outran a wall of fire moving three hundred thousand times faster than light, set a small fire of her own in its path, and the wall stopped forty light years short of a city of nine million.
+**As a 2026 human would see it.** In 2588 a woman outran a wall of fire moving thirty thousand times faster than light, set a small fire of her own in its path, and the wall stopped forty light years short of a city of nine million.
 
-**What happened.** An Heir Inheritor had lifted forty light years of the Near Lane trunk to move a Digger convoy. A stretch tipped, and the drop began to run down the lifted trunk toward Varuna. Rosario Dimaculangan, a Rider out of Varuna's landing, ran ahead of it at 610,000 times light, still the record, on pumps the Inheritor had held to under a kilometre a second. She cut a backburn nine light-hours wide two light years ahead of the front, was put out by her own cut, and drifted in natural space for six days before a tender found her. Chasers later caught her spark.
+**What happened.** An Heir Inheritor had lifted forty light years of the Near Lane trunk to move a Digger convoy. A stretch tipped, and the drop began to run down the lifted trunk toward Varuna. Its flash reached Varuna along the lit trunk hours ahead of it. Rosario Dimaculangan, a Rider out of Varuna's landing, ran out to meet it at 610,000 times light, still the record, on pumps the Inheritor had held to under a kilometre a second. She cut a backburn nine light-hours wide two light years ahead of the front, was put out by her own cut, and drifted in natural space for six days before a tender found her. Chasers later caught her spark.
 
 ### Why a person
 
 1. **Run it, ride it.** An order from far away costs the sender nothing. A Rider who misjudges the ring is the first to die, so she pushes no harder than she'd bet her life on.
-2. **The battlefield.** Crews open for bodies; one captured dead needle gives away every dead needle; and a Rider runs dark, so no enemy beam can take her (see "Why not a machine, on a battlefield").
+2. **The battlefield.** A body can be counted; software can't be proved unforked. Crews open for bodies; one captured dead needle gives away every dead needle; and a Rider runs dark, so no enemy beam can take her (see "Why not a machine, on a battlefield").
 3. **The network ran short of bodies.** The old peoples went to software. Humans arrived in bodies. That's humanity's edge on the network, and its answer to "what are people for?" A person who can die is the only one the galaxy trusts with the line.
 
 ### Origin
 
-**The tick.** The Varuna backburn of 2153 (`history.md` tick H8). Two years after Varuna was founded, a Warden lift beyond the colony tipped and the drop began running toward its landing. The only runner within forty days was a young Warden whose body had fallen ill at the landing. Corazon "Cora" Villanueva, a Filipina freight pilot of 31, climbed into his needle while he talked her through it from a medical bay, and cut the break. The Still Watch licensed her the next day. Warden law had never cared what species rode, only that someone did. Within a decade the Heir houses, short of bodies, were paying human pilots to run their reaches.
+**The tick.** The Varuna backburn of 2153 (`history.md` tick H8). Two years after Varuna was founded, a Warden lift beyond the colony tipped and the drop began running toward its landing. The lift's Inheritor, at its far end, was put out alive. The only runner within forty days was a young Warden whose body had fallen ill at the landing. Corazon "Cora" Villanueva, a Filipina freight pilot of 31, climbed into his needle while he talked her through it from a medical bay, sprinted down the lit, lifted trunk, and cut the break. The Still Watch licensed her the next day. Warden law had never cared what species rode, only that someone did. Within a decade the Heir houses, short of bodies, were paying human pilots to run their reaches.
 
 Filipino crews already worked a large share of Earth's merchant ships in 2026 (real) and took to the trunk's body freight early, so for a century most Riders were Filipino or Indonesian. Riders still say *takbo* ("run") for a sprint.
 
@@ -132,7 +138,7 @@ Adults choose, from twenty.
 ### The price
 
 - **One of you.** No copy, no restore, no weekend home by thread. In a society where death is rare, Riders die.
-- **Fast clocks at home.** Riding at nine-tenths of light speed inside the channel slows a Rider's own clock. Thirty years of hard running cost her about twenty. Her family ages faster than she does.
+- **Fast clocks at home.** Riding at nine-tenths of light speed inside the channel slows a Rider's own clock. Thirty years of hard running leave her about a year younger than her twin. Riders keep the number on their licence like a scar.
 - **Everyone's suspect.** Every drop on the network is a Rider's cut until someone proves it isn't.
 
 ### The code
@@ -151,7 +157,7 @@ The second line was written after the Lane War, when Sol's fleet ordered a Rider
 Fans pick by the mark at the crown.
 
 - **Answerers** (white crown). Rescue and backburns only. They never take war contracts, and they run first when anything drops.
-- **Hunters** (red crown). They chase people. A fugitive on a trunk can't outrun one.
+- **Hunters** (red crown). They chase people. A fugitive's lit road stays lit behind her for an hour, so a Hunter rides her wake, and the hunt ends where her lit road ends, unless she cuts it first.
 - **Free Riders** (no mark). They run for whoever pays, in war too, and say a Rider who won't take sides has never been cut off.
 - **The Fallow school** (gold crown, from the 2960s). They train to run the Reopening's chain of old river pools, if it's ever dug.
 
@@ -179,7 +185,7 @@ The line itself. An Inheritor who loosens her reach. A crew that won't open. Cha
 >
 > "That's thirty hours."
 >
-> "It was three." She sits and asks for water. Through the window, the needle's spine is still ticking as it cools.
+> "It was three. I sent ahead last night." She sits and asks for water. Through the window, the needle's spine is still ticking as it cools.
 
 ### Play
 
@@ -191,7 +197,7 @@ Cora ran for sixty years and was never put out. When she was 88, the Board offer
 
 ### An ordinary Tuesday
 
-Wake in a landing bunk at Shuilu and take an answering call before breakfast: a freighter put out in a gas cloud 70 light years down the trunk. Run there in two hours, feed the starving pumps until a crew arrives, then race a Tender Rider home for a crate of oranges.
+Wake in a landing bunk at Shuilu to an answering call that has lit the road behind it: a freighter put out in a gas cloud seven light years down the trunk, two hours ago. Run there in fifteen minutes, feed the starving pumps until a crew arrives, then race a Tender Rider home on a pre-lit run for a crate of oranges.
 
 ### Every era
 
@@ -207,9 +213,9 @@ Wake in a landing bunk at Shuilu and take an answering call before breakfast: a 
 
 ### The first hour of playing one
 
-You're Ika Soberano, 24, two months licensed. The game opens on your back in a needle at the Varuna landing, line white, when a drop flashes 30 light years down the trunk. A Tender freighter has been put out with six hours of air. You run. The first ten minutes teach the lance and the ring: feed, listen, push to blue, then violet, back off just before the stutter that means the tip. You cross the 30 light years in under an hour, find the freighter by its spark, and get its crew aboard your needle's pod with two hours of air to spare.
+You're Ika Soberano, 24, two months licensed. The game opens on your back in a needle at the Varuna landing, line white, when a call comes in: a drop ten light years down the trunk, three hours ago, and a Tender freighter put out with six hours of air. The call has lit the road back to it. You run. The first ten minutes teach the lance and the ring: feed, listen, push to blue, then violet, back off just before the stutter that means the tip. You cross the ten light years in twenty minutes, find the freighter by its spark half a light-hour off the live road, and get its crew aboard your needle's pod with two hours of air to spare.
 
-Then the flash record, still on your clocks. The drop had a small flash *before* the big one. Somebody cut this stretch, with a Tender crew on it. A needle's ring is still fading down the trunk ahead of you. You go after it. The hour ends with you chasing a cutter at 400,000 times light, and the stretch ahead starts to ring wrong, because they're cutting again.
+Then the flash record, still on your clocks. The drop had a small flash *before* the big one. Somebody cut this stretch, with a Tender crew on it. Then a needle's wake, minutes old, lights up down the trunk ahead of you: the cutter came back to watch. You go after it. The hour ends with you riding the cutter's wake at 400,000 times light, and the stretch ahead starts to ring wrong, because they're cutting their own road to lose you.
 
 ---
 
@@ -231,7 +237,7 @@ They see the past, from the outside, as it really was, and then they go after wh
 
 **The mechanism.** Two things cross natural space at light speed and can't be edited on the way: light, and the clock ripple of pump strokes, the signal of the 2041 Sweep. Both spread from an event as a growing sphere. Roads are faster, so a Chaser can ride ahead of any front, wait where it will cross, and catch it.
 
-The swarm is one eye and one ear a thousand kilometres wide. Its mirrors could split two lamps five metres apart at a light year, but faint things need short range. At a light year a Chaser sees bright things: drive plumes, fires, flashes, a city going dark. At light-days she sees ships, docks and crowds. Its clocks hear surges, cuts, drops and lifts across hundreds of light years, and the curve of a ripple's front gives its source, as Meenakshi Iyer's curve found the Hare in 2058.
+The swarm is one eye and one ear a thousand kilometres wide. In principle its mirrors could split two lamps five metres apart at a light year. In practice gram chips gather little light, so faint things blur to kilometres at a light year and metres at light-days. At a light year a Chaser sees bright things: drive plumes, fires, flashes, a city going dark. At light-days she sees ships and docks. Its clocks hear surges, cuts, drops and lifts across hundreds of light years, and the curve of a ripple's front gives its source, as Meenakshi Iyer's curve found the Hare in 2058.
 
 **Read the curve.** A forger on a lane can beam a fake picture ahead of the real light, but it arrives with the wrong curve, centred on the lane, not the event.
 
@@ -245,13 +251,13 @@ The swarm is one eye and one ear a thousand kilometres wide. Its mirrors could s
 
 **As a 2026 human would see it.** A woman watched an explosion that had happened 23 years earlier, saw a spark beside it no bigger than a match, and named the man who lit it.
 
-**What happened.** The Heir boards said the Long Reach drop of 2738 was a striker accident. In 2761 Hemi Walker, a Chaser from Long Reach, rode to a trunk 23 light years from the colony, where the drop's light was about to cross side-on, sowed her swarm and caught it. Before the big flash came a small one: a Rider's cut. After it came a second small one: the same Rider's spark. He had lived. The surge that came before the cut rang in her clocks with a tuning that only one licensed lance made. It was Baek Jun-seo's. She found him eight months later on a Warden colony and brought him back to the Board herself.
+**What happened.** The Heir boards said the Long Reach drop of 2738 was a striker accident. In 2761, as soon as the war's closed roads reopened, Hemi Walker, a Chaser from Long Reach, rode to a trunk 23 light years from the colony, where the drop's light was about to cross side-on, sowed her swarm and caught it. Before the big flash came a small one: a Rider's cut. After it came a second small one: the same Rider's spark. He had lived. The surge that came before the cut rang in her clocks with a tuning that only one licensed lance made. It was Baek Jun-seo's. She found him eight months later on a Warden colony and brought him back to the Board herself.
 
 ### Why a person
 
 1. **One chance, no orders.** Where to be, when, and which way to look is settled on the road, past any message from home. By the time anyone could answer, the front has gone.
 2. **The battlefield.** In war, both sides fly drone swarms, and both sides feed each other's drones forged light. Forgers tune fakes to the checks a drone runs, and capturing one drone tells you every drone's checks. A Chaser's checks are her own and nobody can study them in advance.
-3. **The edited log.** Since the Mars clock of 2057, every court knows a machine's record can be edited after the fact. A reading caught live by a citizen, whose memory nobody may lawfully touch, can't. Warden tribunals and the Board count a Chaser's reading; they don't count a drone's.
+3. **The edited log.** Since the Mars clock of 2057, every court knows a machine's record can be edited after the fact. A Chaser's chips seal each frame with a quantum key at the moment of capture, and the other halves of those keys are in her hands, carried by hand and counted with her body, like every seal on the network. A sealed frame shows if anyone touched it. Warden tribunals and the Board count a Chaser's reading; they don't count a drone's, whose keys sit in a machine anyone can capture.
 
 ### Origin
 
@@ -312,11 +318,11 @@ Plan a chase on a 3D map of roads and fronts, racing a deadline. Sow the swarm. 
 
 ### Famous member: Nuka Lyberth
 
-The Chaser of *Dark Stretch* (2431). No road ran side-on to the drop, so for once no Chaser could beat the light, and he spent the five months it took to reach the Landing hunting the order behind it through six stations and their villages. He proved pump 17 surged, cleared the Rider everyone blamed, and lost his case anyway: the reroute went ahead. He spent the rest of his career on Sol's spur, teaching. His first lesson was always the same: "Sometimes the geometry says wait. Then you hunt while you wait."
+The Chaser of *Dark Stretch* (2431). Nobody could beat the drop's own light, so he chased the light he could beat: the ring of a dead needle, crossing by crossing up 300 light years of reach, while two Inheritors fought over his route. He named the Eleventh Head, cleared the Rider everyone blamed, and lost the reroute anyway. For forty years after, every tenant who was rerouted hired him first. He told apprentices: "Sometimes the geometry says wait. Then find something else to chase."
 
 ### An ordinary Tuesday
 
-Wake on a ship parked beside the trunk a light-month past Varuna's landing, check the swarm's spread, and at 14:12 catch the light of a freighter leaving that landing a month ago; sell its heading to an insurer by lunch. Spend the afternoon in a warehouse on Shuilu with the coat spread through the rafters.
+Wake on a ship parked beside the trunk a light-month past Varuna's landing, check the swarm's spread, and at 14:12 catch the light of a freighter that slipped its tolls there a month ago. See which way it turned, run to the landing it was heading for, and be on the dock when it comes in. Spend the afternoon on Shuilu, coat spread through a burned warehouse, reading the heat still in its beams.
 
 ### Every era
 
@@ -332,15 +338,15 @@ Wake on a ship parked beside the trunk a light-month past Varuna's landing, chec
 
 ### The first hour of playing one
 
-You're a Close Chaser called to a dock at Shuilu's landing, where a body ship blew its own airlock three minutes ago. You spread the coat. The scales drift through the dock, catching the last light still bouncing between its walls, and you rebuild the three minutes: who stood where, who left. One person left through a hatch to a waiting hopper. Its plume is climbing away from the landing. In forty minutes its light will cross the spur's nearest pump, the closest place anyone can catch it; every minute after that it's farther, fainter and blurrier. You run for your ship.
+You're a Close Chaser called to a dock at Shuilu's landing, where a body ship blew its own airlock three minutes ago. You spread the coat. The scales drift through the dock reading what light can't keep: heat in the deck where people stood, dust still settling, residue on the lock. You rebuild the three minutes: who stood where, who left. One person left through a hatch to a waiting hopper. Its plume is climbing away from the landing. In forty minutes its light will cross the spur's nearest pump, the closest place anyone can catch it; every minute after that it's farther, fainter and blurrier. You run for your ship.
 
 ---
 
 ## 3. The Inheritors (alien)
 
-**Pitch.** The Warden houses' riding heads: three-metre marsh-walkers who live in their bodies aboard the great trunks, hold a road a hundred kilometres wide dead still against a turning galaxy, and can lift it into a sprint for an army.
+**Pitch.** The Warden houses' riding heads: marsh-walkers taller than a door who live in their bodies aboard the great trunks, hold a road a hundred kilometres wide dead still against a turning galaxy, lift it into a sprint for an army, and fight by forecast.
 
-**How many.** About 2,500 riding heads and 10,000 in training, from about 300 Heir houses, among tens of billions of Wardens. The Warden trunks run to roughly fifty great trunks of 50,000 light years, each split into reaches of about a thousand. One head rides each reach. A Warden body lives about four hundred years.
+**How many.** About 2,400 riding heads and 10,000 in training, from about 300 Heir houses, among tens of billions of Wardens. The Warden trunks run to roughly fifty great trunks of 50,000 light years, each split into reaches of about a thousand. One head rides each reach. Her heir-designate rides its far end for decades before the Watch Year. A Warden body lives about six hundred years.
 
 ### The silhouette
 
@@ -355,15 +361,15 @@ They hold a trunk, and they can lift it.
 
 **Holding.** A trunk at 30,000 times light must hover still to about 20 kilometres a second while the galaxy's stars stream past at 250 (`physics.md` Part 3 §8). Stars load it; gas clouds silt it. An Inheritor rides her reach on a head ship, end to end in twelve days. The pumps' drives keep station; she decides what "still" is, where the trunk gives way to a star, and who uses it.
 
-**The lift.** What a Rider does for one needle, an Inheritor does for an army. She trims every pump on a stretch of tens of light years to under a kilometre a second, which takes hours, then feeds the whole hundred-kilometre core toward the line. A fleet crosses it at ten times trunk speed. Lifts cost huge power and silt, and a lifted stretch that tips can start a running drop. For a long distance she lifts only a needle-wide channel, which is cheap enough to hold for days.
+**The lift.** What a Rider does for one needle, an Inheritor does for an army. She trims every pump on a stretch of tens of light years to under a kilometre a second, which takes hours, then feeds the whole hundred-kilometre core toward the line. A fleet crosses it at ten times trunk speed. Her orders travel no faster than the trunk, so every lift is planned ahead by forecast, and she rides the stretch she lifts. Lifts cost huge power and silt, and a lifted stretch that tips can start a running drop. For a long distance she lifts only a needle-wide channel, which is cheap enough to hold for days.
 
-**Fighting by forecast.** A ship in a lane is on a known line at a known speed. Wardens have always asked "by when?" An Inheritor who knows when you entered her reach knows where you'll be at every hour for twelve days. She loosens the stretch you'll sprint on, has the crews ahead shut their intakes, and is waiting at the landing.
+**Fighting by forecast.** A ship in a lane is on a known line at a known speed. Wardens have always asked "by when?" An Inheritor who knows when you entered her reach knows where you'll be at every hour for twelve days. She loosens the stretch you'll sprint on, has the crews ahead shut their intakes, and is waiting at the landing. Against another Inheritor it becomes a duel: each move takes hours to reach the stretch it changes, so each plays against a forecast of the other's next move.
 
 **The cost and the limit.** A lift needs every pump still; one drifting pump caps it. The trunk's tenant crews can hold it at minimum or strike. Riders can cut it. And an Inheritor is bound by her own code, below.
 
 ### How humans misread them
 
-Humans meet the Heir *boards*: copies in offices who bill, pad tables and file reroutes. They assume the riding heads are rich landlords who never leave a palace. In fact an Inheritor never sets foot on a world again once she takes her reach. She lives in her body aboard the trunk for three or four centuries, and if it drops, she's in it. Most despise their own boards. The board padded the tables. The head rode the road.
+Humans meet the Heir *boards*: copies in offices who bill, pad tables and file reroutes. They assume the riding heads are rich landlords who never leave a palace. In fact an Inheritor never sets foot on a world again once she takes her reach. She lives in her body aboard the trunk for four or five centuries, and if it drops, she's in it. Most despise their own boards. The board padded the tables. The head rode the road.
 
 They also misread the stillness. A Warden standing on one leg in a meeting, silent for an hour, isn't bored or slow. She is predicting you.
 
@@ -375,7 +381,7 @@ They also misread the stillness. A Warden standing on one leg in a meeting, sile
 
 ### Why a mind, and a body
 
-Run it, ride it is their law first; the Riders inherited it from them. A trunk lifted or held hard must have someone on it who would die with it. Twelve days of lag from end to end of a reach means no order from the home moon can hold a trunk against a passing star in time. And on a battlefield, a reach held by machine is one stolen key away from being tilted. The Wardens' first tilt, 150 million years ago, was made on pumps a breakaway board had seized by key. A head who rides the reach can refuse, and has to be beaten in person.
+Run it, ride it is their law first; the Riders inherited it from them. A head's body is how her house, her crews and the Watch know there is exactly one of her on the reach. A trunk lifted or held hard must have someone on it who would die with it. Twelve days of lag from end to end of a reach means no order from the home moon can hold a trunk against a passing star in time. And on a battlefield, a reach held by machine is one stolen key away from being tilted. The Wardens' first tilt, 150 million years ago, was made on pumps a breakaway board had seized by key. A head who rides the reach can refuse, and has to be beaten in person.
 
 ### Origin
 
@@ -429,11 +435,11 @@ In alien chapters, and as the rival to beat: balance a trunk against a drifting 
 
 ### Famous member: the Tenth Head of the Near Lane
 
-She took the Sun's reach in 2011 and rode it 422 years. She logged the chips in 2093 and signed the bill of 2097. In 2161 she came to the Hare in person (`stories.md`, *Harvest*). In 2431 she testified against her own heir-designate, the Eleventh Head, under Warden law, while the Heir boards begged her not to. She died aboard the reach in 2433, a year after the last Sweep. Humans called her the Heron.
+She took the Sun's reach in 2011 and rode it 422 years. She logged the chips in 2093 and signed the bill of 2097. In 2161 she came to the Hare in person (`stories.md`, *Harvest*). In 2431, when a Chaser brought her proof that the dead needle came from her own house's yards, she fought her own heir-designate, the Eleventh Head, across the reach by forecast, lifting channels round every stretch he loosened, while the Heir boards ordered her to stop. Then she staked her office on a dated prediction against his, and won. She died aboard the reach in 2433, a year after the last Sweep. Humans called her the Heron.
 
 ### An ordinary Tuesday
 
-Stand in the marsh deck of the head ship at dawn and sign the month's silt prediction for a thousand light years of trunk. Loosen a stretch to slow a human Rider who's been running too violet for her liking, then lift three light years for a Digger convoy, for a price.
+At dawn on the marsh deck of the head ship, sign the month's silt prediction for a thousand light years of trunk. Spend the morning racing a red dwarf's pull: trim forty pumps by hand as it loads stretch 9. Loosen a stretch to slow a human Rider who's been running too violet for her liking. At dusk, lift three light years for a Digger convoy, for a price, and ride it with them.
 
 ### Every era
 
@@ -445,13 +451,13 @@ Stand in the marsh deck of the head ship at dawn and sign the month's silt predi
 | The Line (2088 to 2124) | The Tenth Head logs the chips (2093) and signs the bill (2097). |
 | The Tending (2124 to 2200) | The Tenth Head at the Hare (2161). Heir houses hire the first human Riders. |
 | The Banks and Tenancies (2200 to 2431) | The Lane War: the Near Lane house lifts Sol's fleet to Varuna once, then refuses to lift it again. |
-| The Re-dig (2431 to 2600) | The Eleventh Head unbodied. The 2588 lift and Rosario's backburn. |
-| The Strike (2600 to 2741) | The Head of the Grey Trunk holds his trunk still under the strikers' tilt, which lets Leilani through, and is put out with it (*The Tilted Lane*). |
+| The Re-dig (2431 to 2600) | The Tenth Head and the Eleventh duel across the Sun's reach over Nuka Lyberth's route; the Eleventh is unbodied (*Dark Stretch*). The 2588 lift and Rosario's backburn. |
+| The Strike (2600 to 2741) | The Head of the Grey Trunk forecasts Leilani's run through the strikers' loop and cuts his own trunk under his head ship to stop her; she passes a second ahead of the drop (*The Tilted Lane*). |
 | The Board and the Mail (2741 to 3000) | Inheritors keep their trunks under the Charter. The 2847 relay lift. The veto on the Long Dig. |
 
 ### The first hour of playing one
 
-A Warden chapter: you're a young Inheritor in your Watch Year beside the Tenth Head. Your first signed prediction is due at dawn. A red dwarf is loading stretch 9, a human Rider is sprinting through the reach, and a board copy is asking you, politely, to sign a table update. You run the stretch's loads, loosen it just enough to slow the Rider, sign your prediction, and refuse the update. At dawn the silt comes in on your number, and the Tenth Head says nothing at all, which is praise.
+A Warden chapter: you're a young Inheritor in your Watch Year beside the Tenth Head. A Digger convoy is crossing your lifted stretch when a pump at its far end starts to ring wrong. If it tips, the drop will run. You have minutes. Trim the pumps behind the convoy still, forecast when its last ship clears, and drop the lift in the right order, back to front, so nothing is near the line when the bad pump goes. A human Rider asks to come in and cut it; you tell her where to stand. The pump tips into a dead, short stretch. The convoy is clear by forty seconds, and the Tenth Head says nothing at all, which is praise.
 
 ---
 
@@ -471,22 +477,22 @@ P is pass. F→P means it failed as first drafted and was fixed; the fix is in t
 
 | Test | Line Riders | Light Chasers | Inheritors |
 |---|---|---|---|
-| C1 Why a person | F→P: first draft answered only by law, which an enemy ignores. Fixed: crews open only for bodies; one captured machine gives away all; Riders run dark | F→P: "machines can't choose where to look" was weak. Fixed: one chance, no orders; forgers fool drones; the edited-log rule | P: their law; twelve days of lag; a machine-held reach is one stolen key from a tilt |
+| C1 Why a person | F→P: first draft answered only by law, which an enemy ignores; the judge's round 2 added that software can't be proved unforked. Fixed: a body can be counted; crews open only for bodies; one captured machine gives away all; Riders run dark | F→P: "machines can't choose where to look" was weak. Fixed: one chance, no orders; forgers fool drones; frames sealed with keys she carries | P: their law; twelve days of lag; a machine-held reach is one stolen key from a tilt |
 | C2 Grown | P: the line, open intakes, the 2153 drop | P: news outruns light; the Sweep; the Bow's chips | P: the Heirs and their false origin |
 | C3 Silhouette | P: black suit, white line, needle | P: scale coat lifting off | P: heron on one leg, pole and weight |
 | C4 Rarity | P: about 4,000 | P: about 2,500 | P: about 2,500 heads |
-| C5 Price | P: one of you; family ages faster | P: every secret; the light's timetable | P: no world again; die with the trunk |
+| C5 Price | P: one of you; everyone's suspect | P: every secret; the light's timetable | P: no world again; die with the trunk |
 | C6 Code and traitor | P: Baek Jun-seo; Leilani Kahale | P: the Quiet Market | P: the Eleventh Head |
 | C7 Why doesn't everyone | P: no bodies; 2266 needle; ban refused | P: drones fooled; ban refused | P: only they hold trunks |
 | C8 Counter | P: the line, loosened reaches, shut intakes | P: roofs, geometry, forgers | P: cuts, strikes, their own code |
 | C9 Clarke | P: outran a wall of fire at 610,000c | P: a name from a 23-year-old spark | P: 1,900 light years in three days |
 | C10 Play | P: run, cut, backburn, hunt, race | F→P: first draft was all looking. Fixed: deadline chases, coat scenes, pursuit | P: alien chapters, rival duels |
 | C11 Poster | P: the line; four crowns | P: the coat; three edges | P: the heron; house stripes |
-| C12 Human | P: Cora refuses the copy | P: Nuka hunts while he waits | P: the Tenth Head testifies |
+| C12 Human | P: Cora refuses the copy | P: Nuka chases what he can while the light crawls | P: the Tenth Head lifts against her own heir |
 | C13 Agency | P: licensed, never ordered; a cut ends a siege | P: free hunters who topple boards | P: lords who outrank their boards |
 | C14 Apex | F→P: first draft let a Rider sprint anywhere. Fixed: "as deep as it's still" makes Riders and Inheritors each other's match | P: nothing under the sky can hide | P: on a trunk nothing beats them |
-| C15 Always on | P: answering, hunting, raids, daily | P: a chase or a scene every day | P: hold a reach every hour |
-| C16 Everywhere | P: every era since 2153; two pitches | P: every era since 2209; star of *Dark Stretch* | P: 90 million years; four pitches |
+| C15 Always on | P: answering, hunting, raids, daily | P: a chase or a scene every day | F→P: first draft's day was signing and holding. Fixed: trimming against stars, lifts they ride, duels by forecast |
+| C16 Everywhere | P: every era since 2153; two pitches | P: every era since 2209; star of *Dark Stretch* | P: 90 million years; four pitches, acting in two |
 | C17 Want to be one | P: a rescue that becomes a chase | P: rebuild a crime, then run | P: as an alien chapter and a rival |
 | C18 Main character | P: own wars, enemies and mysteries | P: every mystery is a chase | P: a 400-year house saga |
 
@@ -496,8 +502,8 @@ P is pass. F→P means it failed as first drafted and was fixed; the fix is in t
 
 ## The classes in the five pitches
 
-- *The Slant* (2041 to 2058). Meenakshi Iyer's curve fit is the Chasers' first rule. Her great-granddaughter founds them.
+- *The Slant* (2041 to 2058). Meenakshi Iyer's curve fit is the Chasers' first rule. Her great-great-granddaughter founds them.
 - *The Line* (2092 to 2097). The Tenth Head of the Near Lane logs the chips and signs the bill.
 - *Harvest* (2161 to 2174). **Centre.** The Tenth Head docks at the Hare in person and offers the second key, on a condition.
-- *Dark Stretch* (2431). **Stars a Chaser**, Nuka Lyberth, who hunts the order across six stations while the light crawls in. A Rider is the prime suspect. An Inheritor is the culprit.
-- *The Tilted Lane* (2738). **Stars a Rider**, Leilani Kahale, who runs strike raids, breaks "never tilt" and rides the loop, then hunts the traitor in the past. A collared Rider made the cut she's avenging, and an Inheritor holds his trunk still and lets her through.
+- *Dark Stretch* (2431). **Stars a Chaser**, Nuka Lyberth, hired by the Riders to clear one of their own, who chases a dead needle's ring up 300 light years of reach. A Rider is the prime suspect and carries him. Two Inheritors duel by forecast over his route; one of them is the culprit.
+- *The Tilted Lane* (2738). **Stars a Rider**, Leilani Kahale, who runs strike raids, breaks "never tilt" and rides the loop, then hunts the traitor in the past and runs his courier down in her needle. A collared Rider made the cut she's avenging. The Head of the Grey Trunk forecasts her run and cuts his own trunk to stop her, a second too late.

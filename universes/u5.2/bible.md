@@ -42,7 +42,7 @@ How the deeper rule is revealed, in order:
 
 ### The surface (what every player sees)
 
-By 3000, humans live on about two hundred worlds along roads that reach 20,000 light years from the Sun. Every child knows the black suit with the white line down its back: a Line Rider, who can run a trunk at ten times its speed or cut it, and is one of the few people left who can die for good. Most of them travel as copies; bodies rarely leave home. Sol is a branch town on its own spur, rerouted off the main road in 2431. The roads are run by the Water Board, on which humans hold about a fifth of the shares. Two alien peoples are part of everyday life. The Wardens are tall marsh-walkers who dug the roads and still hold the great trunks. The Tenders are four-winged flyers whose crews keep roads all over the galaxy.
+By 3000, humans live on about two hundred worlds along roads that reach 20,000 light years from the Sun. Every child knows the black suit with the white line down its back: a Line Rider, who can run a trunk at ten times its speed or cut it. Riders are among the few people who choose to die for good, and the only ones whose single life the galaxy can check: you can count a body, but nobody can prove a piece of software was never forked. Most of them travel as copies; bodies rarely leave home. Sol is a branch town on its own spur, rerouted off the main road in 2431. The roads are run by the Water Board, on which humans hold about a fifth of the shares. Two alien peoples are part of everyday life. The Wardens are tall marsh-walkers who dug the roads and still hold the great trunks. The Tenders are four-winged flyers whose crews keep roads all over the galaxy.
 
 ### One layer down (what a curious player finds)
 
@@ -111,7 +111,7 @@ Wars here reach across the galaxy, but they're fought mostly by not tending. A r
 
 **World.** A warm, marshy moon a little bigger than Earth, circling a gas giant every 3.1 days, 6,400 light years away in the Perseus Arm. Every orbit, the giant eclipses the sun. Four other moons and the giant's radio bursts make the sky a clock.
 
-**Bodies.** Tall marsh-walkers, about two and a half metres, on long thin legs, with long necks, small heads and two slim arms folded under the neck. Unhurried and exact, like herons. Most now live as copies; bodies are kept on the home moon.
+**Bodies.** Tall marsh-walkers, about two and a half metres at the shoulder and three with the neck raised, on long thin legs, with long necks, small heads and two slim arms folded under the neck. Unhurried and exact, like herons. Most now live as copies; bodies are kept on the home moon.
 
 **Mind.** Their marshes flooded on schedule, so they learned to be where the water would be before it got there. "True" means "on time". Their deepest question about any promise is "by when?" Office goes to whoever predicts correctly.
 
@@ -179,12 +179,12 @@ Simulations here grow from one fact: roads need minds to tend them, for longer t
 
 Real effects, used as rules. None sends anything faster than light by itself. Lanes do that.
 
-1. **Tunnelling.** A lane thinned too far tunnels to a deeper state and drops. The odds rise steeply near the line, so nobody tends past thirty thousand times light speed.
+1. **Tunnelling.** A lane thinned too far tunnels to a deeper state and drops. The odds rise steeply near the line, so nobody holds a lane past thirty thousand times light speed. Line Riders push a ten-metre channel ten or twenty times deeper, for minutes, and the law makes them ride what they push.
 2. **A quantum key can't be copied.** Every toll seal, pump permit and tenancy contract rests on keys carried by hand. That's why the Tenders' contract was lost for good in a single flash: it couldn't be backed up.
 3. **Reading a sealed record leaves a mark.** It shows *that* someone looked, never who. The Hare's scripture, sealed jointly by Wardens and Tenders two million years ago, shows it was never opened before 2163.
 4. **Entanglement plus a thread.** Entanglement alone sends nothing. With a classical message along a thread, a quantum state can be teleported between stars at road speed.
 5. **Branches at a loop.** Near a time loop, quantum mechanics stays consistent only if the traveller arrives on another branch (Deutsch, 1991). That's why a tilted road can't change the sender's world.
-6. **The one exception.** A time loop can break rules nothing else can (Brun, Wilde and Winter, 2013). One half of an entangled pair can be fully entangled with only one partner. If two keys in one world both pass the test against the same unmeasured vault half, one of them came back in time. It's the only proof that ever works, and the only crime that leaves it. Its weak point: whoever made the vault could have rigged it.
+6. **The one exception.** A time loop can break rules nothing else can (Brun, Wilde and Winter, 2013). One half of an entangled pair can be fully entangled with only one partner. If two keys in one world both pass the test against the same unmeasured vault half, one of them came back in time. (The vault half is many pairs; the court tests a different random half against each key.) It's the only proof that ever works, and the only crime that leaves it. Its weak point: whoever made the vault could have rigged it.
 
 ## Time travel
 
@@ -210,18 +210,18 @@ Humans travel in time four ways.
 
 | Power | Born from | Wants | Holds |
 |---|---|---|---|
-| The Water Board | the Charter of Shares (2741) | to keep the roads open and the peace | every stretch within 20,000 light years of Sol, by shares |
+| The Water Board | the Charter of Shares (2741) | to keep the roads open and the peace | every stretch within 20,000 light years of Sol, by shares, except the Heir trunks; the trunks tenants held in 2741 |
 | The Heir boards | the Heir houses' billing offices, mostly copies | rents, their veto | the trunks' accounts; a veto on the Long Dig |
 | The Digger boards | the Long Dig | to reach the Delta | the Long Dig's front, the Delta broadcasts |
 | The Still Watch | the Wardens' first tilt, 150 million years ago | no loops, ever | the power to close any road |
-| The Inheritors | run it, ride it (90 million years ago); the Heirs' claim after 38 million years ago | to hold their reaches still, and their boards in check | about 2,500 riding heads, one per reach of every great trunk; the lift |
-| The Line Riders | Cora Villanueva's run of 2153 | the open intakes, and no one's orders | about 4,000 licensed bodies in needles; the cut |
+| The Inheritors | run it, ride it (90 million years ago); the Heirs' claim after 38 million years ago | to hold their reaches still, and their boards in check | about 2,400 riding heads, one per reach of every Heir trunk; the lift, and the power to slow any sprint on their reaches |
+| The Line Riders | Cora Villanueva's run of 2153 | the open intakes, and no one's orders | about 4,000 licensed bodies in needles; the cut; free running on the Board's trunks |
 | The Light Chasers | Anjali Iyer's reading of 2209 | to be where the light will be | about 2,500 swarms; readings that topple boards |
 | Sol | Earth, the Moon and the old Tending Office | to matter again; a cheaper spur | nine billion people in bodies, the Hare, the oldest human seat on the Board |
 | The colonies | the Accord of Varuna (2318) | cheaper passage, more shares | two hundred worlds, most human shares |
 | The Free Threads | the Alpha Centauri thread (2200) | to own every road they use | human-dug lanes to a hundred nearby stars |
 | The Reopeners | human Board members and some Diggers, from 2960 | to chain the dead river's pools across the fallow ground | plans, money, human pump factories |
-| The Licensed | machine minds licensed to sign duty since the 2190s | full citizenship and better hours | the cheapest crews on the network; crews call them scabs |
+| The Licensed | machine minds licensed to sign duty since the 2190s, sworn to run as one instance | full citizenship and better hours | the cheapest crews on the network; crews call them scabs and don't believe the oath |
 | The Tender assembly | the Tender home and its stations | honest counting; the old contract | the largest crews on the network |
 | The Delta | nine billion years of digging | to farm the fallow ground in rotation | a network past the edge of ours; the mailbag |
 
@@ -235,7 +235,7 @@ Humans travel in time four ways.
 - **2700, a striking station.** A Tender and a human share a night shift on a stretch held at minimum. They play a word game by thread with a station two hundred light years away, which, a century ago, they couldn't have reached without a Warden relay.
 - **2900, Shuilu.** A contractor sends a copy to a job in another star system. It works there for a month, then comes home to merge, after two more weeks lost to the light-speed legs at the landings. Bodies stay home. Her grandmother calls it lazy.
 - **Any day, the Warden home moon.** An official publishes her prediction for next month's trunk silt, to the hour, and signs it.
-- **Any day, the Hare.** A village elder leads the evening song that says how much water each terrace may take. She doesn't know it's a pump schedule. The songs work.
+- **Any day, the Hare.** A village elder leads the evening song that says how much wind each field may take. She doesn't know it's a pump schedule. The songs work.
 
 ## The human question
 
