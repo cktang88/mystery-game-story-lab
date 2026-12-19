@@ -10,7 +10,7 @@ The Game of Thrones and Halo test:
 
 - **Sides:** Sol and its colonies; the Climbers, a cliff-dwelling people whose harbour is humanity's door to the galaxy, split between the Range at home and the Harbour Trust of foreign houses; the Cluster People, nine million years old, split between the Outside, who keep the galaxy's roads, and the Inside, who live in towns built inside machines.
 - **Prize:** the roads, called links, and above all the few gates where separate networks touch. Whoever holds a gate holds the toll on everything that crosses.
-- **Who we follow:** in each story, one ordinary person standing where a road breaks: a Mars inspector, a ship's engineer, a hired copy, a teenager in a town that runs fifty times faster than the world, a young woman who inherits a gate from someone who was alive twice.
+- **Who we follow:** in each story, someone standing where a road breaks: a Mars inspector, a ship's engineer, a young Whole who has never been copied, a teenager in a fast town and the Ringer hunting its bomber, and a Whole crossing into a colony's past to save the heir to a gate.
 
 ## The two surface rules, and what lies under them
 
@@ -51,6 +51,7 @@ Every big institution has a humbler origin than the schoolbooks give it.
 - The Thread Office, humanity's network authority, exists because a peace treaty forced two rival networks to join, and the join killed nine people at Arcadia.
 - Tree Law, the rule that networks must never form rings, comes from a 1997 physics paper about rings of wormholes. Everyone had policed single links for seventy years; nobody applied the paper until a supply ship tipped a ring over the line in 2168.
 - The Harbour Trust, which humans think of as the Climbers' government, has been majority foreign since 3000 BCE, because of a law that let foreign houses pay their harbour fees in frozen fish.
+- The Whole, the order every tree must let through, began with one envoy who refused to sign his own government's deal and climbed a cliff instead (2201).
 - Contact was a shared lie. For seven years the Trust wrote to Earth through the post's keeper, signing as "the hub", and she let it, because the truth would have put her back to sleep.
 - The Body Banks, Sol's grandest project, sat almost empty for four centuries, then became refugee stations for minds in the Burn War.
 - The Open Ledger, Sol's proudest reform, was the best weapon of the Burn War.
@@ -144,6 +145,8 @@ Each peace plants the next war.
 
 **Quarrels.** With the Outside, over everything. Among themselves, between the Seekers and the Settled, who think looking for the edge is a waste of threads.
 
+**Who humans meet.** The Out-sent: citizens who step out of their towns in the flesh to act in the world, carrying folds that let them live an hour and a half in four seconds. Humans call them oracles. They have rehearsed you.
+
 **What they want.** Threads, and to be left alone.
 
 ### The Keeper (a person, not a people)
@@ -224,8 +227,21 @@ Real effects, used as rules the player learns.
 | The Outside | the Cluster People who stayed in ordinary space | its own tree kept whole; a gate-holder it can buy | the Outside tree; the old Count |
 | The Inside | the Cluster People who moved into pockets | threads, and quiet | its own tree; two hundred million years of thought |
 | The Wards | the Body Banks | funding | forty stations, a million spare bodies, a million stranded minds |
+| The Whole | Liu Shaoqing's refusal (2201); Two Tides; the Partition | to stay unbought | the Thirty: any gate must pass them warm; the final word in three trees' courts; 1,400 hearts |
+| The Ringers | the Tau Ceti burn (2641) | to burn every hidden ring, and to be paid for it | a few hundred lines each; the only lawful burns in the galaxy |
+| The Out-sent | the Contraction | to be the Inside's hands without being its servants | folds; two hundred million lived years of rehearsal |
 | The clock officers | Tree Law | their licences | the right to tune rings and pocket doors |
 | Burners | the Open Ledger | money | the knowledge of where any ring would close, and off-speed refills |
+
+## The three kinds of person everyone has to deal with
+
+Machines and copies fly, carry and guard. But a copied mind can be caught, sent home through a link in a second and run against you in a fast pocket overnight, so the decisive move in any fight goes to someone whose mind exists once. The Partition's Named Hand rule (2871) made it law: a road act counts only if a named body did it at the mouth. Three classes live on that rule (`classes.md`).
+
+- **The Whole.** Never copied. A palm-size heart in the chest opens a fist-wide door home, for a frozen drone swarm or twelve million minds. Any gate in three trees must pass them warm, and their word ends a court case. They can really die.
+- **The Ringers.** Gunslingers of the road war since 2641. A frosted vial snapped into a socket burns a road a thousand light years away, and every shot is called an hour ahead so the mouth room can clear. They split in the Burn War and still fight about it.
+- **The Out-sent.** Nine-foot Inside runners with a pocket on their backs. They step aside out of the world, live a month a night, and come to every meeting having already had it.
+
+Fans argue whether a Whole or a Ringer would win. The Out-sent have rehearsed it.
 
 ## An ordinary Tuesday in each age
 
@@ -312,9 +328,11 @@ Like Game of Thrones, the universe has lines that run through many eras and meet
 
 **Kavya Raman.** Engineer on the post crew in 2179. Her copy crosses to the harbour, arrives 32 years early, lives there 49 years and writes the book every Sol schoolchild reads. Her original stays at Sol and marries. Two lives from one person, and two readings of contact.
 
-**The Zhou-Iyers.** Mira Zhou-Iyer, the Mars inspector who proved the 2168 burn was the treaty's fault, founds a family of clock officers. A Zhou-Iyer trains Rosa Ferreira-Lund, who keeps Garden's door in 2652. A Zhou-Iyer keeps the clock at a Ward in the Burn War. Another is Seaward's clock officer in 3170, the morning Weshet fell.
+**The Zhou-Iyers.** Mira Zhou-Iyer, the Mars inspector who proved the 2168 burn was the treaty's fault, founds a family of clock officers. A Zhou-Iyer trains Rosa Ferreira-Lund, who keeps Garden's door in 2652. A Zhou-Iyer keeps the clock at a Ward in the Burn War, and another, Wen, becomes the Ringer who cut off Hadar. Another is Seaward's clock officer in 3170, the morning Weshet fell.
 
 **The House of the Seventh Shelf.** A Climber range family on the Trust. It frames the Rahimi copies in its 2254 to set Sol against the Range, holds the foreign votes through the Harbour War, then switches sides to end it, for a hereditary chair. Weshet, its last member, crosses into Seaward's past in 3176.
+
+**The Whole.** Liu Shaoqing climbs the Ninth Shelf in the harbour's 2169. Soraya Rahimi crosses into its 2254 to save her father's copies. Sagar's Whole fly the Range its roads. Saanvi Halvorsen carries four million minds out of Ward Nine in 2843. Meera Solberg is kept out for six hours in 3170 and goes back in 3190.
 
 **Yusuf Rahimi, nine times.** A Mars-born welder who sold nine copies of himself to houses at the Climbers' harbour in 2271. One of them comes home in 2290 under the Hired Accords. One is still running in a Ward in 3190.
 

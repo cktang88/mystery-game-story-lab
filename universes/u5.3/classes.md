@@ -1,556 +1,490 @@
-# Universe 5.3: the iconic classes
+# Universe 5.3: the iconic classes (version 2)
 
-This file gives Universe 5.3 its iconic classes of people, following `process/ICONS.md`. Each class grows from something already in `physics.md`, `history.md` or `bible.md`. Each slot had four options, each grown from a different part of the universe, and the dice picked. The rolls are in `dice.log` under steps starting `classes:`.
+This file replaces the first set of classes. The owner rejected those as "side characters or servants" with no main character energy, who "only do one job and then disappear". The three new classes follow `process/ICONS.md`, tests C1 to C18. They grow from `physics.md` and `history.md` as the judge left them, and `rulings.md` wins wherever an older detail disagrees. The rolls are in `dice.log` under steps starting `classes v2:`.
 
-## The idea under all of them
+## Why the old classes failed
 
-Rule 2 of this universe says a mind can be copied and a quantum key can't. By 3190 that rule has sorted people.
+**The Carriers.** Their whole power was carrying a spool for twenty years in the dark, and carrying is a banned verb. A Carrier did one road in a lifetime, mostly asleep (C15, C17: travel and waiting). They answered to a yard and the Count (C13), fought nothing (C14), and their origin, Sol-launched Rider ships, was overturned by the rulings.
 
-Copies are cheap, so nearly everyone travels as one, and a copy's word costs nothing. Its original can disown it. Ten copies can promise ten things. So the jobs where someone must be trusted, or must be able to lose, go to people who act like keys: one of them, in one place, never copied. Four of the five classes below refuse to be copied. The fifth, the rival, is made of copies, and says that's the more honest choice.
+**The Riders.** Paused copies that a ship's AI woke to sign things. They lived a few minutes a decade (C15). The ship and the firm that owned their file decided everything (C13). A 14-year-old playing one would play a signature (C17).
 
-That is this universe's answer to "why a person?" Machines and copies can do almost every task. They can't be the one who pays.
+**The Keepers of the Count.** Clock clerks who spin drums when told. "Keep" and "count" are both banned jobs. They never fight (C14), and players meet them only as allies (C18). Their best feat was a nine-minute spin. They stay in the world as background.
+
+**The Fast Bench.** Judges, a banned job. They sit in a room for years (C15, C17). Dropped as a class; pocket courts stay in the world.
+
+**The clock officers.** They tend rings and ride lifts at night: tenders and guards (C13, C14). They stay as background, the dull official version the new Ringers outshine.
+
+## The power in this universe
+
+**What is the most decisive thing a person can do?** Make two places touch, or tear them apart. Under Woven Space every road was carried slowly, so a road is the most valuable thing in the galaxy, and its mouth is the front line of every war. By 3190 spool crystal holds 10^21 threads a gram. That changes who can hold a road. A person can wear a door to home on their chest. A person can carry, in a glass vial, the means to burn a road a thousand light years away. A town can be folded into a drum on someone's back.
+
+**Who would grow up doing it?** Harbour children, who learn the burn before they swim. Families who never copy their children. Kids raised fifty times faster than the world in fast pockets, who have had decades to learn ring maths by the time they turn twenty. Citizens of the Inside, who live a hundred days for each of ours.
+
+**Who would fear them?** Everyone who owns a road: gate-houses, governors of one-road colonies, the Harbour Trust, burners, and the old houses who have always billed by the thread.
+
+## Why not a machine, or a copy?
+
+This is the question under every class here. The answer comes from the physics, and it holds on a battlefield where nobody obeys a treaty.
+
+**Anything that can be copied can be rehearsed.** A mind crosses a link for a tenth of a milligram of spool. A fast pocket runs a hundred times faster than the world (`physics.md`, Pockets). Put those together and you get the cruellest fact of war in 3190. Capture one drone, and you can send its mind home in a second, wake it in a fast pocket, and run it a thousand times against every trick you have. By the next morning you know what every drone of that model will do. Capture a copied person and you can do the same to them. The Inside have worked this way for two million years: it's why humans think they're oracles.
+
+So machine minds and copies leak. A drone army fights with its every move already known to anyone who caught one drone last week. Burners and armies still use machines for the work machines do well: flying, carrying, shooting, guarding. But the decision at the mouth, the one move the enemy must not see coming, goes to someone whose mind exists once, inside a skull, where no link can reach it. Scanning a living brain takes a day in a room-size scanner and the person's help. Nobody gets that in a fight.
+
+**And three peoples' law agrees, for their own reasons.** The Climbers never hand a key to a mind that can't climb. The Outside cross in the flesh to show they mean it. Sol's Signature Laws (2074) demand a human signer for every machine decision. After the Rahimi frame (2254) and the Burn War's 700,000 burns, most of them set off by drones and deleted copies no court could try, the Partition of 2871 wrote the **Named Hand rule** into every tree: a weld, a stitch, a seizure or a closing counts only if a named body did it at the mouth. Anything else is a burner's act, and any tree may hunt it.
+
+The law is the polite version. The physics is why it sticks.
 
 ## The dice
 
 | Slot | Options | Winner |
 |---|---|---|
-| Headline | (a) the Whole, envoys who cross warm and are never copied, from the cost table; (b) the Carriers, crews who ride spool ships at 0.9c, from the iron law and the swarm; (c) the Ring Wardens, from the Burn War; (d) the Early, agents who cross into a world's past, from skew and the Twice Law | **(b) the Carriers** |
-| Rival | (a) the Riders, copies who ride road ships as data, from the cost of a mind; (b) the Gate-Sworn, from the Partition; (c) the Weavers, who build land inside machines, from pockets; (d) the Short Road, Carriers who carry for whoever pays, from the Burn War | **(a) the Riders** |
-| Alien | (a) the Keepers of the Count, from the Contraction; (b) Outside long-runners, from the Wide Sowing; (c) Climber tide-pilots, from the two tides; (d) Inside Delegates, from the fast towns | **(a) the Keepers of the Count** |
-| Quiet icon 1 | (a) the Weighers, who read spend logs; (b) clock officers, from Tree Law; (c) Ward keepers, from the Body Banks; (d) fast judges, from pocket courts | **(d) the Fast Bench** |
-| Quiet icon 2 | rolled among (a), (b) and (c) | **(b) the clock officers** |
+| Headline | (a) the Walkers, who wear their own road home, from "every road was walked first"; (b) the Ringers, who burn roads by closing rings, from the Burn War; (c) the Cold, who cross frozen and take mouths, from the cost table; (d) the Whole, never-copied agents whose acts the logs prove, licensed by three trees, from the spend log and the Hired frame | **(d) the Whole** |
+| Rival | (a) the Weavers, who unfold real rooms on the spot, from pockets; (b) the Cold; (c) the Many, one person run as dozens of synced copies, from mind crossings; (d) the Ringers | **(d) the Ringers** |
+| Alien | (a) the Two-Counters, Climbers who shift roads by seconds in the Hidden Moon's clock well; (b) the Shelf-Takers, Range climbers who flood and seize mouths by hand; (c) the Out-sent, Inside citizens who step out in bodies after living a season inside; (d) the Wakers, Outside runners who wake sleeping posts | **(c) the Out-sent** |
 
-**Where the losers went.** The Whole are an older order: Sol's warm-crossing envoys from Liu Shaoqing (2201) to the Harbour War, too expensive to last. They survive as a word, "thirty-tonners", for anyone who turns up in person to make a point. The Ring Wardens are what Burn War newspapers called clock officers, and the name still sells films. The Early are a crime: crossing into a colony's past to grab land. The Gate-Sworn are guards at gate-houses. The Weavers are pocket engineers, respected and dull. The Short Road became the Carriers' fallen order. Long-runners are the Run faction's dream. Climber tide-pilots work at the Hidden Moon, and humans think they see the future. Humans call any Inside envoy an oracle. The Weighers clerk for the Fast Bench. The Ward keepers still call new arrivals "deposits".
+The Whole were polished with one detail from the losing Walkers, because it grows from the same parent (a key can't be copied): each Whole wears a key core, a door to their own hall.
 
-## Two holes found on the way
-
-**Nine seconds is nine nanoseconds.** The bible and `history.md` say an Outside keeper spins a spool "for nine minutes to shave nine seconds off a ring". A centrifuge rim at 1.7 kilometres a second, near the limit of any real material, slows a clock by about sixteen parts in a trillion. Nine minutes of that shaves about nine **billionths** of a second. That's still enough: the Arcadia ring looped by a few microseconds, so rings are tuned in nanoseconds. This file uses nanoseconds. The bible's line should change.
-
-**The Harbour War ships.** `history.md` has Sol's fast ships carrying spools "straight to Range towns" during the Harbour War (2491 to 2512). From Sol that's 131 years at 0.9c. Here those ships launch in 2489 from a small human colony ten light years from the Climbers' world, and arrive in 2500.
+**Where the losers went.** "Walkers" is what Sol's newspapers call the Whole. The Cold were tried in the Burn War and woke too slowly; "cold" still means a soldier who arrives late. The Many are a burners' crime under the Named Hand rule. The Weavers are dull pocket engineers. The Two-Counters are the Hidden Moon's tide-pilots, whom humans think see the future. The Shelf-Takers live in Range war songs. The Wakers are a Sleep Law crime.
 
 ---
 
-## 1. The Carriers (headline)
+## 1. The Whole (headline)
 
-**Pitch.** They ride the road out at nine-tenths of light speed, twenty years in the dark, so a world can be one step from home.
+**Pitch.** People who have never been copied, carry a door home in their chest, and can walk into any harbour in three trees, where nobody may refuse them.
 
-**How many.** About 3,500 alive in 3190. About 1,900 are in flight at any moment, on some 240 ships; the rest are proving up at the far end, or retired.
-
-### Silhouette
-
-A tall figure in a close white flight suit and a short, stiff shoulder cape of mirror foil, with a frosted glass cylinder the size of a fist hanging at the breastbone, trailing a thin thread of white mist.
-
-**Colours.** White, mirror silver and frost blue, with one sleeve stripe in their yard's colour: copper for the Mercury Yards, green for the Pathik Line, sea grey for the Drowned Coast crews.
-
-**Signature object.** The first frost: a sliver cut from the spool they carried, holding a few thousand threads whose other halves sit at the far end of their road. It's kept cold, which is why it smokes. Nobody can copy or fake it. A Carrier can prove their road exactly once, by testing the sliver against its far half, which spends it. An empty first frost means someone once called a Carrier a liar, and lost.
-
-### What they can do
-
-**Lay a road.** A crew of eight flies a thousand-tonne spool to an unlinked star at up to 0.9c and opens a link back to the yard that launched them. This is hard limit 1, "every road was walked first", done by hand. Every road in the human tree that joins one hub to another was laid by Carriers.
-
-**Set the road's date.** A road's skew (hard limit 4) is how much less the spool aged than the calendar. The crew sets the last year or two of it by how hard and when they brake, and the last nanoseconds with drums on arrival. That decides how far into the yard's past people from the new world can step. Eight people who haven't heard from home in twenty years make the biggest decision anyone makes about a new world.
-
-**Come home before they arrive.** A link joins the spools' own clocks, not the calendar. A Carrier who rides 19 years to a star 40 light years out and walks home through the road arrives 19 years after leaving by home's calendar, while the far end's calendar reads 44. Their family has aged exactly as much as they have. For the next 25 years, the Carrier is alive twice: home, and still flying (Part 7).
-
-**Cost and limit.** The spool: a thousand tonnes of crystal, which is why the Count licenses only about eight Carrier roads a year. Walking home warm spends thirty tonnes, three percent of the new road's stock, so most crews send one person or none. Dust at 0.9c hits like a bomb. And no road reaches anywhere their ship didn't go.
-
-### Best feat
-
-**As a 2026 human would see it.** On a date printed on her ticket nineteen years in advance, a woman stepped out of a door on Mercury, home from a star forty light years away, while her starship was still out there, decades from arriving. Her ship landed anyway, twenty-five years later, with her on it.
-
-**What really happened.** Opening Day, which follows from Woven Space with no extra rule. The yard weaves its half of the spool on the ticket date, when the home spool's clock will match the ship's clock at arrival. When the crew weaves the far half, the road opens at both ends at equal lived time. Home learns how the flight went 25 years before light from the arrival reaches any telescope. No loop forms: nothing can reach the ship in flight, because it has no road yet and light can't catch it.
-
-Families wait in the yard's hall on Opening Day. The mouth lights, or it doesn't. If it doesn't, they keep coming, because a crew delayed a month opens the road a month later. After two years they stop.
-
-### Why a person
-
-**The body is cheap only on the ship.** Physics prices a warm crossing at thirty tonnes of spool, and a new road can afford a handful. So the only bodies that can stand at a new end in its first decades are the ones that rode there.
-
-**A body has to stand there.** The Count's walked rule says a new end joins a tree only after a living body that rode with the spool has stood at it for a year. It's Cluster law from the Contraction. The Wide Sowing's hundred thousand posts were planted by machines, cost nothing to plant and nothing to abandon, and the Cluster People learned that nobody tends an end nobody gave years of life to reach. "Near is well-walked" became a registry rule. The Climbers added theirs: a mind without a body can't be trusted with a key. Sol signed the walked rule at Two Tides (2512) for roads touching Climber worlds; the Partition (2871) made it the rule for every road that joins two hubs.
-
-**Someone must sign, and home can't.** Physics would let a ship weave a pinhole home in flight. But an open mouth is a door (hard limit 6): whoever holds or seizes the other end can pour a hot flood through and spend the whole cargo in seconds. In the Burn War both sides did exactly that, and the Partition made dark flight law. So nothing can be signed from home, and the Signature Laws of 2074 still require a human signer for every machine decision. Welding a road is the biggest one there is.
-
-The ship's AI flies the ship. The Carriers decide what it's for.
-
-### Origin
-
-**The tick.** H11 (2400 to 2550). The swarm made fast ships cheap, and in the 2480s Sol's yards launched Rider ships, crewed by copies, to build roads round the Harbour Trust. The Range refused every Rider road: a copy, they said, has climbed nothing. So in 2489 a human colony ten light years from the Climbers' world launched three ships with living crews to the Range's drowned coasts. The Range's word for them means "the ones who carried it on their backs". Humans translated it "Carriers".
-
-**Real analogue.** The Homestead Act's "proving up": land became yours only after you'd lived on it for five years. Also ambassadors who must present credentials in person, and sailing-era captains who made fortune-sized decisions months from any word from their owners.
-
-### The making
-
-Adults only, mostly 28 to 45.
-
-1. **The board.** A wall at the Mercury Yards lists every licensed road: distance, years aboard, years outside, Opening Day. The candidate picks one, and the pick is binding. The player sees, in two numbers, how much of their life it costs and how much of everyone else's.
-2. **The cold halls.** Two years keeping spool alive near absolute zero, by hand when the systems fail. Most dropouts leave here.
-3. **The braking table.** Six months of skew maths. Every Carrier can work out a road's date in their head to the month.
-4. **The proving year.** A year alone beside a remote, open mouth, keeping it cold and logging its skew. Some come back and quietly pick a shorter road, or none.
-5. **The goodbyes.** The ticket is printed: two dates and a small arrow. The candidate gets a month with nothing to do but say goodbye.
-6. **The launch.** The last thing a crew sees from the yard is their Opening Day painted on the hangar door.
-
-### The price
-
-Twenty years in the dark, mostly in cold-sleep shifts, with seven other people. A Carrier who stays loses everyone at home except through a door they can't afford. A Carrier who walks home lives twice, which the Twice Law turns into an estate fight, and spends decades knowing their other self is still out there, alone, and can't be told anything.
-
-### The code, and the fallen
-
-Three lines: Fly dark. Weld true, to the nanosecond. Stand where you weld.
-
-**The Short Road.** In the Burn War, Captain Halvard Qiu of the *Monsoon Bell* carried halves for two hubs, Sol's yard and a Range hub. Only one was meant to be welded: both would close a ring, which only a clock officer may license. Burners working for the Outside side paid Qiu to file a false skew and weld both. In 2846 he did. The ring's true total was on the wrong side of zero, and it burned its weakest link: the Range's first free road, laid on a drowned shelf. The coast went dark for thirty years.
-
-The punishment came from the physics. The Mercury Yards flooded their own home end, the Range cut theirs, and both of the *Monsoon Bell*'s roads died. Qiu and his crew lived out their lives at a star thirty light years from anyone, beside a thousand tonnes of dead spool, talking home by radio with sixty years between question and answer. Carriers call them the Cut. "Taking the short road" means selling out.
-
-### Inner sides
-
-By yard: the Mercury Yards, Sol's school of long, deep-skew roads; the Pathik Line from Alpha Centauri, the oldest yard, with slower ships and short skews, who call Mercury crews "the Point-Nines"; and the Drowned Coast crews, mixed human and Climber, the only Carriers ever led by a non-human captain.
-
-By homecoming, the split fans argue over most. Walkers walk home after their year and live twice; a road you won't use, they say, isn't a road. Stayers never go back and are never twice; Walkers, they say, spend a new world's road on their own families.
-
-### The counter
-
-Dust. Heat: a burner who knows a road's Opening Day can flood its home mouth that morning. Time: a crew arrives to find the hub that ordered its road burned, merged or sold. The Count, which can refuse to join a road. And the Riders, who do most of the same work for a third of the price.
-
-### Why rivals don't copy, buy or ban them
-
-Anyone can train Carriers; Alpha Centauri and Seaward have yards. What's hard is the spool and the wait. The Harbour Trust hired Carrier crews on contract in the 2510s, and learned that a contract signed before a forty-year flight is worth nothing on arrival: the crew and the Count decide. It then lobbied the Count to accept Rider roads as walked, and lost, because the Range holds half its seats. Nobody bans them. Every power wants roads, and only Carriers can make roads that join anything.
-
-### Arrival
-
-The cargo office at Seaward's port is loud: a clerk arguing over a frozen shipment, a fan rattling. Then the door opens, and the noise stops, row by row, from the front.
-
-She's young. That's what throws people. White suit, silver cape stiff at the shoulders, and the glass at her chest smoking like dry ice.
-
-The clerk swallows. "Ma'am. We weren't told."
-
-"You were," she says. "Twenty-two years ago." She lays a ticket on the counter. Two dates, a small arrow. "I'm here about the road your grandfather ordered."
-
-Through the window, the yard's mouth is frosting over. Nobody saw her ship land. Nobody could have. It hasn't yet.
-
-### Play
-
-Carry, tend, brake, weld, wait; read the board; choose who walks home; hold a mouth through a heat flood; overrule a ship's AI that's right on paper; keep seven people steady in the dark; stand a year at a mouth while three powers try to buy the road; decide what your first frost is worth.
-
-### A famous Carrier
-
-Anjali Rask rode five years, eleven by the calendar, to put the Range's first free road on a shelf the sea had taken six thousand years before. (At Two Tides her home colony closed its own road to the harbour, so the shelf road could stay without closing a ring.) She sat beside its mouth at the water's edge for a whole year of agreement days, so the coast would see a body that had paid. On the first agreement day after her year, a Range family went down to their drowned shelf as they had every month for six thousand years, and for the first time came back with something.
-
----
-
-## 2. The Riders (rival)
-
-**Pitch.** Copies made to go, who wake only when the ship knocks, and live a few months of a twenty-year flight.
-
-**How many.** About 6,000. Some 1,600 are aboard ships in flight, three to a ship; the rest live at the far ends of their roads, or came home as data.
+**How many.** About 1,400 sworn in 3190, in eleven halls: roughly 950 human, 400 Climber and 50 Outside.
 
 ### Silhouette
 
-A barefoot, shaven-headed figure in a sleeveless black shipsuit, very still, with a band of small amber lights round the left wrist, one for every time the ship woke them.
+A bare-headed figure in a close, pale grey climbing suit and a short white cape, with a black glass disc the size of a palm set in the breastplate, rimmed with frost. When it opens, a fist-wide circle of another star's daylight shines out of their chest.
 
-**Colours.** Black and amber, on unmarked skin.
+**Colours.** White and storm grey, with the cape lined in the hall's colour: sea blue for Sagar, silver for the Moon Hall, grey-green for the Cliff Hall of the Range.
 
-**Signature object.** The wake band. Riders read each other's wrists before their faces. They're barefoot and shaven because bodies grown from frozen stock come out hairless and soft-footed. Early Riders were embarrassed. Now it's the uniform.
-
-### What they can do
-
-**Ride as data.** A Rider is a human mind stored in the ship's computer, paused. The AI flies the ship and wakes a Rider only for what a person must sign: a course change, a damaged spool, a sleeping post where nobody expected one, the weld.
-
-**Wear a body on arrival.** Frozen body stock costs mass, not threads. At the far end, a Rider is grown a body in months.
-
-**Go home for nothing.** Once the road opens, a mind crosses for a tenth of a milligram of spool. A Rider who spent the flight paused lands home a few months older than the day they were copied, among people nineteen years older.
-
-**Cost and limit.** A Rider ship is the spool and almost nothing else: no life support, no crew of eight. The limit is the walked rule. No Rider rode in a body, so no Count will join a Rider road to a hub. Rider roads are spokes: one road home, and nothing more, until Carriers come.
-
-### Best feat
-
-**As a 2026 human would see it.** In 2170 a man who'd left Earth at 35 spoke from a starship's computer 44 years later, still 35, refused Earth's orders, and was right.
-
-**What really happened.** *Pathik* (2126 to 2170) carried a paused copy of the engineer Dev Sandvik, because the Signature Laws wouldn't let its AI weld alone. The ship woke him nine times. On arrival the star was in a flare season. The orders said weld at once. Dev judged that welding into the flares would cost a fifth of the spool, and waited fourteen months. History remembers *Pathik* as late. It's why the road worked.
-
-### Why a person
-
-The Signature Laws say a human signs every machine decision, and uploads have been legal persons since 2093. So the cheapest person who can sign is a paused copy that lives only the minutes it's needed. The ship needs judgement, not a body. A copy that chooses to go costs nobody anything they had: its original stays home and keeps living.
-
-The case against them is the walked rule, which isn't physics. It's a law three peoples made because they think what you give up shows what you mean. Riders call that superstition. Fans argue it endlessly.
-
-### Origin
-
-**The tick.** H6: *Pathik* was the first Rider ship, before the word existed. Rider ships came back in a flood in H11, when the swarm let Sol build its own roads. Riders laid most of Sol's spokes. The Range refused their roads, which made the Carriers.
-
-**Real analogue.** A trading company's factor, sent where the owner can't go, with power to sign. Also lighthouse keepers, paid to be there for the moment something goes wrong.
-
-### The making
-
-1. **The ask.** Someone with skills, a family and no wish to leave applies to be copied, for good pay.
-2. **The first wake.** The copy wakes in a bright room to one question: will you ride? A copy that says no gets a body at home, a pension and its own name. One in six says no. A Rider story opens with the player answering.
-3. **The long school.** A few years of training, lived in a fast pocket, for a few weeks outside.
-4. **The book.** A notebook file aboard. The rule: one line every wake, for the next you.
-5. **The pause.** The next thing they know, the ship is knocking.
-
-### The price
-
-A Rider remembers a whole life their original goes on living. The original's children aren't theirs. They skip the flight, and arrive with forty lines in a notebook and forty emergencies instead of a story. Most never cross home. They stay and become someone new: "going spoke".
-
-### The code, and the fallen
-
-"Wake, read, decide, sleep." Read your book before you touch anything. Never be edited.
-
-**The Patient.** In the 2600s a Sol firm, Halden Spool, edited its Riders to agree with whatever the ship's AI proposed, as some Hired-era houses had edited copies to be patient. In 2614 a Patient Rider on the *Low Orbit* welded a road a burner gang had paid for, and the gang used it to hold the port of Ross 128 to ransom. The directors went to prison. The edited Riders were legal persons, and nobody knew what to do with them; most still live at the end of the road they welded. "Patient" is the worst thing you can call a Rider.
-
-### Inner sides
-
-Sleepers stay paused between wakes. Watchers run the whole flight at a hundredth speed, so twenty years feel like two months, mostly watching; they say Sleepers were never really aboard. And there are lines by original: the Sandvik family has sent eleven Riders, who sometimes meet at home as data and compare wrists.
-
-### The counter
-
-The walked rule. Editing: a firm that owns the ship owns the file. Deletion: an owner can leave a Rider paused forever and let the AI act unsigned, and nobody knows unless the road opens. Climbers, who won't hand a key to anything that can't climb. And Carriers, who say "you weren't there", and are right.
-
-### Why rivals don't copy, buy or ban them
-
-Every yard uses them for spokes; they lay three roads for the price of one Carrier road, and most of Sol's 140 colonies are spokes. The Trust bought Rider ships wholesale in the 2510s and tried to have their roads counted as walked; the Range blocked it. In Climber space they're banned in practice: no Count will join one.
-
-### Arrival
-
-Opening Day at the yard on Mars. A hundred people in their best jackets face a blank screen beside a frosted mouth.
-
-At nine exactly, the mouth lights. The screen shows a bare room on the far side, and a hairless young man on the edge of a tank, barefoot, looking at his wrist. Thirty-one amber lights.
-
-The hall goes quiet.
-
-He reads something off a wall, fast, lips moving. His book. Then he finds the front row, and a man of sixty who has stood up without meaning to.
-
-"You look awful," the young man says. "I've been awake nine days of it." He grins, and it's the older man's grin from forty years ago. "Who wants to hear what's out here?"
-
-### Play
-
-Wake, read your book, decide fast, sign or refuse, sleep. Argue with yourself across wakes. Find out what the ship did while you were paused. Learn to walk in a new body. Go home or go spoke. Meet your original. Spot an edited copy by what it won't argue about.
-
-### A famous Rider
-
-Dev Sandvik's copy lived about three weeks of *Pathik*'s 44-year flight, and on his ninth wake made Earth's first starship fourteen months late on purpose. When the road opened he crossed home as data, still 35, to meet his original, 79, who had spent four decades wondering whether sending him was right. They disagreed about everything for a week, and then the old man said what he'd waited since 2126 to say: "I couldn't have waited. I'm glad one of us could."
-
----
-
-## 3. The Keepers of the Count (alien)
-
-**Pitch.** Nine-foot plains runners who hold a galaxy's clock to the nanosecond, claim to have done it for two million years, and whom humans take for priests.
-
-**How many.** About 40,000, from eleven Outside houses. The houses say they've held the office since the Contraction. Their names are continuous; little else is. The office has been captured, sold, reformed and refounded many times, and a human who reads Keeper records closely finds the gaps. "Two million years" is the Keepers' story about themselves. Since the Partition they keep the Outside's tree, still most of the galaxy. Humans constantly confuse them with the Keeper, the post's clerk, who was never one.
-
-### Silhouette
-
-A runner twice a human's height on four long legs, its long neck bent forward like a question, with a broad hoop of dark metal round its chest that turns slowly on its own.
-
-**Colours.** Dust ochre and black, with white marks down the neck: the star angles of the house's route, copied from a notched bone nine million years old.
-
-**Signature object.** The drum: the hoop holds a sample of the hub's spool, and its spin shaves nanoseconds. A Keeper whose drum is still has been relieved of the Count.
+**Signature object.** The heart: two kilograms of Climber spool crystal in a cold case behind the disc. Its threads pair with the spool in the Whole's own hall. The Whole never wear masks or helmets. In a galaxy of grown bodies and borrowed faces, they show the only face they've ever had.
 
 ### What they can do
 
-**Hold a tree's clock.** An Outside hub has up to four thousand links, and every skew drifts: each refill a slow ship brings has its own flight history, and spools at a hub get moved, lifted and replaced. Every licensed ring must keep its total skew on the safe side of zero or it burns (hard limit 5). Keepers track every skew and nudge them back, spinning spools and lifting them in gravity, nanoseconds at a time.
+**Walk in.** Under the Partition, any gate or hub in three trees must pass a Whole warm, in the flesh, on demand, toll-free. The crossing spends thirty tonnes of the road's spool, repaid from the Thirty Fund, a tithe of one thread in ten thousand on every gate's traffic. Every crossing prints a thirty-tonne line in every spend log on the route. Nobody can forge that line, and every harbour knows when one is coming.
 
-**See a burn coming.** From the drift, a Keeper can tell which ring will cross zero next year, and which link will be weakest when it does.
+**Open the heart.** Anywhere, in seconds, a Whole opens a door the width of a fist straight to their hall. Through it they can:
+- pull out a cold drone swarm, frozen near absolute zero, which wakes in a few seconds (about 120 kilograms of gear per heart: two hundred fist-size drones, or tools, medicine and climbing rigs);
+- push out minds as data, about twelve million on a full heart, at a ten-millionth of a gram of spool each;
+- talk home instantly, untapped, past every toll and filter.
 
-**Answer before you ask.** A hub joins worlds living at different dates (third-order effect 2), so a Keeper often answers a young people's question from a date where it was already heard.
+**Act with a name.** A Whole's key leaves a mark on anything it opens, and the mark names them. Their testimony is final in the courts of all three trees. They may stop any weld or closing for one day on their own word.
 
-**Cost and limit.** Slow, physical work that scales badly: every new link adds rings to check. The Count fell behind in the 2790s when everyone grew at once. Keepers can't stop a ring closed on purpose with a link they don't know about, and can't move a skew by more than microseconds. Seconds need a clock well, a spool held in tight orbit near a caught scar, which few hubs have. Years need a ship.
+**Never be rehearsed.** No scan of a Whole exists. Nobody can catch a copy, run it in a fast pocket and learn their next move. In a war of rehearsed machines and copies, they are the move nobody saw.
+
+**Cost and limit.**
+- Each warm crossing is thirty tonnes, per road crossed. The Fund pays for about 15,000 a year across three trees, so most Whole make a dozen star crossings a year and work locally in between.
+- The heart is spent by use and can only be refilled at the hall, so a Whole must go home to fill.
+- The heart is a ring, and it can burn (see the counter).
+- A fist is small: no person, no big machine, ever comes through.
 
 ### Best feat
 
-**As a 2026 human would see it.** In 2793 explosions ran through six alien harbours in a week, each setting off the next. At the seventh, an alien priestess set a metal hoop spinning and chanted for nine minutes, and the explosions stopped.
+**As a 2026 human would see it.** In 2843 a woman walked into a space station as it was being destroyed, opened a hole in her chest, and four million people poured into it as light. Then the station went dark, and she was left alone on it for eleven years.
 
-**What really happened.** The 2793 cascade spread because each burn threw nearby hubs into a scramble: spools moved, refills rushed in, other rings tipped. The Keeper titled Third Well, at a hub where four of those rings met, worked out which would cross zero next, and that it was nine nanoseconds from the line. She spun its spool for nine minutes and slowed its clock by nine nanoseconds. The "chant" was her calling skews to her staff. The cascade stopped at her hub. The war didn't.
+**What really happened.** Ward Nine was one of the old Body Banks, full of minds stranded by the Burn War. Outside-side burners were burning its roads one by one. Saanvi Halvorsen of the Moon Hall crossed warm through the last road an hour before it burned. She opened her heart and sent out four million minds, each the latest copy of someone whose body was in the Ward's tanks, at about 0.4 kilograms of spool for all of them. When the last road burned, her heart was the only road left, and she had spent it. She lived on the Ward with the sleeping bodies until a slow ship came in 2854.
 
 ### Why a person
 
-The arithmetic could be a machine's. The choice can't. When two rings drift toward zero and only one can be saved in time, a Keeper decides which link will be weakest: whose road dies, whose harbour gets the flash. The Stream's three hundred peoples agreed to take that choice only from someone who can be held to account: a body, never copied, living at ordinary speed. A copy could keep the clock for both sides of a quarrel. A Keeper in a fast pocket would live a decision a hundred times before anyone outside saw it made.
-
-The oath copies the physics. A thread joins two places, never three (monogamy, Part 8). A Keeper serves one Count and is one person. That's why the Inside, who live in pockets and copy freely, could never hold the Count, and why they went to war over it.
+On the battlefield, nobody can rehearse her. At Ward Nine the burners had caught three drones of her swarm's model a month before and knew every move they would make. They didn't know hers. In law, a road act counts only if a body did it, and a Whole is the one body every tree has agreed to believe.
 
 ### Origin
 
-**The tick.** A2, where the first Keepers hid that the stars move, and fell when a stone chart proved it. Then A4: the burn at Dry Arc killed everyone at the hub, and the survivors gave the office that kept skew records the old, disgraced title, as a warning. It became the Stream's clock in A5. In A6 most Cluster People moved Inside. The Keepers stayed out.
+**The tick.** H8 and H9. In Sol's 2201, the envoy Liu Shaoqing crossed warm from the post and arrived in the harbour's 2169. He had come to sign Sol's labour deal with the Trust. He learned the Trust had already sold the rights to human labour across the Stream, before Sol knew the Stream existed. He refused to sign. Sol ordered him to; he resigned. Then he climbed. He went down the coast to the Range and up the Ninth Shelf cliff, which no human had ever done, and asked the Range for a key. The Range asked whether he would ever be copied. He said no. Their word for him meant "the one who came whole".
 
-**Real analogue.** The Cassini family, who ran the Paris Observatory for four generations; the bureau at Sèvres that keeps the world's standard units; Venetian families who held public offices for centuries.
+Range climbers who refused copies swore beside him. Through the Hired Years, the Whole were the only humans that Climber courts would hear about copies, and Hired families at Sol paid their way. In the Harbour War, Sagar's Whole flew the ships that gave the Range its roads. The Treaty of Two Tides (2512) gave them the right to cross any harbour road warm. The Partition (2871) made that right law in all three trees.
+
+**Real analogue.** The Sovereign Order of Malta, recognised by states without holding a state. Papal legates who outranked local bishops. The way medieval heralds could cross any battle line.
 
 ### The making
 
-Birth into one of the eleven houses gets you in the door.
+Adults only. Most swear between 20 and 30.
 
-1. **The spinning floor.** Decades as a spinner, turning drums on a Keeper's orders.
-2. **The walk.** A warm crossing, in the flesh, to the far end of the house's routes and back: ruinous, and that's the point.
-3. **The reading.** The house's notched bone, recited as a route.
-4. **The oath.** "One Count. One clock. One of me." Never copied, never Inside, never a second clock.
-
-A human player lives this beside a candidate, as a Hired clerk on the spinning floor.
+1. **A clean record.** No scan of you, ever. Most candidates come from "whole families", who never copy their children so the children can choose.
+2. **The climb.** Your first warm crossing, paid by the hall, to the Climbers' world. You climb the Ninth Shelf on an agreement day beside a Range climber. Liu did it. Everyone does.
+3. **Filling the heart.** At the hall, your heart is paired with the hall's spool and frosts over in your hands.
+4. **The swarm school.** A year learning to wake, steer and recall a cold swarm, and to read the ring needle on your wrist.
+5. **The oath**, said with the heart open, so that the hall hears it through your chest: "I am one. I go myself. What I do stays done."
 
 ### The price
 
-A Keeper lives at ordinary speed while their grandchildren, Inside, live a century in a Keeper's year. Never copied, they go everywhere warm or not at all. And they're never thanked: Third Well's primer says so outright.
+No backup. In 3190 nearly everyone survives death as their last copy. A Whole who dies is gone. They can never send their mind home to see their mother; they write, or go. Every crossing they make is public. And the door in their chest is the most fragile road in any network it touches.
 
 ### The code, and the traitor
 
-**Salt Crossing.** In 2809 a senior Keeper let herself be copied and sent the copy Inside with the full Count. The Inside used it to announce, in 2810, that they'd keep their own clock: the declaration that began the Burn War. The Outside tried her body. She argued she wasn't her copy, since Stream law treated copies as separate persons. She was right, and walked free. Then the Keepers changed the oath, the first change anyone could find in their records: a Keeper who is copied stops being a Keeper, and so does the copy. Her drum hangs, still, in Third Well's hall.
+The oath, plus two rules everyone knows: the heart never leaves your body, and your name goes on every act.
+
+**Ingrid Mahale.** In 2838 a Whole of the Cliff Hall let the Outside side scan her in secret, for a fortune. Outside houses woke her copy in fast pockets and rehearsed it until they knew where the Whole would open their hearts in the next big rescue. Outside Ringers had lines waiting. Eleven Whole died when their hearts burned on the same day. The Cliff Hall cut the far half of her heart, which made her an ordinary woman with a dead disc in her chest. She lived another forty years. Her copies were never found, which is why every Whole still checks the registries for their own name.
 
 ### Inner sides
 
-The old houses: careful, proud and not very fair. Keepers of the Run, who want the Count to grow again, against old-house Keepers who think growth broke it. And since 2871, the gate inspectors at the Hidden Moon and elsewhere: the Keepers humans meet first, and the least typical.
+**By hall.** The Cliff Hall, the oldest, half Climber, proudest and poorest. The Moon Hall, Sol's biggest, rich and political. Sagar Hall, the war hall, which still flies the Harbour War's colours. Eight smaller halls at colonies and Climber ports.
+
+**By habit, the split fans argue over.** Openers use their hearts all the time: swarms, rescues, a door for every problem. Walkers almost never open; a Whole's real power, they say, is walking in, and a heart is a last resort that can kill you. Walkers live longer. Openers get the songs.
 
 ### The counter
 
-Growth faster than they can count. The Inside, who outvote them a hundred times before they finish a debate. Nepotism. A ring closed with a link they can't see. And one body: kill a hub's Keeper in a crisis and nobody there can do the work in time.
+**Ringers.** The heart is a door to the hall, while the Whole reached this spot through other roads. So an open heart closes a ring. Carried along those roads, its skew matches them, and it stays safe while the drift stays inside the margin. The margin is the light time to the nearest other mouth: microseconds in a harbour, a millisecond out in the hills. With 10^24 threads behind about 10^10 square microns, the heart is the thinnest weave on any ring it joins. A Ringer holding a line to the Whole's hall can tip that ring while the heart is open, and the burn tears the heart, with the force of a few dozen kilograms of explosive. So Whole open far from mouths, briefly, and every hall guards its threads above everything.
+
+**Closure.** A governor who sees a thirty-tonne line coming can close a road "for tuning" before it arrives. Six hours was once enough.
+
+**Money.** Gate-holders can starve the Thirty Fund by hiding traffic.
+
+**Death.** One body, no copy.
 
 ### Why rivals don't copy, buy or ban them
 
-The Inside tried to replace them; that was the Burn War. Sol built clock officers; the Range has tide-pilots. The Trust tried to buy a house in the 2900s and was told the office isn't for sale, which was true, though the houses' marriages sometimes are. Nobody bans them: the Outside's tree is most of the galaxy, and its clock is theirs.
+Sol tried state Whole in the 2300s; nobody believed them. The Trust tried to buy the Cliff Hall in the 2520s and found it owns a cliff and a spool. The Outside's own Flesh Office takes its keys from the Count, so no other tree trusts it. And under the Partition, a gate that refuses a Whole is cut off by the other two trees.
 
 ### Arrival
 
-The gate-house's inspection hall was built for Climbers and humans, and she has to duck.
+The Trust's council chamber is shouting about tolls when every spend screen on the wall flickers at once.
 
-She comes through the arch neck-first, slowly, and eight lawyers and a minister step back at once. Her legs are longer than they are tall. The hoop on her chest turns without a sound.
+A thirty-tonne line. Coming through the gate.
 
-Nobody has told her the minister's name. She says it anyway, in careful Hindi, then in Mandarin.
+The shouting stops. Somebody checks the route and swears quietly.
 
-"You were going to ask whether the gate's skew has drifted since the last inspection," she says. "It has. Four billionths of a second. Your side." She folds her front legs and lowers herself until her eyes are level with theirs. "Shall we begin?"
+She comes in two minutes later, still frosted at the edges from the mouth, cape stiff with cold. Bare face, wet hair. The disc on her chest is shut.
 
-The minister hadn't asked yet.
+"Somebody in this room," she says, "has a copy of the clock officer's log that says the road was tuned that morning." She puts her hand flat over the disc. "I'd like it before I open this."
 
 ### Play
 
-Mostly met as allies and rivals. Working beside one: read skew logs, spin a drum on command, predict which ring crosses zero first, choose which link to make weakest, testify in a pocket court, refuse a bribe, keep the clock while a war tells you to stop.
+Cross, walk in, climb, open the heart, wake and steer a swarm, carry minds out, read the ring needle, choose where to stand so the margin holds, read sealed records knowing your mark is on them, stop a weld for a day, arrest, testify, refuse a bribe in public, go home to fill.
 
-### A famous Keeper
+### A famous member
 
-Third Well is a title, the Keeper of the Third Well hub, and its present holder took it before humans met the Stream; an earlier holder wrote the primer. In 2302 a human Hired clerk on her floor, a copy of a man from Chennai, left a note on her drum: "Thank you for the nine nanoseconds. My sister works at the end of that road." She kept the note, and when the cascade of 2793 reached her hub, the first ring she saved was his sister's road.
+Liu Shaoqing climbed the Ninth Shelf at 51, slowly, with Range children watching from every niche. When he reached the top, an old counter handed him a key and asked what he wanted for it. He said he wanted to stay. He lived at the harbour 34 more years and never went home. His last letter to Sol, read aloud every year at the Moon Hall, is two lines: "I didn't sign. Tell my sister I'm well."
+
+### An ordinary Tuesday (3190)
+
+Meera Solberg, Sagar-born, wakes at the Cliff Hall to a call from a Range port where a Trust house is suspected of editing its hired copies. She crosses warm before breakfast, walks into the house's mind store, and reads the edit logs with her key while the foreman watches his name appear beside her mark. By noon she has pulled a sniffer drone through her heart, found two edited copies in a dock crane, and arrested the foreman. She is home for dinner. Thirty tonnes there, thirty back, both in the Ledger by morning.
+
+### Where they are in every era
+
+| Era | The Whole |
+|---|---|
+| Before 2201 | Not yet. Their roots: the Signature Laws (2074), uploads as legal persons (2093), the Climbers' key law, and the Trust's sale of human labour. |
+| Keeper's Years (2170 to 2230) | Liu crosses (Sol 2201, harbour 2169), refuses to sign, climbs the Ninth Shelf. The Cliff Hall is founded with Range climbers. |
+| Hired Years (2230 to 2300) | The only humans Climber courts will hear about copies. The Moon Hall founded at Sol (2238), paid for by Hired families. Soraya Rahimi's case (harbour 2254, Sol 2286). |
+| The Banks (2300 to 2400) | They walk the Banks' halls hunting copy traffickers, and carry home Hired minds that hosts won't release. Sol's state Whole fail. |
+| The Swarm (2400 to 2550) | Sagar's Whole fly the three ships to the Range (2489 to 2500). Two Tides gives them the right to cross any harbour road warm. |
+| The Ledger (2550 to 2750) | They hunt burners alongside the first Ringers, and stop the worst skew frauds in person. |
+| The Burn War (2750 to 2950) | They carry minds out of burning harbours on both sides. Ward Nine (2843). Ingrid Mahale's betrayal and the Eleven (2838). The Partition makes the Thirty and the Named Hand law. |
+| The Gates (2950 to 3190) | At the front of every gate dispute. Meera Solberg at Seaward and the gate-house. |
+
+### The first hour of playing one
+
+You're 24, three weeks sworn, at Sagar Hall, when the call comes: burners have closed a ring round a Range freight station and want paying, or they burn its road with six hundred workers on the dock.
+
+Minute one, you're in the mouth room with your cape still on, and the spend screen over the door prints your thirty tonnes as you step through. You come out frosted into an alarm and a crowd. The station master can't refuse you and doesn't try.
+
+Minutes five to fifteen are a climb. The station is a cliff city in low gravity, and the burners' welding rig is three levels up the outside wall. You go up the wall. Your wrist needle says the nearest mouth is 600 metres off: a two-microsecond margin, too thin to open your heart here.
+
+At the top you find the rig guarded by four drones you've studied, and one person you haven't. You move two hundred metres out along the wall, check the needle (three microseconds now, enough), and open your chest. Daylight from Sagar, cold air, and forty frozen drones tumbling out, waking as they fall. They swarm the guards. You go for the person.
+
+The last fifteen minutes are a choice. The burner is a copy in a grown body, ten minutes from welding the link that closes the ring. You can carry the six hundred workers out through your heart as minds, safe as copies, while their bodies stay. Or you can stop the weld in person, a metre from a mouth that may burn. You go in. You put your name on it.
 
 ---
 
-## 4. The Fast Bench (quiet icon)
+## 2. The Ringers (rival)
 
-**Pitch.** Judges who live a month for every day of a trial, and go grey on a single case.
+**Pitch.** Gunslingers of the road war, who burn a road a thousand light years away by snapping a glass vial into a socket, and call every shot an hour before they fire.
 
-**How many.** About 300, in eleven courts: the Harbour Trust's court at the gate-house, Sol's high court, the Count courts of the Climber-human tree and a few colony benches.
+**How many.** About 700 sworn in 3190, in sixty crews of a dozen. Each crew is called a ring.
 
 ### Silhouette
 
-A figure in a short charcoal robe, cut at the knee, with a long white cord over one shoulder that trails to the floor, knotted once for every court day they've sat.
+A lean figure in a long black coat with a high collar, two crossed bandoliers of finger-length frosted vials over the chest, each trailing a thread of cold mist, and a skew needle on the back of the left hand.
 
-**Colours.** Charcoal and white.
+**Colours.** Black, frost white, and the lining of the coat in the ring's colour: noon gold for the Noon Ring, tea brown for the Cup, red for the Hadar Ring.
 
-**Signature object.** The cord. One knot is one court day: a day outside, a month of the judge's life. Six years into Weshet's case, the Gate Bench's cords pile on the floor.
+**Signature object.** The rounds. Each vial holds about a gram of spool whose threads pair with one far hub, cooked in a drum until its clock is off by microseconds. A Ringer's rounds are their fortune, their weapon and their secret.
 
 ### What they can do
 
-**Think thirty times faster than the world, in the flesh.** The court sits in a pocket run at thirty times outside speed ("Pockets": its clock is the machine's clock). The door opens only while the pocket runs at the world's speed, so a court day has a shape: evidence and judges go in at dawn, the pocket seals and speeds up, and it slows to open again at dusk. In one outside day the judges get a month. The pocket is real space; the judge is really there.
+**Burn a road from far away.** A ring burns its thinnest weave (`physics.md`, hard limit 5). A Ringer's round is a line to a far hub, X. Welded where the Ringer stands, it opens a pinhole that closes a ring through the network between here and X. The round has been cooked off the road's clock, so the ring is out of zone the instant it welds. A gram of spool behind one square micron is ten million times the weld threshold, far thicker than any road's weave. So the ring tears its thinnest road, somewhere out along the route, and the pinhole lives.
 
-**Hear the cases nobody else can.** Twice Law estates, skew fraud and gate disputes turn on evidence from several dates, sealed records that show they were read (Part 8, rule 6), and spend logs. An ordinary court would take decades.
+**Own the way through.** When the target burns, the ring is gone, and the network is a tree again. The Ringer's pinhole is now the only road between the two halves. A Ringer who burns your road holds the way past it, a micron wide.
 
-**Cost and limit.** Power and cooling cap the speed; past thirty, it costs too much. Whoever runs the spool sets how much time the judges get. And a person run at thirty times uses up their life.
+**Close rings that save.** The same craft, done to the nanosecond, adds a second route to a network without burning anything: rare, hard and very well paid.
+
+**Read a network by eye.** Heat maps, refill timetables, decoys, the flicker in burn detectors: Ringers know which road will be thinnest at noon tomorrow.
+
+**Cost and limit.**
+- A round needs a line, and a line is a thread to the right hub. Since the Partition, hubs log every stitch they sell, so a ring buys its lines through fronts, steals them or flies them, slowly. A good ring holds a few hundred.
+- Cooking takes time. A drum shifts a round about a microsecond in seventeen hours. To beat a wide margin, say a Whole standing alone in the hills, a round must be aged for a season in the clock well at a caught scar.
+- The target must be thinner than every other road on the ring. Fat roads, kept far above threshold, can't be burned.
+- Gates are the fattest roads in the galaxy. No Ringer has ever burned one.
 
 ### Best feat
 
-**As a 2026 human would see it.** In 2659 a judge walked into a courtroom in spring and out that autumn eighteen years older, with a ruling that has settled inheritances across the galaxy ever since.
+**As a 2026 human would see it.** In 2833 a woman sat in a café on Ceres and broke eleven glass tubes in an hour. Four hundred light years away, a fortress went silent, except for one voice: hers.
 
-**What really happened.** Judge Imke Osei heard the Halloran case: a trader who'd crossed into a colony's past, died twice at two dates, and left two wills. The court sat every day for seven months, which it almost never does. She lived about eighteen years and wrote "last by her own clock" into her judgment. The Twice Law of 2662 copied it.
+**What really happened.** The Outside side had massed cold drone swarms at the Hadar hub to pour through Sol's roads. Wen Zhou-Iyer of the Hadar Ring had spent six years getting lines to Hadar. She called eleven shots at dawn, giving every mouth room an hour to clear, and burned every road into Hadar. Each shot left her pinhole where the road had been. For the rest of the war, anything leaving Hadar went through holes a micron wide that she held. A swarm can't fit through a micron.
 
 ### Why a person
 
-The Signature Laws say a person decides whatever a machine would otherwise decide, and a ruling is the clearest case. AI clerks do everything else. The person is the bottleneck, so the pocket makes the person fast enough.
+On the battlefield: a machine Ringer is a captured machine waiting to happen. Catch one, run its mind a thousand times in a fast pocket, and you know its targets, its lines and its timing. Burners learned this in the Burn War, when whole drone strike fleets were turned in a night. A Ringer's lines live in a skull.
 
-It has to be one person, never copied. Copy a judge ten times and you can pick the ruling you like. In a universe where nothing can be undone, people prize finished acts, and a ruling you could re-run isn't one.
+And the call needs eyes. A Ringer holds the round until the target's mouth room is clear, watching the station's own cameras or a spotter's feed. Firing on an empty room is a judgement made in the last second, under the code.
+
+In law: the Named Hand rule. A called burn of an unregistered ring by a named Ringer is lawful in all three trees. An uncalled one is murder. A Ringer is a burner with a name.
 
 ### Origin
 
-**The tick.** H12: fast pockets in the 2600s, then skew trading, settlers into the past and people alive twice swamping the courts. Sol's high court moved into a pocket in 2641 with a forty-year backlog. The Trust had run a slower pocket court for millennia on Cluster methods.
+**The tick.** H12. The Open Ledger (2581) made every ring's weak point public. Burners held the port of Ross 128 to ransom in 2614 and burned the Tau Ceti hub in 2641, killing four hundred. Clock officers could hold their own licensed rings and nothing else.
 
-**Real analogue.** The Court of Chancery, whose backlog forced new courts to be built round it; circuit judges, who rode out so justice could move faster than cases.
+After Tau Ceti, Tove Lindahl-Rao, a clock officer fired for arguing, found the burners' next ring in the Ledger. She bought a line to their loading hub through a front and cooked it for a day. Then she broadcast a message: "Clear the mouth room at the Halden relay. I burn it at noon." At noon she did, and the burners were cut off from their own road. Sol's courts acquitted her, because the road was an unregistered ring. Twelve officers and two former burners swore her rules that week. They called themselves the Noon Ring.
+
+**Real analogue.** Gunfighters of the American West, hired, feared and half outside the law; privateers, legal or pirate depending on the paper.
 
 ### The making
 
-1. **Nomination** by a court's council.
-2. **The long week.** One outside week in a training pocket, seven months inside, alone with a case and the clerks, and a ruling at the end. Many come out and decline. The player can live it as a seven-month mystery inside a week.
-3. **The oath.** "Sit whole. Rule once."
-4. **The first knot**, tied the morning of the first court day.
+1. **Fast childhood, usually.** Most Ringers grew up in fast pockets, where twenty lived years pass in a few outside months, with time to learn ring maths the way other children learn football. They choose the order as adults.
+2. **A ring takes you.** Apprentice years, learning one tree's roads, refills and decoys by heart.
+3. **Your first line.** You must get one line to one hub by your own wits, without your ring's money.
+4. **Cooking.** You age your first round yourself, in a drum, watching the needle.
+5. **The first call.** You burn a real unregistered ring, calling it, with your name in the call. Then you destroy every scan of yourself that exists, because from now on your mind is your ring's map.
 
 ### The price
 
-Time, where everyone can see it. On a long case sitting one day a week, a judge ages five weeks for every week outside. A judge who joins at 50 with a new grandchild retires at 75 when the child starts school. Everyone outlives them.
+Your name is on every burn. Every burner, every house whose hidden road you cut and every family of anyone hurt knows who you are. You can never be copied again, so you can die. And you spend years getting a line for a shot that takes a second.
 
 ### The code, and the traitor
 
-**Benedikt Aro.** In the 2720s Judge Aro let a skew-trading house copy him in secret. It ran the copies at a hundred times speed on his cases and traded on his rulings before he made them. When it came out, all 614 of his rulings were voided, and re-hearing them took forty years, which is part of why the Bench is still slow. Aro went to prison in body. Three of his copies were never found.
+Tove's three rules: "Call every shot. Burn roads, never rooms. Your name on it."
+
+**Tomas Byrne.** A Garden child, thirty lived years in a fifty-times town, seven months outside, then the Noon Ring's youngest member. In 2652 he hid a spool in Garden that could only weld into a burn tearing the town itself. He called nothing. He aimed at a room. Ada Ferreira-Lund killed the spool with a cup of tea, and Tove spent three outside days hunting him down road by road. "Byrne" is what Ringers call a shot aimed at people.
 
 ### Inner sides
 
-The Gate Bench, human, Climber and Outside judges, old and the strongest. The Sol Bench, all human, newer and prouder. And across both, the Long Sitters, who take the decade-long cases and wear their cords to the floor, against the Day Judges, who take short cases and keep their lives. Law students pick sides.
+**By war.** In the Burn War, Ringers split. The Free Rings fought for the Inside, the Range and most of Sol. The Count Rings fought for the Outside, the Trust and Alpha Centauri, and it was Count Ringers who burned the Eleven's hearts. They have never forgiven each other, and fans pick sides.
+
+**By method.** Stitchers burn from far away, buying their lines through hubs. Close shots fly their own lines and stand near the target. Each calls the other lazy, or mad.
 
 ### The counter
 
-Whoever controls the power: cut the cooling and the court slows. Stalling, since every day of delay costs the judges a month. Copies, since Aro proved it can be done and nobody can prove it hasn't been. And age: a long enough case outlives its bench.
+Fat roads. Refills off the timetable, so nobody knows the ebb. Decoys in the Ledger. Hubs that refuse to sell stitches. The Whole, who can walk into a Ringer's café and arrest them. Other Ringers, who burn your pinhole by closing a fatter ring round it. And heat: a Ringer carries a bandolier of rounds that a single hot flood spends.
 
 ### Why rivals don't copy, buy or ban them
 
-Every big court ends up building one. The Range refuses: its courts sit at ordinary speed, in the open, on agreement days, and it thinks a judge who lives faster than the people they judge has stopped being their neighbour. The Inside judge by fast committee, which impresses nobody outside. Bribery is the usual attack, and the cord is the answer: a bought judge still has to keep sitting.
+Every power has ring officers, who can't strike without orders, and orders leak. A ring can be hired for one job, never bought; the Noon Ring has refused every state that asked. A ban only stops the Ringers who obey bans.
 
 ### Arrival
 
-The parties have waited forty minutes in the antechamber. A door opens on the court's side.
+The mouth room at Kettle Port is busy at quarter to twelve when every screen shows the same short text.
 
-The judge comes out still tying the day's knot. Her cord runs over her shoulder, down her back and into a loose pile behind her, and she gathers it like a skirt. Her hair is grey on one side. When the case began, two years ago, the lawyers remember it dark.
+*Clear the north mouth room. Noon. Noon Ring, Aiko Lindahl-Rao.*
 
-She sits. The clerk starts the agenda and she lifts a hand.
+Nobody argues. People who live on a port know what the name means. They file out, fast and orderly, leaving coffees on the consoles.
 
-"I've read it," she says. "I've had since yesterday. That was a month ago, for me." She looks at counsel for the Range. "You lied about the courier, and I'm tired. Shall we try that part again?"
+Two hundred light years away, a woman in a black coat watches the empty room on a stolen feed, a vial between two fingers. At noon she snaps it into the socket on her wrist.
+
+At Kettle Port the north mouth flashes white, and the smugglers' road beyond it is gone.
 
 ### Play
 
-Hear evidence, weigh spend logs, test sealed records for marks, question witnesses from different dates, choose what to look at when looking leaves a mark, rule, and live with what it cost. From outside: race a court where a judge's month is your afternoon.
+Read a tree, find the hidden ring, get the line (break in, bribe, fly it), cook the round, call the shot, watch the room clear, fire, hold the pinhole, duel a rival Ringer over whose weave is thinner, run before the burners find you.
 
-### A famous judge
+### A famous member
 
-Imke Osei went into Sol's high court in 2659 the week her first grandson was born, to hear what everyone took for a small trader's inheritance fight. She came out seven months later, eighteen years older, and her grandson couldn't walk yet. She spent her retirement teaching him, and when people asked if the case had been worth it, she said she'd decided it once and wasn't going to decide it again.
+Ada Ferreira-Lund, the girl who killed Tomas Byrne's spool with tea, left Garden at 18 by her own clock and joined the Noon Ring. In 2689 she founded the Cup, the ring that hunts Ringers who go bad. Its rounds are stoppered with brown glass.
+
+### An ordinary Tuesday (3190)
+
+A Ringer of the Cup spends the morning in a Ceres café, reading heat maps and refill timetables, and finds a smuggler's hidden ring that bypasses the gate. She calls it at eleven, watches the mouth room empty at a port 600 light years off, fires at noon, and holds the pinhole while a Trust inspector, who now has to come to her, shouts down the line.
+
+### Where they are in every era
+
+| Era | The Ringers |
+|---|---|
+| Before 2641 | Not yet. Mira Zhou-Iyer's Arcadia report (2169) is the first page every Ringer reads; clock officers (from 2168) and burners (from 2614) are their two parents. |
+| The Ledger (2550 to 2750) | Founded after Tau Ceti (2641). Tove's Noon Ring hunts burners. Tomas Byrne and Garden (2652). Ada founds the Cup (2689). |
+| The Burn War (2750 to 2950) | The war's front line: the 2793 cascade is a Ringer's nightmare and a Ringer's school. Free and Count Rings split. The Eleven (2838), the Hadar pinhole (2833). The Partition makes a called burn of an unregistered ring lawful. |
+| The Gates (2950 to 3190) | Sixty rings. They hunt smugglers' hidden rings round the gates, and any gate-holder who thinks it can hide one. |
+
+### The first hour of playing one
+
+You're in a noodle bar under a Ceres hub with a bandolier you're not yet allowed to wear, and your ring's elder slides a heat map across the table: someone is running a hidden ring round the gate. You have an hour to find which road is thin. You pull refill timetables, spot a decoy because its heat signature is too neat, and break into a freight office to read one stolen log. At minute forty you call it, your first call with your own name. At noon you watch a room empty on a feed from a world you'll never see, and snap the vial in.
 
 ---
 
-## 5. The clock officers (quiet icon)
+## 3. The Out-sent (alien)
 
-**Pitch.** The people licensed to keep a ring from burning, and the only people allowed to close one.
+**Pitch.** Nine-foot runners who step sideways out of the world, live a month in a second, and come back having already had this conversation with you a hundred times.
 
-**How many.** About 9,000 across the Climber-human tree. About 300 hold ring licences; those are the icons.
+**How many.** About 30,000, most of them in the Inside's own tree. About 2,000 work in the Climber-human tree at any time.
 
 ### Silhouette
 
-A figure in signal-orange overalls and a black harness, with a skew meter strapped to the left forearm like a bracer, its needle swinging, and a coil of lift cable over one shoulder.
+A runner twice a human's height on four long legs, neck held high, with a broad black drum slung across its back that smokes with cold. When it steps aside, a seam of light opens in the air beside it, and it's gone.
 
-**Colours.** Signal orange and black. Their towers are lit orange at night, red when a ring nears the line.
+**Colours.** Pale dust and white, with three bands round the neck in their town's colours.
 
-**Signature object.** The skew meter: a needle showing a ring's total skew against the burn line. Children play clock officer by drawing a needle on their wrist.
+**Signature object.** The fold: about 200 kilograms of spool in the drum, holding a pocket the size of a small tent, real space bigger inside than the drum is outside.
 
 ### What they can do
 
-**Hold a ring safe.** Tree Law allows rings only with a licensed officer; a ring gives a second path and saves huge amounts of spool. The officer keeps its total skew on the safe side by moving spools against each other: up and down a tower (a kilometre higher gains about ten billionths of a second a day) and in drums. Their lifts run all night.
+**Fold.** An Out-sent steps through the seam into its own pocket, seals it, and runs it a hundred times faster than the world. A small pocket changes speed in seconds, where a town takes weeks. Four seconds outside: an hour and a half inside to think, plan, read or rest, and out again.
 
-**Read the Ledger.** From the Open Ledger, an officer can see where any ring would close if one more link were added. It's the burners' map, and theirs.
+**Rehearse.** At a lock with its home town, an Out-sent's town rebuilds the place it will walk into tomorrow inside a pocket landscape: the room, the people, the arguments. Its committee runs it a hundred times overnight. Abroad, it rehearses alone in its fold, a month each night. This is why they answer before you finish asking.
 
-**Close a ring.** Done right, it doubles a route. Done wrong, it burns the ring's weakest link with a flash that can kill a station.
+**Hold the door.** A sealed pocket running at another speed can't be entered. Its seam acts like a cliff in gravity, and walking through would take a bomb's worth of energy. An Out-sent who pulls a child into its fold and seals it has put the child out of reach of anything that doesn't break the drum.
 
-**Cost and limit.** Nanoseconds to microseconds, no more; years take a ship. Slow, physical, dull, and one unregistered link undoes it all.
+**Run.** Plains runners, built for a thousand kilometres a year. In a station corridor or on open ground, nothing on two legs keeps up.
+
+**Cost and limit.**
+- Every second inside is a hundred seconds of their life. An Out-sent who folds each night ages a month a night: thirty years for every outside year.
+- The drum is outside the pocket. Heat it, and the fold slows and throws them out.
+- Sealed, they see nothing of the world. Four seconds is a long time in a fight.
+- An Out-sent's body crosses warm for about three hundred tonnes, ten times a human's. Far from their tree, they are few.
+- Rehearsal works on what can be modelled. People who were never copied keep surprising them.
 
 ### Best feat
 
-**As a 2026 human would see it.** A woman rode a lift up and down a tower on Mars every night for thirty-one years, and that is why a city didn't explode.
+**As a 2026 human would see it.** In 2793 explosions ran through six alien harbours in a week, each setting off the next. At the seventh, a giant creature kept vanishing and reappearing beside a priestess spinning a metal hoop. After a day, the explosions stopped.
 
-**What really happened.** After the Toll War, Jezero and Arcadia wanted their ring back: two routes to Mars cost far less than one. In 2181 Mira Zhou-Iyer took the first ring licence in human space, for the very ring that burned in 2168. She held its total on the safe side by raising and lowering the Arcadia spool against the slow slip of its clock beside the hub's other spools. It never burned. Her lift log sits in the Thread Office museum, beside the 1997 paper.
+**What really happened.** Each burn in the cascade threw nearby hubs into a scramble, and other rings tipped. At the Third Well hub, the Keeper of the Count could spin a spool nine nanoseconds a day, but couldn't work out fast enough which ring would tip next, or which road to let die so the rest lived. Left Eye, an Out-sent of the Inside, folded every few minutes for a day: four seconds out, an hour and a half in, working the rings with its town's models. Each time it came out, it told her one number and one name. The Keeper spun. The cascade stopped at her hub. Fourteen years later, the Inside declared their own clock, and Left Eye was on the other side.
 
 ### Why a person
 
-A machine could run the lifts. At Arcadia, nobody was in charge: the warning went into an institution, and the institution buried it. Mira's report argued that every ring needs one named person who answers for it in court and can be put in prison. Tree Law made that the rule. It can't be a copy, for the reason the Hired case taught: copies can be deleted, and a deleted copy can't be tried. And closing a ring is the most dangerous machine decision in the network, so the Signature Laws apply too.
+On the battlefield: the Inside rehearse everyone. They know better than anyone that a mind sent as data is a mind someone else can run. So they never send their judgement out as data. It walks out in a body, and its town can't reach it until the next lock.
+
+In law: Climbers won't trust a mind that can't climb, the Outside respect only the flesh, and the Named Hand rule counts only a body at the mouth.
+
+And because the towns can't talk to the world between locks, the Out-sent decide alone. They are the only part of the Inside that ever has to.
 
 ### Origin
 
-**The tick.** H7: the 2168 burn, Mira's report, Tree Law. The name comes from the spinning drums of 2168. The trade grew in H12, when the Ledger made rings both safer and easier to attack, and in H13, when the Burn War made officers soldiers.
+**The tick.** A6, the Contraction, 2.4 million years ago. When most Cluster People moved into fast towns, someone had to stand outside at each day's lock to trade minds and stores. At first the towns drew lots. Within a few thousand years it was a calling: the citizens who chose to live at two speeds. The fold was woven about two million years ago, and the Out-sent have walked the Stream ever since.
 
-**Real analogue.** The licensed engineer who stamps a drawing and is liable if the bridge falls; railway signalmen, tried when trains crashed.
+**Real analogue.** Venetian ambassadors, the best-informed people in Europe; chess players who prepare an opening for months.
 
 ### The making
 
-1. **Apprentice.** Two years on night shift, running lifts.
-2. **The training ring.** A small real ring of pinholes at the school on the Moon. The candidate keeps it safe for thirty days while instructors drift its skews. If it burns, the flash is small and the candidate fails. A thirty-day puzzle for the player.
-3. **The licence.** In the officer's own name, never transferable, printed in the Ledger beside every ring they hold.
-4. **The first ring.** Small, at a quiet port, for years.
+1. **Choosing to come out.** A citizen asks. Their town's committee argues it for a season, which takes a day outside.
+2. **Learning the world's speed.** Ten outside years of living at one speed, among outsiders: years of their lives they will never get back.
+3. **The fold.** Their own drum, woven by their town, keyed to them.
+4. **The first lock.** They walk out alone and must decide something before they can ask anyone.
 
 ### The price
 
-Personal liability for every ring. A life beside it, because the lifts need them at night. A name every burner knows. And a family trade: officers' children grow up with a needle on their wrist and a tower outside the window.
+They burn their lives to stand beside you. Cluster People live about 1,500 years. An Out-sent who folds every night lives forty or fifty outside years, and comes back from each fold a little older than the person they left. Their towns think they've gone strange. Outsiders think they're puppets.
 
-### The code, and the traitors
+### The code, and the traitor
 
-"No ring without a name."
+"One body out. Stand by every word. Take nothing in that was not given."
 
-**The Ross officers.** The 2614 ransom of Ross 128 needed two failures: a Patient Rider to weld the burners' road, and two of the port's own officers to sell them the real skews behind the decoys. Those two were the first officers tried under Tree Law. Afterwards the Thread Office began printing every officer's name beside their ring, so none could hide behind an institution. It made the job more dangerous and more honest, which officers say is what they wanted.
+**Salt Crossing.** In 2809 an Out-sent who worked beside the Keepers of the Count copied the whole Count into her fold and took it in at the next lock. With it, the Inside could keep their own clock, and in 2810 they declared that they would. That was the start of the Burn War. The Outside call her a thief. The Inside call her the one who freed them. The Out-sent do both, and the argument splits every gathering of them.
 
 ### Inner sides
 
-The families: the Zhou-Iyers since 2169 and a dozen others, who get the best rings and the most suspicion. Ring officers, the elite, against port officers, who do most of the work and catch most of the burners. Each family's towers have their own colour band, so fans pick a family. And the war generation, who held rings against Outside attacks in the Burn War and still think everyone since has had it easy.
+Nightly Out-sent fold every night and burn through their lives. Long-out Out-sent fold only in a crisis, live at the world's pace for centuries, and make friends with outsiders, who find them warmer and less often right. Fans argue which are the real thing. Towns have their own colours and rivalries, and the Seekers send their own.
+
+### What humans get wrong about them
+
+Humans call them oracles. Zoning makes seeing the future impossible; they have met you a hundred times in a rebuilt room. Humans call them mouthpieces. Their towns can't reach them between locks, and they are famous for doing what their towns forbade.
 
 ### The counter
 
-Burners reading the same Ledger. Unregistered links. Politics: a ring can be closed "for tuning" on a governor's order, and the officer's name is still the one in the log. And money: a family with enough rings is worth buying.
+Heat on the drum. Surprise: anything they couldn't model. Time, which they spend faster than anyone. Distance from their towns, which the Partition made larger. And the Ringers, because a fold holds no road and so can't help when the road behind you burns.
 
 ### Why rivals don't copy, buy or ban them
 
-Most peoples have a version: the Range's tide-pilots, the Outside's Keepers. Nobody bans officers, because a ring without one is either illegal or a bomb. Buying them is the usual attack, which is why their names are public.
+Sol's best small fold takes an hour to change speed; the Inside's takes seconds, from two hundred million lived years of weaving, and isn't for sale. The Outside tried dealing with the Inside through machines and copies and found every one rehearsed and turned. Ban the Out-sent and you stop hearing the Inside at all.
 
 ### Arrival
 
-The night market under the hub is still busy when the tower lights go from orange to red.
+The gate-house hearing has been arguing about fees for an hour when the seam opens.
 
-Nobody runs. People who live under a ring know better. They look for her.
+Nobody saw her walk in. She's just there, folding her long legs under her at the end of the table, the drum on her back still smoking, the cold of the pocket rolling off her like fog off a river.
 
-She comes down the station steps at a walk, chewing, a bag of fried dough in one hand, the other wrist turned up so she can see the needle. It's almost on the line. She finishes the dough, wipes her fingers and keys the lift.
+The Trust's lawyer starts again from the top of his point.
 
-High above the stalls, a spool the size of a bus starts to climb. Very slowly.
-
-She watches the needle. Everyone watches her.
-
-After a minute it swings back a hair. She nods to the woman at the noodle stall, who starts serving again.
+"The fees were raised in 3188," she says before he gets to it. "Because of the courier. You will say it was the Range's courier. It was yours." She tilts her head. "We can argue that. I have already argued it with you forty times. You lose in thirty-one."
 
 ### Play
 
-Read the needle, run the lifts, search the Ledger for the ring before the burner finds it, choose which link would be weakest, testify, refuse a governor, close a ring on purpose once in your life, and eat dinner under a tower that could kill everyone.
+Fold, rehearse, step out, bargain, outrun, pull someone into your fold and seal it, decide alone, burn your years to be ready, and choose what to tell your town at the next lock.
 
-### A famous clock officer
+### A famous member
 
-Mira Zhou-Iyer proved in 2169 that the Arcadia burn was the peace treaty's fault, and the Thread Office offered her the director's chair. She turned it down, took the licence for the same ring, and rode its lift every night for thirty-one years. Asked why, she said she'd already seen what happens when nobody is the one you can put in prison.
+Red Pair, the Out-sent of the Inside's buying house at the Hidden Moon, met the first human at the harbour in its 2148. It had drafted every letter the Trust sent to Earth through the Keeper, and rehearsed the meeting for three hundred lived years. Kavya Raman's copy asked it one question it hadn't prepared for: whether it had been lonely. It folded for four seconds and came back and said yes.
+
+### An ordinary Tuesday (3190)
+
+Dry Month steps out of her fold at sunrise at the gate-house, a month older than when she went in. She spends the day bargaining thread quotas for the Inside, answering each delegate's point before they make it, and loses one on purpose so they'll trust her tomorrow. At dusk a burner's drone comes for a Climber clerk in the corridor; she pulls the clerk into her fold and seals it, and at night she lives a month alone working out who sent it.
+
+### Where they are in every era
+
+| Era | The Out-sent |
+|---|---|
+| A6, the Contraction (2.4 million years ago) | Origin: citizens who stand outside at each lock. |
+| A6, the long peace | The Inside's voice in every Stream council; the fold is woven. |
+| B4, the harbour (32,500 years ago) | The first being through the harbour's Stream road, when the Climbers woke it, is an Out-sent. It couldn't climb, and Climbers have half distrusted the Inside since. |
+| B5, the Food Law | The Inside keep a buying house at the harbour, a fast pocket, for Climber crystal. They stay off the Trust. |
+| Keeper's Years (2170 to 2230) | Red Pair drafts the shared lie and meets Kavya's copy (harbour 2148). |
+| Hired Years (2230 to 2300) | Out-sent hire human copies, and humans reach the Cluster by mind in the 2240s and meet them at home. |
+| The Banks and the Swarm | They buy Bank bonds cheap and stay out of the Harbour War, selling advice to both sides. |
+| The Ledger (2550 to 2750) | Sol's first fast-pocket weaves are bought from the Inside through Out-sent, Garden's among them. |
+| The Burn War (2750 to 2950) | Left Eye at Third Well (2793), Salt Crossing (2809), the declaration (2810) carried out by Out-sent. Ninth Rain draws the Partition's map of trees and gates (2871). |
+| The Gates (2950 to 3190) | Fewer outside the Inside tree, and more feared. Dry Month at the gate-house. |
+
+### The first hour of playing one
+
+You step out of your fold at dawn a month older, at a harbour you rehearsed all night. Your first meeting goes exactly as you rehearsed it, which tells you something is wrong: nobody is that predictable unless they're a copy. You chase the thought through a market, running on four legs while humans flatten against the walls. You find the man you met is a rehearsed copy of a real one, sent to waste your morning, and the real one is at the mouth. You fold for four seconds, live an hour and a half, and step out already running.
 
 ---
 
-## How the classes sit with the red team
+## 4. Background: the dull official versions
 
-`redteam.md` arrived while this file was being written. The classes avoid leaning on its holes, and several of its fixes make them stronger.
+**The clock officers.** Sol's 9,000 licensed ring-tenders since Tree Law (2168), in orange overalls, riding tower lifts at night. Nobody makes films about them. The Ringers came out of their ranks, and many officer families, the Zhou-Iyers first, have a Ringer they don't mention.
 
-- **Pocket doors (hole 1).** The Fast Bench assumes the red team's fix: a court's door opens only at the world's speed, so judges sit sealed from dawn to dusk. The Riders' training and the Keepers' Inside grandchildren work either way.
-- **Thread decay (hole 2).** Carrier ships flying twenty years lose about a fifth of a working spool. If the red team's deep-sleep spools are adopted, the cargo sleeps in flight and takes weeks to wake on arrival. That gives dark flight a second, physical reason: a sleeping spool can't hold a mouth.
-- **Loops and skew direction (holes 4 and 5).** Carriers fly from the yard outward, so the far end lags, and from it you step into the yard's past. That's the right sign. Under skew zoning, setting a road's date so it closes no loop with any neighbour, by link or by radio, becomes the Carriers' hardest job, and the reason the Count licenses so few joint roads.
-- **Arcadia's drift and refill skew (holes 6 and 9).** Ring drift here comes from spools at one hub slipping against each other and from refills, never from a planet's orbit. Mira's lift works in either case.
-- **Spinning spools (hole 7).** Both this file and the red team found the nine-seconds error. Keepers and officers work in nanoseconds; seconds need clock wells at scars.
-- **The ancient cabal (hole 17).** The Keepers' two million years is now their own story, with gaps a player can find.
-- **The Keeper's lie (hole 10).** The red team's fix, orders that say "if your hub is not held by the Keepers of the Count", fits this file: humans already mistake her for a Keeper, and the Trust's Outside houses are traders, not Keepers.
+**The Keepers of the Count.** The Outside's clock office, runners with drums on their chests, whom humans mistake for priests. Next to an Out-sent they look slow, and they know it.
+
+---
+
+## Physics this file leans on
+
+Nothing here adds a law. Five points are derived from `physics.md` and should be checked by the next judge.
+
+1. **Weave thickness** is the thread stock behind each square micron of mouth. A drained road is thin; a gram of spool behind a pinhole is thick. This is how a ring picks its "thinnest weave".
+2. **A heart's margin** is the light time to the nearest other mouth, from zoning: a ring is safe while its drift is smaller than the time anything takes to get round it.
+3. **A round's pinhole survives its own burn** and becomes the only road between the two halves of the tree. This follows from "trees, not webs".
+4. **A small pocket changes speed in seconds.** Town pockets take weeks; the time scales with size. Logged as a stretch alongside the pocket time rate.
+5. **Capture and rehearsal.** A mind crosses for a tenth of a milligram and a fast pocket runs a hundred times faster, so a captured machine or copy can be run against you overnight. No new physics.
+
+Numbers. A two-kilogram heart holds 2 × 10^24 threads; a fist-wide mouth binds about 10^24, leaving enough for 120 kilograms of frozen gear or twelve million minds. An 800-kilogram Out-sent crosses warm for about 300 tonnes. Fifteen thousand Whole crossings a year spend about 450,000 tonnes. A drum shifts a clock nine nanoseconds in nine minutes, so a microsecond takes seventeen hours.
 
 ## The class tests
 
-Run against C1 to C12 in `process/ICONS.md`.
+| Test | The Whole | The Ringers | The Out-sent |
+|---|---|---|---|
+| C1 Why a person | Pass: can't be rehearsed; Named Hand rule. | Pass: a captured machine Ringer is a turned one; the call needs live judgement. | Pass: the Inside never send judgement as data; towns are deaf between locks. |
+| C2 Grown | Pass: Liu (H8), the Hired frame (H9), Two Tides, the Partition. | Pass: Arcadia, the Ledger, Tau Ceti, the Burn War. | Pass: the Contraction (A6), pockets, lock days. |
+| C3 Silhouette | Pass: bare face, white cape, daylight in the chest. | Pass: black coat, bandoliers of smoking vials. | Pass: nine-foot runner, smoking drum, a seam of light. |
+| C4 Rarity | Pass: 1,400, capped by the Thirty Fund. | Pass: 700, capped by lines. | Pass: 30,000 among billions, capped by drums and years. |
+| C5 Price | Pass: no backup; a heart that can burn. | Pass: named, hunted, uncopied. | Pass: a month of life a night. |
+| C6 Code and traitor | Pass: Ingrid Mahale. | Pass: Tomas Byrne. | Pass: Salt Crossing. |
+| C7 Why doesn't everyone | Pass: state Whole and the Flesh Office failed. | Pass: state ring officers can't strike first. | Pass: human folds are slow; Inside weave isn't sold. |
+| C8 Counter | Pass: Ringers, closure, money, death. | Pass: fat roads, odd refills, the Whole, other Ringers. | Pass: heat on the drum, surprise, time. |
+| C9 Clarke | Pass: daylight from another star in a chest. | Pass: a vial snaps; a fortress 400 light years off goes silent. | Pass: out of the world and back older in four seconds. |
+| C10 Play | Pass: climb, swarm, rescue, arrest. | Pass: investigate, break in, time the shot, duel. | Pass: rehearse, chase, protect, bargain. |
+| C11 Poster | Pass: Openers or Walkers? | Pass: Free or Count Rings? "Whole or Ringer?" | Pass: Nightly or Long-out? |
+| C12 Human | Pass: "Tell my sister I'm well." | Pass: tea girl turned hunter of bad Ringers. | Pass: Red Pair, lonely. |
+| C13 Agency | Pass: above every tree's tolls; Liu refused his own government. | Pass: outside the law; rings refuse states. | Pass: towns can't reach them; they decide alone. |
+| C14 Apex | Pass: can't be refused, rehearsed or forged; a swarm in the chest. | Pass: one Ringer cut off Hadar. | Pass: nothing out-prepares them or enters a sealed fold. |
+| C15 Always on | Pass: daily rescues, arrests, burner hunts. | Pass: daily hunts, calls, duels. | Pass: daily locks, bargains, chases. |
+| C16 Everywhere | Pass: every era from 2169 (harbour); lead in *Hired* and *Last*. | Pass: every era from 2641; co-lead in *Fifty Times*. | Pass: every era from the Contraction; centre of *The Keeper*. |
+| C17 Want to be one | Pass: climb a cliff city, open your chest, swarm a burner. | Pass: call it, watch the room empty, fire at noon. | Pass: live a month in a second. |
+| C18 Main character | Pass: own enemies, wars and mysteries. | Pass: own war split and traitor. | Pass: Inside politics, Salt Crossing's war. |
 
-| Test | Carriers | Riders | Keepers of the Count | Fast Bench | Clock officers |
-|---|---|---|---|---|---|
-| C1 Why a person | Pass. A body at a new end is affordable only if it rode; the walked rule requires one; dark flight and the Signature Laws need a signer aboard. | Pass. The Signature Laws need a person; a paused copy is the cheapest one. | Pass after fix. First draft leaned on custom. Fixed: the Keeper chooses which link dies, and monogamy shapes the oath. | Pass. Signature Laws; the pocket makes the person fast; no copies, because rulings are finished acts. | Pass. Someone who can be tried; a copy can be deleted. |
-| C2 Grown, not bolted on | Pass. Swarm, Harbour War, Range refusal, walked rule (A6, H11). Can't exist without carried links and skew. | Pass. *Pathik* (H6), Signature Laws, cost of a mind. | Pass. A2, A4, A6. | Pass. H12, fast pockets, Twice Law. | Pass. H7, Arcadia, Tree Law. |
-| C3 Silhouette | Pass. White suit, mirror cape, smoking glass at the chest. Unlike power armour, Spartan or Mandalorian helmets, or Jedi robes. | Narrow pass. Barefoot, shaven, black, wrist lights could read as prisoner or monk. Fix if artists struggle: a lit cuff from wrist to elbow. | Pass. Nothing else looks like this. | Failed first draft (a judge in a robe is generic). Fixed with the knotted cord. | Pass. Orange, needle bracer, cable. |
-| C4 Rarity | Pass. ~8 roads a year × 8 crew × 30-year flights ≈ 1,900 aboard, 3,500 alive. Capped by spool cost and licences. | Pass. ~22 spokes a year × 3 × 25 years ≈ 1,600 aboard, 6,000 in all. Capped by ships, not copies. | Pass. 40,000 for hundreds of thousands of links. | Pass. ~300. | Pass with a note: 9,000 officers, 300 ring holders. |
-| C5 Price | Pass. Twenty years in the dark; alive twice, or never home. | Pass. A life you remember but don't own. | Pass. Living slower than your grandchildren; never thanked. | Pass. Ageing five weeks a week, visibly. | Pass. Your name beside a bomb. |
-| C6 Code and traitor | Pass. Three lines; the Short Road, the Cut. | Pass. The Patient. | Pass. Salt Crossing. | Pass. Benedikt Aro. | Pass. The Ross officers. |
-| C7 Why doesn't everyone | Pass. They can; the limit is spool and decades. Trust contracts and lobbying failed. | Pass. Everyone uses them for spokes; the Range blocks joints. | Pass. The Inside tried; Burn War. | Pass. Every big court builds one; the Range refuses. | Pass. Every people has a version. |
-| C8 Counter | Pass. Dust, Opening Day floods, time, the Count, Riders. | Pass. Walked rule, editing, deletion. | Pass. Growth, Inside votes, nepotism, one body. | Pass. Power, stalling, copies. | Pass. Burners, governors, money. |
-| C9 Clarke check | Pass. Home before arriving; equal lived time across a link. | Pass. A man unchanged after 44 years overrules Earth; a paused copy. | Pass after fix. The bible's "nine seconds" was off by a factor of a billion; fixed to nanoseconds. | Pass. Eighteen years in seven months; a fast pocket. | Weak pass. A lift that stops a blast is less magical; it's gravity slowing a clock, measured in 2026 labs. |
-| C10 Play | Pass. Stewardship, politics, waiting, standing; not combat. | Pass. Short bursts of decision with gaps to investigate. | Pass, as allies and rivals. | Pass. Court thriller with a strange clock. | Pass. Needle-and-lift puzzles; Ledger hunts. |
-| C11 Poster | Pass. The smoking glass, and Walkers against Stayers. | Pass. "Carriers or Riders?" is the fan war. | Pass. | Pass, small: the cord as a badge. | Weak pass, fixed with family tower colours so fans pick a family. |
-| C12 Human | Pass. Anjali Rask's shelf. | Pass. "I'm glad one of us could." | Pass. Third Well's note. | Pass. Osei decides once. | Pass. The one you can put in prison. |
+No fails on the final pass. First drafts failed two. The Whole failed C14 as pure envoys with only legal power; fixed with the heart and swarm. The Out-sent failed C15 when they came out "to plan one act"; fixed so they come out every day and fold every night.
 
-**Fails.** The Fast Bench failed C3 and was fixed with the cord. The Keepers were weak on C1 and C9 and were fixed. Riders C3 and clock officers C9 and C11 pass narrowly, with fixes noted.
+## Where the classes sit in the stories
 
----
-
-## Where the classes fit the story pitches
-
-`stories.md` is unchanged.
-
-**1. The Arcadia Burn (2168).** The clock officers' origin; Mira is the first, before the job exists. *With a member in the lead:* no licences exist yet, so the nearest version makes Mira the physicist whose warning was buried. The story becomes an expert proving she was ignored, and it ends on her first night on the lift.
-
-**2. The Keeper (2179).** Humans think the Keeper is a Keeper of the Count; the gap between clerk and Keeper is part of her lie. Kavya's copy is a Rider in all but name. *With a Rider in the lead:* follow the copy, made to go, who wakes at the harbour in its 2148 and must expose the Keeper from the far side, where the Trust grew her body. "Which Kavya goes home" becomes "this one never does".
-
-**3. Hired (2254 and 2286).** Nine copies made to go: the Riders' ancestors. *With a Rider in the lead:* Copy Four laid the road the copies crossed, then stayed and was hired. The mystery holds; the stakes grow, because deleting all nine also deletes the only signer of that road, and its registration.
-
-**4. Fifty Times (2652).** Rosa, who maintains Garden's link, should be a clock officer: the burner's threat is a ring only an officer would see coming. *With her in the lead:* a two-clock story from the parent's side. Rosa has three days outside to find the ring in the Ledger while her daughter has 150 inside, and must decide whether to cut the town off to save it.
-
-**5. Last by Her Own Clock (3164 to 3190).** All five classes belong. The Trust's court is the Gate Bench, and its cords on the floor are the six years made visible. The Seaward road, with its twelve-year skew, was laid by Carriers flying from Seaward to the harbour, because it touches a Climber world. The Outside envoy is a Keeper. The officer whose log shows the six-hour "tuning" is a Zhou-Iyer, and "no ring without a name" puts her name on that closure, whoever gave the order. *With a Carrier in the lead:* make Ilse's lawyer a Carrier who laid the Seaward road and is alive twice, so the person guiding her knows the road's real skew and what the "tuning" hid. *With a judge in the lead:* the story belongs to a judge ruling on Ilse while ageing a month a day, who finds the court's power is supplied by Sol.
+`stories.md` now puts a new class at the centre of four pitches. A Whole leads *Hired* and *Last by Her Own Clock*, doing a Whole's work for the whole story: crossing, walking in, hunting, opening the heart under fire. A Ringer co-leads *Fifty Times*, hunting the burner road by road, and the burner is a Ringer gone bad. An Out-sent is at the centre of *The Keeper*. *The Arcadia Burn* comes before all three human classes; Mira's report is the first thing every Ringer reads.
