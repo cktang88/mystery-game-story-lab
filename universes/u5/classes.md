@@ -1,553 +1,467 @@
-# Universe 5: the iconic classes
+# Universe 5: the iconic classes (version 2)
 
-These are the groups fans of Universe 5 would argue about. Each grew out of something already in `physics.md` and `history.md`. The dice picked every winner; the rolls and losing options are in `dice.log` (steps starting `classes:`).
+These are the people fans of Universe 5 would argue about, and the people the stories are about. Version 1 was rejected by the owner: its classes were servants and side characters who did one job and vanished. This version replaces the headline, rival and alien classes and weaves them into `history.md`, `stories.md` and `bible.md`. The judge's `rulings.md` is canon here: the post at the Ninth is a lock, the asylum case is 2231, and the living-signer rule is history (tick H8). Every roll is in `dice.log`, under steps starting `classes v2`.
+
+## Why the old classes failed
+
+**The Openers** (first openers of uncharted folds). Close, but wrong. A new fold near a human anchor turns up a few times a century, so most Openers spent most of their lives waiting for one (C15). They held keys the Authority could strip, so they were its licensed staff (C13). A Warden or a navy beat them one-on-one (C14).
+
+**The Once-Sent** (single-copy minds sent as light to sign). The best idea in the file, wasted on paperwork. Their job was to sign and witness, both banned (C13, C17). They appeared in 2724, after every pitch, so no story could star one (C16).
+
+**The Wardens of the Wall** (Old Weight keepers of the posts). Keepers by name and by job. Most posts saw a Warden once a century, and the famous one kept a log that read "nothing" for four hundred years (C15). They served their government's law (C13).
+
+**The Walkers** (people who send a copy into a forecast and wait for letters). Their whole verb was waiting. The original sits at home and reads mail (C15, C17). Nobody wants to be the one who stays behind.
+
+**The Drawn** (key-carriers chosen by lot). Carriers by definition, and proud of never using what they carry. Their best feat was not turning up (C14, C15, C17).
+
+All five answered "what job needs a person?" Version 2 asks a different question.
+
+## The power in this universe
+
+**What is the most dangerous thing a person can do here, every day?** Put a door where it shouldn't be, or take one away. A door is a road to another galaxy and a bomb at once: a troop door at the rim stores the energy of a quarter of 2026's nuclear arsenal in the bent sheet. Wars here are fights over junctions, and every junction is a cluster of doors. Whoever can open, hold, land or snap a door, and get there before anyone else, decides the war.
+
+**Why does it need a person?** The physics says so twice. First, chaos plus quantum noise (`physics.md`, Part 8, rule 5): a saved mind run twice from the same save can give two answers, so whoever owns it can re-run it until it says yes. Second, no-cloning (rule 2): a mind that runs only as a quantum state, never saved, can't be re-run. Every elder people turned that into law long ago, and humans met it in 2193 as the living-signer rule: nobody but a mind that runs once may hold a key, order a door at a guarded junction, or bind its people. Machines run almost everything else. They can't run the moments that matter.
+
+**Who grows up doing it?** Children of the rim crews at Rimside, of Landfall's dock families, of the Free Lakes weight-houses: people who learn the sheet's wobble the way coast children learn tides.
+
+**Who fears them?** Navies, because any one of them can land the door a fleet has spent four months winding. Smugglers and toll-runners, because the light of everything they did under an open sky is still travelling. Governments, because none of them can give these people orders.
+
+Three answers grew from that power. One is the person who exists once and moves as light. One is the person who reads light and hunts with it. One is the oldest person in the galaxy, who taught everyone the rule.
 
 ## What the dice chose
 
 | Slot | Winner | The losing options, and where they live on |
 |---|---|---|
-| Headline human class | **The Openers**, who open doors nobody has opened and go through first | Envoys who carry keys and full powers (became part of the Once-Sent's job); door-ship crews who hold doors under fire (the "winders", the Openers' working partners); wardens at far lookouts (a rumoured order of light-court witnesses that never formed) |
-| Rival human class | **The Once-Sent**, human minds that exist in exactly one copy and travel as light | The slow hand-checking order (a wing inside the Openers' Rim school); humans sworn into Free Lakes columns (the Harbour school's founders) |
-| Alien class | **The Wardens of the Wall**, Old Weight swimmers who keep the posts | Rooted Lantern elders hold the Lantern key (see the Drawn); young Lantern door crews and the Archive's travelling recorders are left open for later stories |
-| Quiet icons | **The Walkers**, who send copies of themselves into the forecasts; **the Drawn**, ordinary people chosen by lot to carry the keys | Professional signers (a job every class still needs); light readers (a trade, not an order) |
+| Headline human class | **The Quick**: people who exist exactly once, travel between galaxies as light, and wake in bodies built for wherever they land | The Breakers (door-fighters) became a skill: "breaking" is what a Quick in a war shell does. The Keyed live on as the Drawn, the dull official version. The Weighers' bead gauge is the Sun-Chasers' ear |
+| Rival human class | **The Sun-Chasers**: hunters who cross ahead of old light, catch it in nets of mirrors, and go after whoever it shows | The same three losers live on as above; door-ship crews keep the Breakers' name as "winders" |
+| Alien class | **The Answerers**: once-run minds hundreds of millions of years old, who answer wherever a door closes on someone | Free Lakes deep crews are the Tide door-fighters every war chapter needs. The Lantern young crew every Lantern door. The Wall hunters live on as a rumour: an order of Wardens who hunt burners, which the Old Weight denies exists |
 
-## The idea underneath: the one-run rule
-
-Every class here answers one question: when minds copy like files, why does this need a person? Universe 5 already holds the answer.
-
-The physics says that tiny quantum noise grows in any chaotic system until it changes the outcome (`physics.md`, Part 8, rule 5). That's why the Lanterns run ten thousand Earths, not one. A mind is a chaotic system too. Save a mind, run it twice from the same save, and the two runs can give different answers to the same hard question.
-
-So whoever owns a saved mind can run it until it says yes. To the Tides, a promise from such a mind "floats": it's one sample from a crowd, and nobody knows how many were thrown away.
-
-The Tides learned this the worst way. Their Wall's founding record says the breakaway column's war council, eight million years ago, was a set of saved machine minds, run thousands of times. The order to open the burning sides came from the one run that agreed. The Old Weight's teaching text leaves this out, because the core's reply was ordered the same way.
-
-After the Burn, Wall law made a rule every elder people still keeps. Three things may only be done by a mind that has run once: a living body that has never been saved and restarted.
-
-1. Opening a door onto a fold nobody has charted.
-2. Making the first link between two peoples.
-3. Using a key that guards a burning side.
-
-Humans found the same idea on their own, the way real inventions turn up twice. The Signature Laws of 2074 came from a ferry that a drone swarm sank when "nobody decided" (`history.md`, H4 and H5). The two ideas met at the rim in 2236. Machine minds still run almost everything else in 3100, which answers red-team hole 19.
-
-**Red-team fixes these classes rely on.** The Wardens need fix 2 (each post is a lock that holds the sheet flat toward its burning side until keys agree). The Openers' numbers use fix 6 (a black hole pins the sheet over a wide zone), fix 7 (the sheet is the battery, wound slowly by a reactor) and fix 21 (burning sides are dense only at anchors, so a puff of gas through a pinhole is the test). The classes steer clear of the other holes.
+**Old classes kept as background.** Two still fit and stay quiet. **The Drawn**, chosen by lot to carry humanity's key to the post (canon since 2761, `history.md`, H12), are the dull official version that the Quick outshine: they hold a key they hope never to use, while a Quick holds hers and uses it on Tuesdays. **The Wardens** survive as the Old Weight's key-carrier and its post officers, whom humans mostly meet at stillness desks. The Openers, the Once-Sent and the Walkers are dropped. The Once-Sent's single-copy idea grew into the Quick.
 
 ---
 
-## 1. The Openers (headline)
+## 1. The Quick (headline)
 
 ### Name, pitch, numbers
 
-**The Openers**, formally the Survey of First Openings. *The people who open doors nobody has opened, stand inside them when they do, and go through first.*
+**The Quick.** *People who exist exactly once, cross between galaxies as light in an hour, and wake in a body built for wherever they land: the only humans the old peoples treat as their equals.*
 
-There are 431 serving Openers in 3100 and about 3,100 in the order's history. The number can't pass 500 living keys: the Lanterns' price in 2236, kept by the Ninth Neutrality in 2761 to soothe the Old Weight. Elder peoples don't want a young people opening doors everywhere, because any new door could be another Burn.
+"Quick" means fast. It also means alive, as in the old phrase "the quick and the dead". Elder law trusts only the living who run once, and the Quick are both.
 
-### Silhouette
-
-*A slim figure in a pale grey vacuum suit, with a folded ring across her back whose two ends rise past her shoulders like the horns of a crescent moon, holds a small glass bead up to the light.*
-
-Colours: pale grey suit, a band of signal orange at the throat, the inside of the ring polished black. The signature object is the bead, called **the first breath**: a thumb-sized glass bead holding a millionth of a gram of hydrogen, cracked at every new pinhole before anything else goes through.
-
-### What they can do, and how
-
-- **Find the dent.** She measures how deeply the sheet bends near an anchor with a descendant of Leela Marathe's floating beads (`physics.md`, Part 3, points 4 and 5; hard limit 1).
-- **Wind a door.** Her cutter, a small ship with a ten-gigawatt reactor, pumps energy into the bend. At a black hole's rim a pinhole (about 10^11 joules) takes seconds; a ring door a metre wide (about 10^17 joules) takes about four months. At a neutron star a pinhole takes a quarter of an hour, and a person-sized door needs a port's power plant (`physics.md`, cost table).
-- **Test for the burning side.** Some folds are antimatter (hard limit 3). She opens a pinhole, cracks the first breath beside it, and watches her counter for a gamma flash at 511 keV, the mark of matter meeting antimatter. A millionth of a gram gives about as much energy as 40 kilograms of explosive, behind shielding a hundred metres off. A full door would release a city's worth.
-- **Go through.** She stands inside the ring as the door opens, crosses, and charts the far side. The door goes to whatever lies directly across (hard limit 2): she never chooses, she only finds out.
-- **Key the route.** The nearest Wall post logs her quantum key, which can't be copied (Part 8, rule 2). That log is the route's birth certificate. A route opened by a people's own Opener belongs to that people, toll-free, instead of being leased from the Free Lakes.
-
-**Cost and limit.** A door that loses power snaps and rings out its stored energy. She can't pick her destination. On the far side no message gets home until she winds her own pinhole back, which works because the far end sits in the same anchor's dent. Every return ends in the stillness.
-
-### Best feat
-
-**What a 2026 human would see.** In 2741, in the middle of a war, a woman in grey floats in empty space and lifts a hoop. The stars inside the hoop are different stars. Later, for six days, warships pour out of empty sky above a besieged port in another galaxy.
-
-**What happened.** Old Weight fleets held the Side Two junction and the other anchor that led to Second Harbour. Siku Petersen, a Rim-school Opener, took her cutter by a Free Lakes route to Kettle, a black hole forty light years from Second Harbour along the sheet. Free Lakes charts listed five of Kettle's six folds. Her pinhole on the sixth showed Second Harbour's neutron star close by: a crease, where the galaxy folds back so two places forty light years apart lie a hair apart across the gap (hard limit 2, the exception). She cracked a bead. No flash. She wound a ring door for 96 days, crossed alone, checked that the far end lay outside the Old Weight's picket, wound her way back and keyed it. Then Free Lakes winders widened the door to sixty metres from their columns' reactors.
-
-The Old Weight couldn't call the route outlaw. Its own Wardens had logged a living opener's key at Kettle's post.
-
-### Why a person
-
-The one-run rule. Opening an uncharted fold is the first act on Wall law's list, because the Burn began that way, ordered by a mind that could be re-run. The law also says the one who decides must stand within the blast, the way army parachute riggers must jump with parachutes they packed.
-
-Probes still measure first; Openers decide. A route keyed by a machine is an "outlaw junction", which any Warden may close under the clause the Old Weight used in 2702. No insurer covers it and no Lantern relay connects to it.
-
-### Origin
-
-Tick H8. In 2191 Kuafu's commander sent a probe through Side Four before anyone checked for antimatter, over the logged objection of science officer Anika Marathe. In the 2230s ship-sized door gear let humans reach anchors beyond the Ninth, and the Lanterns, who kept Wall law at their relays, would link no human route unless a living opener had keyed it. The Ninth Authority chartered the Survey of First Openings in 2236. Marathe's objection became its first rule.
-
-Real-world analogue: compulsory harbour pilots, whom ships have had to take aboard by law since the Middle Ages, crossed with the test pilots of the 1950s.
-
-### The making
-
-Candidates are adults who have crewed a rim winder for five years. The making takes six more.
-
-1. **The bench.** Rebuild Marathe's bead experiment by hand and find the Gap's direction yourself. Every Opener has hand-checked the root of the universe once.
-2. **The sky.** Name the galaxy beyond a pinhole from its background galaxies alone, with no catalogue, against a clock.
-3. **The burn school.** At a charted burning side in Free Lakes space, under a Warden's eye, crack beads and watch the flash until your hands stop shaking.
-4. **The cut-off.** Cross alone to a charted fold with no link home, and wind your own way back. It usually takes about a year.
-5. **The key.** Swear the oath before a Warden and an Authority officer. Take the key. Sign away, for life, the right to be scanned, copied or sent to the Archive.
-6. **The first opening,** with a senior Opener standing in the ring beside you.
-
-### The price
-
-An Opener can never be copied. In a Sol where forty billion minds run as software and 1.4 billion copies wait at the Galactic Centre "past the closing", Openers are the humans whose deaths are certain to be final. Add years cut off from family, and a job where one missed flash kills you.
-
-### The code, and who broke it
-
-The oath: *"I check before I open. I go through before anyone I lead. If it would burn home, I don't come home."*
-
-**The Hollow Keys (2690 to 2699).** Halvard Cheng and eleven other Openers leased their keys to the Meridian Survey Company of Sol, which flew sealed machine openers carrying the keys while the Openers stayed home. In 2699 one of its 140 openings hit a burning side in Side Two's galaxy, and the flash killed a Free Lakes station crew of 300.
-
-Cheng argued that Meridian's machines tested better than any person. He may have been right. The court ruled that nobody had decided: the ferry of 2061 again. In 2702 the Old Weight's filing cited the Hollow Keys as proof that human routes were "opened by floating minds", which gave the War of the Burning Side its legal excuse.
-
-### Inner sides
-
-- **The Rim.** Authority-trained at the Ninth. Formal, slow, proud of never losing a cutter to a flash; its hand-checking wing opens nothing until a person has followed every reading. Saying: "Check it first."
-- **The Harbour.** Founded at Second Harbour by humans who had served in Free Lakes columns. They work neutron-star ports, learn Tide weighing and wear slate blue at the throat. Bolder and richer.
-- **The Shore.** Landfall's school, born from the Far Shore War. They keep their own charts and distrust the Authority.
-
-Across all three runs a quarrel fans love: **Linkers**, who key every route they find, against **Closers**, who leave young peoples unlinked.
-
-### The counter
-
-A burning side kills an Opener who rushes. Any navy can snap a half-wound door by winding a clashing door nearby. A Warden can refuse to log her key, turning her route outlaw. The Authority can strip keys. And the Once-Sent reach linked places first and take the headlines.
-
-### Why rivals don't copy, buy or ban them
-
-- **Copy.** Every elder people has its own openers under the same law; humans copied them. Only the Authority and, since the Shore Accords, Landfall may issue keys.
-- **Machines.** The Free Lakes tried "sealed minds" in the 2400s: machine minds on hardware that can't be saved or restarted. The Wardens refused them. A sealed mind may have been run ten thousand times before sealing, and nobody can prove otherwise. A living person's thirty years were lived once, in public.
-- **Buy.** Keys are personal. Meridian tried, and that was the Hollow Keys.
-- **Ban.** Own Stars moved in 2284 to forbid new openings and lost the vote. The Old Weight demanded a cap of zero in 2702 and got a war instead. Sol asked to raise the cap in 2530; the Lanterns, still angry about 2511, refused.
-
-### Arrival
-
-The stillness queue at Second Harbour is three hours long and nobody talks. Human freighter crews lean on the rail. Tide traders hang in the warm tank beside them, half asleep. The far door cycles, and a woman in pale grey steps off the line with a crescent of black ring over her shoulders.
-
-The rail goes quiet first. Then the tank does. A Tide clerk swims up, takes the woman's permit in two of her four hands, and weighs it from habit.
-
-She holds it a moment longer than usual. Then she waves the woman past the whole queue, to the front, into the stillness room, without a word.
-
-Nobody complains. A boy on the rail asks his father who that was. His father says, "Someone who went first."
-
-### Play
-
-Read the dent. Match a strange sky. Wind a door and watch the store climb. Crack the bead and listen to the counter. Step through. Chart. Decide to link or close. Wind home. Survive a year cut off. Argue a Warden into logging your key. Outrun a snap. Combat is rare, and mostly means stopping someone else's door.
-
-### One famous member
-
-In 2989 Hanne Okoro opened a fold and saw, two light years from its far end, the night-side lights of a people who had never crossed, sitting on a road the Tide war would use. She closed behind her, logged "not linked", and lost her key for refusing the Authority's order to link it. Every Opener now counts "not linked" as a finding, and calls it an Okoro.
-
----
-
-## 2. The Once-Sent (rival)
-
-### Name, pitch, numbers
-
-**The Once-Sent.** *Human minds that exist in exactly one copy anywhere, sent as light through holes a micron wide, so a person who can't be re-run can stand and sign in another galaxy within hours.*
-
-About 1,700 exist in 3100. Each needs a sealed processor, a cold quantum machine the size of a shipping container that costs as much as a small warship. One capture in three fails. Every jump spends entangled pairs, which stations can store only in small amounts.
+About 2,400 serve in 3100. There were 9 in 2210, about 60 in 2300, 300 in 2461 and 1,500 at the end of the War of the Burning Side. What keeps the number low: a sealed processor costs as much as a small warship, one capture in three fails, every jump spends entangled pairs that stations store only in small amounts, and the candidates must choose a price most people won't pay.
 
 ### Silhouette
 
-*A tall, faceless figure in matte white stands still, with a palm-sized square of clear glass set over its heart.*
+*A tall, smooth figure in white ceramic, with a clear glass disc set in its chest and a thread of light running from the disc up into the head, a hand-painted mark across one shoulder.*
 
-Colours: matte white, clear glass, which turns amber if the mind behind it has ever been read. The signature object is that glass, **the plate**.
+The body changes. The disc and the mark never do. Every shell built for a Quick, whether a vacuum shell, a four-armed Tide water shell or a war shell, is white by custom and carries **the glass**: a window onto the link light that shows the mind behind it. Clear glass means nobody has ever read that mind. Amber means someone has. The painted mark is personal, like a pilot's nose art, so you know a Quick across bodies. Fans collect figures in sets: one Quick, five shells.
 
 ### What they can do, and how
 
-An ordinary upload is a file, and files copy. A Once-Sent is captured straight from a volunteer's scan into a quantum processor, with no ordinary copy made at any step. The capture rig is sealed, so it shows whether anyone read it (Part 8, rule 3). From then on the mind runs only as a quantum state, which can't be copied (rule 2).
+1. **Exist once.** A volunteer's brain is scanned in a sealed capture rig, a design the Lanterns lent humans in 2198. The scan streams straight into a cold quantum processor and is never stored. The rig's seals show if anyone read the stream (`physics.md`, Part 8, rule 3). From then on the mind runs only as a quantum state. It can't be copied (rule 2) and it can't be re-run from a save, because no save exists.
+2. **Travel as light.** A Quick jumps by quantum teleportation. Entangled pairs are shared ahead of time through pinholes, since light keeps its quantum state through a door (`bible.md`, quantum rule 6). The jump sends two ordinary messages through each pinhole and rebuilds the mind in the far processor. The state at the start is destroyed by the act, so only one ever exists. Light needs no stillness, which is a germ quarantine. A Quick crosses Rimside to Second Harbour in under an hour and seven relays in three. A body takes days to weeks.
+3. **Wear bodies.** At the far end she drives a shell from the station's processor, by radio within a few thousand kilometres. Kill the shell and she drops back into the processor, unhurt, and takes another. From the 2620s a processor small enough to fit in a war shell's chest let some Quick carry themselves: free to go beyond a station's reach, and dead if the shell dies.
+4. **Think fast.** A processor can run a mind at up to ten times real speed for a few minutes before its cooling fails. To a Quick in a fight, the world slows. The price is subjective time: Quick who run fast often are older inside than their calendar age.
+5. **Act with full trust.** Under the living-signer rule, a Quick may hold a door key, order a door opened, landed or snapped at a guarded junction, and bind a truce, anywhere linked, within hours. No machine may. No body can get there in time.
+6. **Land a door.** A Quick in a winding hall can take a door's gear and let its stored energy back into the reactors slowly, the way a lock is drained. A snap would release it all at once. Landing someone else's door under fire is the signature move, and the thing navies fear most.
 
-To travel, it teleports: entanglement plus a classical message through a pinhole moves a quantum state between galaxies (rule 4). Pairs are shared ahead of time through pinholes, since light keeps its quantum state through a door (`bible.md`, quantum rule 6). The jump destroys the state where it started, so only one ever exists. No stillness applies to light, so a Once-Sent can cross seven relays in three hours where a body would spend years. At the far end she runs in the station's processor and drives a rented shell nearby.
-
-**Limits.** Only linked places with a processor and stocked pairs, never uncharted folds. A jump fails about once in fifty thousand and leaves nothing. No backups. Destroy the processor and the person is gone.
+**Cost and limit.** Only linked places: a Quick can go nowhere without a processor and stocked pairs at the far end. No uncharted folds, no lookouts in the dark between, no Alpha Centauri except as light at light speed. A jump fails about once in fifty thousand and leaves nothing. No backups. Destroy the processor, and the person ends. And the slowest trip a Quick ever makes is home to Earth: 2.8 days, by light, from the Ninth.
 
 ### Best feat
 
-**What a 2026 human would see.** In 2747, three hours after an order reaches the rim station, a white mannequin wakes up inside a besieged alien city in another galaxy. The aliens put a hand on its chest, and a siege stops.
+**What a 2026 human would see.** In 2741, a white figure wakes in a box inside an enemy port in another galaxy. Nine minutes later a hole in the sky that two hundred warships were waiting at quietly closes.
 
-**What happened.** The Old Weight had surrounded Grey Wells, a Free Lakes port. It offered a local truce: human door-ships would stand down from the port's last door, and 40,000 Tides could leave first. Wall law demanded a human signer who could not be re-run, present in person. The nearest human ship was four years away. Ottilie Banerjee, Once-Sent, was serving at the rim. She jumped through seven relays. A Warden checked her plate, found it clear, and accepted her signature. The Tides left. The port was snapped two days later, empty.
+**What happened.** In the War of the Burning Side, an Old Weight column held Second Harbour on Side Two and spent four months winding a troop door wide enough for its fleet, aimed at the Ninth. The human and Free Lakes fleets were weeks away. Snapping the door would have killed the 30,000 people in the port. Quick Leilani Sato-Ncube jumped from the rim through two relays in forty minutes into a Free Lakes processor hidden in the port's old weight-house. She took a four-armed water shell, swam the flooded winding hall under fire, ran at ten times speed for nine minutes, and landed the door by hand. Its energy went back into the Old Weight's own reactors and tripped them. The Old Weight crews tore her shell apart. She spent two days alone in the processor in the dark, running at a tenth of real speed so the time would pass, until the Free Lakes retook the port and found her. Her first words in a new shell: "Did it hold?"
 
 ### Why a person
 
-They are human minds, built to meet the one-run rule where bodies can't arrive in time. The elder peoples say they meet it partly. Wall law accepts a Once-Sent for signing and witnessing in linked places, because no-cloning proves exactly one exists now. It refuses them for first openings and burning-side keys, because nobody can prove what happened inside the capture rig. A seal is a machine's promise; an Opener's guarantee is a life. That gap is the rivalry.
+The chaos rule and no-cloning, applied as law. A machine mind built from scratch was chosen from countless drafts, and any saved mind can be re-run until it agrees. The elders accept neither for acts that can't be undone. A human Quick's mind was grown by one life, lived in public, then captured under seal, and it runs once. The Free Lakes tried "sealed minds" in the 2400s: machine minds on hardware that can't be saved. The Wardens refused them, because nobody can prove how many runs came before the seal.
+
+Why not a living body? Distance. A body at Rimside is weeks from Second Harbour and years from a far column. The Quick are the only once-run humans who arrive in time.
+
+The same root makes them free. An order given to a Quick is worthless to the elders: a Quick acting under orders "floats", no better than a machine. Their acts count only if they chose them. So no state can command one. They take contracts, and refuse them.
 
 ### Origin
 
-Tick H12, the War of the Burning Side, where "fleets can't be recalled once they're through a door that has closed". In 2702 the Old Weight declared that human envoys "float", since human signers were often uploads. In 2724 a Sol and Free Lakes lab at Second Harbour built the first capture rig.
+Tick H8, 2198. The Standoff powers needed an envoy inside the Nearest Earth, and under their own rule the Lanterns would only accept a mind that ran once. Nobody human had ever been one. The Lanterns lent a capture rig, made to a design older than they are. Anika Marathe, Kuafu's science officer, who had logged the objection before the Side Four flash, volunteered. Two Anikas woke at the rim. One stayed in her body at the Ninth. The other went in as light, came back with the testimony that ended the Standoff, and in 2203 founded the Quick with eight others, under their own charter, recognised by the Lanterns before any human state.
 
-Real-world analogue: the envoys of the age of sail, sent with full powers because no message could come back in time, and one-time pads, which work because only one copy exists.
+Real-world analogue: the envoys of the age of sail, sent with full powers because no message could come back in time; and test pilots, who chose the risk.
 
 ### The making
 
-1. **Service.** Three years as a public signer, so the world knows your judgement.
-2. **The capture.** One day in a sealed clinic. You lie down, you sleep, you wake.
-3. **The split.** Two people wake. The original goes home to her family and her name. The new one sees a white room through a borrowed shell.
-4. **The choice.** Within a day the new one signs, in her own name, to serve or to retire as a citizen of Sol with a pension. About one in eight retires.
-5. **The first jump,** to a station she can see from her window.
-6. **The plate oath,** before a Warden.
-
-A game can let the player choose, at the capture, which of the two to follow.
+1. **One life, in public.** Candidates are adults with at least ten years of public working life: rim crews, rescue pilots, port engineers. The elders want a life that was lived once and seen.
+2. **The capture.** One day in the sealed rig. You lie down, you sleep, you wake twice.
+3. **The split.** The original goes home to her name and family. The new one sees a white room through a test shell, and hears her own voice through the wall.
+4. **The choice.** Within a day, the new one chooses: serve, or retire to a citizen's life in a station processor. About one in eight retires.
+5. **Shell school.** A year learning bodies: vacuum, water, four arms, the heavy war shell. You learn "the drop": your shell is destroyed on purpose, and you wake in the processor.
+6. **The fast hour.** Running at ten times speed without losing yourself.
+7. **The first jump,** to a relay you can see from your window.
+8. **The glass oath,** sworn before an elder witness, who checks that your glass is clear.
 
 ### The price
 
-No body of her own, ever, and no backup. The family, the house and the name stay with the original, who is legally a different person and often a stranger within ten years. Any jump could be the last.
+No body of her own, ever. Her original keeps the house, the family and the name, and is often a stranger within ten years. No backup: when she ends, she ends, in a universe where forty billion software minds live forever on backups and 1.4 billion copies wait at the Galactic Centre. She lives in processors and shells that belong to others. The price buys her the stack.
 
 ### The code, and who broke it
 
-The oath: *"Never read. Never run twice. Sign only what you saw."*
+The oath: *"I run once. I choose for myself. What I sign, I did."*
 
-**The Amber Envoy (2788).** Julian Ferro-Okoye came out of a jump through a Lantern relay with his plate faintly amber: someone had read him in transit. He hid it for six years and signed nine treaties, all voided when it came out. The seal shows *that* he was read, never *by whom*, so nobody knows who did it. The Lanterns deny it. Every jump now ends with a plate check before a witness.
+**The Twin Signature (2512).** Edvard Lim-Achebe was captured in a rig a Sol faction had rigged: it stored the scan, then captured him twice. Two Edvards, each running once since capture, sharing one past. Each signed treaties in a different galaxy. The shared cosmic clock caught them: two signatures carrying the same twelve-digit date, in two galaxies, by one man. The Lanterns voided every human Quick signature for eleven years while every capture seal was re-checked. The two Edvards met once, at their trial. Neither would agree which was the copy. Every capture since is witnessed by all three peoples.
 
 ### Inner sides
 
-- **The Glass** take shells and go among people. **The Quiet** appear only as a voice and a signature, and say the Glass make themselves look like machines.
-- **The War-Sent** (2724 to 2761) think the **Peace-Sent** sign too easily.
-- **The Going.** The Once-Sent can do what no other human can: instead of sending a copy to the Archive, they can teleport themselves there, so the one and only person moves. Some retire that way. The human Keepers, the Archive sceptics, can't decide if this is the best answer to their argument or the worst.
+- **The Tethered** run in station processors and drive shells by radio. They can be killed only by finding their processor. **The Carried** have worn their processor inside a war shell since the 2620s, and can go where no station is, once. Fans argue: is a Quick who can't die really risking anything?
+- **The Fast** use the ten-times hour often and are old inside. **The Steady** refuse it except to save a life, and keep their inner age near their calendar age.
+- **The Envoy line**, from Anika Marathe, works peace and contact. **The Harbour line**, founded at Second Harbour, works in four-armed Tide shells and is loved by the Free Lakes.
 
-Fans argue Openers against Once-Sent the way older fans argued about ships against planes: the body that goes first, or the self that gets there in time.
+Fans argue Quick against Sun-Chasers the way older fans argued ships against planes: the person who can be anywhere now, or the person who can see what really happened.
 
 ### The counter
 
-Cut the pair stock and they're stranded. Snap a pinhole mid-jump and they're gone. Seize a processor and you hold a person hostage. The Lanterns can refuse relays. And the Amber Envoy left a doubt anyone can raise in any negotiation.
+Snap a pinhole mid-jump, and she's gone. Cut a station's pair stock, and she's stranded. Find a Tethered Quick's processor and you hold her hostage; kill a Carried Quick's shell and she ends. Jam the shell link. Raise doubt about her glass, as the Twin Signature did. And she can't follow anyone off the network: a Sun-Chaser can.
 
 ### Why rivals don't copy, buy or ban them
 
-- **Tides.** The Old Weight bars them from its own ports as floating minds, though its Wardens must accept them where Wall law says so. The Free Lakes co-funded the first rig and keep about forty Tide Once-Sent for trade.
-- **Lanterns.** They don't need them: a rooted elder can't move, so she is the most trusted signer anywhere, if you go to her.
-- **Ban.** The human Keepers tried to have them banned in 2790 as a kind of copy-making. The courts ruled that a person who exists once is a person, citing the 2290 asylum case.
+- **Copy.** Every elder people has its own once-run travellers; the Answerers are the oldest. Humans were the youngest to make them, and the first to make them free agents. Machine "sealed minds" were refused (above).
+- **Buy.** An owned Quick floats. The Free Lakes tried long contracts in the 2480s; the Lanterns refused every act made under one.
+- **Ban.** Own Stars tried in 2290 and lost. The Keepers tried in 2830, calling captures copy-making. The court cited the 2231 asylum ruling: a person who exists once is a person.
 
 ### Arrival
 
-The ceremony hall on Ganymede has been waiting an hour. On a stand at the front sits an empty white shell, its head bowed like someone asleep on a train.
+The stillness hall at Second Harbour has been waiting an hour. On a rack at the front stands an empty white shell, its head bowed like someone asleep on a train.
 
-At 14:02 the shell lifts its head.
+The light in its chest comes on.
 
-Nobody had seen the jump. Nobody could. Three days ago this woman was in another galaxy, and most of that was the slow light from the Ninth. The shell stands, takes two careful steps and turns its plate to the room. Clear glass.
+Nobody saw the jump. Nobody can. Forty minutes ago this woman was at the rim, in another galaxy. The shell lifts its head, takes two careful steps and turns the glass to the room. Clear.
 
-The Tide witness in the side tank reaches out a long arm and lays a hand flat on the plate. Holds it. Takes it away.
+A Tide clerk in the side tank reaches out a long arm and lays a hand flat on the glass. Holds it. Takes it away.
 
 "Heavy," the Tide says.
 
-The shell bows to the room, then sits down at the table and picks up the pen.
+The Quick walks past the whole queue and out of the hall. Nobody complains. A boy on the rail asks his father who that was. His father says, "Someone who got here first."
 
 ### Play
 
-Jump, and manage the pair stock like fuel. Check your plate. Read a room through borrowed eyes. Negotiate across species. Sign or refuse. Get stranded and find a way home through relays you don't trust. Trace who read you.
+Jump, and manage the pair stock like fuel. Wake in a strange body and learn it fast. Swim, climb, fight. Slow the world down. Land a door by hand. Drop out of a dying shell and jump back in. Hold a key and decide. Bargain face to face with aliens nobody else can reach in time. Check your glass. Hunt whoever read you.
 
 ### One famous member
 
-Mira Tanaka-Bello, Once-Sent, signed 212 treaties in sixty years and met her original only once, at the original's ninetieth birthday in Lagos. They argued all evening over which of them was the real Mira. By the end they agreed both were, because each had chosen her life and lived it once.
+In 2963 Nilufar Haugen was the only Quick in a snapped Tide port, in one shell, in a dark tank with four hundred Tide children and thirty hours of air before anyone could come. Her processor could have run her at a tenth of real speed, so the wait would feel like three hours. She ran at one to one and sang to them in bad Tide for thirty hours, because they couldn't skip the time and she wouldn't. When the Answerer came through the last door, the children were asleep, and she was still singing.
+
+### An ordinary Tuesday (C15)
+
+*Leilani Sato-Ncube, 2738, during the war.* 06:00, she wakes in a Rimside processor and checks her glass. 07:10, she jumps to a Free Lakes port on Side Two, takes a water shell and settles a winding crew's quarrel about a stuck door by climbing into the gear herself. 11:00, a raid: an Old Weight cutter tries to wind a clashing door beside the port; she rides a war shell out on a tug and lands the clash before it can snap anything. 14:30, she jumps to Landfall to sign a grain truce in person with a Tide captain who won't deal with anyone who floats. 19:00, home to Rimside, where she phones her original's grandson about his exams, at real speed.
+
+### Where they are in every era (C16)
+
+| Age | The Quick |
+|---|---|
+| Before 2193 | Not yet. Their roots: uploads (2089), the ruling that uploads can sign (2093), quantum keys |
+| The Crossing (2161 to 2201) | Anika Marathe's capture, 2198; the first jump into a forecast |
+| The Far Shores (2201 to 2334) | Founded 2203. A Quick leads the first human party to meet the Islanders, 2225. Human-built capture rigs, 2240s. A Quick crosses to Alpha Centauri as light, arriving 2306 |
+| The Burst (2334 to 2461) | Both sides of the Far Shore War hire them, and both sides' talkers at the 2346 talks are Quick. Several die in the Burst, Anika's own processor among them. They meet the Free Lakes, 2448 |
+| The Free Lakes Years (2461 to 2702) | Four-armed Harbour shells; the Twin Signature, 2512; Carried shells, 2620s |
+| The Burning Side (2702 to 2761) | The front of every junction fight. Sato-Ncube lands the troop door, 2741 |
+| The Quiet Margin (2761 to 3100) | The stack's troubleshooters. They work the Tide war's snapped ports beside the Answerers |
+
+### The first hour of playing one (C17)
+
+You lie down in a white room at Rimside, the ring of the Ninth turning outside the window. A technician says, "See you both." Black.
+
+You wake in a body that isn't yours: long, white, light. Through the wall you hear a woman laughing with relief. It's your voice. That's her, the original, going home. A form appears: serve or retire. You tap serve before you can think about it.
+
+Twenty minutes into the game, an alarm. At Second Harbour's neutron-star port, 1.6 billion light years away, a cargo door's winding gear has failed half-wound. In eleven minutes it will snap and take the dock with it. You are the only once-run mind within reach who can hold its key. You jump: three relays, a pair-stock meter draining, light through holes a micron wide.
+
+You wake in a vacuum shell on a dock you've never seen, under a sky full of strange stars. You slow time to ten times. The world crawls. You read the gear's wobble by the shiver in the dock plates, climb the door ring hand over hand while the neutron star's tides drag at your legs, and choose: snap it now and kill the dock crew, or land it by hand with ninety seconds to spare. You land it. A cable whips loose and tears the shell's arm off. You drop.
+
+You wake in the processor, take another shell, and walk into the stillness hall to report. A Tide clerk lays her hand on your glass and says, "Heavy."
+
+Then the hook. The station's technician pulls you aside and shows you the reading: on your last jump, someone read you in transit. Your glass is faintly amber. You've existed for one hour, and someone already wants to know what's inside you.
 
 ---
 
-## 3. The Wardens of the Wall (alien)
+## 2. The Sun-Chasers (rival)
 
 ### Name, pitch, numbers
 
-**The Wardens of the Wall.** *Old Weight swimmers who have kept the Wall's posts for eight million years, and who alone know where every burning side lies.*
+**The Sun-Chasers**, formally the Chase. *Hunters who cross to the far side of a dead star, throw a net of mirrors across its focus, watch the light of a crime arrive, and then go after the people it shows, in their own bodies, anywhere in the stack.*
 
-About 60,000 Wardens tend about four million posts across the Tide stack, so most posts see one once a century. About 300 work in columns that touch human space, and one carries the Old Weight's key at the Ninth. The Wall office's budget never shrinks, but more of it goes on machines every age.
+The name is a joke that stuck. Kuafu, the giant of Chinese myth who chased the sun, gave his name to the first human ship at the Ninth. The Chasers chase suns too, or rather the lines behind them where their light focuses.
+
+About 1,300 hold the Chase's licence in 3100. What keeps the number low: a full net costs as much as a house, the Chase admits one candidate in ten, and the years off the network break most who try.
 
 ### Silhouette
 
-*A three-metre, four-armed swimmer in a sleek slate-blue water suit with a clear dome, carrying upright a long clear tube in which a gold plumb bob hangs perfectly still.*
+*A figure in a long, hooded slate-grey coat over a vacuum suit, a slim black case slung across her back like a quiver, a single round mirror eyepiece over one eye, and a cloud of tiny glittering mirrors hanging in the air around her like snow.*
 
-Colours: slate blue and gold. The signature object is **the plumb**: a bob of gold and osmium on a quartz thread, in a tube whose base glows when the bob moves.
+Colours: slate grey and silver, with a red stripe down the case. The signature object is **the net**: a hundred thousand palm-sized mirror chips that fly out of the case and spread into formation across kilometres. Children play "net" by throwing handfuls of glitter.
 
 ### What they can do, and how
 
-Humans think the plumb is a ceremonial staff. It's an instrument. Gravity from the next folds pulls at under ten microns (the Gap). When anyone winds a door within a few thousand kilometres, the dent changes and the bob shifts by less than an atom's width. A laser in the tube turns that into a glow, and a Warden feels it too, through skin made to sense pressure in dark lakes. **A Warden can feel a door coming before it opens.**
+1. **Find the line.** Everything done under an open sky sends light outward forever. A heavy star bends light passing it and focuses it on a line on its far side: a real effect, gravitational lensing. For the Sun, the focus starts 550 times Earth's distance out, where humans built the Long Ear. For a white dwarf it starts about a tenth of that distance from the star, and for a neutron star or a black hole, a few kilometres from it. So the anchors where doors are found are also the best lenses in the universe, with their focus right next door. A Chaser picks an anchor that lies on the line from a crime scene, at the right distance, and crosses to its far side. If the crime was three light-hours from the anchor, she sees it three hours late. If it was 110 light years away, she sees it 110 years late.
+2. **Throw the net.** A star lens makes an image the size of a city, smeared across its focus. One mirror catches one point of it. To catch a sudden event, a flash or a ship leaving dock, you need thousands of mirrors spread across the image at the moment the light passes. That's the net. Laying it in the right place before the light arrives is the whole art.
+3. **Sharpen it.** Telescopes on two sides of a door can be joined into one instrument (quantum rule 6), so a Chaser with a partner across a pinhole gets an image as sharp as a telescope the width of the gap between them. It still shows ships, crowds and lights going on, never faces.
+4. **Hear the rings.** Every door that opens or shuts rings the sheet. Chasers carry a bead gauge, a descendant of Leela Marathe's floating glass beads, that hears a ring within a few thousand kilometres and its shape. Each door rings differently. A Chaser who has heard a smuggler's door once knows it again.
+5. **Hunt.** Then the ordinary part, done extraordinarily well: board the ship, follow the route, find the person, bring her in. Chasers fly their own fast cutters and fight in their own bodies.
 
-- **Hold the lock.** Each post damps the dent toward its burning side, so no door onto it can open within the post's reach (red-team fix 2). Lifting the damping takes the post's keys.
-- **Read and seal the log.** Every door opened near a post is logged and sealed. Reading a sealed log shows that it was read (Part 8, rule 3), so Wardens decide when a log is opened, before witnesses.
-- **Carry the maps.** The Wall's maps of burning sides are sealed, because such a map is a list of targets. Each Warden reads her circuit's map once, before her teacher, and keeps it in memory. The seal shows every reading, so nobody reads it quietly.
-- **Name an outlaw junction.** Under Wall law a Warden may declare a route opened without a living opener outlaw (the clause in `history.md`, H12).
-
-**Limits.** The lock reaches only its own junction, and a Warden can't lift it alone. The plumb feels a door; it can't stop one.
+**Cost and limit.** Only things done under an open sky; a dome or a roof stops them. Only along lines through anchors, so many crimes have no line. Coarse detail: never faces, so the light shows what happened and forensics shows who. And lookouts belong to someone: a Chaser who needs another people's anchor needs their leave.
 
 ### Best feat
 
-**What a 2026 human would see.** In 2758, an alien swims up to a black hole station, puts one hand on a small box, and a war that has lasted 56 years runs out of reasons.
+**What a 2026 human would see.** In 2456, a woman in a grey coat floats beside a dead star 110 light years from Earth and throws a handful of glitter into the dark. Two hours later she can tell a courtroom in another galaxy which of two doors opened first in a battle 110 years ago.
 
-**What happened.** The Lanterns' re-keying in 1100 BCE had changed the post's log seals, but its lock still answered only to the Wall's original key, kept fresh by the Wall office for eight million years. Keys can't be copied, and the Wall made one per post. The Old Weight's claim under the clause needed a Warden to carry that one key to the post and lift the lock toward Side Four. It sent Grey Salt.
+**What happened.** This is *Burst Title*, in `stories.md`. Ama Owusu laid her net beside the Free Lakes' ancient lookout array as the light of the Rim Burst passed in 2456, and joined both into one instrument. The Free Lakes array alone showed the flash. Ama's net, paired across a pinhole with her partner's at Second Harbour, showed the drive flares and, frame by frame, the Authority's troop door winding during the peace talks. Then she hunted down the order that put the door there, and the people who signed it.
 
-At the post she measured her own key. A measured quantum key is just a number; it can never open the lock again. The clause became a dead letter. In 2761 the Neutrality rebuilt the lock around three new keys. Human histories credit human fleets and treaty-makers, and give Grey Salt a footnote.
+### Why a person
 
-### Why a person (why a living Tide)
-
-The Wardens wrote the one-run rule, and a key that guards a burning side is the third act on its list. A machine keeper can be re-run until one run lifts the lock. A living Warden answers once.
+Two reasons from this universe's rules. First, Chasers work where no Quick can go: lookouts with no station, anchors in the dark between galaxies, crossings nobody has charted, often for months with no message home. Every choice out there, including when to shoot, is theirs alone, and under the living-signer rule a lethal choice needs a mind that runs once. Second, the light courts. Light shows only coarse shapes, and courts fill the gaps with models, which can be re-run until they show what someone paid for. So every court in the stack hears light only from a net laid by a living Chaser, whose own sealed record shows the light coming in, mirror by mirror, at the hour it arrived (`physics.md`, Part 8, rule 3).
 
 ### Origin
 
-Tick A5, the Burn, about eight million years ago, and the Wall that followed. Tick A6 explains their decline: far posts went unvisited, then were sold or seized.
+Tick H9. The Long Ear, finished in 2251 on the Sun's focal line, was the first human star lens. It outlived its purpose and became the Hand-Checkers' shrine. In the 2280s the Lanterns showed humans their lookouts. In 2311 Asha Brekke, at Alpha Centauri, published a paper on catching sudden events with a net of small mirrors across a lens's focus. It reached Sol by light in 2315. Long Ear crews read it, took nets through the Ninth, and in 2319 caught the light of a snapped Side One cargo door from the far side of a white dwarf. It showed a second ship winding a clashing door: sabotage by a toll-runner, not crew error. They hunted him down. The Chase was founded at the Long Ear in 2320.
 
-Real-world analogue: the garrisons of Rome's frontier walls, crossed with Cold War missile officers, who needed two people to turn two keys.
+Real-world analogue: the Pinkertons and the Bow Street Runners, the first detectives, crossed with astronomers who time eclipses.
 
 ### The making
 
-A player lives this in a Tide chapter.
-
-1. **The weighing.** Ten years in a training tank, learning to tell a natural flicker from a winding door by touch alone.
-2. **The watch.** Fifteen years as a second at a busy harbour post.
-3. **The reading.** Read your circuit's sealed map once, before your teacher, and keep it. A mistake here ends a career.
-4. **The oath,** sworn to the Wall, not to the Old Weight.
-5. **The first solo watch,** usually a quiet post in the dark between galaxies.
+1. **The Long Ear year.** A season tending the first star lens, by hand.
+2. **The bench.** Build a bead gauge from parts and hear your first ring.
+3. **The first net.** Lay a net on the Ninth's own focus and catch Earth's last week, 2.8 days late.
+4. **The race.** You're given a place and a time and nothing else. Find the anchor, cross, and lay the net before the light passes. Miss it, and you wait for the next anchor down the line.
+5. **The hunt.** Bring in a real fugitive, alive.
+6. **The oath,** sworn at the Long Ear.
 
 ### The price
 
-A watch lasts a century, mostly alone. Other Tides have sent copies to the Archive for millions of years; Wardens never may. They carry knowledge that makes them targets and can never share it.
+Chasers see the past and can't unsee it. Most have watched their own families' open-sky lives from far away, and some have watched things they wish they hadn't. They live months alone at dead stars. And their code makes them publish what they see, so they can't protect friends, families or their own side.
 
 ### The code, and who broke it
 
-The oath: *"The Wall guards the stack, not the Weight."*
+The oath: *"What the light shows, I show. I hunt what I saw, not what I was paid to see."*
 
-**The Sellers.** During the Tide decline (tick A6), Wardens and Old Weight officials sold post keys to client peoples for metal. The Ninth's re-keying may have been one such sale; the seals show *that*, never *by whom*. The Lanterns hint that a Warden sold it to them. The Wardens deny it. The Old Weight's teaching text leaves the Sellers out.
+**The Painter (2590s).** Dmitri Okonkwo-Bell filled gaps in his footage with a model and swore it was light. Fourteen people went to prison on it. Sixty years later a Deep Chaser caught the same light again, at another anchor farther down the line, and the frames didn't match. That's the Chase's honesty engine: the light is still out there, and anyone can go farther and check.
 
 ### Inner sides
 
-- **The Near Watch** keeps harbour posts: political and careful. **The Far Watch** keeps posts in the dark between galaxies: hermits, and human fans' favourites.
-- **The Refusers**, Grey Salt's line, hold that a Warden may disobey her own government to keep the oath. **The Clause-Keepers** hold that the law is the law. The split runs through every port.
+- **The Near** chase light hours to years old: port crimes, snaps, smugglers, war raids. Police and bounty hunters, and the ones in every action story.
+- **The Deep** chase light centuries to millions of years old, at far anchors: they watched the Burn's fleets gather and the Lanterns' ring storm, and they catch historians lying. The Old Weight hates them.
+- **The Long Ear school** is Sol's, slow and proper. **The Landfall school** grew out of Burst Title and distrusts every government.
+
+### The counter
+
+A roof: the Roof movement's domes exist to stop Chasers. No anchor on the line. A lookout owner who says no. A clashing door wound beside a net, which snaps it into glitter. And the Quick, who are already there while the light is still on its way.
+
+### Why rivals don't copy, buy or ban them
+
+The Lanterns' Seen watch everything and chase nothing: their rule is to record. The Free Lakes sell light rather than hunt with it, because selling pays better. Roof states banned Chasers from their skies in the 2850s; the light left anyway, so the ban only stopped their own police. Buying one was the Painter.
+
+### Arrival
+
+The bar at Second Harbour's dock is loud with winding crews off shift. A woman comes in with the hood of a grey coat up and a black case across her back.
+
+Somebody near the door sees the red stripe on the case. He puts his drink down.
+
+She doesn't look at anyone. She sits at the counter and unclips something from her belt: a small glass tube, two beads floating in it. They tremble.
+
+"Somebody wound a door off the books here, about forty hours ago," she says to the barman. "It rings like a cracked bell. I've heard it once before, in another galaxy."
+
+At a table in the back, a man gets up and walks very quickly to the door.
+
+### Play
+
+Pick the anchor. Plot the crossings against the light's clock. Throw the net and fly it into shape. Watch the past arrive, frame by frame. Listen to a ring. Match it. Board, chase, fight. Bring them in alive. Decide what to publish when it hurts your side.
+
+### One famous member
+
+Halima Bjørnstad spent thirty years chasing the light of the 2742 fight at Kettle, where her father's door-ship was said to have died holding the line. At the last anchor she caught it: his ship turned and ran, and others died in its place. She published it the same week, under her own name. Asked why, she said, "Because someone else's father held."
+
+### An ordinary Tuesday (C15)
+
+*Joon-ho Adeyemi, a Near Chaser at Rimside, 2910.* 05:00, a cargo door at a Side One port snapped overnight. He reads the ring on his gauge, picks a white dwarf four light-hours from the port, and crosses. 09:30, his net is out and the light of the snap arrives: a small boat leaving dock three minutes before. 13:00, he follows the boat's door rings to a smuggler's pinhole and boards the boat with two partners. 17:00, back at Rimside, he files the sealed record and argues with a Roof inspector who wants it kept quiet.
+
+### Where they are in every era (C16)
+
+| Age | The Sun-Chasers |
+|---|---|
+| Before 2251 | Not yet. Their roots: Leela Marathe's beads (2049), Kuafu's sky-matching (2189) |
+| The Far Shores (2201 to 2334) | The Long Ear (2251), Lantern lookouts (2280s), Asha Brekke's net paper (2311), the first chase (2319), the Chase founded (2320) |
+| The Burst (2334 to 2461) | Their instruments sealed by the war-zone order; the Long Wait for the Burst's light; the Free Lakes lookout (2448); Ama Owusu's chase (2456 to 2461) |
+| The Free Lakes Years (2461 to 2702) | Hired by every far shore; the Painter, 2590s |
+| The Burning Side (2702 to 2761) | Watch where enemy fleets were yesterday, from anchors behind the lines |
+| The Quiet Margin (2761 to 3100) | Police of the stack's ports; the Roof's enemy; the Deep catch the Old Weight's teaching text lying |
+
+### The first hour of playing one (C17)
+
+You're on the Long Ear, 650 times Earth's distance from the Sun, scrubbing a mirror by hand, when the call comes: a Side One cargo door snapped at a Landfall port six hours ago and the Authority says the crew did it. You have nine hours before the light passes the only anchor on the line.
+
+You plan the route on a star map: the Ninth, Side One, a white dwarf whose far side lines up with the port. You cross in your own cutter, under stillness rules you dodge with a forged permit your teacher pretends not to see. At the white dwarf you throw the net, and flying a hundred thousand mirrors into shape against a clock is the first real game: a swarm you steer like a flock of birds.
+
+The light arrives. Frame by frame you watch a port you've never seen, nine hours ago: the door winding, a second, smaller ring beside it, a boat sliding away. You've seen a crime nobody else alive has seen.
+
+Then the hunt. Your bead gauge hears the boat's door ring and knows it. You follow it to a pinhole off a gas giant and board, alone, in the dark, with the light's sealed record under your coat.
+
+---
+
+## 3. The Answerers (alien)
+
+### Name, pitch, numbers
+
+**The Answerers.** *Single minds hundreds of millions of years old, who cross the stack as light into bodies made for each place, and come wherever a door closes on someone: a snapped port, a broken route, a whole stack of galaxies going dark.*
+
+Humans named them at the Rim Burst, 2346, because one answered before anyone had called. Their own name translates as "those who did not split".
+
+About 900 work in the Milky Way's stack. About 40 work the region round the Ninth. The oldest are older than the first animals on Earth. What keeps the number low: they don't make new ones lightly, and only a mind that has run once for at least a million years may join.
+
+### Silhouette
+
+*A very tall, very thin figure, seven metres high, in a smooth mirror-dark body with three long arms, walking upright through vacuum with no suit, its chest showing a slow-turning band of fine pale lines like the rings of a tree.*
+
+The rings are **the count**: one line for every ten million years the mind inside has run. A young Answerer shows a handful. The one at the Rim Burst showed sixty-one. Humans who meet one count the lines without meaning to, and go quiet.
+
+### What they can do, and how
+
+1. **Run once, for ages.** Each Answerer is a single quantum mind, never saved, moved only by teleportation, like a Quick. The oldest have run without a break for six hundred million years.
+2. **Hear every closing.** The Archive keeps listening posts at the galaxy's centre, where the stack is deepest, and every door that snaps rings the sheet. Answerers hear snaps across the galaxy within hours.
+3. **Answer before the call.** A distress call goes out by radio, at light speed. An Answerer comes by doors and pinholes, at once. So she is often standing beside you while your call is still crawling toward the nearest star (`physics.md`, Part 5, third order, point 5).
+4. **Know every road.** They have watched the stack for longer than Earth has had oceans. They know creases young peoples have never found, every burning side, and which stacks are thinning.
+5. **Land many doors at once.** They read the sheet's wobble finely enough to wind against a door so gently that it lands instead of snapping. A Quick can land one door by hand from its own gear. An Answerer can land a ring of other people's doors from outside, in one breath.
+
+**Cost and limit.** They can go only where routes go: no Answerer has ever reached Alpha Centauri. Their bodies can be destroyed; their minds sit in processors at Archive harbours, and if one of those dies, a mind that has run since before Earth had animals ends. Above all, their code binds them: they take no side.
+
+### Best feat
+
+**What a 2026 human would see.** In 2963, every hole in the sky around a besieged port closes at once, quietly, and a fleet of a hundred ships finds itself alone in a galaxy with no way home.
+
+**What happened.** In the Tide war, an Old Weight fleet held the last doors out of a snapped Far Column port and refused to let its people leave. Two hundred thousand Tides were cut off. Under the Answerers' code, that was a door closed on someone. An Answerer humans call Long Quiet came through a crease nobody else knew and landed the fleet's thirty-one doors in one breath, without one snap. The fleet was stranded for thirty years. Nobody died. Long Quiet led the Tides out through the crease to the Ninth, and Sol took them in. Many of the Tides under Europa's ice came that way.
+
+### Why a person (why a once-run mind)
+
+They wrote the rule. Before the Tides built the Wall and before the Lanterns rooted their first elder, the Answerers had learned that a mind which can be re-run can't be trusted with an act that can't be undone: pulling a people out, closing a fleet's road home, or choosing whom to save first. Every elder people took the living-signer rule from them. The Lanterns told humans it was theirs.
+
+### Origin
+
+Older than every tick in `history.md`. The Long Archive grew from peoples who crossed four billion years ago (Part 3). The Answerers are the part of it that still walks. They were in the Tide ticks: they answered when the stacks under three old Tide columns parted (A6), and they offered to take the Lantern young out after the ring storm (B5), when the rooted refused to go. Humans first met their district in 2207 and first saw one at work in 2346.
+
+Real-world analogue: lifeboat crews and the Red Cross, with the powers of an ancient navy, and the strict neutrality of the International Committee of the Red Cross written into their bodies.
+
+### The making
+
+An Answerer chapter would be lived by the youngest of them, the one with a handful of lines.
+
+1. **The million years.** Run once, unbroken, for a million years in your own people's life. Most candidates are the last single minds of peoples that went into the Archive.
+2. **The asking.** Ask an Answerer to take you. Most are refused.
+3. **The road.** Walk beside an elder for ten million years, learning every crease in one galaxy.
+4. **The first answer,** alone, at a snapped port.
+
+### The price
+
+They can never be copied into the Archive they built. They have watched every people they first knew change past recognition or end. They know which stacks are thinning, and whose home will go dark, and they aren't allowed to say until a door closes.
+
+### The code, and who broke it
+
+The oath, as humans translate it: *"Where a door closes on someone, answer. Take no side. Take only those who ask. Leave no copy of yourself."*
+
+**Wide Hand.** About ninety million years ago an Answerer pulled a whole people out of a parting stack against their will, sure they'd thank him later. Many didn't. Their copies have argued with the Archive ever since. Humans who fear the Archive ("it wants our minds the way others want gold") are repeating Wide Hand's victims, whether they know it or not. Wide Hand walked into the last door of a stack that was parting, and the door closed behind him.
+
+### Inner sides
+
+- **The Near Answer** take single snaps and broken routes, every week, all over the galaxy. Fans' favourites.
+- **The Last Answer** spend ten thousand years preparing to bring a whole stack's peoples out when it parts. They're already working on the Milky Way's.
+- **The Tellers** want to warn every people early that its stack is thinning. **The Silent** say warning is taking a side. That quarrel is why humans learned about the closing in 2810, from an offer, and not earlier.
 
 ### What humans get wrong about them
 
-Humans meet Wardens as the Old Weight's officers, who enforce the stillness and demand "deserters" back from Europa. So humans read them as imperial police guarding a wall a children's joke says guards nothing. In fact no port has burned in eight million years, and when their own state ordered a burning, a Warden broke her key rather than obey.
+Humans meet the Archive as a polite library at the galaxy's centre that asks for copies. So they think the Answerers are its servants, collectors sent to harvest minds, or old machines in robot bodies. Insurers raise port rates when one docks. All wrong. The Answerers built the Archive, so they would have somewhere to bring people. Each one is a single person who has refused to be copied for hundreds of millions of years. And the rule humans think the Lanterns invented, the one that makes the Quick possible, is theirs.
 
 ### The counter
 
-The three-key seal at the Ninth. Recall by their own government. The Free Lakes, who buy posts outright. And an Opener's clean finding, which takes a fold out of Wall jurisdiction.
+Their code: anyone who doesn't ask can't be taken, and anyone who isn't cut off can't be helped. A burning side they won't open. A route that doesn't exist. A Quick who is already there. And a processor that can be found.
 
 ### Why rivals don't copy, buy or ban them
 
-The Lanterns replaced them at seized posts with machines that hold the lock and log doors, and nothing else. That's why the Ninth's post "logs doors and nothing else" (`history.md`, H8). Humans tried to bar Wardens from Sol after the Old Weight's claim of 2523, but since 2761 the Neutrality needs one to carry the Old Weight's key. Since the Sellers, the Far Watch exposes anyone who tries to buy a Warden.
+Every elder people has its own once-run travellers, and none is older than a few million years. The Old Weight barred Answerers from its ports in the Tide war. They came anyway, under a clause in Wall law from the Burn. After the three ports burned, Answerers carried the people of their neighbouring ports out, and the Wall swore never to close a door to them. Nobody can buy one. Nobody has tried to ban them twice.
 
 ### Arrival
 
-The Authority's council chamber at the rim has a water wall along one side for Tide delegates. The debate is about tolls. Someone is losing.
+The rim station's broken half is open to space. Rescue crews in suits are working the near side, slowly, because every hatch is a gamble.
 
-The water wall darkens. A Warden slides in along it, slow, the gold plumb upright in its tube beside her like a lamp-post. The chamber's speaker stops mid-sentence.
+Something is already on the far side.
 
-The base of the plumb's tube begins to glow. Everyone sees it.
+It's seven metres tall and walks upright through vacuum without a suit, three long arms folded. It steps over a girder as if it were a kerb. In its chest a band of pale lines turns, slowly. A rescuer counts them without meaning to: sixty-one.
 
-The Warden turns her dome toward the chamber. "Someone is winding," she says, through the translator. "Eleven hundred kilometres. Toward Side Two. Not on today's list."
+It lifts a sealed crew pod free with one arm and sets it down at the rescuers' feet, gently, like a cup.
 
-Three officials stand up at once and leave. Nobody asks how she knew.
-
-### Play
-
-In Tide chapters: feel, swim, keep watch, read once and remember, refuse, testify. In human stories a Warden is the gate an Opener must pass: someone to convince, not fight.
-
-### One famous member
-
-Long Rope kept a post in the dark between two galaxies for four hundred years, and on every one of her days the log read "nothing". In 2810 a human Opener asked her why she kept watching a place where nothing came. She said, "So that on the day something comes, someone has been here the whole time."
-
----
-
-## 4. The Walkers (quiet icon)
-
-### Name, pitch, numbers
-
-**The Walkers.** *People who send a copy of themselves to live a whole life inside an alien forecast of Earth, and get back only letters.*
-
-About 1,100 Walkers are alive in 3100, and about 6,000 of their copies are living inside forecasts. Lantern permits cap walks at about forty a year, into the 212 forecast members that have voted to receive visitors.
-
-### Silhouette
-
-*A person in an ordinary long city coat carries a flat, worn case of pale wood under one arm, with a row of small green glass seals along its edge.*
-
-Colours: plain city clothes, pale wood, the soft green of Lantern light in the seals. The signature object is **the letter case**: sealed letters from the Walker's copies, one seal for each.
-
-### What they can do, and how
-
-A Walker is scanned like any upload. The copy goes by Lantern relay into a forecast member, one of the ten thousand Earths the Lanterns run from old light (`bible.md`, "Simulations"), and lives there as an outsider under that world's law. Forecasts run about ten times faster than real time: the copy lives twenty years while the Walker lives two. Only sealed letters come out. Reading one marks it (Part 8, rule 3), so a Walker's case shows which she has opened.
-
-A Walker brings back what a forecast's numbers can't: what it was like to live in a world that made a certain choice. Forecasts are crowds of futures (rule 5), so five walks bring back five lives. This is the time-travel pillar worn as a job: Walkers are the humans who have lived the future.
-
-**Cost and limit.** Under Lantern law a copy that has lived is rooted and may never be pulled up, so it stays inside forever. A forecast is a guess, so a letter is testimony, never fact. Only open members accept Walkers, and the Lanterns can close them all, as they did from 2511 to 2551.
-
-### Best feat
-
-**What a 2026 human would see.** In 2290, a woman walks out of a world that doesn't exist, holding the hand of a man who was born there.
-
-**What happened.** Farida Haque's copy lived eleven years inside the Nearest Earth and met Ibrahim Rahman, grown up, who wanted to see the real Earth. Rooted law meant he couldn't be pulled out, but he could ask to be copied out. Haque's copy carried his sealed request in her letter, and Haque testified for him in a Sol court, which ruled him a person wherever he was run. "Holding his hand" is a painting. In fact they met in a clinic in Nuuk, and he asked her what her copy was like.
-
-### Why a person
-
-First, after the 03:12 catch of 2198, the Nearest Earth set terms: no changes without its people's vote, and visitors only as persons under its law. Other open members copied them. A machine reader is an edit; a Walker is an immigrant. Second, testimony is worth something only if it's one life. Run a copy twice and send the better letter, and you've committed forecast fraud.
-
-### Origin
-
-Tick H8, 2198. The envoy who went into the Nearest Earth to ask its people's consent, a copy of Anika Marathe, was the first Walker. The 2290 asylum case made walks legal practice, and the Walkers' Office opened in 2301.
-
-Real-world analogue: foreign correspondents and field anthropologists, who live among strangers and send home dispatches.
-
-### The making
-
-1. A year of review: can you live with not knowing?
-2. Learn the history of the member you'll walk, which split from ours around 100 CE.
-3. A rehearsal walk in a small human-run sandbox.
-4. The scan: one afternoon in a sending clinic.
-5. Go home and wait.
-6. A sealed letter arrives. Decide whether to open it.
-
-### The price
-
-People who are you, and aren't, grow old in worlds you'll never see. Many Walkers never open some letters. The "Nearest" jokes follow them, and courts trust them less than ordinary witnesses.
-
-### The code, and who broke it
-
-The oath: *"Go as yourself. Write what you saw. Change nothing you can't vote on."*
-
-**The Gardener (2430s).** Corin Vasquez-Lee's copy worked with a corrupt Forecaster to steer a member toward a policy a Sol party wanted, so his letters would "show" it worked. The member's seals caught the edits, and its people barred all Walkers for fifty years.
-
-### Inner sides
-
-The **Near** walk only members caught closest to real history: serious and political. The **Wide** walk members that went strange early, where Rome never fell or the Han never split, and bring back letters people read for pleasure.
-
-### The counter
-
-The Lanterns can close the forecasts, each member's people can refuse them, and courts can discount them. The Keepers attack them as copy-makers.
-
-### Why rivals don't copy, buy or ban them
-
-Nobody else has Earth's light from 3000 BCE onward. Sol built its own ensemble in the 2400s from human records and found it agreed with itself too well to teach anything. Own Stars tried to ban walks and lost. The Free Lakes would buy letters; the Walkers' Office won't sell.
-
-### Arrival
-
-The Authority's hearing on votes for software minds has run all day. Rawal from the college is speaking about precedent. Then the door at the back opens, and a woman in a grey coat comes in with a pale wooden case under her arm.
-
-People turn. A few stand. Rawal stops.
-
-The Walker sets the case on the witness table and opens it. Nine green seals. Seven are broken.
-
-She takes out one of the unbroken letters and lays it on the table, unopened.
-
-"This one is from a version of me who lived through what you're deciding," she says. "I haven't read it. I'll read it here, if you want, and you can watch the seal break."
+The radio is full of voices. Nobody on it is talking any more.
 
 ### Play
 
-Live the copy's life inside a forecast that knows it's a guess. Then play the original: read letters, compare members, decide what to say in public. Verbs: live, write, compare, open or don't, testify.
+In human stories an Answerer is the arrival nobody expected and the ally you can't command. In an Answerer chapter: hear the ring, choose which closing to answer, cross by roads nobody else knows, land a fleet's doors, carry people out, and refuse every side that begs.
 
 ### One famous member
 
-Joakim Mbeki walked the Nearest Earth at thirty, rose to Sol's cabinet, and left his copy's last letter sealed for fifty years. At eighty he opened it and read that his copy had become a bus driver in Pune, and was happy. Mbeki resigned the next week and taught school for the rest of his life.
+The Answerer at the Rim Burst, whom humans call First Answer, pulled 212 people out of the broken station. A reporter asked why it had come for strangers of a people it had never spoken to. It said: "A door closed on someone. That is all I needed to know about them."
 
----
+### An ordinary Tuesday (C15)
 
-## 5. The Drawn (quiet icon)
+*Long Quiet, 2990.* At dawn, rim time, it hears a ring from a Free Lakes port on Side Two: a snapped cargo door, eleven crew cut off on the far fold. It crosses by an old crease, walks the far side's dock, and brings the eleven home through a door it opens beside the wreck. By noon it is at the Galactic Centre, arguing with a Teller about whether to warn a young people across Side Five that their stack is thinning. At night it walks a Tide refugee convoy through the Ninth, because the Old Weight has threatened to snap the door behind them.
 
-### Name, pitch, numbers
+### Where they are in every era (C16)
 
-**The Drawn.** *Ordinary people chosen by lot to carry the uncopyable keys that hold the peace, who hope never to use them.*
+| Era | The Answerers |
+|---|---|
+| Four billion years ago to the Tide core | The Archive grows from early crossers; the rule is theirs |
+| The Burn and the Wall (A5) | They pull out the neighbours of the burned ports; the Wall swears to keep doors open to them |
+| Tide decline (A6) | They answer the parting stacks under three old Tide columns |
+| The Lantern ring storm (B5) | They offer to take the young out; the rooted refuse; the law of the rooted hardens |
+| Earth before 2207 | Watching, through the Archive's lookouts. Never called |
+| The Far Shores | The Archive's outer district meets humans, 2207 |
+| The Burst | First Answer at the Rim Burst, 2346; humans name them |
+| The Free Lakes Years | They answer snapped ports on Side Two |
+| The Burning Side | They carry people out of both sides' snapped ports |
+| The Quiet Margin | An Answerer delivers the Archive's offer, 2810; Long Quiet leads the Tides to Sol, 2963 |
 
-About 2,400 Drawn serve at any time. Twelve, drawn in Sol, carry shares of humanity's key to the Ninth's post. The rest carry shares of port keys and treaty seals across human space. Only adults in bodies are drawn; software minds can't be, under the one-run rule.
+### The first hour of playing one (C17)
 
-### Silhouette
-
-*An ordinary person in everyday clothes with a dark, thumb-sized stone hung at the throat on a red cord.*
-
-Colours: whatever they wear, a red cord and a black stone. The signature object is **the stone**: a diamond quantum memory holding one share of a key.
-
-### What they can do, and how
-
-Humanity's key to the Ninth is split into twelve shares by quantum secret sharing, a real method from 1999. Any seven rebuild the key; six or fewer reveal nothing. No share can be copied (Part 8, rule 2), and reading one destroys it and shows it was read (rule 3).
-
-Quantum memories fade (red-team hole 26), so every three years the Drawn of each key meet at **the Gathering** to re-key together: the one time the shares sit in one room. If fewer than seven come, the key is gone for good. Using the key needs a separate summons from all three peoples.
-
-### Best feat
-
-**What a 2026 human would see.** In 2988, seven of twelve strangers, among them a baker and a ferry mechanic, don't turn up to a meeting, and a war fleet stays home.
-
-**What happened.** In the Tide war, Sol's cabinet wanted the post's lock used to hold Side Two's door shut against Old Weight ships, and summoned the Drawn on its own. The code says come only when all three peoples call. Five came, to refuse in person. Five can't rebuild the key, so the cabinet's fleet had nowhere to go.
-
-### Why a person
-
-The Ninth Record taught that sealed originals in one place die together (`history.md`, H10). Spread across twelve lives, a key survives without being copied. Lot beats bribery in advance, since nobody knows who will be drawn. And a machine holding a share can be re-run until it finds its price.
-
-### Origin
-
-Tick H12, the Ninth Neutrality of 2761, which chose key-carriers by lot, a habit borrowed from Athens by way of the Islanders. The red cord was the first carrier's own necklace.
-
-Real-world analogue: the Athenian lot machine that chose citizens for office, jury duty, and the two-person rule on nuclear weapons.
-
-### The making
-
-1. **The Draw.** Your name comes up. You may refuse once; three in ten do.
-2. **The briefing.** A week learning what people will try, and how to say no.
-3. **The hand-over.** The retiring carrier's share moves into your stone by teleport, before witnesses. Her stone goes blank.
-4. **The oath,** then forty years with a stone at your throat.
-
-### The price
-
-Forty years with no crossing, no scan and no copy. A guard nearby, always. No gifts, by law. Neighbours proud of you and afraid of you. If all goes well, you never use it.
-
-### The code, and who broke it
-
-The oath: *"Hold it. Don't use it. Come only when all three call. Never come alone."*
-
-**The Seventh Hand (2843).** Pell Arunasalam, a carrier from Chennai, quietly gathered six other Drawn to rebuild the human key and sell it to the Free Lakes for the cancellation of Earth's famine debt, which still crushed his city. One of the six reported him. He said he had tried to free Earth. His jury, drawn by lot, split, and fans still do.
-
-### Inner sides
-
-Each year's draw is a cohort ("the Thirty-Ones") with rivalries for life. The **Open** wear their stones in plain sight. The **Hidden** keep their names sealed and their stones under their shirts.
-
-### The counter
-
-One kidnapped share is useless. Six dead carriers of twelve, or a broken Gathering, lose the key forever and jam the post for good, which makes every Gathering a target.
-
-### Why rivals don't copy, buy or ban them
-
-The Lanterns give their key to a rooted elder chosen by lot, a vault that can't be moved. The Old Weight gives its key to a Warden chosen by lot from the Far Watch. Humans tried a vault once, at the rim, in 2346. Machine carriers were refused by both other peoples. Buying a key is the Seventh Hand.
-
-### Arrival
-
-The bar on Ganymede is full of ice miners on a shift change. A woman of sixty comes in out of the cold, unwinding her scarf, and under it there's a red cord and a dark stone.
-
-The barman sees it first. He goes still with a glass in his hand. Then the miners at the counter see it, and they shuffle apart to give her a place.
-
-She orders a beer. She pays for it. The law says she has to, and everyone knows the law.
-
-A young miner opens his mouth to offer anyway. The man beside him puts a hand on his arm, and he closes it again.
-
-### Play
-
-The draw, the hand-over, life with a guard, an approach you must recognise, a Gathering someone is trying to break. Verbs: notice, refuse, hide, travel, vote, keep quiet.
-
-### One famous member
-
-Mei-Ling Osei, a school cook from Accra, was the first human drawn in 2761 and carried the key for forty years without using it once. At her hand-over she told the next carrier that the stone weighed most on the days when nothing happened. Tide children under Europa have since picked up "an Osei" from their human friends, meaning a promise kept by never giving up.
+You are the youngest Answerer in the galaxy, with four lines on your chest. You hear a ring: a port has snapped beside a neutron star in a galaxy you've never visited. Nine hundred people are behind the door that broke. You choose a road your teacher showed you once, a crease that will save you a day, and cross into a body printed for that port's gravity. The sky is full of ships, and two sides are firing. Both hail you. Both beg you to take their side. You walk between them to the wreck, read the sheet's wobble, and open a new door beside the broken one, gently, while every gun in the system watches you do it.
 
 ---
 
 ## The class tests
 
-C1 to C12 from `process/ICONS.md`. P is a pass and F is a fail; every fail has a fix in the last column.
+C1 to C18 from `process/ICONS.md`. P is a pass. F is a fail, and every fail has a fix, already written into this file and the others.
 
-| Test | Openers | Once-Sent | Wardens | Walkers | Drawn | Fix for each fail |
-|---|---|---|---|---|---|---|
-| C1 Why a person | P: one-run rule, first act | P, partly: one copy now, but the capture rig can't be proven honest; that gap is the rivalry | P: one-run rule, third act | P: the 2198 terms; one life per letter | P: lot, one-run rule, 2346 | |
-| C2 Grown | P: H8, 2236 | P: H12, 2724 | P: A5, A6 | P: H8, 2290 | P: H12, 2761 | |
-| C3 Silhouette | P: crescent ring and bead; nearest is *Stargate*, but the ring is never a standing gate | **F**: a white faceless figure looks like many film androids | P | P, weak | P | Once-Sent: by law every shell is built at Second Harbour to Tide proportions, with **four arms**, two to sign and two to weigh, per Tide etiquette. The plate stays |
-| C4 Rarity | P: 500-key cap | P: ~1,700 | P: ~300 near humans | P: ~40 walks a year | P: 12 for the Ninth | |
-| C5 Price | P: death is final | P: no body, no backup | P: century watches | P: lives never seen | P: forty years | |
-| C6 Code and traitor | P: Hollow Keys | P: Amber Envoy | P: Sellers | P: Gardener | P: Seventh Hand | |
-| C7 Why not everyone | P: sealed minds refused | P: Old Weight ban, courts | P: Lantern machine posts | P: nobody else has the light | P: rivals keep their own keys | |
-| C8 Counter | P | P | P | P | P | |
-| C9 Clarke check | P: the hoop and the fleet | P: the waking mannequin | P: the hand on the box | P: the man from a world that doesn't exist | **F**: staying home looks like nothing | Drawn: make the Gathering the feat. Seven stones meet and a key that existed in no single place appears, then splits into twelve new stones. To a 2026 eye, a lock in another room clicks open when strangers hold hands |
-| C10 Play | P: little combat | P | P, partly: Tide chapters only | P: two linked lives | P, partly: an anthology of short chapters | |
-| C11 Poster | P | P | P: the Far Watch | **F**: a coat and a case sell few figures | P: the stone is a badge | Walkers: sell them as **the only humans who have lived the future**. The poster is the open case with its green seals glowing, each one a life. Fans collect letters, not figures |
-| C12 Human | P: Okoro | P: Tanaka-Bello | P: Long Rope | P: Mbeki | P: Osei | |
+| Test | The Quick | The Sun-Chasers | The Answerers | Fix for each fail |
+|---|---|---|---|---|
+| C1 Why a person | P: chaos rule and no-cloning; elders accept only once-run minds; bodies can't arrive in time | P: off the network; lethal choices need a once-run mind; courts hear only nets a living Chaser laid | P: they wrote the rule | |
+| C2 Grown | P: H8, the 2198 envoy | P: H9, the Long Ear, Lantern lookouts, Asha Brekke's paper | P: the Archive, A5, A6, B5 | |
+| C3 Silhouette | **F** at first: a shell that changes every scene has no outline | P: hood, quiver-case, eyepiece, snow of mirrors | P: seven metres, three arms, the tree-ring count | Quick: every shell is white by custom and carries the glass and the painted mark. The constant is the disc of light, not the body. Unlike a Spartan, you never see the same body twice |
+| C4 Rarity | P: 2,400; processor cost, capture failures, pair stocks | P: 1,300; nets, entry, years off-network | P: 900 in the stack; a million-year entry rule | |
+| C5 Price | P: no body, no backup, a stranger with her name | P: can't unsee, can't protect her own | P: never copied; knows who'll go dark | |
+| C6 Code and traitor | P: the Twin Signature | P: the Painter | P: Wide Hand | |
+| C7 Why doesn't everyone | P: sealed minds refused; owned Quick float; bans lost | P: Lanterns record, Free Lakes sell, Roof bans backfired | P: nobody else is old enough | |
+| C8 Counter | P: snap the pinhole, find the processor, cut pairs | P: roofs, no anchor, a clash in the net | P: their code; no route; a findable processor | |
+| C9 Clarke check | P: a box wakes up in another galaxy and a hole in the sky closes | P: glitter thrown at a dead star shows a battle 110 years old | P: every door round a port closes at once | |
+| C10 Play | P: jump, wear bodies, slow time, land doors | P: route against a clock, fly a net, read rings, board | **F** at first: "rescue" alone reads as a support role | Answerers: give them chapters with a choice at the centre: which closing to answer, which road, and refusing both sides under fire. In human stories they are the ally you can't command |
+| C11 Poster | P: one Quick, five shells | P: the net in flight | P: the count | |
+| C12 Human | P: Haugen sings for thirty hours | P: Bjørnstad publishes her father's flight | P: First Answer's "that is all I needed to know" | |
+| C13 Agency | P: an ordered Quick floats, so no state can command one | **F** at first: early Chasers worked for courts | P: no one commands them; they built the Archive | Sun-Chasers: the Chase licenses itself, takes cases from anyone including against governments, and its code makes it publish whatever it sees. Courts hire Chasers; they don't own them |
+| C14 Apex | P: nobody gets anywhere first; she lands doors navies can't stop | P: nobody finds out what happened faster or surer | P: nobody alive knows more roads or lands more doors | |
+| C15 Always on | P: jumps, raids, truces, snags, rescues, every day | P: snaps, smugglers, raids, every day | **F** at first: a stack parting is rare | Answerers: every snapped door is a small closing, and somewhere in the galaxy one snaps every day. The Near Answer work them weekly |
+| C16 Present everywhere | P: every age from 2198; three pitches | P: every age from 2320; star of *Burst Title* | **F** at first: no human era before 2346 | Answerers: in the Tide and Lantern ticks; at the 2207 meeting; named at the Rim Burst; in *Burst Title*; present in every era of `history.md` after that |
+| C17 Want to be one | P: wake in a strange body and land a bomb by hand | P: throw a net at a dead star and see a crime | P: walk between two firing fleets | |
+| C18 Main character | P: a whole series; own enemies (the faction that read her), own wars | P: a detective series across galaxies | P: a series about the closing of the Milky Way | |
+
+**Plausibility checks on the new detail.** T1: envoys with full powers; detectives and eclipse-timers; lifeboat crews. T2: the Quick gain freedom and fees, the states that hire them pay; the Chase gains fees and fear, the Roof pays. T4: shell-rental firms, pair-stock smuggling, fake glass, net thieves, "counting the lines" as slang for being out of your depth. T9: a Quick through three relays in under an hour (pinholes are instant; the light-time between relays inside each galaxy is minutes); a neutron star's focus starts about 12 kilometres from it; one mirror per image point means a net of 100,000 for a sharp frame. T10: no new physics; star lensing, teleportation and the sheet's doors are all already in `physics.md`. T15: why Answerers' authorship of the rule stayed hidden: the Lanterns told it as theirs, and the Answerers take no credit, because claiming it would be taking a side.
+
 ---
 
-## Where the classes fit the five pitches
+## Where the classes are in the pitches
 
-The pitches in `stories.md` run from 2049 to 2461. The Openers exist from 2236, the Walkers from 2198 and the Wardens all along. The Once-Sent (2724) and the Drawn (2761) come after every pitch. They belong to two of the unused cracks `stories.md` names: the Burning Side (2730s), which is the Once-Sent's war and the Drawn's birth, and the Quiet Margin (3090).
+`stories.md` now puts a new class at the centre of three of its five pitches.
 
-**The Gap (2049).** No class exists yet. Leela signing what a machine designed is the human seed of the one-run rule, and every Opener rebuilds her bench in the making. Players of *The Gap* will feel that in the Openers' story.
+- **The Nearest Earth (2198)** co-stars the first Quick, Anika Marathe's captured mind: the one thing in the forecast its model can't predict.
+- **The Slow Colony (2306)** centres on a Quick who crossed to Alpha Centauri as light, carrying the Authority's promise of a route. Whether the promise is a lie is the mystery.
+- **Burst Title (2456 to 2461)** stars a Sun-Chaser, Ama Owusu, in the greatest chase in the Chase's history. First Answer is in it too.
+- **Side Four** is the Quick's prologue: Anika's logged objection is why the Lanterns accept her in 2198. **The Gap** stays classless, though every Chaser rebuilds Leela's bead gauge.
 
-**Side Four (2189 to 2193).** The Openers' founding story. Anika Marathe is the first Opener in all but name: she said "check it first" and was overruled. The pitch needn't change; its last image could be the oath's first line, written in her log. The second script under the Lantern message is a Wall seal. A Warden-led version would show the same week from the post's side: an old machine with no Warden behind it, logging a young people's first burn.
-
-**The Nearest Earth (2198).** The Walkers' founding story. If the lead were the envoy, Anika's copy, instead of Sadia, the pitch would follow a time traveller who knows less than everyone around her, and end with her first letter home: the testimony that moves the Standoff powers (red-team fix 15). Sadia's terms become the Walkers' code.
-
-**The Slow Colony (2306).** If the lead were an Opener who quit and sailed with Own Stars, the pitch would sharpen. She knows a route to Alpha Centauri needs a heavy object across from it, and that the Authority never sent Openers to look (red-team fix 5). Her search with the colony's own instruments is the slow human search that fix asks for. Her old order calls her a deserter; the colony suspects a spy.
-
-**Burst Title (2456 to 2461).** Openers belong here: Ama's route to the lookout runs on human-keyed routes. With an Opener as lead, the stake changes. If the post's log shows the Lanterns stole the post, every Opener key it logged since 2236 rests on a thief's logbook, and her order's routes could all be called outlaw. Opening the log anyway tests the oath against her own order. A Warden belongs here too: Wall law would require one to witness a Wall seal opened, so the Free Lakes would bring her. That gives the Old Weight an observer in 2461, which makes its claim of 2523 a plan instead of a surprise.
+The unused cracks belong to the classes too. The Burning Side (2730s) is the Quick's war. The Quiet Margin (3090) is the Answerers': Long Quiet's Tides under Europa's ice.

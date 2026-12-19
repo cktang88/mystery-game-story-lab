@@ -10,7 +10,7 @@ The Game of Thrones and Halo test:
 
 - **Sides:** Earth's powers and their treaty body; humanity's colonies on the far side of the door; the Lanterns, who claimed the door first; the Tide People, who built the post that guards it.
 - **Prize:** the door itself, the only crossing in the Solar System, and the right to say who may use it.
-- **Who we follow:** in each story, one ordinary person standing where history breaks: a lab physicist, a ship's science officer, a woman inside an alien forecast of Earth, a lawyer buying back the light, a refugee in a moon's ocean.
+- **Who we follow:** in each story, a person standing where history breaks, and more and more often one of the universe's iconic classes: the Quick, who exist once and cross galaxies as light; the Sun-Chasers, who catch old light and hunt with it; and, on the alien side, the Answerers, the oldest single minds in the galaxy.
 
 ## The two surface rules, and what lies under them
 
@@ -41,7 +41,7 @@ How the deeper rule is revealed, in order:
 
 ### The surface (what every player sees)
 
-By 3100, humans live in the Solar System, at Alpha Centauri and on far shores in three other galaxies. Every human route runs through the Ninth, a black hole nine centimetres across, 480 times Earth's distance from the Sun. The habitats round it, Rimside, are the real capital; Earth is four months away and feels like a province. A treaty body, the Ninth Authority, runs it. Two alien peoples are part of everyday politics: the Lanterns, tall glassy light-eaters from a white dwarf's world, and the Tide People, long four-armed swimmers, 200 million of whom now live as refugees under the ice of Europa and Enceladus.
+By 3100, humans live in the Solar System, at Alpha Centauri and on far shores in three other galaxies. Every human route runs through the Ninth, a black hole nine centimetres across, 480 times Earth's distance from the Sun. The habitats round it, Rimside, are the real capital; Earth is four months away and feels like a province. A treaty body, the Ninth Authority, runs it. Three kinds of people get there first and everyone knows their outline: the Quick in their white shells with a disc of light in the chest; the Sun-Chasers in grey coats, throwing nets of mirrors at dead stars; and the seven-metre, three-armed Answerers. Two alien peoples are part of everyday politics: the Lanterns, tall glassy light-eaters from a white dwarf's world, and the Tide People, long four-armed swimmers, 200 million of whom now live as refugees under the ice of Europa and Enceladus.
 
 ### One layer down (what a curious player finds)
 
@@ -55,6 +55,7 @@ Every big institution has a humbler origin than the schoolbooks give it.
 - The Ninth Record, every crossing log and land title of the first 150 years, died in 2346 because the law said only the sealed original counted. The war's own instrument records died with it, sealed by wartime order, which is why humans had to buy their own war back from aliens.
 - The Ninth's neutrality was won by Free Lakes columns fighting in galaxies most humans can't see.
 - The stillness, the wait every traveller endures after a crossing, comes from a Tide pandemic 42 million years ago.
+- The living-signer rule, which the Lanterns presented as theirs in 2193 and which makes the Quick possible, belongs to the Answerers. Every elder people learned it from them.
 
 ### Bedrock (what changes how the player sees their own world)
 
@@ -151,6 +152,8 @@ Not one people but an institution: the copies and descendants of many peoples, s
 
 They don't rule and don't trade for profit. They exchange records for records and copies for copies. Their lookouts have recorded every open-sky past they can reach, Earth's included, for millions of years. Their rule is to record, not to meddle. They know the doors are closing and want something to remain of everyone. Their manner is patient and plain, and they never lie, which humans find harder to deal with than lies.
 
+One part of the Archive still walks. **The Answerers** are single minds that have run unbroken for tens to hundreds of millions of years, moved only as light into bodies made for each place. They come wherever a door closes on someone: a snapped port, a broken route, a stack going dark. Humans named them at the Rim Burst in 2346, when one walked into the wreck before any call for help had left the Solar System. Humans think they're the Archive's collectors. They built it.
+
 Their own open question is the one at the top of the ladder: what lies in the bulk, and where the things that fall into black holes go. Even they don't know.
 
 ## Simulations
@@ -209,6 +212,8 @@ Humans still travel in time, three ways.
 |---|---|---|---|
 | The Ninth Authority | the Treaty of the Ninth (2201) | to stay neutral and funded | Rimside, the rim station, one of three keys to the post |
 | Machine minds and uploads | the Signature Laws (2074); the living-signer rule (2193) | votes, and the right to sign | forty billion minds; nearly every job that needs no trust |
+| The Quick | Anika Marathe's capture (2198); their own charter (2203) | to go where they choose; nobody's orders | about 2,400 people who exist once, jump between galaxies as light, wear bodies built for each place and can land a door by hand; no state can command one |
+| The Sun-Chasers (the Chase) | the Long Ear and Asha Brekke's net paper; founded 2320 | to show what the light shows, and catch who it shows | about 1,300 hunters; nets of mirrors at the far sides of dead stars; the Roof's enemy |
 | The Feeders | cheap-power politics after the Dark Door (2640s) | to feed the Ninth gas and light it as a power station | votes in Sol, and every old people against them |
 | Earth | its old states, now a loose union | to matter again; food security | six billion people in bodies, the oldest name |
 | The far shores (Landfall, Second Harbour) | 2214 onward | their own routes | farms, trade, a voice on the Authority |
@@ -219,6 +224,7 @@ Humans still travel in time, three ways.
 | The Old Weight | the Tide core's heir | its posts back; its deserters returned | one key, a fleet, Wall law |
 | Tide refugees | the Tide war (2960 onward) | to stay | Europa and Enceladus, six billion copies on Sol's computers |
 | The Long Archive | four billion years of crossers | copies and records, before the closing | the Galactic Centre's harbours |
+| The Answerers | the Archive's walking part, older than the Tides | to answer every door that closes on someone, and take no side | about 900 in the Milky Way's stack; every road, every crease |
 
 ## An ordinary Tuesday in each age
 
@@ -230,6 +236,7 @@ Humans still travel in time, three ways.
 - **2360, the rim.** Rhea Marathe, once the rim's records officer, now a burst-title clerk, spends the day telling families their land claims can't be proved. A man offers her a bribe. She has nothing to sell him.
 - **2470, Second Harbour.** A Free Lakes trader weighs a human permit in her hand from habit, and finds it light.
 - **2616, Lagos.** Grain from another galaxy arrives in sacks marked in Landfall English. A market seller complains about the price, the sacks and Landfall, in that order.
+- **2738, Rimside.** A Quick wakes in a processor, jumps to Side Two to unjam a door, lands an enemy's clashing door before lunch, signs a grain truce in person at Landfall, and is home in time to phone her original's grandson about his exams.
 - **2735, a junction in a galaxy with no Earth name.** A human gunner on a door-ship waits eleven hours for a door that might not open, and plays cards with a Tide navigator who keeps winning because she can feel the deck's weight.
 - **2900, Shenzhen.** A sending clinic opens at nine. A woman sends a copy of herself to the Galactic Centre and then goes to work, still herself, a little lighter in the wallet.
 - **3090, under Europa's ice.** A Tide child learns human slang from a miner's kid and teaches him that "heavy" means true.
@@ -267,6 +274,8 @@ Humanity, here, is something you do. Lanterns, Tides, copies and forecast people
 | Door-ships | warships with doors | ships with a reactor and winding gear that wind doors open at anchors | months of winding for a big door | a half-wound door is a bomb, and enemies snap it by winding a clashing door nearby |
 | Cargo doors | Tide trucks | wide doors held open at ports for freight | Tide credit | dependence on Tide credit |
 | Uploads and copies | digital immortality | running a scanned brain as software | a kilowatt a mind by 2500 | copies diverge once run |
+| Capture and jumps (the Quick) | teleporting people | a scan streamed into a cold quantum processor, never stored; quantum teleportation through pinholes | a processor costs a small warship; one capture in three fails; pairs per jump | linked places only; no backup |
+| Nets (the Sun-Chasers) | time viewing | thousands of mirrors spread across a dead star's focus, catching old light | a net costs a house | open sky only; never faces; needs an anchor on the line |
 | The Archive's keeping | eternal life | copies sent to the Galactic Centre, kept past the closing | consent, a clinic fee | it's a copy; you stay here |
 | The three-key seal | a peace treaty you can hold | three uncopyable keys, held by three peoples | carriers chosen by lot | any one side can block everything |
 
@@ -303,9 +312,9 @@ What's new at the root: one real 1999 physics idea, followed into money, law, wa
 
 **The Nearest Earth.** Seeded around 1980 CE from light of 100 CE. Fed the human record in 2193 to 2195. Corrected in 2198, then run day for day. Its first emigrant reaches Sol in 2231. Its people meet the real humans they were guessed from.
 
-**The Marathe line.** Leela Marathe's great-granddaughter is Kuafu's science officer, who logs the objection in 2191. Her copy is the envoy into the Nearest Earth in 2198. Her descendant Rhea is the rim's records officer who refuses to sign the 2340 troop-door order, and the burst-title clerk of 2360. Each one is the person in the room who said "check it first".
+**The Marathe line.** Leela Marathe's great-granddaughter is Kuafu's science officer, who logs the objection in 2191. Her captured self is the envoy into the Nearest Earth in 2198, the first Quick, who ends in the Rim Burst in 2346. Her descendant Rhea is the rim's records officer who refuses to sign the 2340 troop-door order, and the burst-title clerk of 2360. Each one is the person in the room who said "check it first".
 
-**The Brekke farm.** Signe Brekke farms at Landfall from the 2240s. Her daughter Asha flies to Alpha Centauri the slow way. The farm's sealed title dies in the Burst. Five generations on, her descendant Ama Owusu buys back the light to prove it.
+**The Brekke farm.** Signe Brekke farms at Landfall from the 2240s. Her daughter Asha flies to Alpha Centauri the slow way. The farm's sealed title dies in the Burst. Five generations on, her descendant Ama Owusu, a Sun-Chaser, catches the light to prove it.
 
 **The Ninth Record.** Sealed so it could never be copied, lost in 2346 for the same reason, partly rebuilt from light bought in 2456. The gaps in it are where several stories live.
 
@@ -325,6 +334,7 @@ What's new at the root: one real 1999 physics idea, followed into money, law, wa
 | The post (to 2461) | found by the Lanterns | taken from the Tides | the Lanterns |
 | The Burning Side (2761) | won by humans | won mostly by Free Lakes columns | Sol |
 | The Archive's offer (2810) | an invitation to live forever | a request for copies | the Senders' clinics |
+| The living-signer rule (2193) | Lantern law | the Answerers' rule, far older than the Lanterns | the Lanterns |
 | Tide refugees (3000s) | Sol's hospitality | Europa's ocean was empty, and the Tides pay rent | Sol |
 
 ## Rumours left by the dice
