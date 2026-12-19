@@ -33,7 +33,7 @@ One line per hole. **Accepted** means the red team's fix went in as written. **C
 | 21 | Thin antimatter barely burns; Xihe should have seen it | Accepted | Anchors are funnels: the pinch gathers gas from every fold into a dense, hot disc. Burning sides kill only at anchors. The Ninth is tiny, so its natural flickers pass too few atoms for Xihe to see. Gao's skipped test was cheap: a puff of gas through a pinhole. |
 | 22 | Fast radio bursts are far too big for doors | Accepted | Row 7 drops to "partial". Big bursts are rare, huge natural tears at magnetars. Made doors ring faintly and are heard only nearby. |
 | 23 | Post taken and forecast begun in the same year | Accepted | A Lantern registry rule queued every young world near a newly held post for forecasting. The offices never spoke; their paperwork did. |
-| 24 | Number slips | Accepted | 46 → 54 years. Anika is 54 and was second science officer for sixteen years. Forecasts run ten times faster; the Lanterns slowed the Nearest Earth to two and a half while humans watched, and after Sadia's terms it runs day for day. The asylum case moves from 2290 to 2231, so Ibrahim is 41. "Biggest news until contact" in both files. The troop door opened during the first talks in twelve years. Bedrock 3 uses Side One's galaxy. The confessing boarder is Ama's grandmother. |
+| 24 | Number slips | Accepted | 46 → 54 years. Anika is 54 and was second science officer for sixteen years. Forecasts run ten times faster; the Lanterns slowed the Nearest Earth to two and a half while humans watched, and after Sadia's terms it runs day for day. The asylum case moves from 2290 to 2231, so Ibrahim is 42. "Biggest news until contact" in both files. The troop door opened during the first talks in twelve years. Bedrock 3 uses Side One's galaxy. The confessing boarder is Ama's grandmother. |
 | 25 | The kelvin date is too coarse | Accepted | Contracts carry twelve digits; the short form is an era name. |
 | 26 | Quantum keys fade | Accepted | Keys are refreshed every few years at a meeting of all three carriers, the one time the keys share a room. |
 | 27 | The Gap saboteur's motive is thin | Accepted | His own stake: a Zurich job whose 15-micron null result is wrong if Pune is right. |
@@ -42,3 +42,45 @@ One line per hole. **Accepted** means the red team's fix went in as written. **C
 | 30 | Domes against coarse light? | Accepted | The Roof hides fleets, night shifts and border moves: a security movement dressed as a privacy one. |
 
 **Class assumptions.** `classes.md` relied on fixes 2, 6, 7 and 21: all adopted above, for their own sake. Its new events (the one-run rule, the Openers' 2236 charter, the Hollow Keys, Grey Salt and the rest) are not ruled on and not written into the history, because the classes are being replaced.
+
+### Step 2: what changed in each file
+
+- **`physics.md`.** A black hole pins the folds over a zone thousands of kilometres wide; a neutron star's dent is deep only close in. The sheet is the battery, wound by a reactor; open doors are the bombs. Crossers pay or gain the height difference. A new second-order effect: never feed a harbour. Anchors funnel gas, so burning sides kill only at anchors. The closing is patchy. Dark matter and the Bullet Cluster drop to "strong, argued in-world", with the gas-not-stars answer. Radio bursts drop to "partial". The tally is now thirteen strong or full, five partial, four none. Twelve-digit kelvin dates. The Archive watched Earth.
+- **`history.md`.** The Wall post is a lock with a damper that drifts if untended; the Lanterns ran their posts with bare machines and never tuned it. The A6 decline adds stacks that parted. The Lantern planet drifted inward. A registry rule ties the 1100 BCE seizure to Earth's first forecast. The Islanders' sun circles a cold neutron star. The Archive watches. China's robot rig Jingwei snaps in 2176; India never sees the rig. Side One's red dwarf is 40 AU from the junction. The fold order near the Sun puts Side Three nearest and Side Four farthest. The 2193 plea covers the Lantern failure; the Lanterns retune the damper in 2194. The living-signer rule. The forecasts are fed the human record in 2193 to 2195, slowed while humans watch, and run day for day after 2198. A joint commission sends the envoy; Sadia's testimony moves the powers. The 2201 Treaty makes sealed originals the only proof. Ibrahim's asylum in 2231. 54 years to the Islanders. Laser lanes, Rimside and the magnetic sail. The 2334 war-zone order, the 2340 troop-door order and Rhea Marathe's refusal, the troop door wound during the first talks in twelve years, Landfall's dock logs lost too. The Free Lakes clerk and the backlog. The Accords' inspection right. The untuned damper in the opened log and the Old Weight's forfeit claim. Factory food against cheap credit in 2614, and the Dark Door of the 2640s. The clause now means lifting the lock; the Old Weight trades its old key for one of three new ones; the new lock can hold any side; keys are refreshed. The Roof as security. The Free Lakes guarantee Sol. The Feeders. Numbers for the pinch, the laser lanes and why Sol couldn't see the rim.
+- **`bible.md`.** Matching changes to the iceberg, bedrock 3, 6, 7 and 8, the ages and wars tables, the Islanders, Lanterns and Archive, a new "why the Nearest Earth is so near" paragraph, quantum rule 2, time travel, two new powers (machine minds and uploads; the Feeders), the Tuesdays (Signe Brekke in 2260, Rhea Marathe in 2360), the human question, the technology table, the Marathe line and a new Brekke farm thread, and two corrected or new rows in the wrong history books.
+- **`stories.md`.** Every pitch revised to the rulings, and a "How the stories join" section added.
+- **`tests.md`.** Two stale cells fixed (radio-burst energies; commutes by 2300). The rest of the tables were not rerun.
+- **`classes.md`.** Not touched, by the owner's change of plan.
+
+### Step 3: how the stories join
+
+The five pitches now share one family, one farm, one machine and one law.
+
+- **The Marathe line.** Leela signs what she can't fully follow (*The Gap*). Her great-granddaughter Anika objects to the Side Four probe (*Side Four*). Anika's copy is the envoy into the forecast (*The Nearest Earth*). Rhea Marathe refuses to sign the 2340 troop-door order, and Ama finds her refusal (*Burst Title*).
+- **The Brekke farm.** Signe Brekke farms at Landfall; her daughter Asha leaves for Alpha Centauri (*The Slow Colony*). The farm's sealed title dies in the Burst; Signe's descendant Ama fights for it (*Burst Title*). Asha's letters are the Landfall text Ama quotes.
+- **The post at the Ninth.** Its untuned damper lets the Side Four flash happen. Its heartbeat races, then shifts in 2194 when the Lanterns quietly fix it (*Side Four*). Its opened log exposes both the theft and the neglect (*Burst Title*), which gives the Old Weight its claim and starts the road to the War of the Burning Side.
+- **The sealed-original rule.** Sadia's testimony ends the Standoff (*The Nearest Earth*); the Treaty that follows makes only sealed originals count, which is the rule that kills the Brekke title and the war footage in 2346 (*Burst Title*).
+- **Smaller links.** The forty-times pull (*The Gap* to *The Nearest Earth*). The 2030s survey smudge that is Side One's galaxy (*Side Four*), where Landfall grows. The second script (*Side Four* to *Burst Title*). Ibrahim's asylum ruling (*The Nearest Earth*), cited for centuries.
+
+No pitch was replaced, so no dice were rolled in this pass.
+
+### Step 4: the loop
+
+**Round 1 (newcomer reread).** Found four serious points. Landfall held a dock at the rim station during the war, so its own logs should have shown which door wound first: now they sat at that dock and died with the station, and surviving scraps are partisan. Grain "already sitting" at the rim before a surprise eruption was too convenient: now it ships through Side Two to the rim in weeks. The Neutrality's three new keys needed a reason for the Old Weight to give up the Wall's original: it trades it for one of the three. A claim that the Burst purged Earth's own 2330s broadcasts made no sense: cut. Also fixed Rhea Marathe's age in *Burst Title* (she can't still be working in 2461).
+
+**Round 2 (tests on the changes).** T2, T6 and T15 on the forecast feeding: the Forecasters fed the model and then objected to the Seen's catch, a hypocrisy nobody named. Now the Forecasters call feeding "weather work, not an edit", and the Seen call it hypocrisy. That's a quarrel the Lanterns would really have. T9 on the forecast's clock: 10 times from about 1980 puts it at 2260 in 2196; 2.5 times to 2265 in 2198; day for day after, so the 2241 mark and Ibrahim's age of 42 in 2231 both add up. Fixed a seeding date of 2000 to 1980 in the bible. T9 on Sol's view of the rim: corrected an overstatement (hundreds of times too fine to see, not ten thousand) and said why a star lens helps the lookout but not Sol. T17 and T18 on the dark-matter and radio-burst downgrades: both pass as argued in-world.
+
+**Round 3 (contrivance hunt).** Nothing serious. Minor points left are below.
+
+### Left open
+
+- `tests.md` tables were not rerun line by line; most rows still hold, but rows on doors, the post and the forecasts predate these rulings.
+- `classes.md` is unchanged and now disagrees with the files in a few places (it still dates the asylum case 2290 and has the post logging doors only). The new class designer should read this file first.
+- `stories.md` is about 24% longer than before, over the 20% guide, because of the required join section.
+- Dark matter against microlensing and the early universe is argued in-world, not closed.
+- The unused cracks (the Heartbeat, the Burning Side, the Quiet Margin) remain open. The Burning Side now has a sharper seed: the Old Weight's forfeit claim rests on Lantern neglect a human science officer noticed in 2194.
+
+### Score
+
+- **Airtight: 8 out of 10.** All five fatal holes are closed inside the world's own rules, mostly by making someone's choice the cause: a war-zone order, a lapsed damper, a fed forecast, a moved door. What keeps it from a 9 is the dark-matter question and the untested rows of `tests.md`.
+- **Natural: 8 out of 10.** The pitches now read as one history, joined by one family, one farm and one machine, and each late reveal is set up by a small thing in an earlier story. The density of new detail in `history.md` H8 and H10 is the main risk: a cold reader may find those ticks crowded.
