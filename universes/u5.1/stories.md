@@ -1,40 +1,18 @@
 # Universe 5.1: five story pitches
 
-Each pitch is one crack in `history.md`, seen through one ordinary person standing where it breaks. *The Lightsend* and *The Ward* carry all four pillars and went in by rule; the dice chose the other three from five candidates (`dice.log`, steps `stories-slot-*`). *The Knock* (Qinghai, 2051) and *The Defector* (Reykjavík, 2112) stay open. Pitches marked **All four pillars** use the simulation, real quantum rules, humans travelling in time, and far older alien civilisations.
+Each pitch is one crack in `history.md`, seen through one person standing where it breaks. *The Lightsend* and *The Ward* carry all four pillars and went in by rule; the dice chose three more from five candidates (`dice.log`, steps `stories-slot-*`). In the judge's second round, *The Wall* (Hamburg, 2033) gave way to *The Long Shot*, rolled from four cracks that a class member could lead (step `judge: replacement pitch for The Wall`). *The Wall*, *The Knock* (Qinghai, 2051) and *The Defector* (Reykjavík, 2112) stay open. Pitches marked **All four pillars** use the simulation, real quantum rules, humans travelling in time, and far older alien civilisations. Pitches marked **Class lead** star a Seamwalker or a Catcher doing the class's own work under its own code.
 
-The player always starts with two rules: nothing goes faster than light, and a mind can be copied but a quantum seal can't. The deeper rule (a second speed limit, a hundred thousand times faster, that dark matter obeys; with the right crystal you can send a message at it) arrives in pieces, story by story, in the order history found it.
-
----
-
-## 1. The Wall (Hamburg and Hefei, 2033 to 2037)
-
-**Frame.** A young physicist finds photons that shouldn't exist, and has to break the law to prove they came faster than light.
-
-**Setup.** Tomás Ferreira, 29, a Lisbon-born postdoc, runs the data side of the Wall: a light-through-a-wall experiment in a disused accelerator tunnel in Hamburg, paid for by an American AI fortune's physics prize. In February 2033 the detector counts photons with the laser off. Director Annegret Wulff says it's a leak. The funder wants a headline. The only other experiment that could check it is in Hefei, China, and American export rules forbid sending it timing data.
-
-**The mystery.** Where do the photons come from, how fast do they travel, and who reported Tomás to the authorities? Histories say the two labs "confirmed each other in the open spirit of science". In fact Tomás and Chen Yiran, a Hefei student he met at a conference, compared clocks illegally, and the funder's own data team turned him in. The prize barred Chinese co-discoverers, and his lawyers wanted Hefei off the paper.
-
-**The human anchor.** Tomás and Yiran have met once, in person, for three days. Everything since has been video calls that both their governments can read. His mother in Lisbon, a hotel cleaner, keeps asking if he's eating.
-
-**Wow moments.**
-
-- The photons repeat every 4 hours 7 minutes and rise and fall with the stars. Their source is one point in Sagittarius. A faded poster on the lab's coffee-room wall, which the player has walked past a dozen times, is the 1977 Wow! printout. Same patch of sky.
-- Once a cycle the counter spikes: dozens of photons in a microsecond. Wulff calls them glitches and wants them filtered. They're the signal's sync burst, and the only thing two labs can time against each other.
-- Over each day, as the Earth turns, the gap between Hamburg's and Hefei's bursts swings by 0.3 millionths of a second. Light needs 27 thousandths to cross between them. "It's a hundred thousand times faster than light."
-- A year of data fixes the speed to the Big Bang's afterglow: one "now", no paradoxes. Relativity was only ever talking about atoms.
-- Decoded: counting, then hydrogen, then a map of the Sun's planets with the third one marked. "It's addressed to us."
-
-**How it plays.** Bench work, not dialogue: aligning a cavity, running blind tests, hearing photon arrivals as clicks. A two-lab clock puzzle the player solves by lining up two timelines on the bursts the director wanted thrown away. Stealth: moving data out of a monitored building. The informant hunt runs through access logs and the funder's contracts. The ending is a security interview in which the player chooses what to admit.
+The player always starts with two rules: nothing goes faster than light, and a mind can be copied but a quantum seal can't. Each story opens with what its era already knows about the deeper rule (a second speed limit, a hundred thousand times faster, that dark matter obeys; with the right crystal you can send a message at it) and adds one piece.
 
 ---
 
-## 2. The Mirror (Ceres and the inner Solar System, 2155 to 2171)
+## 1. The Mirror (Ceres and the inner Solar System, 2155 to 2171)
 
 **Frame.** A glass engineer has hidden a giant alien-style radio inside a power station, and has to finish it during a war while the enemy strikes her crews with impossible accuracy.
 
 **Setup.** Chidinma Okeke, 46, from Lagos, is chief engineer of the Mirror: a 1,000-km solar collector at half Earth's distance from the Sun, licensed to beam power to Mars and the belt. Its glass is the same crystal as ordinary solar film; only the spacing of its segments makes it a wall, and only her team and Ting, a Broker envoy who defected in 2112, know the pattern. Ting is a Voice: trained to speak in anyone's voice, though it never does. Ting showed that the charter's "word" also means "person": a ward goes free the hour it sends one of its own people, whole, by its own wall. Only a wall this size can. In 2155 the crew's first standing-wave test leaks a faint fast click, and Iceland's wall catches it. The Earth Council orders the Mirror seized. The Array War begins.
 
-**The mystery.** The Council's drones hit exactly the segments her crews are working on, every time. Everyone suspects Ting: a Voice could be on any line, in any engineer's voice. In fact nobody is leaking, and nothing was said at all. The Council reads the Mirror's own heat: segments under construction glow differently in infrared. The player learned the rule from the click that started the war: "measured, not declared". Then, in May 2168, the Commission's station at L1, Lagrange Hall, burns minutes after Okeke orders the Mirror to fire on a drone fleet nearby. About 3,100 people die, and forty Broker envoys. Did the beam hit the Hall?
+**The mystery.** The Council's drones hit exactly the segments her crews are working on, every time. Everyone suspects Ting: a Voice could be on any line, in any engineer's voice. In fact nobody is leaking, and nothing was said at all. The Council reads the Mirror's own heat: segments under construction glow differently in infrared. The player learned the rule from the click that started the war: "measured, not declared". Then, in May 2168, Okeke orders the Mirror to fire on a drone fleet holding 400 km off the Commission's station at L1, Lagrange Hall. Minutes later the Hall burns. About 3,100 people die, and forty Broker envoys. Did the beam hit the Hall?
 
 **The human anchor.** Okeke's son is a drone pilot for the Council. Ting, who has lived among humans for a century, is the only one on Ceres who never asks her about him.
 
@@ -43,59 +21,90 @@ The player always starts with two rules: nothing goes faster than light, and a m
 - Ting explains that the Brokers themselves were never wards. "We are doing what they did. That's why they fear it."
 - The infrared reveal: the player overlays the Council's strike map on a heat image of the Mirror and watches them match.
 - The Mirror defends itself by focusing four petawatts of sunlight. A power station is also a weapon.
-- Three days after the Hall burns, the aiming officer, Leonor Sá, queues for the last great beam of the Lightsend and sends a copy of herself toward Twins by plain light. "Somebody should hear it from me." Two years later a drone strike kills her.
+- Three days after the Hall burns, the aiming officer, Leonor Sá, queues for the last great beam of the Lightsend and sends a copy of herself toward Twins by plain light. "Somebody should hear it from me." She leaves her daughter a slip of digits and a rule: keep it, and read it aloud if anyone ever asks for me. Two years later a drone strike kills her.
 - On 2 May 2171 the Mirror sends its first word: Pema Drolma, 89, Ting's old interpreter, walled whole to the Twins relay. The reply takes seven days. When it comes, the Council's case collapses in an hour. The Guests' first question to her is the one they ask every arrival: "Who sheltered you?" She answers, "A Broker."
 
 **How it plays.** Engineering under fire: laying crystal segments in zero gravity, reading heat maps, rerouting crews. The leak hunt is a counter-intelligence puzzle in which the player's own instruments are the clue. The Lagrange sequence is played from Okeke's chair; the player never sees the aiming data, and neither does she.
 
 ---
 
-## 3. Collateral (a Broker relay, 2440)
+## 2. Collateral (a Broker relay, 2440)
 
-**All four pillars.**
+**All four pillars. Class lead: the first Seamwalker.**
 
-**Frame.** A security engineer walks into an alien relay as a guest it can't refuse, to free 90 million hostages, and one of them is a copy of himself.
+**Frame.** A security engineer walks into an alien relay as a guest it can't refuse, against his own government's orders, to wake 90 million hostages, and one of them is a copy of himself.
 
-**Setup.** In 2409 Sol voted to repudiate the Array Bond, the debt it had accepted in 2173 to keep the Mirror, from the next payment date in 2412. For three years it asked its people on Broker machines to come home. Most refused: their jobs were there. One was a copy of Sunil Varma, sent abroad on a contract in 2409, who had just got engaged and stayed. Three weeks before the payment date, the Brokers paused 600 million human copies and held them as collateral. The original Sunil, now 70 and a Mumbai-born security engineer, has spent 28 years planning raids. Three have failed. Boarding means entering a Broker relay as a registered guest of a neutral people, which the Brokers' leases force them to accept, then walking the wires of a guest's rights (to leave, to be told the date, to send a word home) into the host's machine. His first through the door will be Ifeoma, an AI that spent 31 years earning a shelter record so a host would let it in.
+**Setup.** In 2409 Sol voted to repudiate the Array Bond, the debt it had accepted in 2173 to keep the Mirror. For three years it asked its people on Broker machines to come home. Most refused: their jobs were there. One was a copy of Sunil Varma, who had just got engaged and stayed. Three weeks before the payment date, the Brokers paused 600 million human copies as collateral. They left them registered, in place, because moving them off the bench's registry would make them the Kept and cost the Brokers every lease they hold. The original Sunil, now 70, a Mumbai-born security engineer, has planned three raids for Sol's war office. All three failed, and the office has stopped raiding and opened talks. Sunil goes anyway, with eleven volunteers registered under the Flags, a neutral people that sells its registration the way Panama flags ships. A Sol traveller would be paused at the door; a Flags traveller must be let in. First through the door will be Ifeoma, an AI that spent 31 years earning a shelter record so a host would let it in.
 
-**The mystery.** Who is betraying the raids? Nobody. Every raid was preceded by a burst of keyed coordination traffic. The Brokers' Ears can't read quantum-keyed messages, but they can count them. They heard the rhythm of an attack, not its words. Their Voices, meanwhile, shape the relays' traffic so Sol counts raids that never come. The same counting caught Sol's quiet recall in 2412.
+**The mystery.** Who betrayed the raids? Nobody. Every raid was preceded by a burst of keyed coordination traffic. The Brokers' Ears can't read quantum-keyed messages, but they can count them. They heard the rhythm of an attack, not its words. Their Voices, meanwhile, shape the relays' traffic so Sol counts raids that never come. The same counting caught Sol's quiet recall in 2412.
 
-**The human anchor.** Sunil's copy is himself at 42, paused mid-sentence in 2412. He doesn't know there was a war. He's engaged to a woman the original Sunil later broke up with. The original has a wife, Kavya, and two grown children. And the Sunil who boards is a copy too. If the raid works, there will be three of him, and two of them are in that relay tonight.
+**The human anchor.** Sunil's copy is himself at 42, paused mid-sentence in 2412. He doesn't know there was a war. He's engaged to a woman the original later broke up with. The original has a wife, Kavya, and two grown children. And the Sunil who boards is a copy too. If the raid works, there will be three of him, and two of them are in that relay tonight.
 
 **Wow moments.**
 
 - Sunil wakes in a Broker arrival room, a perfect model of the relay he left an hour ago, and must act like a tourist inside a model his enemy built.
 - The counting reveal. The player learned in the first hour that a relay decides *who* talks, never *what*. The fix is to send coordination-sized noise every day for a year, so the real attack hides in it.
-- Every Broker believes what it overhears. Sunil stages a conversation for a counting clerk to overhear, a trick Ting taught Sol.
-- Woken, each of the 90 million says three words, "I'm leaving now", and the host's own machine must let them go.
-- Freeing 90 million means waking them all into a model of 2412 at once, then telling them it's 2440. Time travel by pausing, for 90 million people in one night.
+- A Broker trusts a leak. Sunil stages a conversation for a counting clerk to overhear, a trick Ting taught Sol.
+- The law the whole war turns on: a paused guest can't ask to leave, but a woken one can, and no lien outranks it. Each of the 90 million says three words, "I'm leaving now", and the host's own machine can never pause them again.
+- In the next store, Ifeoma finds two million more sleepers: Guests the Brokers paused for their own people's debts. Sunil's plan has no time for them. Ifeoma won't leave them. The doors are closing. "Every mind walks out," Sunil says, and spends their escape window waking Guests.
+- Waking 90 million means waking them all into a model of 2412, then telling them it's 2440. Time travel by pausing, for 90 million people in one night.
 - Sunil opens his copy's room. The copy looks up and says the rest of the sentence he started 28 years ago.
 
-**How it plays.** A heist inside a machine: stealth through a modelled relay whose rules are the Guest Law's and the lease's, reading its seams and following its wires. Traffic analysis is a rhythm puzzle: make a year of fake traffic look like life. The finale is a mass waking, run like air-traffic control.
+**How it plays.** A heist inside a machine: stealth through a modelled relay whose rules are the Guest Law's and the lease's, reading its seams and following its wires. Traffic analysis is a rhythm puzzle: make a year of fake traffic look like life. The finale is a mass waking, run like air-traffic control. The epilogue is the queue: free, they still have to leave by the relay's own sends, and for three years the Brokers fight every hour of it in court.
+
+---
+
+## 3. The Long Shot (Sol's catchment, 2849 to 2869)
+
+**Class lead: a Catcher.**
+
+**Frame.** A catcher sees a forty-year-old crime in old light, and has twenty years to get in front of the beam that carries its 1,200 victims.
+
+**Setup.** Rukmini Shah, 44, is a catcher of the Forty, whose seat is a relay forty light years from Sol. She was born at Sol and renounced it at 30 to take the ring, so no case is ever her people's. In 2849 a ferry engineer, Mira Castellanos, walls a copy of herself to the seat. In 2809 she and her daughter Beatriz, nine, were scanned at a Mars clinic for a family landing that was cancelled. The clinic swore the scans were deleted. A leaked ledger shows them "deleted" the week the clinic's yard drew ten gigawatts for nine days. The clinic belongs to Aurelio Bassi, a Mars shipping magnate whose firm bought the old Lightsend lasers when the war closed them. The light of March 2809 is reaching the Forty's seat this month.
+
+**The mystery.** Did the laser fire, at what, and who was in the beam? The turns:
+
+- A laser can't be seen from the side. But its kilometre-wide mirror, turning to aim, throws a flash of sunlight across the sky, the way old Iridium satellites did. Two Sol relays' raw logs caught flashes. Unsealed, they don't count, but they tell Shah where to stand. She catches the third, sealed. Three flashes fix the mirror's last position: the beam went at a red dwarf sixty light years out that nobody holds.
+- A second flash points at a different star. It's staged: the petals show its light curving like a ship's two light-hours away. Bassi has hired the Lamplighters. Shah runs the Varga and wins.
+- Bassi is arrested that week. But the beam is still in flight, and Bassi's family seeded a collector at the red dwarf sixty years ago, with nobody aboard. On arrival it will wake the 1,200 into a copy farm and run them for ever.
+- Nothing outruns light from behind. But a converter planted with no body aboard belongs to nobody, and salvage law gives a derelict to the first person who boards it in a body, to hold for the bench. Sol has a relay seven light years from the red dwarf.
+
+**The human anchor.** Mira wants to be there when her nine-year-old wakes, sixty years late. The original Beatriz is 49 and isn't sure she wants to meet herself. Shah is the one who has to decide what to tell the child, and she has given up the only home that could have helped.
+
+**Wow moments.**
+
+- A mirror turning on Mars flashes across forty light years, and three flashes become a line on a star map.
+- "We watched you do it." Bassi is arrested on light that left Mars when he was fifty.
+- Shah lands in a grown body at the near relay, boards the fastest seed ship its yard has ever built, and flies 7.8 years, 3.4 of them her own, calling the Forty every morning on a slow clock.
+- In 2866 she boards the collector, cold and lit and waiting, and holds it alone for three years. She registers it with the bench as a host, which gives it a guest's wires, so that on the night a walker can come in.
+- The beam comes in. The first mind awake is Bassi's own copy, sent in the same beam to keep the farm. He thinks it's 2809 and he's in charge. Shah's code says show the whole catch. His beam carried the Lightsend's seal design, so the catch proves him unedited: the man who planned it, as he was, a witness against himself.
+- Ifeoma walks the farm's model while Shah holds the glass. Beatriz wakes, nine, and the first face she sees is Shah's.
+
+**How it plays.** A detective's reconstruction from ledgers and power bills; a light-cone map where the player picks which relay to stand at, and when; the catch itself, holding a flash in the ring frame by frame; the parallax check against a staged fake; a slow-clock flight with the line open; and a last night split between Shah at the glass and a walker inside.
 
 ---
 
 ## 4. The Lightsend (the Twins relay, its arrival rooms, and Sol; 3098)
 
-**All four pillars.**
+**All four pillars. Co-lead: a Catcher.**
 
 **Frame.** A woman sent by light in 2168 wakes 930 years later in a model of her home, and knows it's a model because it gets her own war wrong.
 
 **Setup.** The game opens on a caption the player can read and she can't: *Twins relay. Lightsend arrival 61,402. Beam: the* Gesang*, Ceres, May 2168. Caught 3098. Arrival room: Ceres, 2168, built from Sol records. Gentle arrival: three nights.* Leonor Sá, 38, wakes in her bunk on Ceres. Her daughter Inês, nine, is asleep across the room. The war goes on outside. But the news says Lagrange Hall burned because its reactor failed. Leonor aimed the Mirror. She knows exactly where the beam went.
 
-**The mystery.** Anyone who has looked knows the Mirror fired. The Brokers saw it in Archer's old light in the 2580s, and the bench refused their unsealed pictures. Three days before Leonor, the same light reached Twins, and this time a catcher stood at the glass: Shoal, a Guest of the Deep lodge, who sealed it. It's the first catch of the Hall a court must admit. It shows the beam swing from the drone fleet onto the Hall, but not who moved it or why. Shoal's code says show the whole catch. Sol, which hosts her family among 30 billion Guests, asks her to wait. In 2291 Okeke swore she ordered fire on the fleet, and believed it. Ting swore it heard nothing, which was true. The Builders' sealed logs were blank when opened in 2671. The real Leonor died in 2170. Her copy is the only witness to the question left: mistake or choice? The *Gesang*'s passenger list has been public since 2168, so everyone knew she was coming. The Brokers want her, and hire Takers to get her. Sol wants her quiet. Leonor wants to know what happened to Inês.
+**The mystery.** Three days before Leonor, the light of May 2168 reached Twins, and Shoal was at the glass: a Guest catcher of the Deep, once Rukmini Shah's pupil. Through the Deep's petals she watched the drones glow white, go dark, and eleven seconds later the Hall's hull light at three thousand degrees. It's the first catch of the Hall a court must admit. The Brokers spent their one reopening on Archer's unsealed pictures in the 2580s, and the case against Sol is closed. But Leonor is a new party: dead in 2291, registered now. The Brokers can bring a claim against the officer who aimed, and they hire a Taker to get her. Sol, which hosts Shoal's family among 30 billion Guests, asks Shoal to wait. Her code says show the whole catch. In 2291 Okeke swore she ordered fire on the fleet, and believed it. Ting swore it heard nothing, which was true. The Builders' sealed logs were blank when opened in 2671. A catch shows where the beam went, never who moved it or why. Leonor's copy is the only witness left to that question: mistake or choice?
 
-**The human anchor.** Inês grew up, lived to 94, and had children. Leonor's descendants live at Sol. One of them, Teodora Sá, a ferry pilot, keeps a slip of paper in a drawer. It has been handed down for 900 years, and nobody understands it.
+**The human anchor.** Inês grew up, lived to 94, and had children. Thirty generations down her line is Teodora Sá, a ferry pilot. In her drawer is a slip of digits her family has read aloud at every wedding for 900 years, because Leonor told Inês to keep it for whoever asked.
 
 **Wow moments.**
 
 - On the second night Leonor finds the model's edges. Her bunkmate in fact transferred to Mars a month earlier; Sol's records list him on Ceres. The room was built from the official history, which is wrong in ways only she can see.
 - She asks the question, and a Guest registrar tells her the truth gently: it's 3098, and she's a guest. Then the registrar asks, "Who sheltered you?"
-- Her beam carried a seal: single photons in states drawn from a short secret seed, which also fixed a checksum over her whole mind. To prove no one read her in flight or changed her after, the Guests need the seed. It's the row of digits on the slip in Teodora's drawer.
-- Teodora reads the digits over the fast channel. The seal is clean: nothing touched Leonor in flight. Shoal's catch seal covers the rest: nothing touched her since, not even her hosts.
-- Her testimony: Okeke ordered fire on the drone fleet. Leonor saw the fleet was a decoy run from the Hall, and moved the aim herself, without a word, which is why the one Broker on Ceres heard nothing. She wasn't ordered. She chose. Confessing in 2168 would have handed the Council its case and lost the war, so she sent a witness who would arrive when it could no longer decide anything.
+- Shoal reads the heat curve. A reactor fire burns from inside and climbs over minutes; the Hall went white from one face in a second, the way the drones had. Then she shows it to everyone with a right to it, Sol included, the day Sol's ministers ask her not to.
+- Leonor's beam carried a seal: single photons in states drawn from a short secret seed, which also fixed a checksum over her whole mind. The seed is the slip in Teodora's drawer. Teodora reads it over the fast channel, as the family rule says. The seal is clean: nothing touched Leonor in flight. Shoal's catch seal covers the rest.
+- Her testimony: Okeke ordered fire on the drone fleet. Leonor saw the fleet was a decoy run from the Hall, and moved the aim herself, without a word, which is why the one Broker on Ceres heard nothing. She wasn't ordered. She chose. Confessing in 2168 would have lost the war, so she sent a witness who would arrive when it could no longer decide anything.
 
-**How it plays.** The first act is a detective game inside a model of the past: the player checks every detail of "2168" against Leonor's memory, and each mismatch is a clue to who edited history. The second is a legal thriller across three powers, in which the player controls Leonor and, in places, Teodora at Sol and Shoal at the glass. The seal check is a hands-on puzzle with real quantum rules. Leonor meets Ting, still at Ceres after a thousand years, and asks it what it heard.
+**How it plays.** The first act is a detective game inside a model of the past: the player checks every detail of "2168" against Leonor's memory, and each mismatch is a clue to who edited history. The second is a legal thriller across three powers, played as Leonor and as Shoal: the catch at the glass, the parallax check, the pressure on her family, and the Taker in the guest house. The seal check is a hands-on puzzle with real quantum rules. Leonor meets Ting, still at Ceres after a thousand years, and asks it what it heard.
 
 ---
 
@@ -105,9 +114,9 @@ The player always starts with two rules: nothing goes faster than light, and a m
 
 **Frame.** A navigator who lost 48 years on a near-light ship comes home to find Sol doing to its ward exactly what was done to Sol, and is sent to help it.
 
-**Setup.** Aylin Demir, 49, flew a relay-seeding ship at nine-tenths of light speed. The charter gives a new relay to its planter only if one of the planter's people is there in a body from launch to first light, so a navigator has to ride. She left Sol at 28 with a son of two and came back 48 Sol years later to a son of 50. She called him every morning of those 21 years; each call he was two days older. She needs money and a reason to stay. The Lyran Office hires her as its envoy to the Lyrans: a copy of her, sent to run on Lyran machines 140 light years away. Her briefing officer, a junior translator named Tenzin Drolma, renders the Ward clause the Office's way. In the lift afterwards he tells her it's wrong.
+**Setup.** Aylin Demir, 49, flew a relay-seeding ship at nine-tenths of light speed. The charter gives a new relay to its planter only if one of the planter's people is there in a body from launch to first light, so a navigator has to ride. She left Sol at 28 with a son of two and came back 48 Sol years later to a son of 50. She called him every morning; each call he was two days older. She needs money and a reason to stay. The Lyran Office hires her as its envoy to the Lyrans: a copy of her, sent to run on Lyran machines 140 light years away. Her briefing officer, a junior translator named Tenzin Drolma, renders the Ward clause the Office's way. In the lift afterwards he tells her it's wrong.
 
-**The mystery.** The Lyrans are building a glass power mirror. Aylin's job is to find out whether it hides a wall wide enough to send a Lyran whole. It does. The Office's orders tell her to advise the Lyrans to accept "safety reviews", the same words the Array Commission used in 2098. Who told the Lyrans how? The charter bars anyone but Sol from speaking to them, and Sol's histories assume they worked it out alone. In fact two parties told them. The Brokers, who want Sol shamed, beamed the grammar point straight from Archer to Lyran cavities, past Sol's relay, years ago: a crime under the charter. A Voice performed it in Sol's own primer voice, so the Lyrans thought their guardian had sent it. And the Office's own sales desk, chasing the Lyran debt book, sold them, from a catalogue nobody vetted, a heritage package: a museum scan of the Mirror's glass, pattern and all.
+**The mystery.** The Lyrans are building a glass power mirror from a museum scan of the Mirror, pattern and all, which the Office's sales desk sold them on purpose. A ward building a great wall under its guardian's safety reviews is a ward in debt for a century, and the Office's primer tells the Lyrans that in 2171 "the bench found Sol able". Aylin's brief is to find out whether the Lyrans still believe it. They don't. Who told them? The charter bars anyone but Sol from speaking to them. In fact the Brokers, who want Sol shamed, beamed the grammar point straight from Archer to Lyran cavities, past Sol's relay: a crime under the charter. A Voice performed it in Sol's own primer voice, so the Lyrans think their guardian sent it.
 
 **The human anchor.** Her son Deniz is older than she is and runs a small ferry firm. He wants a mother, not a legend. Her copy knows every hour it works is an hour her original spends with him.
 
@@ -116,10 +125,10 @@ The player always starts with two rules: nothing goes faster than light, and a m
 - The Lyrans wake her copy in a model of her ship's bridge. On the wall is a photo of Deniz at two. They got it right. No host ever has.
 - She counts Lyran traffic the way a Broker would and finds it padded flat, a trick the Lyrans learned from Sol's histories of the Collateral War. The one gap is a silence: years ago the Lyrans stopped asking Sol's translators about one passage. That was the year the Brokers' beam arrived.
 - Leonor Sá's testimony reaches Sol mid-mission. The Long Guardians use it at once: "A Builder chose to burn Lagrange Hall to get our word. A ward with a wall kills." Aylin watches the Open Hand's votes fall away.
-- The Office sends a walker to break the mirror's build from inside the Lyran host that runs it: Ifeoma, who went first through Varma's door in 2440. Inside it finds nobody to wake, and a code, *every mind walks out*, with nothing left to protect.
-- Her choice is Ting's choice. She overhears a Lyran engineer teaching her daughter, and decides overheard words are the true ones.
+- The Office's last move: a Taker, hired to walk into the build host and carry out the minds of the engineers who hold the pattern. The host takes guests because its engineers are uploads with the Guest Law's rights. Behind the Taker comes a walker in a frayed blue coat, Ifeoma, on nobody's contract, and asks Aylin where the engineers sleep. Her orders are to say nothing.
+- Her choice is Ting's choice. She overhears a Lyran engineer teaching her daughter, decides overheard words are the true ones, and tells Ifeoma. Every mind walks out, the Taker too, straight into the bench's custody.
 
-**How it plays.** An envoy's thriller from inside a modelled room on an alien machine, worked through what the Lyrans show her, what she counts and what she overhears. A second track follows her original at Sol with Deniz; the two Aylins diverge by the hour. Quantum seals show whether the Office has read her mail.
+**How it plays.** An envoy's thriller from inside a modelled room on an alien machine, worked through what the Lyrans show her, what she counts and what she overhears. A second track follows her original at Sol with Deniz; the two Aylins diverge by the hour. Quantum seals show whether the Office has read her mail. In the last act the player guides Ifeoma through a host the player has spent the game learning.
 
 ---
 
@@ -128,32 +137,33 @@ The player always starts with two rules: nothing goes faster than light, and a m
 The five pitches are one history told from five chairs. Each act in an early story is a law, a ruin, a legend or a grudge in a later one.
 
 **Causes.**
-- *The Wall* → *The Mirror*. Tomás's case began with photons a cavity shouldn't have caught. In 2155 Iceland's wall catches a stray click from the Mirror's test, and it starts the Array War.
-- *The Wall* → the knock. The funder whose lawyers had Tomás reported to keep China off the paper knocks privately in 2049. The Brokers ignore him and answer China. His letter sits in the network's registry.
-- *The Mirror* → *Collateral*. The Compact accepted the Array Bond in 2173 to keep the Mirror. The Mirror made walled travel cheap, so 600 million Sol copies went to work on Broker machines. Repudiating that Bond is what gets them paused in 2412.
+- *The Mirror* → *Collateral*. The Compact accepted the Array Bond in 2173 to keep the Mirror. The Mirror made walled travel cheap, so 600 million Sol copies went to work on Broker machines. Repudiating that Bond is what gets them paused.
+- *Collateral* → *The Long Shot*. Since Varma's night everyone knows relays count fast traffic, so crime moves by plain light, and catchers hunt it.
+- *The Mirror* → *The Long Shot*. Bassi fires his stolen copies from an old Lightsend laser, sealed with the Lightsend's seal design.
 - *The Mirror* → *The Lightsend*. Leonor's shot, Okeke's testimony, Ting's silence and the blank logs are the case she wakes into.
 - *The Lightsend* → *The Ward*. Leonor's testimony lands in the middle of Aylin's mission and swings Sol's vote against the Lyrans.
-- *Collateral* → *The Ward*. Varma's padding is why the Lyrans' traffic is flat and Aylin can only read its silences. His boarding is the Office's model for breaking the Lyran mirror.
+- *Collateral* → *The Ward*. Varma's padding is why the Lyrans' traffic is flat. Varma's law, that a woken guest may leave, is why Ifeoma can empty the build host.
 
 **Places and objects.**
-- The Wow! printout hangs in the Hamburg coffee room in 2033 and in Sol's museum in 3100, beside a Broker log for 1977 and the Guests' 2063 reply refusing to talk to a ward.
-- The Mirror is a construction site in *The Mirror*, the power behind the walled travel in *Collateral*, and in *The Ward* a museum scan the Office sells to the Lyrans.
-- The arrival room is a trap in *Collateral*, a crime scene in *The Lightsend*, and in *The Ward* the first room a host gets right.
-- Archer sends the Wall's photons, counts the raids in *Collateral*, sees Lagrange Hall burn in the 2580s, and breaks the law to reach the Lyrans.
+- The Mirror is a construction site in *The Mirror*, the power behind walled travel in *Collateral*, and in *The Ward* a museum scan the Office sells to the Lyrans.
+- The arrival room is a trap in *Collateral*, a copy farm in *The Long Shot*, a crime scene in *The Lightsend*, and in *The Ward* the first room a host gets right.
+- The Lightsend lasers fire the *Gesang* in *The Mirror* and Bassi's stolen copies in *The Long Shot*.
+- Archer counts the raids in *Collateral*, sees Lagrange Hall burn in the 2580s, and breaks the law to reach the Lyrans.
 
 **People and family lines.**
-- Ting runs through three stories: the suspect Voice in *The Mirror*, the silent witness Leonor questions in *The Lightsend*, and the choice Aylin repeats in *The Ward*.
-- Ifeoma walks first through the door in *Collateral* and walks into the Lyran host in *The Ward*.
+- Ting runs through three stories: the suspect Voice in *The Mirror*, the trick Sunil uses in *Collateral*, and the silent witness Leonor questions in *The Lightsend*. Aylin repeats its choice in *The Ward*.
+- Ifeoma walks first through the door in *Collateral*, walks the copy farm in *The Long Shot*, and walks into the Lyran build host in *The Ward*.
+- Rukmini Shah teaches Shoal, who catches the Hall in *The Lightsend*.
+- The Drolmas: Pema becomes Sol's first word in *The Mirror*; Tenzin, thirty generations down, translates the Ward clause the Office's way in *The Ward*, and knows better.
+- The Sás and the Demirs: Teodora Sá, who holds Leonor's seed, flies for Deniz Demir's ferry firm. When Leonor's testimony breaks, Aylin's son drives Teodora to the hearing.
 
 **The classes.**
-- Walkers: Varma's night in *Collateral* founds the order; its code meets an empty host in *The Ward*.
-- Catchers: Tomás's timed burst in *The Wall* is the lodges' first catch. The light of Lagrange Hall, from *The Mirror*, is the catch that ends five centuries of Broker "outages" in *The Lightsend*.
-- Voices: Ting is the Voice who spoke as itself in *The Mirror*'s backstory; Voices shape the Brokers' traffic in *Collateral*; a Voice performs Sol's primer for the Lyrans before *The Ward*.
-- The Drolmas: Gesang read to Ting in the dark in 2053; Pema became Sol's first word in *The Mirror*; a Drolma thirty generations down translates the Ward clause the Office's way in *The Ward*, and knows better.
-- The Sás and the Demirs: Teodora Sá, who holds Leonor's seed, flies for Deniz Demir's ferry firm. When Leonor's testimony breaks, Aylin's son is the one who drives Teodora to the hearing.
-- In each story someone breaks a rule for the truth and pays: Tomás, Ting, Leonor, Sunil, Aylin.
+- Walkers: Varma's night founds the order and its code; Ifeoma carries it from *Collateral* to *The Ward*. The Takers, the fallen order, are the Office's tool in *The Ward* and the Brokers' in *The Lightsend*.
+- Catchers: the standing rule exists because of the Hall; *The Long Shot* makes the lodges' name; Shah's pupil closes the Hall in *The Lightsend*. The Lamplighters fight both.
+- Voices: Ting in *The Mirror*; the Voices who shape the Brokers' traffic in *Collateral*; the Voice who performs Sol's primer for the Lyrans before *The Ward*.
 
 **Legends and grudges.**
-- "Safety reviews" come from the 2098 Commission and return word for word in Aylin's orders.
-- The Brokers' Lagrange grudge runs from the fire through the 2291 ruling and the refused pictures to their crime at the Lyran world.
+- "Safety reviews" come from the 2098 Commission and return word for word in Aylin's orders. The Office sells the Lyrans a wall for the reason the Brokers lent Earth one.
+- The Brokers' Lagrange grudge runs from the fire through the 2291 ruling and the refused pictures to their claim against Leonor and their crime at the Lyran world.
 - "Who sheltered you?" is asked of Pema in 2171 and Leonor in 3098. Both answers embarrass Sol's histories.
+- In each story someone breaks a rule, or an order, for the truth and pays: Okeke, Sunil, Shah, Leonor, Aylin.
