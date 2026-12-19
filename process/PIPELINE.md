@@ -220,7 +220,7 @@ For each new class, keep the full write-up that ICONS.md and the old file use (s
 
 Run all three through C1 to C18 in a table, and fix every fail.
 
-Then weave them in. Edit history.md so each class has its origin and is present in every era after it. Edit stories.md so that the classes drive the pitches: at least three of the five pitches should star a member of a new class or put one at the centre of the mystery. Rework pitches, keeping each mystery fair and each human anchor intact. Update the "How the stories join" section. Edit bible.md's summary of the factions. Keep the files' word counts within about 15%.
+Then weave them in. Edit history.md so each class has its origin and is present in every era after it. Edit stories.md so that the classes drive the pitches: at least three of the five pitches should star a member of a new class or put one at the centre of the mystery, and in at least two the lead must spend the story doing the class's signature work (the fighting, hunting, breaking in, landing), never only carrying a message or making a cameo. Check that the class's everyday feats obey physics.md: travel times, costs, waits and distances. Rework pitches, keeping each mystery fair and each human anchor intact. Update the "How the stories join" section. Edit bible.md's summary of the factions. Keep the files' word counts within about 15%.
 
 Rewrite $REPO/universes/$U/classes.md in place. Commit with:
   $REPO/scripts/commit.sh "Universe $U: classes v2" universes/$U/classes.md universes/$U/history.md universes/$U/stories.md universes/$U/bible.md universes/$U/dice.log
