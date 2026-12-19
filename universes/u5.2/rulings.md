@@ -41,3 +41,77 @@ Accepted means the red team's fix went in, near enough as written. Changed means
 ### Red-team fixes `classes.md` assumed, judged on their own
 
 Fixes 1, 3, 4, 9, 10, 12, 15 and 17 are all ruled above. None was adopted because a class needed it. The class file's own inventions (fleets, orders, famous members) are not ruled on here; the new class designer will replace them.
+
+## Step 2: what changed, file by file
+
+Word counts against the start of this pass: `physics.md` 5,341 to about 6,070 (+14%); `history.md` 10,754 to about 12,250 (+14%); `bible.md` 6,892 to about 7,340 (+6%); `stories.md` 3,009 to about 3,620 (+20%, most of it the new "How the stories join" table). `tests.md` got four small corrections. `classes.md` was not touched.
+
+**`physics.md`**
+- Part 3 §1 and §3: the geometric reading. Thinning shortens the route; local physics, atoms and clocks never change. A pump stroke sends a ripple that nudges clocks the way gravity does.
+- Part 3 §4: a lane has a sharp core and a wide fringe.
+- Part 3 §8, rewritten: the halo frame; pumps hover while stars stream past; trunks laid along the spin; the margin (about 2*c* divided by the speed-up: 20 km/s for trunks, 600 km/s for roads and threads); spurs and local threads ride with their stars, the spur's root walking along the trunk; a loop burns both legs; loops under a year pass nothing; other branches' passages land in ours.
+- Part 4: laying by seeds and magnetic sails, priced in launch energy and time; trunks deepened from roads. Hard limit 5 names the margin.
+- Part 7: cosmic rays explained as short cuts past the afterglow's energy loss, not energy gained in a lane. Row 29 updated.
+- Part 8: the ban now rests on burned neighbours' roads, and adds the rule that arrivals are seized and never used. "Your sun is somebody's weather" uses the new timescales.
+- Part 10: riding fast under ordinary relativity; slow stations cut wages, not power.
+- Part 11 rule 6: the entanglement test, with its weak point (a rigged vault).
+
+**`history.md`**
+- The start: tenancy 4.3 million years; the Hare toward Taurus; the halo frame.
+- Tick A3: the calendar office's shared clock becomes the frame standard.
+- Tick A4: the round-trip transponder, 82 years minus five hours.
+- Tick A5: the first tilt burns the winners' trunk; the Watch's sealed mailbag and the law of seized arrivals.
+- Ticks B2 to B4: the Tenders' star slides past; the tenancy outlives the silt and wins them a home stretch; the contract dies with its head station; the Heirs' table updates; the Hare set slow to cut wages; the entry rule.
+- Part 3: Delta broadcasts are at least a billion years old; its mailbag is unsealed and about strangers.
+- The Sweep: 23:40 UTC, Boulder first, Delhi last, the "Hare" nickname from the tortoise and the hare.
+- Tick H4: Mars needed because the lunar links are too coarse.
+- Tick H6: the chips' band and core; the Sun's stretch held at road speed; the Sun's real motion; Warden billing policy; forty stations and forty thousand minds; the February 2119 deadline.
+- Tick H7: Bakr's order races the deadline; the Compact threatens to default on the 2125 quota.
+- Tick H8: the signer rule and the 2126 fraud; Sol's stretch creeps with the Sun; the entry right and the Digger key; why only the Hare is heard; Kadek as first auditor.
+- Tick H9: seeds for the Free Thread; licensed machine minds from the 2190s.
+- Tick H11: the reroute was due in a few thousand years anyway; detour tolls; the last Sweep in 2432; the 2447 terrace station.
+- Tick H12: flash-cranks; the strikers know; the burned Heir trunk.
+- Tick H13: the flu spreads in a season; copies travel and stay; inner spurs; the leaked Watch letter; the Reopening as a pool chain.
+- Numbers check: new rows for the Sweep, the chips, forty thousand minds, the Sun's motion and the flu.
+
+**`bible.md`**: reveal step 8 and a new "one layer down" item about the filed letter; bedrock 1 and 5; the Delta clerk's 1.2 billion years; the Tenders' star; station villages cut wages; the Hare's festival; quantum rule 6; time travel's frame, riding fast, the tilted road and the police; the 2847 figure; a new power, the Licensed; the Reopeners' plan; ordinary Tuesdays 2250 and 2900; three rows of the technology table; Ayu's heart condition; "The key and the letter"; a new wrong-history row (Long Reach); a new vestige ("waiting for the Hare").
+
+**`stories.md`**: *The Slant* gets the new Sweep order and the coarse lunar links; *The Line* gets the band-and-channel test; *Harvest* gets the entry right, the Heirs' updates, the forty-sparks song and the "bill doubled while the Sun crawled" clue; *Dark Stretch* gets final copy deaths, the detour tolls and Ayu's request; *The Tilted Lane* gets pump drives, the burned Heir trunk, the 2447 terrace village, strikers who know, a Watch that hunts arrivals, the entanglement key with the rigged-vault counter, and the leaked letter as its last reveal.
+
+**`tests.md`**: chip numbers, two wow-table rows, and a note on fix 5.
+
+## Step 3: how the stories join
+
+The five pitches stay; no pitch was replaced, since the class rule that would have forced it no longer applies. The links, now listed in `stories.md`:
+
+1. *The Slant* to *The Line*: Meenakshi's four-year calendar dates the cooling drum; her granddaughter built the chips' lasers.
+2. *The Slant* to *Harvest* and *Dark Stretch*: her "reconstructed" label becomes the standard mark for rebuilt evidence.
+3. *The Slant* to *Harvest*: the Sweep she chased is the Hare's festival, and Ayu's crew attends one.
+4. *The Line* to *Harvest*: the village sang the 2092 chips as forty sparks crossing the river of stars, seven of its summers before Ayu arrived.
+5. *The Line* to *Harvest*: the bill the drum sent is the debt Ayu goes in to cut.
+6. *Harvest* to *Dark Stretch*: the reroute is how the Heirs win back what the Harvest Proof cost them; Ayu asks Nuka to save the Hare.
+7. *Dark Stretch* to *The Tilted Lane*: Sol crews rerouted in 2431 founded the slow terrace village that refuses to move in 2738.
+8. *Dark Stretch* to *The Tilted Lane*: the reroute taught humans to dig; cheap pumps built the thread web that made the strike and the tilt possible.
+9. All five to 3000: the printout on Kiran Iyer's wall, the Hare still running under Ayu, and the leaked mailbag hanging over the Reopening vote.
+
+## Step 4: the loop
+
+**Round 1.** A newcomer's reread of the rewritten physics found one serious problem the halo frame created: if roads hover and stars move at 250 km/s, a landing 1,200 times Earth's distance from its star drifts off its spur within decades. Fixed with the margin itself. Roads and threads may move at a few hundred kilometres a second, so spurs ride with their stars and their roots walk along the trunk; trunks hover. That also gave the Sun's stretch a second reason to run at road speed. Smaller finds, all fixed: Sol's stretch must creep along the trunk as the Sun slides (added to tick H8); the forty-sparks song was first written as five village generations old, but 2092 to 2161 is only seven village years; "the oldest station on the stretch" can't be a human village founded in 2447 when Tender stations there are millions of years old, so it became "the oldest human station"; machine signers needed an amendment to the 2074 Signature Laws, which demanded a human signer.
+
+**Round 2.** Ran T2, T8, T9, T15 and T17 to T19 on the changes. T15 flagged the Still Watch's mailbag as a "secret kept for 150 million years". Fixed: the mailbag's existence is public law; only its contents are sealed, and they leak (2931). T9: rechecked the Sweep (Taurus at RA about 4.5 h, Dec +17°, over Mexico at 23:40 UTC), the chips' timing, the 2,000-pump ladder, the Sun's sideways speed and the flu. One slip found and fixed: the 2900 Tuesday lost "a week" to landing legs, but four light-speed legs of three to twelve days each need about two weeks. T17 to T19: the cosmic-ray explanation now leans on the real energy cut-off, which is stronger than before.
+
+**Round 3.** Nothing serious. Read for contrived or convenient beats: the 2729 letter could look like a coincidence, but it follows from rules the player already has (twin branches tilt too, arrivals are seized, seals show reading), and the Watch's motive is plain. The Sun's approach is now an honest astronomy fit rather than a long hover. Stopped.
+
+## Left open
+
+- `classes.md` still describes the old classes and refers to the old 1,000-to-1 chip numbers and "nine centimetres a second". It will be replaced; the new class designer should read `physics.md` Part 3 §8 (the margin) first.
+- Frames between galaxies are said to "join smoothly". Nobody has checked what a road from the Milky Way to Andromeda, whose halos move at about 110 km/s against each other, would need. It never appears in a story.
+- The red team's wish for one master table of speeds, widths, laying costs and tending costs is still unmet; the numbers now agree with each other but live in four places.
+- `stories.md` sits at the top of the allowed word growth. A later pass should trim before adding.
+- `tests.md` was spot-corrected, not rerun row by row.
+
+## Score
+
+**Airtight: 8 out of 10.** All four fatal holes are closed with fixes that add rather than forbid: a frame standard, a stiller-the-faster margin that explains why spurs ride with stars, a pool chain, and a filed letter. What keeps it from a 9 is the number of quantities that must stay in step, and the untested edge between galaxies.
+
+**Natural: 8 out of 10.** The five stories now hand objects, places and grudges down the centuries, and the series has a spine: a record someone edited or buried (Suresh's log, the padded tables, the surge order, the filed letter), each found by checking the one mark a record can't hide.

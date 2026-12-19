@@ -229,7 +229,7 @@ Humans travel in time four ways.
 - **2250, Varuna.** A colonist under an orange sun checks her toll statement and complains about the Office. Her grandmother came here as a body; she has never left as anything but a copy. Every few years she sends a copy to Sol for a season. When it comes home she argues with herself over which memories to merge.
 - **2431, Sol's stretch.** On day nine of the flare, a crew chief rations power across six stations and tells her terrace villages there will be a short harvest. They take it the way farmers take drought.
 - **2700, a striking station.** A Tender and a human share a night shift on a stretch held at minimum. They play a word game by thread with a station two hundred light years away, which, a century ago, they couldn't have reached without a Warden relay.
-- **2900, Shuilu.** A contractor sends a copy to a job in another star system. It works there for a month, a week of that lost to the light-speed legs at each landing, then comes home to merge. Bodies stay home. Her grandmother calls it lazy.
+- **2900, Shuilu.** A contractor sends a copy to a job in another star system. It works there for a month, then comes home to merge, after two more weeks lost to the light-speed legs at the landings. Bodies stay home. Her grandmother calls it lazy.
 - **Any day, the Warden home moon.** An official publishes her prediction for next month's trunk silt, to the hour, and signs it.
 - **Any day, the Hare.** A village elder leads the evening song that says how much water each terrace may take. She doesn't know it's a pump schedule. The songs work.
 
