@@ -58,3 +58,10 @@
 2026-12-19T06:49:36 step H13-which-split: rolled 1 of 4 (option a)
 2026-12-19T06:49:36 note H14-which-migration options: (a) Tide refugees from a war come through the Ninth to Sol, the quiet margin (b) humans move in great numbers to the far shores (c) uploads move into the Lanterns' forecast worlds (d) Lanterns leave their cooling world for human space
 2026-12-19T06:49:36 step H14-which-migration: rolled 1 of 4 (option a)
+2026-12-19T07:04:29 note stories: two all-four-pillar cracks go in by rule: the Nearest Earth (forecast, 2196 sim/real) and Burst Title (2456-2461). Candidates for slots 3 to 5: (a) the Gap, Pune 2049 (b) the Heartbeat, 2131 (c) Side Four, Kuafu 2189-2193 (d) the Slow Colony, Alpha Centauri 2306 (e) the Burning Side, 2730s (f) the Quiet Margin, Europa 3090
+2026-12-19T07:04:29 step stories-slot-3: rolled 1 of 6 (option a)
+2026-12-19T07:04:31 note stories-slot-4: rolling among the five left, in order (b) (c) (d) (e) (f)
+2026-12-19T07:04:31 step stories-slot-4-from-remaining: rolled 3 of 5 (option c)
+2026-12-19T07:04:35 note stories-slot-4 result: third of the five left = the Slow Colony. stories-slot-5: rolling among the four left, in order (b) Heartbeat (c) Side Four (e) Burning Side (f) Quiet Margin
+2026-12-19T07:04:35 step stories-slot-5-from-remaining: rolled 2 of 4 (option b)
+2026-12-19T07:06:11 note stories-slot-5 result: second of the four left = Side Four (Kuafu, 2189-2193). Unused cracks: the Heartbeat (2131), the Burning Side (2730s), the Quiet Margin (3090)

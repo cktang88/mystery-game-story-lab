@@ -166,7 +166,7 @@ Simulations here grow from one fact: every world sees every other world only as 
 
 **Why ten thousand.** Real physics: in any chaotic system, tiny quantum uncertainties grow until they change the outcome. A forecast of a world can't be one future; it must be a crowd of them, like a weather ensemble. The Lanterns seed a new batch each time newer light arrives. Under their law, no batch is ever switched off.
 
-**What the forecasts lack.** They model society, not ten-micron gravity. Their physics is ordinary physics. In the Nearest Earth there is no Gap, no rivet past Pluto, and nothing faster than light. Its people live in the surface world, and it's the whole truth there. That changes in 2196, when humans ask the Lanterns to make the Nearest Earth match reality, and the Seen agree to add the true physics.
+**What the forecasts lack.** They model society, not ten-micron gravity. Their physics is ordinary physics. In the Nearest Earth there is no Gap, no rivet past Pluto, and nothing faster than light. Its people live in the surface world, and it's the whole truth there. That changes in 2198, when humans ask the Lanterns to make the Nearest Earth match reality, and the Seen agree to add the true physics.
 
 **"We live in a simulation."** For the people in the forecasts, it's literally true, and one story follows such a person. It's announced to the player early. The drama is who owns the model, who edits it, who has rights inside it, and what its people do when they notice the edits.
 
@@ -296,7 +296,7 @@ What's new at the root: one real 1999 physics idea (a folded universe where near
 
 **The heartbeat.** Heard by Xihe in 2131, filed by Ouyang Ning as "not natural", explained in 2193 as a Tide watch post's schedule, opened in 2461, sealed with three keys in 2761. One machine, five eras.
 
-**The Nearest Earth.** Seeded around 2000 CE from light of 100 CE. Running ahead in 2193. Corrected from 2196. Its first emigrant reaches Sol in 2290. Its people meet the real humans they were guessed from.
+**The Nearest Earth.** Seeded around 2000 CE from light of 100 CE. Running ahead in 2193. Corrected in 2198. Its first emigrant reaches Sol in 2290. Its people meet the real humans they were guessed from.
 
 **The Marathe line.** Leela Marathe's great-granddaughter is Kuafu's science officer, who logs the objection in 2191. Her descendant is the burst-title clerk of 2360. Each one is the person in the room who said "check it first".
 
