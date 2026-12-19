@@ -12,7 +12,7 @@ The Game of Thrones and Halo test:
 
 - **Sides:** Earth's powers and its colonies; the Brokers, who hold Earth's only line and call it guardianship; the Guests, a people of copies who wrote the network's law of travellers; the bench, the old court that keeps the network's charter. Later, the Lyrans, Sol's own ward.
 - **Prize:** your own word: the right to speak to the galaxy through your own wall, not someone else's relay.
-- **Who we follow:** in each story, one person standing where the line breaks: a glass engineer building a mirror that isn't a mirror, the first Seamwalker boarding an alien machine to free a hostage, a catcher racing a forty-year-old beam, a woman who arrives 930 years after she left, a relay navigator who comes home to find Sol doing what was once done to it.
+- **Who we follow:** in each story, one person standing where the line breaks: a glass engineer building a mirror that isn't a mirror, a human walker and a young alien Voice duelling inside a relay that holds 90 million hostages, a catcher racing a forty-year-old beam, a woman who arrives 930 years after she left, a relay navigator who comes home to find Sol doing what was once done to it.
 
 ## The two surface rules, and what lies under them
 
@@ -115,13 +115,13 @@ The Quiet War was a world war fought in wires. The Array War was the first war b
 
 **Bodies.** Slender, light-boned walkers with large fringed ear-fans that turn toward any sound, and a voice that can copy anything they hear. Thin membranes along their arms, left from gliding ancestors, open for display. Most now run as copies.
 
-**Mind.** For a Broker, what someone tells you is a performance, and what you overhear is the truth. Their word for "true" means "overheard". They distrust direct speech, value leaks, and believe a contract only once a third party has overheard it. Since their Voices exist, overheard words come in two kinds: a banded Voice's are staked, and its house answers for them; anyone else's are a leak, and leaks are true.
+**Mind.** For a Broker, what someone tells you is a performance, and what you overhear is the truth. Their word for "true" means "overheard". They distrust direct speech, value leaks, and believe a contract only once a third party has overheard it. Since their Voices exist, overheard words come in two kinds: words carrying a Voice house's quantum mark are staked, and the house answers for them; words with no mark are a leak, and leaks are true. Brokers check for the mark by habit. Other peoples don't know to look.
 
 **History in brief.** Gliding flock animals that survived by overhearing other species' alarm calls. Trading clans on a world of extreme seasons, where trade ran on credit and a failed season meant a chain of defaults, so knowing who could pay was life. Listening guilds that became credit houses. A privacy reform that drove the houses underground, where one of them caught the primer and told no one. A dark age in which that house alone kept the knowledge, and became the state. Twelve thousand years of listening to the network in secret, and a decision never to be anyone's ward. A wall grown in secret, big enough to send a Broker whole, and a first word that was a person. Then the purchase of the Guests' debt, and with it the Archer relay.
 
 **Quarrels.** The **Old Houses** lend; the **Ear Houses** listen and sell news. Both use **Ears**, who listen, and **Voices**, who speak in any voice and decide what others overhear. The Old Houses wanted the Array Bond. The Ear Houses wanted Earth kept ignorant. Ting's defection is still argued over: a Voice who spoke in its own voice, a traitor to one side, the only Broker who understood humans to the other. And one quarrel nobody voices: the Brokers keep wards under a translation they know is false, because they once read the true one.
 
-**An ordinary day.** An Ear House clerk at the Archer relay spends her shift listening to traffic patterns: who is talking to whom, how much, how often. She can't read quantum-keyed messages, but she can count them. She notices that the Lyrans' traffic to Sol has dropped by a third this month. She files a note and sells a summary to an Old House that holds Sol debt. At home she plays a game with her children in which you must guess what a speaker means from what they didn't say.
+**An ordinary day.** An Ear House clerk at the Archer relay spends her shift listening to traffic patterns: who is talking to whom, how much, how often. She can't read quantum-keyed messages, but she can count them. She notices that the Lyrans' traffic to Sol has gone flat this year: no busy days, no quiet ones. Somebody taught them to pad. She files a note and sells a summary to an Old House that holds Sol debt. At home she plays a game with her children in which you must guess what a speaker means from what they didn't say.
 
 **What they want.** To hear first. To be paid. To see Sol, the ward that got away, behave exactly as they did.
 
@@ -235,7 +235,7 @@ Three kinds of person carry most stories here. Each does daily what only a perso
 
 - **The Seamwalkers** (the player's class). Every host must take a registered person and give it rights: to leave, to be told the date, to send a word home. Each right is a wire into the host's machine. Walkers walk those wires from the arrival room to the heart of any machine that hosts guests, and get everyone out. Their key carries the finder's right: a hidden mind a walker reports is registered on the spot, with every right a guest has. They go as one, with no backup: a quantum key that can't be copied makes them one person. Their code: *every mind walks out.* Their fallen: the Takers.
 - **The Catchers** (the rival). Everything sent at light speed is still flying, and the fast channel overtakes it. Catchers get in front of fugitives, stolen minds and the past itself, aim a ring of petals that turns a relay's blurry glass into a sharp eye, and seal what arrives. Since the 2590s only their catches of old light count at the bench, so they renounce their peoples and belong to the lodges. Their code: *what you catch, you show.* Their fallen: the Lamplighters.
-- **The Voices** (alien). Broker agents who can copy any classical signal and stage what others overhear. They can't fake a seal, which is why the network seals everything. Humans call them liars; Brokers call them the only honest performers. Their code: *never in your own voice.* Their traitor: Ting.
+- **The Voices** (alien). Broker agents who can copy any classical signal and stage what others overhear. They can't fake a seal, which is why the network seals everything, and every performance carries their house's quantum mark, which Brokers check and humans forget to. Humans call them liars; Brokers call them the only honest performers. Their code: *never in your own voice, never without the mark.* Their traitor: Ting.
 
 Fans argue walker against catcher: the one who gets into any room, or the one who knows what happened in it.
 
@@ -249,8 +249,8 @@ Fans argue walker against catcher: the one who gets into any room, or the one wh
 - **2190, Nairobi.** A family gathers around a screen for the first call from a son who went abroad as a copy and now lives in a Guest guest house 930 light years away. The call lags seven days each way. He sounds fine. He says the dawn there is orange.
 - **2260, a Guest-run world 1,200 light years from Sol.** A landed human farmer walks out under a red sun in a body two years old. Her real body is at home in Pune, running fine.
 - **2440, a Broker relay.** A Sol security engineer wakes as a registered guest, checks that his host has run him at the legal standard, and starts looking for the door.
-- **2850, a relay 19 light years from a new star.** A catcher stands at the glass as the star's first light comes in, to read the colour of the drive flare burning beside the relay when it lit.
 - **2700, a seed ship at nine-tenths of light speed.** A navigator calls her daughter at Sol every morning. Her daughter is more than two days older each time.
+- **2850, a relay 19 light years from a new star.** A catcher stands at the glass as the star's first light comes in, to read the colour of the drive flare burning beside the relay when it lit.
 - **3090, the Lyran Office, Sol.** A junior translator renders the Ward clause for a Lyran delegation, the Office's way. He knows the grammar point. Everyone at the Office does.
 - **Any day, the Archer relay.** A Broker clerk counts messages she can't read. Across the hall a Voice, in a Sol lender's voice, makes sure the right clerk overhears the right worry.
 - **Any day, Sol.** A walker refreshes her key at her hall and walks to Centauri, 23 minutes away, after a copy that never arrived.
@@ -324,7 +324,7 @@ What's new at the root: one idea from real physics (a second light cone, with da
 
 **The Drolma line.** Gesang Drolma interprets for Ting in Qinghai in 2051. Her granddaughter Pema hears Ting's defection in 2112, follows Ting to Ceres, and in 2171, at 89, becomes Sol's own word: the first human walled whole to another star. A Drolma about thirty generations down is a junior translator at the Lyran Office in 3090, rendering the Ward clause the Office's way, and knowing better.
 
-**Ifeoma.** A freight AI who earned a shelter record, walked first through Varma's door in 2440, walked Bassi's copy farm in 2869, and walks into the Lyran build host in 3100. It has never walked for a state.
+**Ifeoma.** A freight AI who earned a shelter record, walked first through Varma's door in 2440 and walked Bassi's copy farm in 2869, on a catcher's call. It still walks in 3100. It has never walked for a state.
 
 **Ting.** The first envoy, the defector, then a supervisor on the Mirror's glass. In 2291 it testified that it heard nothing the night Lagrange Hall burned, which was true. It still runs at Ceres in 3100, a Broker who has lived among humans for over a thousand years. Under the Guest Law, nobody can make it go home. It has never asked to.
 
