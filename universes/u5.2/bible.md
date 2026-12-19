@@ -8,9 +8,9 @@ Everything here was grown in `history.md`, tick by tick, from real Earth in 2026
 
 The Game of Thrones and Halo test:
 
-- Sides: Earth's powers and their Tending Office; human colonies along the road; the Wardens, who dug the road; the Tenders, who have kept it as tenants for 4.3 million years.
+- Sides: Earth's powers and their Tending Office; human colonies along the road; the Wardens, who dug the road, and their Inheritors, who ride its great trunks; the Tenders, who have kept it as tenants for 4.3 million years. Between them run the Line Riders, the fastest people in the galaxy, and the Light Chasers, who can see the past.
 - Prize: the road itself, and who pays to keep it open.
-- Who we follow: in each story, one ordinary person standing where history breaks: a clock technician, a mission controller, a water engineer living inside an alien village, a pump inspector, a pilot who rides a forbidden road into the past.
+- Who we follow: in each story, one person standing where history breaks: a clock technician, a mission controller, a water engineer living inside an alien village, a Light Chaser hunting the order that dropped a road, a Line Rider who rides a forbidden road into the past.
 
 ## The two surface rules, and what lies under them
 
@@ -42,7 +42,7 @@ How the deeper rule is revealed, in order:
 
 ### The surface (what every player sees)
 
-By 3000, humans live on about two hundred worlds along roads that reach 20,000 light years from the Sun. Most of them travel as copies; bodies rarely leave home. Sol is a branch town on its own spur, rerouted off the main road in 2431. The roads are run by the Water Board, on which humans hold about a fifth of the shares. Two alien peoples are part of everyday life. The Wardens are tall marsh-walkers who dug the roads and still hold the great trunks. The Tenders are four-winged flyers whose crews keep roads all over the galaxy.
+By 3000, humans live on about two hundred worlds along roads that reach 20,000 light years from the Sun. Every child knows the black suit with the white line down its back: a Line Rider, who can run a trunk at ten times its speed or cut it, and is one of the few people left who can die for good. Most of them travel as copies; bodies rarely leave home. Sol is a branch town on its own spur, rerouted off the main road in 2431. The roads are run by the Water Board, on which humans hold about a fifth of the shares. Two alien peoples are part of everyday life. The Wardens are tall marsh-walkers who dug the roads and still hold the great trunks. The Tenders are four-winged flyers whose crews keep roads all over the galaxy.
 
 ### One layer down (what a curious player finds)
 
@@ -56,6 +56,7 @@ Every big institution has a humbler origin than the schoolbooks give it.
 - The Charter of Shares, which ended tenancy, was won by a crime: a tilted road and its flash.
 - Sol's spur, which every human history calls a consequence of the superflare of 2431, was set up by an order nobody on the crew gave.
 - The Long Reach drop of 2738, which started the tilt that ended the Tenants' War, was foretold in a letter the Still Watch received in 2729, read and filed.
+- The Heir "landlords" humans hate are mostly board copies. The Inheritors who ride the trunks live and die in their bodies aboard them, and many despise their own boards.
 
 ### Bedrock (what changes how the player sees their own world)
 
@@ -80,8 +81,8 @@ Science speeds up visibly, and each leap is owed to the one before. The big jump
 | The Reading | 2038 to 2050 | archives read by AI; old codes broken (2044); the Sweep (2041) | AI, quantum computers, the clock network |
 | The Hare Years | 2050 to 2088 | clocks on the Moon and at Mars (2050s); the source found (2058); the Ice War (2061); the thickness theory (2071); Signature Laws (2074); the Bow (2075 to 2088) | the clock network, lunar bases, cheap lasers |
 | The Line | 2088 to 2124 | first upload (2089); chips cross the Near Lane (2092); the offer (2097); envoys (2101); the storm and the Charter (2118 to 2119); the Signing War | the Bow, uploads, a solar storm |
-| The Tending | 2124 to 2200 | human pump crews (2125); the Landing (2131); first ship on the trunk (2136); Varuna (2151); the Harvest Proof (2174); the Free Thread to Alpha Centauri (2178 to 2200) | Warden teaching, cheap uploads |
-| The Banks | 2200 to 2318 | thirty colonies; the Shift; fallow ground understood (2230s); first ship to the Tender home (2268); the Lane War | passage, human-owned threads |
+| The Tending | 2124 to 2200 | human pump crews (2125); the Landing (2131); first ship on the trunk (2136); Varuna (2151); the first human Line Rider (2153); the Harvest Proof (2174); the Free Thread to Alpha Centauri (2178 to 2200) | Warden teaching, cheap uploads |
+| The Banks | 2200 to 2318 | thirty colonies; the Shift; the first Light Chaser (2209); fallow ground understood (2230s); first ship to the Tender home (2268); the Lane War | passage, human-owned threads |
 | The Tenancies | 2318 to 2431 | direct contracts; stored power at every pump | the Accord of Varuna |
 | The Re-dig | 2431 to 2600 | the superflare (2431); Sol's spur; human pumps a hundred times cheaper | the reroute's cost |
 | The Strike | 2600 to 2741 | tenant thread web (2610 to 2680); the Tenants' War; the tilted road (2738) | cheap pumps |
@@ -118,7 +119,7 @@ Wars here reach across the galaxy, but they're fought mostly by not tending. A r
 
 **Law.** First dug, first owed. Untended is unowned. Every road stays still.
 
-**Quarrels.** The Heirs, who hold the trunks and the old claim, against the Diggers, who push the Long Dig and side with tenants when it helps. Both against anyone who tilts.
+**Quarrels.** The Heirs, who hold the trunks and the old claim, and within them the riding heads, the Inheritors, against their own billing boards. The Heirs against the Diggers, who push the Long Dig and side with tenants when it helps. Both against anyone who tilts.
 
 **An ordinary day.** A Digger board clerk at the Long Dig's front, 60 million light years out, checks the front's progress: 0.4 light years since last month, as predicted to the hour. She posts the next month's prediction, signed, as every Warden official must. She reads a Delta broadcast that left its source 1.2 billion years ago, files it, and argues by thread with an Heir cousin about whether humans should get more shares.
 
@@ -210,9 +211,12 @@ Humans travel in time four ways.
 | Power | Born from | Wants | Holds |
 |---|---|---|---|
 | The Water Board | the Charter of Shares (2741) | to keep the roads open and the peace | every stretch within 20,000 light years of Sol, by shares |
-| The Heir boards | the Wardens' trunk-holders | their trunks, their veto | the great trunks; a veto on the Long Dig |
+| The Heir boards | the Heir houses' billing offices, mostly copies | rents, their veto | the trunks' accounts; a veto on the Long Dig |
 | The Digger boards | the Long Dig | to reach the Delta | the Long Dig's front, the Delta broadcasts |
 | The Still Watch | the Wardens' first tilt, 150 million years ago | no loops, ever | the power to close any road |
+| The Inheritors | run it, ride it (90 million years ago); the Heirs' claim after 38 million years ago | to hold their reaches still, and their boards in check | about 2,500 riding heads, one per reach of every great trunk; the lift |
+| The Line Riders | Cora Villanueva's run of 2153 | the open intakes, and no one's orders | about 4,000 licensed bodies in needles; the cut |
+| The Light Chasers | Anjali Iyer's reading of 2209 | to be where the light will be | about 2,500 swarms; readings that topple boards |
 | Sol | Earth, the Moon and the old Tending Office | to matter again; a cheaper spur | nine billion people in bodies, the Hare, the oldest human seat on the Board |
 | The colonies | the Accord of Varuna (2318) | cheaper passage, more shares | two hundred worlds, most human shares |
 | The Free Threads | the Alpha Centauri thread (2200) | to own every road they use | human-dug lanes to a hundred nearby stars |
