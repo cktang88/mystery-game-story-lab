@@ -310,7 +310,7 @@ The Toll War (2158 to 2163) is fought on Mars and in Mars orbit, mostly by drone
 
 **The first burn.** Interconnection closed a ring: Earth hub to Jezero, Jezero to Arcadia by a short local link, Arcadia back to Earth. The links had tiny skews from their different flights and different depths in the Sun's gravity. Summed round the ring, they made a loop in time of a few microseconds. Nobody knew that mattered. In March 2168, eleven days after the ring closed, the Arcadia link burned in a flash of gamma rays and radio that wrecked the bloc's Mars hub. Nine people died.
 
-Within a year, Thread Office physicists had found Visser's 1997 paper on the Roman ring. Every human network has been a tree ever since.
+Within a year, a Mars inspector showed it was the ring, and that a Thread Office physicist had warned of it in January, citing Visser's 1997 paper on the Roman ring. The warning had been buried. Every human network has been a tree ever since.
 
 **Residue.** The Thread Office. "Tree law": no rings without a licensed clock officer. "Burn" as a word for any disaster you caused by trying to be fair. And, out past the planets, something woke up.
 
@@ -366,7 +366,7 @@ What she leaves out: the Trust used its head start to sell the first rights to h
 
 By 2290 about 200 million human copies work across the Stream. Most are copies of the same few million people, hired many times over. Their wages pay Sol's thread debt.
 
-The abuses come with them. Some hosts count a hired copy as property. Some edit copies to be more patient. Copies that ask to come home are told the fare is theirs to pay. The Hired Accords (2288), negotiated with the Trust, give hired copies the rights of Sol citizens wherever they run, and a free trip home after fifty years.
+The abuses come with them. Some hosts count a hired copy as property. Some edit copies to be more patient. Copies that ask to come home are told the fare is theirs to pay. The Hired Accords (2288), negotiated with the Trust, give hired copies the rights of Sol citizens wherever they run, a free trip home for one copy of each person at once, and for the rest after fifty years.
 
 **Residue.** The Hired: a human diaspora of copies that rarely come back. Sol's dependence on their wages. "Hired" as both job and insult. The Alpha Centauri grudge. Families with an aunt who runs in nine harbours and sends birthday messages from all of them.
 
@@ -472,11 +472,11 @@ Nobody wins. By 2870 a third of the Stream's links have burned, two harbours are
 
 **Shock.** In 3176 (all dates in Earth years) Weshet steps warm through a skewed link from the Hidden Moon to Seaward, a human colony 40 light years away whose link joins it to the harbour at a date twelve years earlier. She arrives in Seaward's 3164 and lives there. Her younger self is still at the harbour, in its 3164, not yet gone.
 
-In Seaward's 3170 she is killed: a fall from a cliff walk she had built behind her house. Under the Twice Law, a person alive twice has one estate, and the "last" will governs. Weshet made two. At Seaward, in its 3168, she named her human ward, Ilse Marten, a 19-year-old she had taken in, as heir to the chair. At the harbour, in its 3175, her younger self named a Range cousin.
+In Seaward's 3170 she is killed: a fall from a cliff walk she had built behind her house. Under the Twice Law, a person alive twice has one estate, and the "last" will governs. Weshet made two. At Seaward, in its 3168, she named her human ward, Ilse Marten, a 17-year-old she had taken in, as heir to the chair. At the harbour, in its 3175, her younger self named a Range cousin.
 
 The news of the death crosses back through the skewed link and reaches the harbour in 3182. Which will is last? By the calendar, the harbour will (3175) is later. By Weshet's own lived clock, the Seaward will was written when she was six years older.
 
-**Moves.** The Range wants the cousin, because the chair controls the gate. The Outside wants the human ward, whom they think they can buy. Sol wants neither, and is quietly arming Seaward. The Trust's court sits in a pocket at the gate-house, where time can be slowed so judges can think, and has been sitting, by its own clock, for six years. The present is 3190.
+**Moves.** The Range wants the cousin, because the chair controls the gate. The Outside wants the human ward, whom they think they can buy. Sol wants neither, and is quietly arming Seaward. The Trust's court sits in a fast pocket at the gate-house, so its judges can think for a month while a day passes outside. Even so, it has been sitting for six years. The present is 3190.
 
 **Residue.** The crisis the stories start from. A legal phrase, "last by her own clock", that every law student now argues about. And a question nobody at Seaward wants asked: who walked Weshet to the cliff?
 

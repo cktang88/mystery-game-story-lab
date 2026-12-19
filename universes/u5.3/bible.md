@@ -82,7 +82,7 @@ Science speeds up visibly. The big jumps come with the first weld in 2097, conta
 | The Swarm | 2400 to 2550 | Sun's swarm (2480); spool ships at 0.9c; Harbour War (2491 to 2512); first deep-skew crossing into a colony's past (2537) | Stream engineering paid for by Hired wages |
 | The Ledger | 2550 to 2750 | a thousand skewed links; Open Ledger (2581); human pocket towns; fast pockets at fifty times speed; Twice Law (2662) | cheap energy; fast ships |
 | The Burn War | 2750 to 2950 | burn cascade (2793); Burn War (2810 to 2871); the Partition into trees | the Count overwhelmed by growth |
-| The Gates | 2950 to 3190 | gate-houses; pocket courts run slow so judges can think; human spools near Climber density | the Partition |
+| The Gates | 2950 to 3190 | gate-houses; pocket courts run fast so judges can think; human spools near Climber density | the Partition |
 
 The speed-up shows in the gaps. Nineteen years from the first pinhole to a link with Mars. Fifty-four from *Pathik* launching at a tenth of light speed to ships at nine-tenths. Then contact compresses two centuries of physics into one decade, and the swarm turns star links from a 44-year project into a routine order.
 
@@ -163,7 +163,8 @@ Simulations here come from two causes: minds copy, and space can be woven.
 | The Hired | Sol's people, across the Stream, 2230s to 2500s | wages | do a host's laws or Sol's govern a copy abroad? |
 | Pockets | the Inside, the rich of every people; humans from 2262 | land you can make, time you can buy | is a pocket person simulated? the courts say no: it's a place |
 | Fast pockets | Sol's rich, from the 2600s | decades of schooling or research in a year | children who grow up faster than their parents can visit |
-| Slow pockets | the Keeper; courts; the very old | waiting cheaply; letting judges think | a judge who thought for six years about a one-year case |
+| Slow pockets | the Keeper; the very old | waiting cheaply for the future | people who skip centuries and come out strangers |
+| Pocket courts | the Harbour Trust; Sol's high courts | judges think for a month while a day passes outside | a court that still took six years |
 | Our universe | unknown | unknown | the Seekers say it's a pocket. Nobody can prove it either way. |
 
 **"We live in a simulation."** For anyone in a pocket, this is literally true, and it isn't the twist. In this universe a pocket is a computer and a real place at once, so "simulated" and "real" stop being opposites. The bigger question the player meets late is about their own space: it's woven by the same code. That stays open.
@@ -308,9 +309,9 @@ Like Game of Thrones, the universe has lines that run through many eras and meet
 
 **The Zhou-Iyers.** Mira Zhou-Iyer, the Mars inspector who proved the 2168 burn was the treaty's fault, founds a family of clock officers. A Zhou-Iyer keeps the clock at a Ward in the Burn War. Another is Seaward's clock officer in 3170, the morning Weshet fell.
 
-**The House of the Seventh Shelf.** A Climber range family that sided with the Trust in the Harbour War. A Seventh Shelf trader hires human copies in the 2280s. Weshet, its last member, crosses into Seaward's past in 3176.
+**The House of the Seventh Shelf.** A Climber range family that sided with the Trust in the Harbour War. The Seventh Shelf employs one of Yusuf Rahimi's copies and frames another in 2286. Weshet, its last member, crosses into Seaward's past in 3176.
 
-**Yusuf Rahimi, nine times.** A Mars-born man who sold nine copies of himself to Stream houses in the 2280s. One of them comes home in 2338 under the Hired Accords. One is still running in a Ward in 3190.
+**Yusuf Rahimi, nine times.** A Mars-born welder who sold nine copies of himself to houses at the Climbers' harbour in 2271. One of them comes home in 2290 under the Hired Accords. One is still running in a Ward in 3190.
 
 **The record itself.** The post's three-million-year record of Earth, the Trust's 32-year head start, the Open Ledger, and the Count. Each story touches one. Where they disagree is where the mysteries live.
 
