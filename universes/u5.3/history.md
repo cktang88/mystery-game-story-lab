@@ -61,7 +61,7 @@ They don't. Stars a tenth of a light year away drift two degrees a century. Ever
 
 **Moves.** Towns stop paying chart fees. Herds fight Keepers' guards at three great wells. Surveyors, who measure instead of remembering, take over chart-making.
 
-**Residue.** A culture that expects the sky to change. A proverb: "the sky is a herd too". Very early, very good astronomy: measuring how the near stars move leads, over the next thousand years, to laws of motion and gravity. A vestige: the Keepers' title survives as the name of the office that keeps the network's clock, nine million years later.
+**Residue.** A culture that expects the sky to change. A proverb: "the sky is a herd too". Early, excellent astronomy: measuring how the near stars move leads, over the next thousand years, to laws of motion and gravity. A vestige: the Keepers' title survives as the name of the office that keeps the network's clock, nine million years later.
 
 **Tests.** T1: real cousins in priests who kept calendars secret, and in Ptolemy's model patched for centuries. T2: Keepers gained fees; herds paid, and could end it only once proof was cheap to carry. T7: the stone chart becomes a relic; nobody now remembers the surveyor's name, only the Keeper who confessed.
 
@@ -187,7 +187,7 @@ It takes four hundred years to understand the station. The tide-power houses pay
 
 **Shock.** About 32,500 years ago, Climber engineers learn to wake the harbour. It holds the ends of 230 sleeping links. Most lead nowhere: their far ends were let go cold long ago. A few are locked, held shut from the far side by posts whose keys only the post holds. Three are alive, because the far ends belong to Cluster hubs that never closed. One of them opens on the Stream.
 
-**Moves.** The Climbers join the Stream as the keepers of a harbour that the old network had wanted and abandoned. Welding at a scar costs a thousandth as much as anywhere else, so every link into this part of the galaxy is cheapest here. Within two thousand years the Hidden Moon is the regional harbour again. The power houses become harbour houses and grow very rich. Cold freight flows in; Climber copies flow out to work across the Stream.
+**Moves.** The Climbers join the Stream as the keepers of a harbour that the old network had wanted and abandoned. Welding at a scar costs a thousandth as much as anywhere else, so every link into this part of the galaxy is cheapest here. Within two thousand years the Hidden Moon is the regional harbour again. The power houses become harbour houses and grow rich. Cold freight flows in; Climber copies flow out to work across the Stream.
 
 **Residue.** The harbour houses. A Climber talent for clock-keeping, because they always counted two rhythms at once. Locked ends that nobody can open. Climber children learn the burn before they learn to swim.
 
@@ -221,7 +221,7 @@ What she leaves out: the coasts asked for the Food Law, the counting states that
 
 ## The Inside
 
-The oldest minds in this part of the galaxy are the Inside: the Cluster People who moved into fast pockets after the Contraction. Some of their towns have lived two hundred million years since then. They are slow neighbours who think very fast. A question sent to them is answered, from the outside's point of view, within a day; inside, a committee has argued about it for three months.
+The oldest minds in this part of the galaxy are the Inside: the Cluster People who moved into fast pockets after the Contraction. Some of their towns have lived two hundred million years since then. They are slow neighbours who think fast. A question sent to them is answered, from the outside's point of view, within a day; inside, a committee has argued about it for three months.
 
 The Inside do three things that look like magic to everyone else.
 
@@ -332,7 +332,7 @@ The post was planted 3.1 million years ago from the harbour in Lupus, and put to
 
 The post's link has a skew of 32 years. The ship that carried it 3.1 million years ago flew at half light speed, and its spool aged less on the way. So when the Keeper reports in Sol's 2171, the report arrives at the harbour in the harbour's 2139. By the calendar, the Trust hears about humans 32 years before humans hear about the Trust. It can't use that to warn anyone at Sol: light from the harbour's 2139 won't reach Earth until 2257, and any ring of links that tried would burn. What it can do is talk to the rest of the Stream, which keeps the harbour's dates, about a new people nobody at Sol knows has been found.
 
-The Trust's first message through the post reaches Earth in 2173, relayed by the post's laser with a thirteen-day lag. It's polite and very well informed: the post had watched Earth for three million years, and the Trust has read everything it saw. A Thread Office ship reaches the post in 2179. In 2180 an upload from the crew, Kavya Raman, crosses as data to the harbour, and wakes in the harbour's 2148, in a body the Trust has spent nine years growing for her.
+The Trust's first message through the post reaches Earth in 2173, relayed by the post's laser with a thirteen-day lag. It's polite and well informed: the post had watched Earth for three million years, and the Trust has read everything it saw. A Thread Office ship reaches the post in 2179. In 2180 an upload from the crew, Kavya Raman, crosses as data to the harbour, and wakes in the harbour's 2148, in a body the Trust has spent nine years growing for her.
 
 **What contact brings.** Climber spool crystal, a thousand times denser than humanity's best, by 2210. The Stream's clock rules. Physics two hundred years ahead in a decade. And a debt: the Trust holds the only far end of Sol's only link to anyone, and charges for every thread.
 
@@ -468,7 +468,7 @@ Nobody wins. By 2870 a third of the Stream's links have burned, two harbours are
 
 **Actors.** The Harbour Trust and its gate. The Range. Sol. The Outside, across the gate. A human colony forty light years from the Climbers' world. A Climber family's lawyers.
 
-**The chair-house.** Since the Treaty of Two Tides, the Trust has been chaired by the House of the Seventh Shelf, an old Climber range family that sided with the foreign houses in the Harbour War and kept the chair as its reward. Since the Partition, the chair controls the gate. By the 3170s the house is down to one member: Weshet of the Seventh Shelf, 140, childless, and very rich.
+**The chair-house.** Since the Treaty of Two Tides, the Trust has been chaired by the House of the Seventh Shelf, an old Climber range family that sided with the foreign houses in the Harbour War and kept the chair as its reward. Since the Partition, the chair controls the gate. By the 3170s the house is down to one member: Weshet of the Seventh Shelf, 140, childless and rich.
 
 **Shock.** In 3176 (all dates in Earth years) Weshet steps warm through a skewed link from the Hidden Moon to Seaward, a human colony 40 light years away whose link joins it to the harbour at a date twelve years earlier. She arrives in Seaward's 3164 and lives there. Her younger self is still at the harbour, in its 3164, not yet gone.
 

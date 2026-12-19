@@ -139,7 +139,7 @@ Each peace plants the next war.
 
 **What they do.** They read scars: each one holds the pattern of a link torn in the first instant, and the Inside believe the patterns describe the universe before it expanded. They build pocket landscapes with weather and horizons. A school among them, the Seekers, searches for the edge of our own space, on the theory that it is a pocket too.
 
-**How they look from outside.** Slow neighbours who think very fast. Ask the Inside a question and you get an answer by evening, worked out by a committee that argued for three months. To humans they look like oracles. They're committees.
+**How they look from outside.** Slow neighbours who think fast. Ask the Inside a question and you get an answer by evening, worked out by a committee that argued for three months. To humans they look like oracles. They're committees.
 
 **Quarrels.** With the Outside, over everything. Among themselves, between the Seekers and the Settled, who think looking for the edge is a waste of threads.
 
@@ -147,7 +147,7 @@ Each peace plants the next war.
 
 ### The Keeper (a person, not a people)
 
-A copy of a Cluster Outside clerk, left at Sol's post 3.1 million years ago in a slow pocket run at a thousandth speed. She has lived about three thousand years. She is the oldest person humans know by name, and the most out of date: her people moved Inside, her hub became a Climber harbour, and her orders were written for a galaxy that no longer exists. She works for the Thread Office now. She is very polite and very lonely.
+A copy of a Cluster Outside clerk, left at Sol's post 3.1 million years ago in a slow pocket run at a thousandth speed. She has lived about three thousand years. She is the oldest person humans know by name, and the most out of date: her people moved Inside, her hub became a Climber harbour, and her orders were written for a galaxy that no longer exists. She works for the Thread Office now. She is polite, and lonely.
 
 ### How the aliens are "far better" and still hard SF
 
@@ -163,7 +163,7 @@ Simulations here come from two causes: minds copy, and space can be woven.
 | The Hired | Sol's people, across the Stream, 2230s to 2500s | wages | do a host's laws or Sol's govern a copy abroad? |
 | Pockets | the Inside, the rich of every people; humans from 2262 | land you can make, time you can buy | is a pocket person simulated? the courts say no: it's a place |
 | Fast pockets | Sol's rich, from the 2600s | decades of schooling or research in a year | children who grow up faster than their parents can visit |
-| Slow pockets | the Keeper; the very old | waiting cheaply for the future | people who skip centuries and come out strangers |
+| Slow pockets | the Keeper; the old | waiting cheaply for the future | people who skip centuries and come out strangers |
 | Pocket courts | the Harbour Trust; Sol's high courts | judges think for a month while a day passes outside | a court that still took six years |
 | Our universe | unknown | unknown | the Seekers say it's a pocket. Nobody can prove it either way. |
 
