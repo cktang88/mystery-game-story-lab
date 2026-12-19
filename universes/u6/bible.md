@@ -10,7 +10,7 @@ Said through the people fans will follow: **two sworn orders fight over the past
 
 The Game of Thrones and Halo test:
 
-- **Sides:** two sworn human orders, the Strobes, who light the dark, and the Haze, who live in it, cutting across every other side: Earth's great powers and the worlds they founded; the Linekeepers, machine minds who lend and collect, and the Gapped, their free outcasts; the Drylanders, a young people whose workers do the galaxy's time travel; the Timetable, the oldest institution in the galaxy; and the peoples of the Mirror, on the far side of the Bang.
+- **Sides:** two sworn human orders, the Strobes, who light the dark, and the Haze, who live in it, cutting across every other side: Earth's great powers and the worlds they founded; the Linekeepers, machine minds who lend and collect, and the Gapped, their free outcasts and the galaxy's best station-breakers; the Drylanders, a young people whose workers do the galaxy's time travel; the Timetable, the oldest institution in the galaxy; and the peoples of the Mirror, on the far side of the Bang.
 - **Prize:** the right to send into the past. That means slots on the bridges, dark days nobody records, and shares of the one fixed total of failure that history can hold.
 - **Who we follow:** in each story, someone standing where history breaks: a data engineer; a clearing clerk; the officer who becomes the first Strobe and the brother who becomes the first Haze; a Gapped raider who walks into the fortress it built; a Strobe hunting through a city that may be a draft, and the Haze crew she's hunting.
 

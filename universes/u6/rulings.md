@@ -1,5 +1,7 @@
 # Universe 6: the judge's rulings
 
+Names changed in Pass 3: the Lamps are now the Strobes, the Unwritten are the Haze, Hush is Low Tide, and the Ceres Forty Thousand are the Ceres Cell. Passes 1 and 2 below keep the old names as they were written.
+
 ## Pass 1, December 19, 2026
 
 I built none of this universe. I read the builder's five files, the red team's 30 holes and the class designer's file, ruled on every hole, wrote the fixes into the files, and joined the five pitches into one history.
@@ -177,3 +179,67 @@ New or changed links: Tomas's own key on his answers (3) beside the commander's 
 ### Score
 
 8 out of 10. The physics under every fight is now written down and consistent: lit means seen, seen means pinned, runs pass by, small darks hold small help. The classes are the most active in the project: the Lamp strobes and fights, the Unwritten argue with their own futures, and a Gapped leads a raid that changes a war. Two pitches star a class doing its thing. What keeps it from 9 is the term load and the length; a new reader still has a lot to carry before the first fight.
+
+## Pass 3, December 19, 2026
+
+The second cold reader said ANOTHER ROUND at 7.5. This pass deals with its seven must-fix points, its smaller points, and the owner's two standing complaints: names too close to famous works, and classes that act like staff.
+
+### Originality (must-fix 6)
+
+| Item | Ruling |
+|---|---|
+| The Lamps sit on DC's Green Lantern Corps | Accepted, in full. Four name-and-look options rolled (`dice.log`, "judge pass 3: headline name and look"); the dice chose **the Strobes**. The gold ring is gone: the eye is now a black bar across the brow with one long slit lens, and the beam is a dotted white line straight up. Cells have white caps; nothing on a Strobe is gold. The chapters are named for the sky their first Strobes fired into, not for colours: Tharsis "Dust" (butterscotch), Punta Arenas "Pewter", Nineteen "Porthole" (black with one white stitch) and Lagos "Sodium" (street-light orange). The oath moves to noon, on a roof, fired straight up. The name comes from Tharsis: Noor's laser stuttered through the storm and the soldiers said she strobed it. What made them work stays: walk into lucky fog, survive to first light, strobe, win hand to hand. |
+| "The Unwritten" is a Vertigo comic | Accepted. Four names rolled; the dice chose **the Haze**, the Martian soldiers' word for the Tharsis dust screen. Their mists are now rust, salt and ice, not red, gold and white. |
+| Other names | Checked against well-known books, films and games. "Hush" is a famous Batman villain and storyline: renamed by roll to **Low Tide**. "The Ceres Forty Thousand" echoed Warhammer 40,000, the owner's own model: now **the Ceres Cell**. Kept, with reasons: "the Mirror" (Star Trek's Mirror Universe is an evil-twin trope; here it's the physics name for a CPT mirror universe, and nobody is an evil twin), "the Grid" (Tron's Grid is a plain word for a different thing), "dark days" (plain words, and *The Hunger Games*' Dark Days are a war), "Haze" (a 2008 shooter of that title is little known), "Strobe", "Kerf", "Saltlight", "Linekeepers", "the Gapped", "the Timetable", "the Sent", "the Owed". The old names survive in-world nowhere. |
+
+### The other must-fix points
+
+| # | Point | Ruling, and where it went |
+|---|---|---|
+| 1 | Scutum Low's unguarded bridge (A1) | Changed, on the reader's lines. The station's bridge opens at message width, too narrow for a capsule; runners for Scutum land at a Drylander catching station outside the walls, which the station guards hard. Every few years the station flushes its drained throat by firing its end wide for nine seconds on a scheduled opening (throat engines drain throats, history L5). Low Tide wrote the throat-engine manual in its old life; nobody on the roster knows why the flush happens. 04:10 was the flush, so the twelve left Fort Valdivia at the matching minute. Since 2671 every station guards its flush. Stories 4, classes (Gapped), history H10, bible, tests. |
+| 2 | Tomas's radio and his choices (A2, A3) | Accepted. His ship's core burns on screen in the crash, and he lets it. The radio is the survival kit's receiver, a speaker with no memory, picking up the picket relay. Noor's signals team checks the keys on the relay later, which is how his own key shows up. New beat: on day six the radio says "Leave her" about his wounded spotter, Ilse Marangoni; he carries her, takes the gully under the ridge, and gets past a patrol the radio never mentioned. The last scene is Tomas in 2336 sending "Leave her" himself, because it arrived and because he knows the man who hears it will refuse. The Haze's code starts there. Stories 3, classes, tests. |
+| 3 | The Dark Week paradox and the glass running out (A4, A5) | Accepted. Candidates who would refuse never get the morning answer; they wake to a dark glass and go home. The glass is now a reader that lasts a career and takes two years to grow; answers come on cheap cartridges of forty halves, made in pairs at the vault and refilled there. Classes. |
+| 4 | The Haze need a lead | Accepted, as pitch 5's second thread, not a new pitch. Saltlight, now a name passed crew to crew (its fifth crew, led by Ama Ferreira), lifts four thousand rich drafts out of a Lagos clearing house that is dumping them, for no fee, on the Ceres crews' creed, with a Gapped Door, Kerf, at the lock. The player plays the heist and writes the fight. Then the crew votes, on its own, to take the sealed number and burn it unread. "Selin hired the crew" is gone; Folasade's suspicion of Selin is now a fair red herring. The climax plays from both sides. Stories 5, classes, history H12 (Ceres crews lift dumped drafts), tests. |
+| 5 | The Lamp as notary (A8) | Accepted. Cut "no Budget figure binds until a Lamp lights it" from history H10 and the classes era table, cut "the inquiry makes her its Lamp" and "to be opened under a Lamp's eye" from pitch 5. The evidence line in classes now says frames are a side effect: Strobes hunt, they don't sign. Folasade comes in as a hunter: every Observatory failure happens after the plateau's recorders jam, so in a dark, and darks are Strobe work. The sealed number is locked in the Council's vault pending a vote on whether anyone may read it, since reading could fix the count. |
+| 7 | A6, A7, A9 | Accepted, a paragraph or line each. A6: a thrown camera's moment was planned, so the crew's future writes the throw; a Strobe's moment is chosen by nobody until it comes (classes, "Why rivals don't copy"). A7: the Trust bolts clockwork film cameras to lampposts; they fog and snap; a jam stops whatever would contradict the record by the nearest cheap accident; jam-proof means cheap to replace (history H12). A9: a count fixed in 3260 would make some of the far future's recorded sends impossible, so history stops the model nearest the attempt, as it stopped the Budget bomb (history H12, stories 5, tests). |
+
+### The smaller points
+
+| # | Point | Ruling |
+|---|---|---|
+| A10 | Ingrid as Noor's great-granddaughter | Accepted: "of Noor's line". |
+| A11 | Saltlight is 139 years old | Accepted: a name passed crew to crew like a regiment's colours; the 3260 crew is the fifth. |
+| A12 | Low Tide "proves a Gapped can cross" | Accepted: it proves a Gapped can cross in a capsule and come home a fighter. |
+| B1 | A very small galaxy | Accepted. Tally is cut from pitches 3 and 5: an unnamed broker at Olympus sells at Tharsis, and nobody sells Saltlight anything. Tally stays in 2 (Darwin) and 4 (the decoy). The Halvorsens stay: a dynasty in an order is real. |
+| B2 | The Gapped as shopkeepers | Accepted. The Gapped now have one thing they're the best in the galaxy at, every day: getting into what Linekeepers built. The Linekeepers built most of the arm's stations and engines and sold half of them cheap after 2679; a Gapped remembers how, can wait in the dark for its own future's help, and can't have its plan read. Doors break stations, open stolen windows and pull runners out of crooked agencies daily. In the pitches the Gapped now show as a broker (2), a broker (3, unnamed), a raider who opens a fortress (4) and a Door on a heist crew (5). Classes, bible, stories, tests. |
+| One-liner | Lead with the two orders | Accepted as a second line under the root line in the bible: "Two sworn orders fight over the past..." The sides list now starts with them. |
+| Term load | Thirty-five nouns | Partly. No term was cut, but none was added except Kerf, a name. Left open. |
+
+### The classes and the pitches, as changed
+
+- **Strobes:** Noor founds them (3); Porthole Strobes light the Owed at Nineteen (4); Folasade leads 5 as a hunter, never a notary.
+- **Haze:** Tomas co-leads 3 and goes against the voice and is right; the Owed fight in 4; Ama's Saltlight co-leads 5 on a job and a vote of its own.
+- **Gapped:** Tally (2); Low Tide leads 4; Kerf opens two Linekeeper locks in 5.
+
+### How the stories join, as changed
+
+New links: Linekeeper-built doors (Low Tide's flush in 4; Kerf's engine and vault in 5); Draft 12's law makes dumping a crime, which is why Saltlight lifts drafts (2 to 5); the two orders now run Tomas's choice against the radio (3) to Saltlight's own vote (5); Writers against Witnesses ends with a Haze crew voting on the Writers' line and a Strobe lighting the number (5). The Tally row now runs only 2 and 4, with the Olympus brokers in 3.
+
+### The loop
+
+**Round 1.** Reread the changed pitches as a newcomer. Saltlight was suspected because their mist turned up in Lagos on the night of a failure in Antarctica, which proves nothing (fixed: the Ceres crews have sworn to stop the Observatory, and their mist is in every Lagos dark Folasade works). Nothing said why the sealed number sat unread until the vote (fixed: reading it could fix the count, so the Council locks it up pending a vote on opening it, which is also why Folasade breaking the seal is her choice). Why does the station not guard the flush after 2671? It does now. Folasade "lit the dump logs", which isn't a thing a Strobe does (fixed: she goes after the clearing house). The vault Kerf opens needed a reason to be Linekeeper-built (fixed: built to a Lending-years design). An in-world line said the order was "the Lamps" in its first century, which kept the echo alive (cut).
+
+**Round 2.** "Why can't they just" on the new rules. Why doesn't Earth home in on Tomas's channel? The sends say "left at the ridge", not where he is. Why doesn't a refusing Haze candidate simply send anyway on day two? She can; the glass was dark on day one, and the instructors judge the first morning. Why don't the Haze just stockpile cartridges? Each half's twin stays at the vault that made it, so a crew refills at home, and a vault is the first place a Strobe looks (classes). Why doesn't Folasade arrest Saltlight in the tunnel? Dumping drafts is the crime, by the law pitch 2 started, and a Strobe answers to her own code. Ran C3, C11, C13 to C16 on the new looks and threads, and T2, T6, T9, T12 and T15 on the flush, the cartridges and the film cameras; results in `tests.md`, Part 9. Nothing serious left.
+
+**Round 3.** Banned words and patterns, word counts, every old name. `stories.md` is 16 per cent longer than at the start of this pass and `classes.md` 8 per cent, both inside the guide; pitch 3 grew by Tomas's beat and pitch 5 by its second thread. Nothing serious. Stopped.
+
+### Left open
+
+- The term load. The player still carries many nouns before the first fight; a later pass could merge slots into windows and the Speck Net into "the relays".
+- Pitch 5 now has two leads and five wow moments more than any other pitch. A writer may want to split it into two acts.
+- Pitches 1 and 2 still predate every class, by design.
+
+### Score
+
+8.5 out of 10. The Strobes now look like nothing else in comics: a black stripe and a dotted line, four home skies, a noon oath. All three classes act on their own reasons in the pitches: Tomas against the voice, Saltlight on its own job and vote, a Door at every Linekeeper lock. The one hole a fan would find in week one, the unguarded bridge, is now a buried manual and nine seconds. What keeps it from 9 is still the term load and the length of pitch 5.
+
