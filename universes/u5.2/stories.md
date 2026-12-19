@@ -83,7 +83,7 @@ The player always starts with two rules: nothing goes faster than light, and a m
 
 ## 4. Dark Stretch (Sol's stretch of the Near Lane, 2431)
 
-**Frame.** During a superflare, a stretch of road near the Sun drops with three pump crews on it, one of which held a copy of the Light Chaser hired to investigate. Everyone blames the Line Rider who was feeding it. He has five months, until the flash's light arrives, to hunt down who really dropped it, before the Wardens use it to move the road away from Sol for good.
+**Frame.** During a superflare, a stretch of road near the Sun drops with three pump crews on it, one of which held a copy of the Light Chaser hired to investigate. Everyone blames the Line Rider who was feeding it. He has five months, until the flash's light arrives, to hunt down who dropped it, before the Wardens use it to move the road away from Sol for good.
 
 **Setup.** Nuka Lyberth, 52, from Nuuk, is a free Light Chaser who sells his readings to whoever will publish them. Like millions of people, he serves part of his quota through a copy: Nuka-2 has run a terrace crew on stretch 17 for eleven years, as one instance with no backups. On day twelve of the 2431 superflare, with Sol's collectors down and Sol's own spur shut to save power, Line Riders are taking turns feeding the starving pumps. Stretch 17 drops with Mele Tupou's needle on it. She is put out alive. Two thousand copies are gone, Nuka-2 among them. The Heir board blames her lance and proposes a new route two light years from the Sun, at sixty years' fee, leaving Sol on a spur of its own. Mele's Answerers hire Nuka.
 
@@ -147,5 +147,6 @@ The five pitches are one history. Each one's act is a ruin, law, legend or grudg
 | *The Line* | *Harvest*, *Dark Stretch* | The Tenth Head signs the bill in 2097, offers her key at the Hare in 2161, and testifies against her own heir in 2431. |
 | *Harvest* | *Dark Stretch* | The Harvest Proof shamed the Heir board; a reroute is how it wins back the money. Ayu asks Nuka to save the Hare, and Sol buys it. |
 | *Dark Stretch* | *The Tilted Lane* | Mele Tupou's spark clears the Riders and makes them Sol's pride; Leilani trained on the Proving Stretch Sol opened. Sol crews rerouted in 2431 found the slow village that refuses to move in 2738. |
+| *Dark Stretch* | *The Tilted Lane* | The Eleventh's dead needle is why crews weld their intakes against machines. In the Tenants' War both sides' dead needles fail at the intakes, and Leilani's raids run on crews who open for bodies. |
 | *Dark Stretch* | *The Tilted Lane* | The reroute forced humans to dig; cheap pumps built the thread web that made the strike, and the tilt, possible. |
 | *The Tilted Lane* | 3000 | A Chaser reads the Long Reach light in 2761 and names Baek Jun-seo. Riders still split over Leilani. The leaked letter of 2931 hangs over the Reopening vote, with the 2041 printout on Kiran Iyer's wall. |

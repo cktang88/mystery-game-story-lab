@@ -115,3 +115,94 @@ The five pitches stay; no pitch was replaced, since the class rule that would ha
 **Airtight: 8 out of 10.** All four fatal holes are closed with fixes that add rather than forbid: a frame standard, a stiller-the-faster margin that explains why spurs ride with stars, a pool chain, and a filed letter. What keeps it from a 9 is the number of quantities that must stay in step, and the untested edge between galaxies.
 
 **Natural: 8 out of 10.** The five stories now hand objects, places and grudges down the centuries, and the series has a spine: a record someone edited or buried (Suresh's log, the padded tables, the surge order, the filed letter), each found by checking the one mark a record can't hide.
+
+---
+
+# Round 2: 19 December 2026
+
+The cold reader said ANOTHER ROUND (7 out of 10). The owner has since approved the class redesign, so `classes.md` is canon and this pass rules on it, writes its physics into `physics.md`, and adds it to `tests.md`. Three choices were rolled (`dice.log`, steps `judge r2: ...`): the Tenth Head's on-screen act in *Dark Stretch* (option d, a forecast duel across the reach, lifting and loosening stretches to steer Nuka's Rider), the chase that cracks *Dark Stretch* (option d, the ringing wake of the courier that carried the surge key), and Leilani's second-half ride (option a, running down the map courier). No pitch was replaced, so no pitch was rolled.
+
+## Step 1: one line per cold-read point
+
+| Point | Ruling | What went in |
+|---|---|---|
+| A1 A Rider can't outrun her lance | **Accepted, all three options as one rule** | `physics.md` Part 3 §9: a pump deepens only when the order reaches it, and the order travels no faster than the lane, so a lance pushes a lit channel deeper, never longer. The length is lit ahead by a call (rescues arrive in 1.1 times the news time; anyone else needs 2), a pre-lit request (a day's notice buys about 90 light years), a wake (lit for an hour behind a needle) or a lift. Every sprint in `classes.md`, `history.md` and `stories.md` now names its lit road. |
+| A2 The keel is a moving pump | **Accepted** | §8 "small pockets": the keel fires only during a drop, reaches back about 10^-7 s, can't pass anything, drops within a second. The Watch ignores pockets under a kilometre. |
+| A3 Running drops | **Accepted** | §7: only stretches already near the line can tip from a neighbour's flash; each tip takes seconds, so the front runs at a tenth of the lifted speed or less and its flash gives warning. Rosario's wall now moves at 30,000 times light, not 300,000. |
+| A4 "Nobody tends past 30,000" | **Accepted** | Bible, hard limit 4 and quantum rule 1 now say nobody *holds* a lane past 30,000. Ratings in §9: trunks 30,000; needle channels lit to 300,000 on a call or request for up to two days; violet only with a rider on it. "As deep as it's still" is in §8. |
+| A5 Rider first hour | **Accepted** | The call comes from ten light years, three hours old; she runs it in twenty minutes. Tuesday call is seven light years; the Kettle arrival is a pre-lit run ("I sent ahead last night"). |
+| A6 Rider time dilation | **Accepted** | Thirty years of hard running cost about a year. The family-ages-faster price is gone; "everyone's suspect" replaces it in C5. |
+| B1 Why a body | **Accepted** | `classes.md` gains point 0 ("you can count a body"); `history.md` H8 draws the lesson from the 2126 fraud; the Licensed *swear* to run as one instance and crews don't believe them (H9, bible powers table). |
+| B2 "One of the few who can die for good" | **Accepted** | Bible: among the few who *choose* to, and, with the Inheritors, the ones whose single life can be checked. |
+| B3 Why the Grey Trunk Head holds still | **Accepted, changed** | §8 "hold the other leg still": a shaking still leg spreads a loop's burn into every spur on it. He can't loosen, so he forecasts her run, parks his head ship on her route and cuts it under himself. She runs violet, faster than any sane forecast, and passes a second ahead of the drop. He is put out by his own cut. |
+| B4 Who dies on the Grey Trunk | **Accepted** | Its crews are Tender strikers since 2694; they light her channel and copy out. Nobody who didn't choose is on it, so Leilani breaks only "never tilt". |
+| B5 The Chaser's bouncing light | **Accepted** | The coat now reads heat, dust and residue, which is plain forensics; the light chase (the hopper's plume at the spur pump) stays. The roofs rule stands. |
+| B6 Why a Chaser's reading counts | **Accepted** | Chips seal each frame with a quantum key at capture; the other halves are carried by the Chaser, counted with her body. |
+| B7 Where Riders can sprint after 2741 | **Accepted** | H12 Peace: the Board took the trunk reaches tenants held at the end of the war, about a tenth of trunks near human space. Riders run them freely; Heir trunks are an Inheritor's ground. Bible powers table updated. |
+| C1 Wind or water at the Hare | **Accepted** | The songs say how much wind each field may take; Ayu hears the same maths as her grandmother's water temple. `bible.md` and `stories.md`. |
+| C2 The Tenth Head's age | **Accepted** | Warden bodies live about six hundred years; she dies at about 550. |
+| C3 The first Warden body met | **Accepted** | The Tenth Head is the first *Inheritor* humans have stood beside (`history.md` H8, *Harvest*). |
+| C4 Heir-designate on her reach | **Accepted** | Heir-designates ride the far end of their reach for decades before the Watch Year. |
+| C5 Warden runner numbers | **Accepted** | 400 Warden runners *in human space*; most trainees run on home trunks. |
+| C6 Warden height | **Accepted** | Two and a half metres at the shoulder, three with the neck raised; "three-metre" is gone from `classes.md`. |
+| C7 Anjali's generation | **Accepted** | Great-great-granddaughter in `stories.md` and `classes.md`. |
+| C8 Why no Chaser reads the flash along the trunk | **Accepted** | End-on, every pump's flash lands on the last and is smeared by hours of crossing the dead stretch at *c*. Sol shut its own spur on day three of the flare, so no live road was side-on. |
+| D Tilt energy | **Accepted** | About 2.3 million pumps of twenty tonnes at 3,000 km/s: 2 × 10^23 J, nine months of the stretch's tending, spent in three months from power the strike had saved. Row in `history.md`'s numbers check. |
+| D Swarm light budget; resolution | **Accepted** | Five metres at a light year in principle, kilometres in practice; "ships and docks", not crowds. Matches the dice note. |
+| E 600,000 years and Tender crews in slow stations | **Accepted** | Slow stations were crewed once and sealed; their crews never left (B4). |
+| E The Long Reach reading waited until 2761 | **Accepted** | The war's closed roads (H12, Hemi Walker). |
+| E Who rode the 2153 lift | **Accepted** | Its Inheritor rode the far end and was put out alive. |
+| E Why Leilani goes | **Accepted** | Her line to the strike council: "Somewhere a Makoa is twelve, and the cut is nine years off." |
+| E Is living slow enough for *Harvest*'s time pillar? | **Rejected** | *Harvest* already pairs living slow with a fair time beat (the festival heard on Earth five months later). The brief's time-travel pillar is carried in full by *The Tilted Lane*. |
+| Section 3: Nuka a free Chaser with chases | **Accepted** | Mele Tupou's Answerers hire him. He chases a dead needle's ring crossing by crossing up 300 light years of reach. The proof he finds forces the Tenth Head's hand. He no longer retires to teach. |
+| Section 3: an Inheritor acting | **Accepted** | *Dark Stretch*: the Tenth Head and the Eleventh duel by forecast across the reach, lifting and loosening stretches over Nuka's route, then stake office on rival dated predictions at the tribunal. *The Tilted Lane*: the Grey Trunk Head's forecast and cut. The Inheritor Tuesday and first hour are now trimming against stars, riding lifts and saving a convoy from a running drop. |
+| Section 3: Leilani rides in the second half | **Accepted** | She runs down the map courier in 2737. Every intake logs a licence the Watch already counted once; her younger self swears the run was hers. In that branch Long Reach is never cut. |
+| Ruling 10 (copies) | **Changed** | The cold reader was right. One instance is law for software and fact only for bodies. That now answers "why a body?" for every class. |
+| Ruling 20 (double key) | **Accepted note** | The vault half is many pairs; the court tests a different random half against each key (`physics.md` Part 11 rule 6, bible). |
+| Ruling 11 | **Accepted note** | See E above. |
+
+A mistake the cold reader didn't name, fixed: the files said the tilt sent Leilani "before the war", and that 2729 had "a war nine years off". The Tenants' War began in 2694. She arrives nine years before the *cut*.
+
+A second, fixed: the 2847 relay carried vaccines a thread could have sent as a recipe. Now the recipe crosses in hours but landing worlds have no plant to make it for months (as in 2021), so doses must be carried, and the Inheritors order the lift by forecast a week before the doses are ready.
+
+### Red-team fixes and new events in `classes.md`, now ruled
+
+The class file leans on rulings 1 (the margin), 4 (geometric thinning), 9 (short loops only flash), 10 (one instance) and 15 (seeds and pumps); all stand, with ruling 10 changed above. Its inventions are accepted with the changes above: the Unridden Drop and run it, ride it (A5), open intakes, the 2153 backburn, the 2209 *Lakshmi* reading, the 2266 machine needle, the 2309 refusal, the Quiet Market, Rosario's 2588 backburn (front speed corrected), the Long Reach reading of 2761, the Grey Trunk (rebuilt), the Eleventh's crime (now by dead needle), the 2847 relay lift (reason for carrying fixed).
+
+## Step 2: what changed, file by file
+
+Word counts against the start of this round: `physics.md` 6,074 to about 7,050 (+16%), `classes.md` 8,928 to about 9,730 (+9%), `stories.md` 3,674 to about 4,180 (+14%), `history.md` 13,270 to about 13,850 (+4%), `bible.md` 7,577 to about 7,690 (+1%).
+
+- **`physics.md`**: §7 running drops and backburns; §8 "as deep as it's still", small pockets, "hold the other leg still"; new §9 on needles (deeper never longer, four ways to light a channel, ratings, keel, cut); hard limit 4; Part 11 rules 1 and 6.
+- **`classes.md`**: point 0 of "why not a machine"; the mechanism, keel and backburn rewritten on §9; Board trunks; Rosario; Cora; the price; Hunters; Tuesday, arrival and first hour; Chaser resolution, sealed frames, Tuesday, first hour, Nuka; Inheritor height, lifespan, heir-designates, lift and duel, Tuesday and first hour, era rows, the Tenth Head and the Eleventh; class tests C1, C5, C12, C15, C16; the pitch list.
+- **`history.md`**: A5 calls light the road; B4 sealed slow stations; H8 bodies can be counted, Cora's lit run, the 2153 Inheritor, first Inheritor met; H9 the Licensed swear; H11 the shut spur, end-on smear, the dead needle and the duel, Rosario's front; H12 Grey Trunk crews and the cut, the tilt's energy, the Board's trunks, Hemi Walker's wait, "before the cut"; H13 why doses are carried; four new numbers rows.
+- **`bible.md`**: the surface paragraph; quantum rules 1 and 6; Warden height; the Hare's song; powers table rows for Inheritors, Riders, the Licensed and the Board.
+- **`stories.md`**: the intro; *Harvest* wind song and first Inheritor; *Dark Stretch* rewritten around a free Chaser's chases and the Heads' duel; *The Tilted Lane* Grey Trunk crews, Leilani's reason, the Head's cut, the courier run, Long Reach saved in that branch; a new join row and Anjali's generation.
+- **`tests.md`**: twelve new rows (34 to 45) for the classes and their physics, four new wow rows, fixes 10 to 16, a coverage row.
+
+## Step 3: how the stories join (new links)
+
+- *Dark Stretch* to *The Tilted Lane*: the Eleventh's dead needle is why crews weld against machines; in the Tenants' War dead needles fail at the intakes and Leilani's raids run on crews who open for bodies.
+- *Dark Stretch* to *The Tilted Lane*: the Tenth Head's duel shows Heads fighting Heads by forecast; the Grey Trunk Head fights Leilani the same way.
+- Every class now acts in a pitch: Inheritors in *Dark Stretch* and *The Tilted Lane* (and present in *The Line* and *Harvest*), a Chaser stars in *Dark Stretch*, Riders carry *Dark Stretch* and star in *The Tilted Lane*.
+
+## Step 4: the loop
+
+**Round 1.** Reread every sprint against §9. Found: the first-hour cutter's wake would have faded in the three hours before she arrived (fixed: the cutter came back to watch, so the wake is minutes old); the Eleventh's tribunal prediction needed a reason he'd sign it (fixed: he bets the flare's glare will swamp the light); the dead needle "ran the stretch an hour before" but fired the order eleven seconds before the drop (fixed: it waited beside stretch 17 and ran the second it dropped, on a road his house's crews lit); the call's lit road had no end (fixed: out to the range the caller names); "rides ahead" implied the Grey Trunk Head outran a needle (fixed: he parks his head ship on her route days before).
+
+**Round 2.** T9 on the new numbers: lit-channel catch-up (*T*/9, 33,000*c* × *T*), rescue times, the keel's 10^-7 s, the running-drop front, the tilt energy (2.07 × 10^23 J against 2.8 × 10^23 J a year: nine months, corrected from a first "eight"). T6 on calls: false calls are the obvious crime, and crews check the caller's key. Found the war-timing slip ("before the war") and the 2847 recipe problem; both fixed. Banned-word scan caught five fillers in changed lines; cut.
+
+**Round 3.** Read as a newcomer for "why didn't they just". Could the Heirs cut the Grey Trunk before the loop? The months of firing are public, but cutting their own trunk gives the strikers the burned Heir trunk they want, minus nothing; that answer is plain enough from the files and needs no new text. Could the Eleventh have teleported his key instead of sending a courier? Emergency orders count only if signed on the stretch, which is run it, ride it; the courier was his way to fake that. Nothing serious left. Stopped.
+
+## Left open
+
+- Ordinary trunk ships cross at full lane speed, which implies near-light local speeds for freight. The files have always said this; nobody has priced the energy. It never drives a plot.
+- *Harvest*'s Inheritor still acts by offering a key. Her active moments are in *Dark Stretch*.
+- The tests for rows 1 to 33 were not rerun this round except where a fix touched them.
+- Frames between galaxies, and one master table of speeds and costs, remain as in round 1.
+
+## Score
+
+**Airtight: 8 out of 10.** The class physics now sits inside the root rule instead of beside it: the sprint obeys "slow first" in small, and the keel, running drops and the Grey Trunk all follow from the margin. What keeps it from 9 is the long list of numbers that must stay in step, and the unpriced energy of ordinary lane travel.
+
+**Natural: 8 out of 10.** The classes now carry the action: a Chaser chases, two Inheritors duel, a Head cuts his own road, and a Rider rides in both halves of her story. The seams left are small: *Harvest*'s Inheritor is still mostly a key-holder.

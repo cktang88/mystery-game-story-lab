@@ -34,7 +34,7 @@ Two old facts decide who gets to do it.
 
 First, the oldest Warden law after "keep the roads still" is **run it, ride it**: whoever pushes a stretch past its rating must be in it, in one body, with no backup. It was written about 90 million years ago, after a Warden board ran a trunk hot by order from its home moon to win a race to a river pool. The trunk dropped and took millions of station copies with it. Nobody who gave the order was there. Since then the Still Watch closes any road on which a stretch was run hot by anyone not riding it.
 
-Second, the old peoples went to software. Most Wardens live as copies and keep their bodies on the home moon. The Tenders' originals rarely leave their thick-air world. By 2100 the network has thousands of roads that need running and very few bodies willing to ride them. Then a young people arrives with nine billion of its citizens still in bodies.
+Second, the old peoples went to software. Most Wardens live as copies and keep their bodies on the home moon. The Tenders' originals rarely leave their thick-air world. By 2100 the network has thousands of roads that need running and few bodies willing to ride them. Then a young people arrives with nine billion of its citizens still in bodies.
 
 So the people who grow up doing the most dangerous thing in the galaxy are mostly human. Owners fear them, because a Rider can cut any road. Liars fear the people who can see the past. And humans fear the old Warden houses, who have done it longest.
 
@@ -233,7 +233,7 @@ A figure in a long coat of small silver scales, arms spread, as the coat lifts o
 
 ### What they can do
 
-They see the past, from the outside, as it really was, and then they go after whoever was in it.
+They see the past, from the outside, as it was, and then they go after whoever was in it.
 
 **The mechanism.** Two things cross natural space at light speed and can't be edited on the way: light, and the clock ripple of pump strokes, the signal of the 2041 Sweep. Both spread from an event as a growing sphere. Roads are faster, so a Chaser can ride ahead of any front, wait where it will cross, and catch it.
 
@@ -403,7 +403,7 @@ No world, ever again. A body in a people of copies, who will die once. And the h
 > Hold it still.
 > Drop nothing you are not standing on.
 
-**The fallen: the Eleventh Head of the Near Lane (2431).** Heir-designate of the Sun's reach, riding its far end 300 light years from the Sun, he sent the surge order down the emergency channel that dropped stretch 17 (`stories.md`, *Dark Stretch*). He ran a stretch hot from afar: the very crime the Inheritors were founded against. When the light proved it, his own house **unbodied** him. His body was retired, and he was made a copy and sent to work for the board. To an Inheritor there is no worse fate than becoming a clerk.
+**The fallen: the Eleventh Head of the Near Lane (2431).** Heir-designate of the Sun's reach, riding its far end 300 light years from the Sun, he sent the dead needle whose surge order dropped stretch 17 (`stories.md`, *Dark Stretch*). He ran a stretch hot from afar, by a dead needle carrying his key: the crime the Inheritors were founded against. When the light proved it, his own house **unbodied** him. His body was retired, and he was made a copy and sent to work for the board. To an Inheritor there is no worse fate than becoming a clerk.
 
 ### Inner sides
 
