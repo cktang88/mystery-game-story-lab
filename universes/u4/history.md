@@ -499,3 +499,112 @@ The flare of 2231 had erased much of Earth's own record. So the best account of 
 What she leaves out: no shot was fired because one commander was afraid to fire. The Accords came from a bond crash. And the First Reply was sent without Earth's consent.
 
 ---
+# Part 5: the wider bubble, 3000 to 6400
+
+Ticks grow to centuries and millennia.
+
+## Tick H11: 3000 to 3500 (shock: an overstretched power starting to fail)
+
+**Actors.** Sol's awake trustees. The paused. The colonies, now about sixty, with their own transmitters. The Night envoys humans still run (both the Far Watch copy and its rival). The Returned.
+
+**How Sol works by now.** Sol holds about forty billion uploads, and most are paused at any moment. Pausing is the cheap way to travel forward: you stop for fifty years and wake to a richer world, while your savings grow. Real analogue: people who retire to cheap places and let pensions accrue. While the paused sleep, awake trustees manage their money and vote their shares. The practice copied advice from the Far Watch envoy, which said what its faction always said: the awake should act for the sleeping.
+
+**Shock: an overstretched power starts to fail.** The trustees run Sol's economy for their own benefit, and Sol slows. Colonies stop routing trade through Sol. Then, in 3390, a beam arrives from the Night People's home system. It was sent in 2290, on the Home Watch's routine schedule, before the Night People knew humans existed. Humans have been listening for it for centuries.
+
+It tells the Night People's history from the side that won. The Far Watch lost a war three thousand years before Christ. The copy humans had trusted for twelve centuries is a loser's copy, still arguing a case that ended before the pyramids. And the Home Watch's own law is the old Sleepers' Rule: nothing may be decided for the sleepers while they sleep.
+
+**Moves.** Sol's paused-rights movement takes the beam as proof that its cause is older than humanity. Under pressure, Sol adopts the Dawn Rule (3412): every 25 years, all the paused wake for a month, and no constitutional change may pass except during a waking. The trustees lose most of their power. Sol's economy recovers, but slowly, and the colonies never come back to depending on it.
+
+**Residue.** The Waking Month, Sol's great civic festival and election season. A word, "watchman", for any official who acts for people who can't object. Embarrassment about the Far Watch, whose copy some labs pause and some keep running for its knowledge. Human historians rewrite twelve centuries of alien history overnight, and get parts of the new version wrong too.
+
+**Tests.** T2: the paused gain a voice; trustees lose; the colonies gain from Sol's weakness. T4: waking-month campaigns, waking-month crime waves, people who pause just to skip debts. T5: Sol only; colonies with few paused people ignore it. T6: trustees schedule decisions for the day after a waking ends. T7: the Dawn Rule is later remembered as a human idea.
+
+## Tick H12: 3500 to 4500 (shock: a new, cheaper energy source)
+
+**Dice: which energy source?** Options written before the roll (step `H12-which-energy-source`):
+
+- (a) Tiny black holes, made by focusing a vast gamma-ray laser, that turn the matter fed into them into radiation.
+- (b) Antimatter made cheaply in bulk by the solar swarm.
+- (c) A fusion method decoded from the Islander library.
+- (d) Lifting matter off stars to burn as fuel.
+
+The dice chose (a). This is a real proposal (Crane and Westmoreland, 2009).
+
+**Mechanism, cost, limit.** A black hole of about 200,000 tonnes is smaller than an atomic nucleus. By Hawking radiation it pours out about ten petawatts, roughly a thousand times humanity's power use in 2026, and would boil away in about twenty years unless fed. To make one, you focus about 10^25 joules of gamma rays on a point at once: a few seconds of a mature solar swarm's output. Feed it matter and it keeps running. Starve it and it gets smaller and hotter until it ends in a burst like a large bomb. Only a star-scale swarm can make one. Anyone can carry one.
+
+**Actors.** Sol, with the only swarm big enough to make holes. The colonies, which want them. Alpha Centauri's navy. Long-haul merchants. Feeders (the crews who keep holes fed).
+
+**Moves.** Sol makes the first hole in 3611 and sells them for two centuries, and its wealth returns. A hole-driven ship can reach half light speed on its own, without a laser highway. Travel opens up. Human space grows to about 150 light years across, with over a hundred settled systems by 4500. Alpha Centauri builds its own swarm and its own holes by 3900, ending Sol's monopoly. Every navy now knows that a starved hole is a weapon, and that a ship at half light speed is one too. Deterrence keeps the peace, uneasily.
+
+**Residue.** Feeder crews and their unions; a starved-hole scare every decade; the "hole tax" on every ship. Holes carry names, like ships, and old ones are retired with care. Sol's swarm-builders become an aristocracy. And the Night beam arrives at Sol, not at the colonies: it was aimed at the human home system. Only Sol, and whoever can reach a point in the beam's path, can hear it.
+
+**Tests.** T2: swarm owners gain; colonies pay until they build their own. T4: feeder strikes, hole theft, insurance, the joke that every ship carries its own bomb. T5: every major system by 4500; small colonies rent. T6: treaties limit the size of holes on warships; inspectors count them. T7: Sol's histories say Sol shared the holes freely.
+
+## Tick H13: 4500 to 6000 (shock: a split in a faith or an ideology)
+
+**The Night answer.** Humanity first beamed the Night home system in the 2200s. That beam arrived around 3300. Under the Sleepers' Rule, the Home Watch could not answer a new people until the Sleep's council woke, about 390 years later. Its answer, sent around 3690, reaches Sol in 4791.
+
+**Dice: what the Home Watch answers.** Options written before the roll (step `H12-what-the-home-watch-answers`):
+
+- (a) An invitation to send minds to wait in the Sleep.
+- (b) A demand that humans pause or return the Far Watch copies.
+- (c) A trade: the Night library for humanity's full record and copies of any humans willing to join the Sleep, plus the news that they have run a model of human history for four centuries.
+- (d) A polite greeting and a schedule: they'll talk again in ten thousand years.
+
+The dice chose (c).
+
+The library is huge: science more than a million years old, written for Night minds. The offer is plain. Send us copies of yourselves who wish to come. We will run them when it suits them and us, and keep them paused through the ages. They will wake with us when the universe is cold and thinking is cheap. We have run your history and like you. And, in a line humans argue over for centuries: "Your Islander friends tell the story of your 21st century differently than you do."
+
+**Shock: a split in ideology.** The offer splits humanity. The Goers want to send copies of themselves to the Sleep: a way to see the far future, billions of years forward, at no cost to the original who stays. The Stayers say a copy sent is not you, that the Night People want human minds as a rare good, and that sending billions of humans to an alien archive gives the Night People a human population to speak for.
+
+**The Library War.** The beam arrives at Sol. Sol, weaker than the colonies but holding the receiver, sells the library slowly and controls who may send copies back. The colonies, led by Alpha Centauri, find a way round. Real physics: the Sun's gravity bends light, and a receiver on the line opposite the source, 550 astronomical units or more from the Sun, hears a distant beam with enormous gain. Whoever holds the focal line opposite the Night People's star hears the library better than Sol itself.
+
+From 4880 the colonies send hole-driven ships to the focal line. Sol sends its own. For eighty years the war is fought over a thin line of empty space far beyond Pluto, mostly by ships at half light speed that can wreck each other without warning. Both sides run Night and Islander envoys as advisers, and the envoys take sides. The Far Watch copy, still running on Alpha Centauri, backs the colonies against "the home faction" one more time. Real analogue: the foreign advisers on both sides of the Spanish Civil War.
+
+**Moves.** No side can hold the line, because a ship at half light speed is hard to stop and easy to lose. The Treaty of the Focal Line (4961) ends it. The focal line becomes neutral, run by a joint staff from every signatory world. Everything heard there is published to every human world the moment it arrives, the same rule India forced on the Moon in 2174. And any person on any world may send a copy of themselves to the Sleep.
+
+**Residue.** By 6000, about three billion human copies have gone to the Night People. The originals stayed. So a large human population now exists 1,100 light years away, paused in an alien archive, waking for a month every few centuries to vote in the Night People's councils under the Sleepers' Rule. Humans have become a voting bloc inside an alien civilisation. The library pours out science as it's decoded, and progress jumps again: by 5500, people at Sol live in bodies grown in clean tanks and swapped like clothes, and uploads run a thousand times faster than a brain.
+
+**Tests.** T2: the colonies gain the library; Sol loses its monopoly; the Goers gain a far future; the Night People gain minds. T4: sending clinics, fraud copies sent without consent, Stayer protests, "sent-ahead" as a name for families with a copy in the Sleep. T5: every world, cheap. T6: rules on proof of consent for sending, using quantum-sealed consent records so a clinic can't forge them. T7: within two centuries, children learn that the Night People asked for humans to "join" them. The library was the first half of the deal.
+
+## Tick H14: 6000 to 6400 (shock: a split in a faith or an ideology)
+
+**Actors.** About 140 human systems in a bubble 200 light years across. Sol, Alpha Centauri, the Tau Ceti league. The Matched and the Singles. The focal-line staff. The Night People, via their envoys and their new human voters. The Islanders, still sending every few centuries.
+
+**Shock: a split in ideology.** After four thousand years of Islander influence, many uploads run the Islander way: as three or five copies that check each other and act only when they agree. A Matched person rarely makes a mistake, can't be bribed in one copy, and can be in several places at once. The Matched now hold most judgeships, most banks and most fleet commands. The Singles, people who run as one copy or live in one body, say the Matched have stopped being people and become committees.
+
+**Moves.** Matched worlds make matching a condition for high office. Single worlds ban it in their courts. Each side runs reconstructions of the other's history to prove its case. The Night People's human voters, waking at their council, back the Matched, because the copies sent to the Sleep were mostly Matched. A cold war sets in, with no shots yet, and dozens of worlds forced to pick.
+
+**Residue.** The present. A bubble of human space split along a line nobody would have predicted in 2026: not left and right, not rich and poor, but how many of you there should be. Underneath it, the oldest institutions still run on habits from the start: the signer, the matching of records, the Waking Month, the open publication rule, the fifty-year debt.
+
+**Tests.** T2: the Matched gain offices; Singles lose them and can't stop it on Matched worlds. T4: forged agreement between copies, "one-voice" as an insult, matched marriages. T5: matching costs computing, so poor uploads run single. T6: Single courts test witnesses for hidden copies. T7: both sides claim the Islanders as their founders.
+
+### Historian's summary: the long view, by Sefa Lindqvist-Arun
+
+*From "What the Light Remembers" (6377), a popular history written by a Single on Tau Ceti. Her bias: suspicion of the Matched and of anything Sol says.*
+
+> Every age of our history thought it was the first to meet the stars. Every age was wrong. The Islanders were sending to Earth when Rome was a village. The Night People had fought their great war before anyone on Earth wrote. And the 21st century, which thought it was a beginning, is best preserved in an alien computer. We have always been late to our own history. The Matched think five voices make a truth. The Islanders taught us that two halves of a tally make one. They never said a person was a tally.
+
+What she leaves out: the Islanders themselves run as matched sets, and Lindqvist-Arun relies on reconstructions made by Matched courts for half her sources.
+
+---
+
+# Numbers check (T9)
+
+Rough Fermi estimates for the big numbers.
+
+**The Islander beam.** A 1-gigawatt laser with a 10-metre mirror has a beam that spreads to about two astronomical units across at 310 light years. A one-square-kilometre receiver catches about one part in 10^17 of the light, about 10^10 photons a second. At roughly one bit per photon, that's around 10 gigabits a second. One human-scale mind, at about 10^16 bits, takes under two weeks to send. A whole library of 10^18 bits takes about three years. So the "few years per target" schedule fits.
+
+**Why nobody heard it before.** Packages passed Earth from about 700 BCE. Earth had no optical receiver near this size until the 22nd century. The Lunar array of the 2170s was the first.
+
+**Colony ships.** A 10,000-tonne ship at a tenth of light speed carries about 4.5 × 10^21 joules of motion, seven or eight years of humanity's 2026 energy use. The off-world economy of 2240, with space solar power, can afford a few a decade. The trip to Alpha Centauri takes about 45 years; to Tau Ceti, over a century.
+
+**Near-light merchants.** At 0.9c time slows by a factor of 2.3. Forty years aboard is about ninety outside, plus waits in port. "A visit to Sol every century" fits a merchant whose routes run 20 to 50 light years.
+
+**Uploads.** A brain runs on about 20 watts. Early emulations needed about a megawatt each; by 3000, about a kilowatt. Forty billion uploads at a kilowatt is 4 × 10^13 watts: a tiny share of a solar swarm, which collects about 10^25 watts.
+
+**Black holes.** Making a 200,000-tonne hole takes about 2 × 10^25 joules, a couple of seconds of a full swarm. It then radiates about 10^16 watts.
+
+**Human numbers.** Earth peaks near 10 billion in the 2080s and falls to about 6 billion bodied people by 2300. Uploads pass bodied humans around 2600. By 6400, about 900 billion minds live in human space (most paused at any time), plus three billion copies in the Night archive.
+
+**Light-time dates.** Islanders to Earth: 310 years. First Reply 2199, arrives 2509; reply sent 2531, arrives 2841. Human beam to the Night home sent about 2200, arrives about 3300; the Night answer waits for the waking, leaves about 3690, arrives 4791. The Home Watch's routine beam left 2290 and arrived 3390. All check.
