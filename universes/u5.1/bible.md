@@ -176,6 +176,8 @@ Simulations here grow from one fact: minds can cross the galaxy and bodies can't
 
 **"We live in a simulation."** For most persons on the network it's simply true: they live as guests in modelled places on hosts' machines. That's announced early. The drama is never "is it real?" It's who builds the model, from which records, and what happens when the person inside knows better than the records. Above that sits the bench's open question, which nobody can answer.
 
+**Machine minds.** AI is everywhere in this universe, and fenced off from guests. Thinking programs run relays, fly seed ships, plan fleets, decode charters and pad out old broadcasts, in every age since the 2030s. Since the Kept, though, the Guest Law has said that any mind that acts on a guest must be a registered person, named and liable at the bench, and run no faster than the host's standard for its guests (`history.md`, tick G4). So every host's keepers are persons: some born, some uploaded, some AIs that earned a shelter record as Ifeoma did. A program without a name can scan a host's code for flaws. It can't open a guest's door. That's why every fight inside a host is a person against a person.
+
 ## The quantum rules
 
 Real effects, used as rules the player learns. The only new fact is that the fast channel carries quantum states intact.
@@ -297,6 +299,7 @@ Humanity, here, is something you do. Copies, Guests and a Broker who overheard t
 | *A Fire Upon the Deep* (Vinge) | a galaxy-wide news net, full of lies | the net here is a trust with a charter and a court, and the drama is guardianship: who speaks for a people that can only listen |
 | *Contact*, *A for Andromeda* | a signal from the stars, a machine to build | the signal is a routine welcome beamed at two million worlds, and answering it makes you someone's ward |
 | *The Three-Body Problem* (the dark forest) | silence because everyone hides | silence because everyone talks on a channel you need a crystal to hear |
+| Brin's Uplift books | patron races and client races under galactic institutes, with humans as the odd ones out | no uplifting biology; the guardian is whoever's relay carried your first word, and freedom is a physical act: a person sent through your own wall |
 | *Accelerando* (Stross) | uploaded humans beamed to alien networks | here the network has landlords, a law of hospitality, debts and hostages, and bodies grown on arrival |
 | *Westworld*, *The Thirteenth Floor* | "it was a simulation" as a twist | the simulation is the ordinary condition of travellers, and the drama is who builds it from which records |
 | Universe 4 | nothing faster than light; old messages and copies | Universe 4's surface is still true for atoms. A second family of matter carries messages a hundred thousand times faster |

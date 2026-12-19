@@ -230,3 +230,14 @@ Unchanged links stand. New: Hush runs from *Collateral* (2440) to the Old Knot (
 ### Score
 
 **8.5 out of 10.** Airtight: every must-fix point now has a rule a player can check (the small collector's photon budget, the salvor rule, the mark), and Bassi has a motive a 14-year-old can say in one line. Natural: each class leads a pitch and wins on screen, the Voice duel puts the two sides' crafts face to face, and *The Ward* is won by its own lead with a trick the series taught. It isn't a 9 because *Collateral* now carries two tracks and a lot of turns in one night, and the new Voice track has only been pitched, not tested in an outline.
+
+## Closing patch (2026-12-19)
+
+Five blocking points and one polish point from the final cold read (`coldread.md`), fixed in place. No new ideas, no new dice.
+
+- **B1.** The catcher's first-hour beam now ends at one of Sol's own Hub-age seed relays, thirty light years out, which the sect's old maps list as never lit (`classes.md`).
+- **B2.** The Centauri deserter fired himself four years and five months ago, not eleven years ago, to fit Centauri's 4.4 light years (`classes.md`).
+- **B3.** In *The Ward* Aylin stages a conversation meant to be seen through; the Taker spots it, takes the other door, and meets the Lyran keepers (`stories.md`, `classes.md`).
+- **B4.** The Guest Law now says any mind that acts on a guest must be a registered, liable person run no faster than the host's guest standard, so keepers are persons and nameless programs can scan code but not touch a guest; this holds up C14 (`history.md` G4, `bible.md` Simulations, `classes.md`, `tests.md`).
+- **B5.** Bassi's farm is a dead hand that refuses every remote order, so the seized token can't hold the 1,200 and Bassi couldn't turn it either; his own copy aboard is its only boss (`stories.md`, `history.md` H11, `classes.md`, `tests.md`).
+- **P5.** Brin's Uplift books added to the bible's "What's new" table (`bible.md`).

@@ -100,7 +100,7 @@ The class tests C1 to C18 are in `classes.md`. These rows run the classes, and t
 
 | # | Twist | T1 | T8 | T12 | T13 | T14 | T15 | Fair in hindsight? |
 |---|---|---|---|---|---|---|---|---|
-| 47 | *The Long Shot*: Bassi's own copy is in the beam | P: owners who ride their own ships | P: one man and his yard | P: motive, token unused, copy | P: a criminal caught by his own past | P: to rule his farm | P: he never explains the token | Yes: he could have turned the collector and didn't |
+| 47 | *The Long Shot*: Bassi's own copy is in the beam | P: owners who ride their own ships | P: one man and his yard | P: motive, token unused, copy | P: a criminal caught by his own past | P: to rule his farm | P: the farm is a dead hand that ignores his token | Yes: he locked himself out, and his own copy rides the beam |
 | 48 | *The Mirror*: the leak is infrared | P: satellite auditing | P: no traitor | P: heat, segments, strikes | n/a | n/a | n/a | Yes: "measured, not declared" taught early |
 | 49 | *Collateral*: they count, not read | P: traffic analysis in real wars | P: one clerk, routine work | P: keys, counts, rhythm | n/a | P | n/a | Yes: quantum rule 3 taught early |
 | 49b | *Collateral*: the Voice duels the walker, then saves the hostages from its own side | P: officers who refused a massacre | P: one Voice, one lender | P: mark, performance, threat | P: the enemy's spy is the one who saves them | P: keep its people's leases | n/a | Yes: the leases and the Kept rule are shown in the setup |
@@ -130,14 +130,14 @@ The class tests C1 to C18 are in `classes.md`. These rows run the classes, and t
 19. **Bassi's motive (row 58, T14).** "Run them for ever" was no motive. Fixed: a private host nobody owns answers to no law; he meant to rule 1,200 workers who think it's 2809 and sell their labour. A seed slipped from his father's yard's seed ship in 2760 explains how a shipping family planted it without a state-sized launch.
 20. **Why the lender stands down (row 60, T14).** Erasing the store would make the relay an outlaw host and cost every Broker lease. Hush makes the lender overhear exactly that, which is true.
 21. **The Lyran secret at Sol (row 51, T15).** Ninety-two billion people know the grammar point. Fixed: the Office picks every traveller to Lyran machines and prosecutes contact; two translators sit in prison. The engineers, not the scan, hold the build order and tuning, so taking them matters.
-22. **Why a catcher needs a walker (row 58, T12).** A salvor may hold a derelict but not change what it does, so Shah can't stop the farm waking the 1,200 as hidden minds. Only a walker's key registers a hidden mind on the spot.
+22. **Why a catcher needs a walker (row 58, T12).** Bassi's farm is a dead hand that refuses every remote order, even his seized token, and a salvor may hold a derelict but not change what it does, so nobody can stop the farm waking the 1,200 as hidden minds. Only a walker's key registers a hidden mind on the spot.
 
 ## Self-check against BRIEF.md
 
 | Brief item | Where it's met |
 |---|---|
 | Not point-and-click, solved by doing | Each pitch's "How it plays": heat-map counter-intelligence; a heist through a modelled relay against a playable Voice; a catcher's reconstruction, intercept and parallax duel; detective work inside a model of the past; an envoy's investigation by counting, overhearing and staging |
-| AGI, aliens, cloning | AI decoding and lab analysis; copies, uploads, landings and two Sunils; Brokers, Guests, the bench, the Lyrans |
+| AGI, aliens, cloning | AI decoding and lab analysis; machine minds everywhere, fenced off from guests by the Guest Law, so keepers are registered persons; Ifeoma; copies, uploads, landings and two Sunils; Brokers, Guests, the bench, the Lyrans |
 | Four pillars in at least two stories | *The Lightsend* and *The Ward*, plus *Collateral* |
 | Iconic classes with main character energy | Seamwalkers, Catchers and Voices (`classes.md`, C1 to C18); each leads a pitch and wins in it: Sunil and Ifeoma, Shah, Hush |
 | Each pillar fresh | Simulation: arrival rooms built from records that are wrong; quantum: relays that can count but not read, seals that prove a 930-year-old witness untouched; time travel: being caught, and living on a slow clock with the line open; aliens: a people that trusts only what it overhears, and a people of copies that wrote the law of guests |
