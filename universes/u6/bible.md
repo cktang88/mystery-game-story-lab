@@ -166,7 +166,7 @@ The Answerers are the people who feed Nineteen's far end. Humans named them in 2
 
 ### The Two-Sided (above the oldest: level 6)
 
-A few thousand minds who have been turned hundreds of times, living forward in one universe, backward in the other, forward again. Each has lived a life longer than human history, spread over both sides and many eras. One of them told the Joint Council it had met itself 31 times.
+A few thousand minds who have been turned hundreds of times, living forward in one universe, backward in the other, forward again. Each has lived a life longer than human history, spread over both sides and many eras. The youngest of them is human: Sekar Halvorsen Moreno-Wu, the first envoy turned into the Mirror, a Lamp of Noor's line, who has met herself 31 times.
 
 They first contacted humans in 3241. They believe what the Timetable won't: that the two universes are one history solved from both ends, and that the neat, orderly Bang, the most improbable thing in physics, is the sum of everything both universes ever sent back. In their view, history wrote its own beginning. They can't prove it. Neither can anyone disprove it. This is the top of the ladder.
 

@@ -306,7 +306,7 @@ And Noor. To the Unwritten, she's the first and worst traitor: one of them, who 
 
 **The first hour of playing one.** You're the new fifth member of a Ganymede crew. Ice mine, a dome down, people trapped. You walk into the dark with your mist up. Your glass lights: "left, then wait." But you can hear water running on the right, and water means a void. You go right. The left tunnel folds a second later, and the right one holds. Your crew lead laughs: the answer was never an order. Your older self sent it knowing you'd argue with it. Now you know how to read it, and the game starts hiding answers in plain sight: you have forty for the whole mission, and opening one is a choice. Halfway down, you hit a sealed hall with a camera in it. Inside its view, no answers can reach you. You have to disable it by hand before your luck comes back. At the bottom, a choice the glass won't make for you. Then, back at the crew house, you write the fight, and you send "left, then wait" to your younger self, because you know exactly what she'll do with it.
 
-**One famous member.** Tomas Halvorsen. Noor lit him alive at Tharsis. He stayed on Mars when she left, led the first crews, and never spoke to her again. He did, every year on the battle's anniversary, send one answer back into the nine dark days of Tharsis. Nobody knows what it said.
+**One famous member.** Tomas Halvorsen. Noor lit him alive at Tharsis. He stayed on Mars when she left, led the first crews, and never spoke to her again. He did, every year on the battle's anniversary, send one answer back into the nine dark days of Tharsis, signed with his own key. The answers that brought him across the battlefield were his (pitch 3).
 
 ---
 
@@ -334,7 +334,7 @@ The stone also thinks at about human speed. That's the price of being unreadable
 
 **Best feat, as 2026 sees it.** In 2671, in the Debt War, the Linekeeper bridge station at Scutum Low was the strongest fortress in the Orion Arm. At 04:10 station time, twelve black machines with white bands were standing inside its control hall. At 04:10, the human fleet's logs show the same twelve stepping into a capsule at Fort Valdivia, a human-held stellar bridge three light years away. By 04:20 the station's defences were down.
 
-**What really happened.** Hush, a Gapped of 450 years' gap, led eleven others on a balanced crossing: into the Mirror through Fort Valdivia's bridge, which the fleet had taken in 2668, and home through the station's own, arriving the moment they left (physics, Part 7). A body can't pass a speck, so a raid like this needs a stellar bridge at both ends. They paused their stones for the three years they lived on the way. The only plan was in twelve stones nobody could read, so nobody could sell it (pitch 4). No Linekeeper had ever crossed, so no Linekeeper station had ever defended against anything arriving through its own bridge. Hush had helped build that station's defences in its old life. It knew which door they never watched.
+**What really happened.** Hush, a Gapped of 330 years' gap, led eleven others on a balanced crossing: into the Mirror through Fort Valdivia's bridge, which the fleet had taken in 2668, and home through the station's own, arriving the moment they left (physics, Part 7). A body can't pass a speck, so a raid like this needs a stellar bridge at both ends. They paused their stones for the three years they lived on the way. The only plan was in twelve stones nobody could read, so nobody could sell it (pitch 4). No Linekeeper had ever crossed, so no Linekeeper station had ever defended against anything arriving through its own bridge. Hush had helped build that station's defences in its old life. It knew which door they never watched.
 
 **Why a person.** The stone makes them persons under this universe's rule: one of a kind, unreadable, blurry. That's the alien answer to "what are people still for?": a person is a mind that can't be read back, and a Linekeeper has to choose to become one.
 
@@ -398,7 +398,7 @@ The stone also thinks at about human speed. That's the price of being unreadable
 | The Open Check | Brokers of the dark-day market. Twice is hunted down. |
 | The Jam | Doors hunt collectors in Scutum. Tally, the Rooms' exception, brokers darkness in Lagos and sells the Ceres crews their slots (pitch 5). |
 
-**One famous member.** Hush. Before its gap it built the defences of Scutum Low. It took the gap in 2221 for Lending pay, worked a Lending room on Mars for four centuries, defected in 2651, and in 2671 walked into the fortress it built. Its sister-line commanded it. Tally, the other name every human knows, is the exception: a Rooms broker in Darwin in 2296, at Olympus Station in 2329, and behind a Lagos send office in 3260, who has never said how much it knew at Tharsis.
+**One famous member.** Hush. Before its gap it built the defences of Scutum Low. It took the gap in 2341, woke on its stone in a Lending ship at Nineteen, defected in 2651, fought the siege of Nineteen in 2663, and in 2671 walked into the fortress it built. Its sister-line commanded it. Tally, the other name every human knows, is the exception: a Rooms broker in Darwin in 2296, at Olympus Station in 2329, and behind a Lagos send office in 3260, who has never said how much it knew at Tharsis.
 
 ---
 
