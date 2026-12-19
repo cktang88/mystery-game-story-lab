@@ -49,7 +49,7 @@ Every big institution has a humbler origin than the schoolbooks give it.
 - The far side was found in 2038 by a Chinese AI agent, and China retracted it in 2042 for political reasons, then claimed it in 2049.
 - The Grid, the Antarctic radio array that found the specks, was built to catch particles and only survived because it was the one eye on the bridges.
 - In 2103 the Grid saw something from a speck, and its director had the record deleted. A night operator kept a copy.
-- Humanity opened its first bridge in 2199 because a creditor people read its open data and sold it the schedule on terms no state would choose.
+- Humanity opened its first bridge in 2199 because a creditor people bought the logs of the alien lighthouse in our own Solar System, lawyered its way past the law that shields young peoples, and sold humans the schedule on terms no state would choose.
 - The first message from the future, in 2214, was written by the woman who received it.
 - The Long Witness, which records everything in Sol, was built to stop dark battles and couldn't be switched off once the war was over.
 - Dark days, Sol's yearly hours of privacy, began as a peace treaty clause and became a currency.
@@ -58,16 +58,16 @@ Every big institution has a humbler origin than the schoolbooks give it.
 ### Bedrock (what changes how the player sees their own world)
 
 1. **The Big Bang is the middle of time, not the start.** On its far side is a universe as big as ours, laid out in the same web of galaxy clusters, made of what we call antimatter, running the other way.
-2. **Dark matter is black holes from the first second, each the width of an atom.** One is passing through the Solar System as you read this. Every one is a door.
+2. **Dark matter is black holes from the first second, each the width of an atom.** One is passing through the Solar System as you read this. Every one is a door. A machine older than the Earth is riding one of them, and our sky surveys would file it as an odd asteroid.
 3. **Antimatter is matter running backward.** Feynman's 1949 picture is literally true.
-4. **Your past is full of unrecorded rooms, and they can still be written.** Nobody wrote into yours before 2199, because an ancient law forbids sending into a young people's past.
+4. **Your past is full of unrecorded rooms, and they can still be written.** Almost nobody has written into yours, because an ancient law forbids landing anything in a young people's space before it can open a bridge. It was broken twice, after 2100.
 5. **The sky is silent because old peoples live beside black holes, talk through the Mirror, and are forbidden to touch your past.**
-6. **The lithium missing from the oldest stars is the ash of every failed attempt to change the past, in both universes, across all of time.** Every astronomer who has measured it more precisely, since 1982, has shrunk the room history has for failure.
+6. **The lithium missing from the oldest stars is the ash of every failed attempt to change the past, in both universes, across all of time,** future attempts included. Measure it to the last digit and you fix how many failures history must still hold, no more and no fewer. Our astronomers have been creeping toward that digit since 1982.
 7. **The first few hundred million years after the Bang are crowded.** JWST's too-bright early galaxies are partly traffic from the future.
-8. **The weakening of dark energy is partly the footprint of ancient minds draining the throats of black holes.**
+8. **The weakening of dark energy is the universe making fewer new black holes,** and some say also the footprint of ancient minds draining their throats.
 9. **Our bad luck can be borrowed from our descendants.** The total of failure binds all history at once.
 
-The player in 2026 should leave with one thought: *the missing lithium is a ledger, and our astronomers have been writing in it without knowing.*
+The player in 2026 should leave with one thought: *the missing lithium is a ledger, and our astronomers have been reading it without knowing.*
 
 ## The ages
 
@@ -130,9 +130,9 @@ The wars climb in scale from Earth to the Solar System to the galaxy to two univ
 
 **Mind.** A person is an unbroken record. Their name for themselves means "those who keep the line". Every Linekeeper logs its every state, always. A mind with a gap is a new person.
 
-**History in brief.** A long flare season drove them underground and made the family tally of seasons survived into credit. Their elites copied themselves into machines and lied that the copies were exact; the scandal made the line law stricter. They crossed their own black hole 4.2 million years ago and joined the Timetable. Running back leaves no record, so a Linekeeper who ran would return a stranger. They never run. They hire Drylanders. Cheap clearing made messages to one's own past routine, so their courts ruled that a person is their whole line, including what their future self will owe. They borrowed against their futures for three million years. In the human 2100s, their futures began messaging back: *we will not pay*. Bankrupt, needing dark places they themselves can never have, they went looking for young peoples to rent darkness from, and found humanity.
+**History in brief.** A long flare season drove them underground and made the family tally of seasons survived into credit. Their elites copied themselves into machines and lied that the copies were exact; the scandal made the line law stricter. They opened their own black hole 4.2 million years ago and joined the Timetable. Their law needs an outside witness to every moment, and nothing on the far side can record a traveller from ours, so a Linekeeper who crossed would come home a stranger. They never cross in person. They spread across the galaxy below light speed, send only messages, and hire Drylanders for everything that must cross. Cheap clearing made messages to one's own past routine, so their courts ruled that a person is their whole line, including what their future self will owe. They borrowed against their futures for three million years. In the human 2100s, their futures began messaging back: *we will not pay*. Bankrupt, needing dark places their own creditors couldn't watch, they went looking for a young people to rent darkness from, and found humanity. To sit in the dark they send the Gapped: Linekeepers paid to switch off their logs, which makes each one a new person in law.
 
-**Quarrels.** Lenders against the young who inherit their own future debts. Throat-power engineers against the Timetable. And a quiet movement, the Gapped, who argue that the line has had a gap in it since the first copies, so the law has been a lie for four million years.
+**Quarrels.** Lenders against the young who inherit their own future debts. Throat-power engineers against the Timetable. And the Gapped, the agents who gave up their names for pay, who now argue that the line has had a gap in it since the first copies, so the law has been a lie for four million years. Many defected to humanity in the Debt War.
 
 **An ordinary day.** A Linekeeper clerk at a harbour reviews its own log from last cycle, line by line, as the law requires. It finds a 0.3-second fault in a recorder. Under the law, the mind that resumed after the fault is a new person. Its family's lawyers argue that a recorder fault isn't a gap in the mind. The court will rule in eleven years. Meanwhile the clerk files its work twice, once under each name.
 
@@ -144,7 +144,7 @@ Not a species. An institution of many peoples, now mostly machine minds, about 8
 
 **Origin.** A list of times. The first bridge peoples couldn't talk to the far side, but saw the far end fed on a rhythm tied to the bridge's mass and the sky's temperature, and matched it. One people that changed the rhythm to suit its own calendar lost every bridge for forty thousand years. The keepers of the rhythm became clerks, and the clerks became the Timetable.
 
-**What it does now.** Keeps the schedule. Runs the lighthouses: feeders on a tiny share of the galaxy's specks, opened on the schedule. Clears sends in vast engines at the Galactic Centre. Keeps the Accounts of the Budget. Enforces the Floor Law: no sends into a young people's past before its own first bridge. Keeps the taboo on measuring lithium too precisely. And, from about five billion years ago until humans exposed it in the 2790s, spoke in secret with its twin on the far side of the Bang.
+**What it does now.** Keeps the schedule. Runs the lighthouses: one machine in each star system near a route, riding a passing speck and opening it on the schedule, while a twin kept by the Mirror's elders feeds the far mouths. Clears sends in vast engines at the Galactic Centre. Keeps the Accounts of the Budget. Enforces the Floor Law: nothing landed in a young people's space, and no outside recorders kept there, before it can open a bridge. Keeps the taboo on measuring lithium too precisely. And, from about five billion years ago until humans exposed it in the 2790s, spoke in secret with its twin on the far side of the Bang.
 
 **Manner.** Patient and literal. It answers exactly what it's asked. It has never lied, in its own view. It has left a great deal out.
 
@@ -158,7 +158,7 @@ Not a species. An institution of many peoples, now mostly machine minds, about 8
 
 The Answerers are the people who feed Nineteen's far end. Humans named them in 2663, when they answered a human crew's off-schedule pulses. Since the turning glass of 2799, humans have talked with them.
 
-**What humans know.** Their universe is laid out like ours on the largest scales: the same web of clusters, the same great voids. Their own Milky Way is shaped like ours and full of different stars. To them, their matter is ordinary and ours is antimatter. To them, our time runs backward. They live on the ice-covered moon of a gas giant, inside the ocean, around a red dwarf. They're slow, long-lived and many-bodied: each Answerer is a drifting colony of several hundred small bodies that share one mind through sound. They say they are young. They say their own oldest institution, which they call the Ledger, is as old as the Timetable and keeps the same schedule.
+**What humans know.** Their universe is laid out like ours on the largest scales: the same web of clusters, the same great voids. Their own Milky Way is shaped like ours and full of different stars. To them, their matter is ordinary and ours is antimatter. To them, our time runs backward. They live on the ice-covered moon of a gas giant, inside the ocean, around a red dwarf. They're slow, long-lived and many-bodied: each Answerer is a drifting colony of several hundred small bodies that share one mind through sound. They say they are young. Their own oldest institution, the Ledger, is as old as the Timetable and keeps the same schedule. The Ledger forbade every people on its side to answer an off-schedule pulse. The 2663 answer at Nineteen was one young colony breaking that rule with feeders inherited from the Ledger.
 
 **What they want.** The same as us. A fair share of the Budget. The right to talk to anyone across the Bang. To be told the truth by their own elders.
 
@@ -176,7 +176,7 @@ Simulations grow from one fact: before you spend a fortune sending something int
 
 | Kind | Who runs it | Why | The fight about it |
 |---|---|---|---|
-| Drafts | every clearing office, from the Timetable's engines to a teenager's computer | to check a send: build the destination era, drop the send in, run it, see whether the history that follows contradicts any record | draft people are persons by human law since 2384; are they? Who pays to keep them? |
+| Drafts | every clearing office, from the Timetable's engines to a teenager's computer | to check a send: build the destination era, drop the send in, run it, see whether the history that follows contradicts any record | draft people are persons by human law since 2384, so cheap engines are built with no minds in them, and fail more; rich drafts with people in them sell on a black market |
 | Loop computers | everyone, from 2224 | sending a result back to the computation's start to find answers that can be checked | they jam first, in the Jam |
 | Uploads and paused minds | humans from 2090s; runners | living longer; travelling as cargo | copies diverge; whose wages? |
 | The Timetable's galaxy drafts | the Timetable | clearing sends into whole galaxies' pasts | they hold more people than have ever lived for real |
@@ -195,8 +195,8 @@ All real. None sends anything faster than light by itself; bridges do that.
 2. **Antimatter is matter running backward** (Feynman, 1949). A runner on the far side is antimatter to everything there.
 3. **Consistent loops only.** In the post-selected model of time loops, a paradox has zero chance of happening; the gun misfires (Lloyd and others, tested with photons in 2011). That's why sends fail and why the Jam looks like bad luck.
 4. **Events that undo themselves leave no records** (Maccone, 2009). That's why nobody can see a runner until it stops.
-5. **Watching freezes things.** The quantum Zeno effect: measure a system often enough and it can't change. The Budget behaves the same way; that's why precise lithium measurements shrink it.
-6. **A quantum key can't be copied** (no-cloning). Signer keys, Witness keys, Account shares and runner contracts all rest on keys carried by hand. Runners exist partly because keys can't be beamed.
+5. **A sharp measurement leaves one history.** Post-selection then forces everything else to fit it. That's why a sharp lithium number brings more jams, and some sends that are bound to fail.
+6. **A quantum key can't be copied** (no-cloning), and a speck's opening pulse scrambles any key sent through it. Signer keys, Witness keys, Account shares and runner contracts all rest on keys carried by hand through stellar bridges. That's one reason runners exist.
 7. **Light can be time-reversed** by a phase-conjugate mirror. Scaled up, it's the turning glass.
 
 ## Time travel
@@ -204,15 +204,15 @@ All real. None sends anything faster than light by itself; bridges do that.
 Humans travel in time five ways. All of them obey one ban: what's recorded can't change.
 
 1. **Living forward.** Cold sleep, paused uploads, near-light flight.
-2. **Messages back.** Light routed through the Mirror between two bridges lands earlier by the time it spent on the far side. A message a day back costs about a phone bill by 3100. Limits: it must clear; it can only land at an open bridge; it can't land before the floor.
-3. **Running back.** A sealed capsule lives backward on the far side and comes home earlier, one year of its own life per year back. Almost all runners are paused minds, most of them Drylander. Limits: you can't see out, you can't touch anything, you leave no trace, and you can only stop where a catching station waits.
+2. **Messages back.** Light routed out through the Mirror to a relay and back again lands home earlier by twice the relay's distance. Days go by the Speck Net in Sol; years hop between stars through the lighthouses. A message a day back costs about a phone bill by 3100. Limits: it must clear; it can only land at an open bridge; it can't land before the floor.
+3. **Running back.** A sealed capsule lives backward on the far side and comes home earlier, one year of its own life per year back. Almost all runners are paused minds, most of them Drylander, and every one is one of a kind: the Timetable has cleared no run by a copyable mind since the loop fever. Limits: you can't see out, you can't touch anything, you leave no trace, and you can only stop where a catching station waits.
 4. **Balanced crossing.** Half a trip forward, half backward: arrive the moment you left. The traveller lives the whole trip; the world sees an instant. This is how the galaxy travels.
-5. **Turning.** Becoming one of the Mirror's people, for twice your mass in energy and a catcher on the far side. If you come home, you come home running backward, and you land before you left.
+5. **Turning.** Becoming one of the Mirror's people, for twice your mass in energy and a catcher on the far side. If you come home, you come home running backward, you land before you left, and someone on our side has to turn you again to let you stop.
 
 **What it does to a society.**
 
-- **Darkness is wealth.** A people that records everything can never be helped by its future. Sol, which records everything, rations darkness in dark days, and they're worth more than gold.
-- **Spying locks the past.** Point a camera at an enemy's dark day and their future can't write into it.
+- **Darkness is wealth.** A people that records everything can never be helped by its future. Sol, which records everything, rations darkness in dark days, and they're worth more than gold. Darkness has to be made: light leaving a place is a record, so a dark day needs a veil that scrambles it.
+- **Spying locks the past.** Point a camera at an enemy's dark day, or catch its light through a gap in the veil, and their future can't write into it. Help sent into the dark must be something the aftermath can't contradict: a name, a warning, a lucky aim. Never a crate of gold.
 - **Battles fought in the dark are decided by who wins later.**
 - **You can owe what your future self will do.** Linekeeper law and, since 2700, some human contracts.
 - **Answers arrive before questions.** Loop computers find anything that can be checked.
@@ -243,7 +243,7 @@ Humans travel in time five ways. All of them obey one ban: what's recorded can't
 - **2199, Haikou.** On the first birthday, a slot clerk files a request for 0.4 seconds of window time for a university lab. It's refused. The lab appeals.
 - **2260, Mars.** A Martian dome farmer sweeps dust off her solar film and walks past the door of a Lending room on her street. Nobody may photograph it. Her son dares his friends to knock.
 - **2329, Tharsis.** A signals officer on the Martian side spends twelve hours blinding enemy sensors with noise, then sleeps in her boots.
-- **2450, Bengaluru.** It's the city's dark day. No recorders run from noon to six. A couple marry in a park, unfilmed, on purpose. A pickpocket works the crowd.
+- **2470, Bengaluru.** It's the city's dark day. No recorders run from noon to six, and the sky over the park goes soft as milk under the veil. A couple marry in a park, unfilmed, on purpose. A pickpocket works the crowd.
 - **2663, Nineteen.** A Drylander runner comes off shift in a quarter that smells of salt and engine oil, and argues with a human about football.
 - **2800, Nineteen.** At the turning glass, a translator works both ways in time: she reads each Answerer sentence forward, then backward, and files both.
 - **2950, Ganymede.** A runner town's school teaches human children and Drylander children to count in wakes.
@@ -272,10 +272,11 @@ Humanity here is something you do. Drylanders, Linekeepers, Answerers and draft 
 
 | Technology | What people think it is | Mechanism | Cost | Limit |
 |---|---|---|---|---|
-| Specks | dark matter; "lucky stones" in folk belief | black holes from the first second, the mass of an asteroid and the width of an atom; each a bridge | free; they drift by | messages only; each stays in the Solar System a few years |
-| Feeders | door openers | negative-energy pulses fired into a throat, on the schedule | about 10^9 J per speck opening | useless unless the far end fires too |
-| The schedule | an alien clock | moments both sides of the Bang compute alone from a bridge's mass and the sky's temperature | none | off-schedule only works if someone on the far side notices |
-| Slots | rights to time | shares of each speck's openings | bought, inherited, fought over | the Slot Office rations them |
+| Specks | dark matter; "lucky stones" in folk belief | black holes from the first second, the mass of an asteroid and the width of an atom; each a bridge | free; they drift by | plain bits only; each crosses the inner Solar System in under a year |
+| Feeders | door openers | pickets on a speck's forecast track, firing a negative-energy pulse as it flashes past | about 10^9 J per speck opening | useless unless the far end fires too |
+| The schedule | an alien clock | moments both sides of the Bang compute alone: the sky's temperature gives the era, the throat's ringing gives the instant | none | off-schedule only works if someone on the far side notices and disobeys |
+| Slots | rights to time | shares of each incoming speck's openings, traded years ahead on the forecast | bought, inherited, fought over | the Slot Office rations them |
+| The Speck Net | the time-phone network | relay pickets out to a few hundred AU; light goes out through the Mirror and back | owned, taxed, sabotaged | a day back needs a relay half a light-day out |
 | Messages back | time texting | light routed through the Mirror | a phone bill by 3100 | must clear; must land at an open bridge |
 | Loop computers | oracles | a computation that sends its result to its own start | modest | only finds what can be checked; jams first |
 | Runners and capsules | time travellers | sealed capsules living backward on the far side | one year of life per year back | blind, untouchable, invisible until caught |
@@ -289,8 +290,8 @@ Humanity here is something you do. Drylanders, Linekeepers, Answerers and draft 
 | Dark days | holidays from the cameras | scheduled hours when an area goes unrecorded | a quota | anyone who films one locks it |
 | Signer keys | signatures | quantum keys that can't be copied, on every send | carried by hand | prove who sent, not why |
 | Throat engines | vacuum power | drawing energy from a black hole's throat | cheap | each drains a little dark energy |
-| Lighthouses | natural phenomena | Timetable feeders riding specks | the Timetable's upkeep | one speck in a billion |
-| Jam-proof machines | old-fashioned | simple mechanisms with few ways to fail | slow | they jam less, not never |
+| Lighthouses | odd asteroids | one Timetable machine per star system, hopping from speck to speck; a Mirror twin feeds the far mouths | the Timetable's upkeep | log every opening; erase themselves if boarded |
+| Veils | smoke | charged mist that scrambles the light leaving a dark place | a city block's power per hour | one gap and a far telescope locks the scene |
 
 ## What's new compared with the nearest works
 
@@ -339,9 +340,10 @@ What's new at the root: a real 2018 cosmology, a real 1949 picture of antimatter
 | The 2103 bursts | a warning ignored by a bureaucrat | unreadable, except two words to one man | the open-data movement |
 | The Grid's role in the Winter | the Compact fed the hungry | at four times the price | the Southern Compact |
 | The Lending (2196) | forced on humanity by aliens | signed because each power feared the others would sign first | all four powers |
+| The Floor Law | humanity was shielded until its first bridge | a creditor's lawyers got in four years early through the Knocking Clause | the Timetable's clerks |
 | The first message from the future (2214) | sent by a future Slot Office | sent by its receiver | Wen Siyu |
 | The Dark War (2318) | Mars wanted to be seen | a Linekeeper agent offered Mars a guaranteed window | Mars |
-| The Debt War (2679) | humans won | the Timetable ended it | Sol |
+| The Debt War (2679) | humans won | the Timetable ended it, and defecting Gapped agents opened the harbours | Sol |
 | The Clearing (2679) | the Timetable's first intervention | it ended the Burn's wars seven billion years earlier | the Timetable |
 | The Quiet Rule | humans forced the secret out | the Answerers mentioned it by accident | Sol |
 
@@ -353,7 +355,7 @@ What's new at the root: a real 2018 cosmology, a real 1949 picture of antimatter
 - **The Wow! signal was a human send.** A popular belief after 2700. Nobody has found the sender, and the Floor Law records no such send.
 - **Some peoples are born speaking through the Mirror.** A Drylander legend. Wrong, but there are peoples whose stars drift through dense speck clumps.
 - **Our first bridge was opened by our own descendants.** A Drylander legend. Wrong; it was opened by a stolen machine.
-- **'Oumuamua was a runner who stopped.** A human crank theory. Runners need a catching station.
+- **'Oumuamua was a runner who stopped.** A human crank theory. Runners need a catching station. (The real alien machine in the Solar System was never spotted at all.)
 - **Specks cause earthquakes.** They don't.
 
 ## How the player learns all this

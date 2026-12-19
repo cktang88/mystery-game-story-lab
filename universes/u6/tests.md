@@ -79,7 +79,7 @@ The brief's rule: every wow moment must follow from rules the player already kno
 | Pitch and wow moment | Results |
 |---|---|
 | 1. The Echo Before the Sound: the falling chirp eleven minutes before the merger | Of course: the player hears the ring played backward and later learns crossing reverses time. T14 pass: Tang wants the truth out. T13 pass: a 2017 claim of echoes is real. |
-| 1. The leak's source is the retraction's own author | Of course: Mai's voice and habits are on screen from the first scene. |
+| 1. The error report's author is Mai, the mentor Jiayi is defending | Of course: Mai taught Jiayi to check creation dates in the first scene, and the file's date is the clue she left. |
 | 2. Keep This: the two words were from Ratna | Of course: the waterfall display showed text the night shift dismissed. T14 pass: she can't save forty million, so she saves the record. |
 | 2. "Garbled means unread" | Of course: only the unrecorded can be written, and the player learned it in the first hour. |
 | 2. Draft 12 is kept | Of course: drafts are how sends get cleared; the player has been inside them all along. All four pillars: simulation (drafts), quantum rules (post-selection), human time travel (a mind sent back three days), better aliens (the Linekeeper agent). |
@@ -88,8 +88,8 @@ The brief's rule: every wow moment must follow from rules the player already kno
 | 4. The Envoy: the anonymous source is Sekar herself | Of course: runners leave no trace, and the player learned that turning sends you home early. T9 pass: 2 years there plus 13 years running back fits 2797 to 2786. |
 | 4. She tells her younger self | Of course: it was already in the record, which is why the younger self went. |
 | 5. The Last Margin: Folasade's world is a draft | Of course: the title card says so; the player forgets, because drafts look real. |
-| 5. The sabotage has no saboteur | Of course: a too-sharp measurement doesn't fit the record, so jams stop it. |
-| 5. "We're first" | Of course: a draft models a real person who comes later; this is the first run. All four pillars: simulation, quantum Zeno, a run back two days at Nineteen, the Two-Sided. |
+| 5. The sabotage has no saboteur | Of course: the record never shows the Observatory switching on, so jams stop it. The far future's number is rounded on purpose, so it doesn't put a sharp count into the record either (judge's fix for red-team hole 4). |
+| 5. "We're first" | Of course: a draft models a real person who comes later; this is the first run. All four pillars: simulation, measurement and post-selection, a run back two days at Nineteen, the Two-Sided. |
 
 ## Part 5: the numbers (T9)
 
@@ -101,7 +101,7 @@ These are rough Fermi checks. They don't need to be exact. They need to be the r
 
 **Failures the galaxy can hold.** 10^49 divided by 4 × 10^29 is about 2.5 × 10^19 failures, for all of history. Spread over a trillion years of future, that's about ten million a year for every people in the galaxy together.
 
-**Why the Jam is plausible.** Earth in the 2020s sent about 10^11 text messages a day. Suppose 3260's sixty-two worlds send even one time message for every thousand texts, and one in a thousand fails under coarse clearing. That's about 10^5 failures a day, or 4 × 10^7 a year: four times the whole galaxy's fair share, from one young people. So the Jam binds. Older peoples who clear carefully sit well under the line, which is why they hate open clearing.
+**Why the Jam is plausible.** Earth in the 2020s sent about 10^11 text messages a day. Take the history's figure of ten billion sends a year in human space, and suppose one in a thousand fails under coarse clearing. That's 10^7 failures a year: the whole galaxy's fair share, from one young people. So the Jam binds. Older peoples who clear carefully sit well under the line, which is why they hate open clearing.
 
 **Bridge costs.** A 1 m stellar opening at 10^20 J is a sixth of the world's 2020s yearly energy use. That's why bridges wait until fusion (2236) and Mirror-matter harvest (2240). A 100 m harbour at 10^22 J is a job for many worlds at once, which is why harbours are Timetable business.
 
@@ -123,7 +123,7 @@ These are rough Fermi checks. They don't need to be exact. They need to be the r
 
 **F6. The Quiet Rule secret (T15).** Five billion years is far past "a secret thousands kept for millennia". Review: it passes because almost no one could know. The glass sat only at the great harbours, which only the two Timetables ran. No young people could build a turning glass until humans did. Once someone else could, the secret broke within thirteen years.
 
-**F7. Too close to Universe 5.** Two risks. The 511 keV glow from the galaxy's centre is used in both universes. It stays, because the mechanism here (Mirror matter leaking from harbour traffic) is unrelated. Story 5's "a draft decides reality" echoed U5's Nearest Earth. Fix: here the draft is a clearing test run from the far future on a model of a real person, and the twist is "we're first", not "we were chosen". The choice in the draft doesn't make reality; it shows what the real person will do.
+**F7. Too close to Universe 5.** Two risks. The 511 keV glow from the galaxy's centre is used in both universes. It stays, because the mechanism here (Mirror matter leaking from harbour traffic) is unrelated. Story 5's "a draft decides reality" echoed U5's Nearest Earth. Fix: here the draft is a clearing test run from the far future on a model of a real person, and the twist is "we're first", not "we were chosen". The choice in the draft doesn't make reality; it shows what the real person will do. `stories.md` now says the same.
 
 **F8. Too many terms (the brief's "simple to understand" rule).** The bible uses specks, the Budget, jams, clearing, drafts, dark days, the Floor, the schedule, lighthouses, runners, the turning glass. That's a lot. Fix: the player starts with two rules only ("nothing goes faster than light" and "you can't change the past"). Physics.md Part 9 sets six steps for learning the rest, one per act or story. Every term is a plain English word. No story needs more than four of them.
 
