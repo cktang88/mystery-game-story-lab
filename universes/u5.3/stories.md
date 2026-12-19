@@ -4,7 +4,7 @@ Each pitch is one crack in `history.md`, seen through one ordinary person standi
 
 Pitches marked **All four pillars** use the simulation, real quantum rules, humans travelling in time, and far older alien civilisations.
 
-Three classes of people carry the later pitches: the Whole, who are never copied and walk in anywhere; the Ringers, who burn roads from far away; and the Out-sent of the Inside, who live a month in a night (`classes.md`). A Whole leads *Hired* and *Last*, a Ringer co-leads *Fifty Times*, and an Out-sent is first the opponent and then the rescuer in *The Clerk*.
+Three classes of people carry the later pitches: the Whole, who are never copied and walk in anywhere; the Ringers, who burn roads from far away; and the Out-sent of the Inside, who live a month in a night (`classes.md`). A Whole leads *Hired* and *Last*, a Ringer co-leads *Fifty Times*, and an Out-sent is first the opponent and then the rescuer in *The Clerk*; another breaks her town's orders in *Last*.
 
 The player always starts with two rules: nothing goes faster than light, and a mind can be copied but a quantum key can't. The deeper rule (space is woven from the same quantum links as a key; carry enough of them and two places touch) arrives in pieces, story by story, in the order history found it.
 

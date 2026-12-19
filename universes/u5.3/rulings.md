@@ -164,3 +164,87 @@ Weave thickness, the margin, rounds (with the closing line), rehearsal and remot
 
 - **Airtight: 8 out of 10.** The class physics now sits in `physics.md` and answers the telepresence question from zoning, not law. The numbers add up. The softness is the two pocket stretches.
 - **Natural: 8 out of 10.** Each class now does its signature act at the turn of a story: Meera takes a gate, Tove burns a road with herself on the wrong side of it, Red Pair runs. The stories read as one history, with the Range as a new thread from *The Keeper* to *Last*. *Fifty Times* still asks the player to hold a lot of rules before its climax.
+
+## Round 3 (2026-12-19)
+
+Written after the second cold read's ANOTHER ROUND (`coldread.md`, score 7.5). This is the last round. Every roll is in `dice.log` under steps starting `judge round 3:`. Rulings: A accepted, C changed (a different fix), R rejected.
+
+### Renames and new looks
+
+| What | Was | Now | Roll | Checked against |
+|---|---|---|---|---|
+| The galactic war | the Burn War | the Cascade War, after the 2793 cascade that started it | 1 of 4 | Star Trek: Discovery's "the Burn"; no famous "Cascade War" found |
+| The present | 3190 | 3530: every date from 3100 on moved forward 340 years (*Last*'s 3164 to 3190 are now 3504 to 3530) | 3 of 4 | Discovery (3188 to 3191), Futurama (3000s) |
+| The post's person | the Keeper | the Clerk, her real title in the Count ("post clerk"), which humans kept | 1 of 4 | Mass Effect's Keepers |
+| The Outside's clock office | the Keepers of the Count | the Tellers of the Count, after the old star-telling priesthood | 2 of 4 | Mass Effect's Keepers |
+| The post's arrival | "upright apes on the shores of an East African lake" | "while Greenland was still forest"; it logged Greenland's first ice sheet | 4 of 4 | Clarke's *The Sentinel* and the dawn of *2001* |
+| The post | "relay" in two places | "road post" | none needed | Mass Effect's Charon relay |
+| The Whole's heart | a glowing disc in the breastplate | a frosted glass bracer on the left forearm; raised like a shield, it opens a fist-wide circle of daylight above the wrist | 3 of 4 | Iron Man's arc reactor; Mass Effect's omni-tool (an orange display, not a door); Wonder Woman's bracers (no light); Doctor Strange's sparking portals (drawn by hand, person-size) |
+| The Out-sent's pocket | the fold | the drum: one word for the machine and the space in it; the verb is "step aside" | 4 of 4 | Dune's folding space |
+| The first Whole | Liu Shaoqing | Shen Yanbo | 4 of 4 | Liu Shaoqi |
+| The Ringers | Ringers | kept | 1 of 4 | Lord of the Rings fans; "ringer" is an ordinary word and the crews are rings |
+| A Ringer's socket | on the wrist | on a firing block at the hip, so the bracer and the socket don't share an arm | none | |
+
+Kept as expected comparisons, not copies: fast pockets and Dragon Ball's Hyperbolic Time Chamber (pockets grow from the one rule and run both ways, with lock days); the black-coat gunslinger (the vials, the called shot and the burned road make it this universe's).
+
+### Blocks NATURAL
+
+| # | Ruling | What changed |
+|---|---|---|
+| B1 drift numbers | A | `physics.md` points 2 and 3: light crosses 300 metres in a microsecond, so the margin is nanoseconds beside a mouth, about a microsecond a few hundred metres off, a millisecond in the hills. Natural drift is nanoseconds a day and doesn't matter. The threat is a round: a drum ages one a microsecond in seventeen hours, so near a mouth any round off the rack beats the margin; a millisecond needs two years in a drum or a day in one of the few clock wells, whose owners log every round. The old "minutes" and "days" are gone, and the Ringers' "season in the clock well" now agrees. |
+| B1 radio | C, rolled (laser cut, 4 of 4, with jamming from option a) | `physics.md` point 5, `classes.md`, `bible.md`: armies jam radio round a mouth they hold, lasers need a clear line into the mouth room that smoke, a blast door or a bend in the rock cuts, and a drone left to think for itself is a machine mind that can be rehearsed. Also new: every captured drone carries a live thread to its base, so lines to army bases are cheap. |
+| B1 forced scan | A | `physics.md` point 7, `bible.md` tech table, `classes.md`: a scan reads memories as they're used; a mind that won't recall scans as noise, and a forced scan makes a broken copy that knows it's broken. Ingrid Mahale sold her scan, and now also sold threads from her own heart, which were lines to the Cliff Hall. That is how eleven Cliff Hall hearts burned. |
+| B1 many minds | A, with a physics reason | `physics.md` point 4: no linked spool may enter a fast pocket, so a mind trained fast has only fought a model of a road war that the enemy also owns. Field minds take real years, so armies train a few and copy them. |
+| B2 anyone can carry a heart | C, rolled (the gate, 2 of 4), with details from (c) and (d) | `physics.md` point 6: a worn link carried into another tree and opened makes a ring through the gate, and gates are retuned by up to seconds every few days, so it burns after the next retune. Gate-houses take linked spool at the mouth. Each hall keeps a spool in all three trees and sealed spare hearts at every gate-house; only the Whole get the swap. Armies keep heart troops, uncopied soldiers stuck in their own tree, refused at every gate, with base lines leaking through captured drones. A heart carries 120 kilograms a filling and shows in every spend log, so it's a rescue door, not a trade route (`history.md` numbers). |
+| B3 the Clerk's stakes | A, rolled (1 of 4) | `history.md` H8 and *The Clerk*: every hub must pass the Count's clock traffic unread, and the post obeys a Count seal. The Trust controls every other word between Sol and the Stream, so Sol knowing changes nothing. A copy at the harbour can reach the Count through the Range's tide-counters, so the Trust moves to delete her. New consequence: Kavya's copy never tells; her book admits it at the end of her life; the Range tells the Tellers; in the 2240s the Trust confesses, pays the Sleep Law's fine and a share of the tolls, and the sleep order is lifted. That is why the Range never forgave her book. |
+| B4 the rule | A | `history.md` H13, `classes.md` ("Take a mouth"), *Last*'s setup: whoever walks into the mouth room with the key works the mouth until nightfall; before nightfall the named holder must come in and take the key from that hand, and then it's final. If nightfall comes first, the hold lapses. The rule is stated before the player meets it. |
+| B4 Meera acts | C, rolled (3 of 4: the Outside's machines), with Dry Month's run from (b) | At dusk the Outside sends forty cold machines through the gate, rehearsed on every Whole's public acts, to carry her and the key out. Every Whole is taught never to open a heart a metre from a mouth, so they planned for no swarm. Meera opens hers there, betting her life that nobody in the gate-house holds a line to the Cliff Hall. In the same hour Dry Month breaks her town's order, seals Ilse in her drum and runs her through the gate-house to the mouth room ahead of Sol's agents. Dry Month's "you lose in thirty-one" now has a face: in all thirty-one, Ilse is dead by nightfall. |
+| B5 the Burn in 3190 | A | See renames. |
+| B6 the post | A | See renames. `bible.md` gains a row comparing the post with *The Sentinel*, *2001* and Mass Effect's relays. |
+
+### Polish
+
+| # | Ruling | What changed |
+|---|---|---|
+| P1 Ringers firing daily | A | A ring fires a few dozen times a year; most Ringers fire two or three times a year and hunt every day. The ordinary Tuesday is now a hunt and a break-in with no shot. C15 row updated. |
+| P2 why Tomas didn't leave | A | The moonlet road's far end is a Ceres port the police hold. A squad crossing would light his spend screen and he'd flood his own mouth. Tove crosses alone on his crystal supplier's booking, which she found in the freight office break-in. |
+| P3 drums should glow | A | Stepped aside, an Out-sent's drum sheds about 50 kilowatts through stove-like fins at a dull red heat; stepped out, the fins frost. A glowing drum is on every heat map, which is a new tell and a new counter. Silhouette, arrival scene and numbers updated. |
+| P4 Arcadia's numbers | A | Milliseconds throughout; the line is the seven milliseconds light takes from Jezero to Arcadia; the refill pushed it a millisecond over. |
+| P5 chest disc | A | See renames. |
+| P6 names | A in part | "Fold" and Liu Shaoqing changed; Ringers kept by the dice; time chamber and gunslinger kept, see above. |
+| P7 legal powers, pace | A | "Stop a weld for a day" is cut. "Take a mouth" is now physical: the key works the mouth's filters, clock and door, and the law counts it. "Act with a name" became "Leave a mark", a physics fact whose court weight follows from it. The Thirty Fund now pays for about 140,000 crossings a year (4.2 million tonnes, a hundredth of 420 million spent through gates and hubs), so a Whole crosses about twice a week, and the heart opens most days. Opening near a mouth is now a bet, not a ban, which is what makes Meera's climax possible. |
+| P8 Out-sent as envoys | A | New "What they want for themselves" in `classes.md`: the world their towns left, the Salt Crossing quarrel, the Seekers' hunt for the edge. Dry Month's Tuesday is now a chase in the docks, with the quota talks an afterthought her town would rather she didn't skip. The powers table in `bible.md` now gives the Out-sent their own wants. |
+| P9 why Meera couldn't stop the closure | C | The power is cut (P7), and the closure was done from Seaward's end, out of her reach. |
+| P10 why that morning | A | A week before, Weshet found her sealed copy's seal broken, knew her plan was known, and booked the Whole for the next open hour. The seal is now a clue twice. |
+| P11 the ticking clock | A | The 3529 refill lets the governor send his own man through with the key and Ilse, to take the mouth in her name. That's why Ilse sends for Meera now. In `history.md` H14 and the pitch. |
+| P12 no swarm at the weld | A | The first hour now says why: the burners jam the ground, and on its own each drone is a small mind they've rehearsed. |
+| P13 a fast town blinking its radiators | A | Radiators are worked from the hull (`physics.md`, pockets); one clause in *Fifty Times*. |
+| P14 slips | A | "Six years" everywhere for the shared lie; "Seaward's governor" in *Last*; the post's instruments ran on the sleepers' trickle; the Clerk was copied before her people split into Outside and Inside. |
+
+### The cold reader's notes on rulings
+
+- Pass 2, M2: agreed, it should have been "changed". Its numbers are now replaced (B1).
+- Pass 2, M5: agreed. The day is now a fight Meera wins by acting, and Dry Month has her scene there.
+- Pass 1, row 10: agreed. B3 closes it.
+- `tests.md` fix 15: agreed; finished, and noted in the fix itself.
+- Pass 2 score: fair.
+
+### The loop
+
+**Round 1, newcomer read of every changed passage.** Found three things. The Eleven's deaths needed lines to the Cliff Hall under the new rules, so Ingrid now sells threads from her own heart. The Tellers had "drums on their chests", which clashed with the Out-sent's drums; they now spin drums in hub wells. Two banned words in older text ("leverage", "monolith-beacon") were replaced, and "beacon" in a new table row too.
+
+**Round 2, dates and numbers after the 340-year move.** *Last*'s chain still holds: Weshet crosses in the harbour's 3516 into Seaward's 3504; dies in Seaward's 3510; Meera kept out in the harbour's 3522; refill 3529; Ilse's message from Seaward's 3518 reaches the harbour's 3530. Nothing else depended on 3190 by arithmetic. The Gates age is now 580 years long; its row in `bible.md` gained heart swaps and heart troops so it changes over time. Seaward staying a one-road colony for six centuries fits hard limit 6: its own road owns the route. The Out-sent's drum heat (50 kilowatts, dull red over a square metre or two) and the Fund (4.2 of 420 million tonnes) were checked.
+
+**Round 3, word counts and tests.** Every file grew under 10% (`stories.md` 9%, `classes.md` 10%). T1 to T19 and C1 to C18 were run on the new rules: rows 59 (worn links can't cross gates) and 60 (scans) were added to `tests.md`, rows 55 to 58 updated. Nothing serious left.
+
+### Left open
+
+- The bracer was checked against the famous forearm and portal images, but a door of daylight above a raised wrist is new enough that only a concept artist will know for sure.
+- The two pocket stretches stay.
+- Opening a heart near a mouth is now a bet, so a future writer must keep track of who holds lines to which hall. That's a feature for mysteries, and a burden for continuity.
+- The unused cracks (*Ring*, *The Singapore Lamp*) stay open.
+
+### Score
+
+- **Airtight: 8.5 out of 10.** "Why a person" now runs on one set of numbers in every file, and the questions a fan asks on day one (radio, kidnap, fast training, anyone with a heart) each get a physics answer with a cost. The softness is still the two pocket stretches.
+- **Natural: 8.5 out of 10.** The famous-work collisions are gone, the Whole's day is crossings, doors and bets instead of privileges, the Ringers hunt every day and shoot rarely, and *Last* ends on the headline class doing the one thing her training forbids.

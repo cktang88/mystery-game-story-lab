@@ -84,7 +84,7 @@ Science speeds up visibly. The big jumps come with the first weld in 2097, conta
 | The Swarm | 2400 to 2550 | Sun's swarm (2480); spool ships at 0.9c; Harbour War (2491 to 2512); first person alive twice (2537) | Stream engineering paid for by Hired wages |
 | The Ledger | 2550 to 2750 | a thousand skewed links; Open Ledger (2581); human pocket towns; fast pockets at fifty times speed; Twice Law (2662) | cheap energy; fast ships |
 | The Cascade War | 2750 to 2950 | the cascade (2793); Cascade War (2810 to 2871); the Partition into trees | the Count overwhelmed by growth |
-| The Gates | 2950 to 3530 | gate-houses; pocket courts run fast so judges can think; human spools near Climber density | the Partition |
+| The Gates | 2950 to 3530 | gate-houses; heart swaps at gates and heart troops in every army; pocket courts run fast so judges can think; human spools near Climber density | the Partition |
 
 The speed-up shows in the gaps. Nineteen years from the first pinhole to a link with Mars. Forty from *Pathik* to spool crystal a thousand times denser. Then, once the swarm was built, ships went from a tenth of light speed to nine-tenths within a generation. Then contact compresses two centuries of physics into one decade, and the swarm turns star links from a 44-year project into a routine order.
 
@@ -295,7 +295,7 @@ Humanity here is something you do: copies do it, aliens do it, a three-million-y
 | Nearest work | What it does | What Universe 5.3 does differently |
 |---|---|---|
 | *Hyperion* (Simmons), farcasters | an instant portal network that ties an empire together | every link must first be carried by slow ship and drains as it's used; the network is a battery, not a road |
-| Clarke's *The Sentinel*, *2001*; *Mass Effect*'s relays | an alien beacon that wakes when a people grows clever, or a relay that joins an ancient network | the post is a mothballed property, not a test or a relay; it woke on a dull safety reflex when we crashed a ring, and its old clerk lied to stay awake |
+| Clarke's *The Sentinel*, *2001*; *Mass Effect*'s relays | an alien marker that calls home when a people grows clever, or a relay that joins an ancient network | the post is a mothballed property, not a test or a relay; it woke on a dull safety reflex when we crashed a ring, and its old clerk lied to stay awake |
 | *Stargate*, *The Expanse*'s ring gates | ancient gates found and used | the gates are recent and political; the ancient thing is a sleeping telephone, and the mystery is who it reports to now |
 | *Contact* (Sagan) | an alien machine bends space | the physics is a real 2013 idea (ER = EPR); nothing is handed to us; the first wormhole is found in a probate case |
 | *Doctor Who*'s TARDIS | bigger on the inside | pockets follow from the same one rule, cost a tonne of spool a room, run at the machine's speed, and open only when their clock matches yours |
