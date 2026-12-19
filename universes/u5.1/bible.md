@@ -307,7 +307,7 @@ What's new at the root: one idea from real physics (a second light cone, with da
 
 **The Mirror.** A power station that was a wall, a weapon that may have burned Lagrange Hall, the relay that made Sol free, and the hub that made Sol rich. In 3100 the Lyrans are building their own.
 
-**The Lightsend.** Beamed from Sol between the 2140s and 2171, 180,000 people at light speed, in about twenty great beams named like ships. Caught at Twins from the 3070s. Among them, arriving in 3098, the officer who aimed the Mirror in May 2168. Her descendant Teodora Sá, a ferry pilot who flies for Aylin Demir's son, holds the seed that proves her unedited.
+**The Lightsend.** Beamed from Sol between the 2140s and 2168, 180,000 people at light speed, in about twenty great beams named like ships. Caught at Twins from the 3070s. Among them, arriving in 3098, the officer who aimed the Mirror in May 2168. Her descendant Teodora Sá, a ferry pilot who flies for Aylin Demir's son, holds the seed that proves her unedited.
 
 **The Bond.** Signed in 2082, invoked in 2098, accepted in 2173, repudiated in 2409, cut in 2461. The last payment was due in 2661. Sol made it. The Brokers still hold the paper and say it was late.
 

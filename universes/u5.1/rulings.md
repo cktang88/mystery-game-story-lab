@@ -49,3 +49,37 @@ Totals: 18 accepted, 7 changed, 0 rejected. Every hole was real.
 - Hole 13 (Wiesner tokens): adopted for the probe recall tokens.
 - Hole 15 (the quiet recall): adopted with my timing change.
 - Events `classes.md` invented (the Carry, the Takers, the Counters, the Long Night and others) are not adopted into the history, since the classes are being redesigned. Two notes for the next designer: `classes.md` has Chen Weilan counting as a trained Counter in 2412 while Counters are first trained in the 2420s, and has Varma's party "Guest-sponsored" though the Guests were at war with the Brokers and so not neutral.
+
+### What changed in each file
+
+- **`physics.md`.** The sync burst under "Nobody timed it". The Wow! conversion moved into the cloud's dense core. Wards defined as peoples that can send a letter but not a person. The photo album is unsealed, so courts refuse it. Radio at Archer is carriers, not programmes. No-cloning reworded around seals and decaying tokens. Rule 2 is now "a quantum seal can't".
+- **`history.md`.** Tick T2: the lease duty to host any paying traveller, and the planting rule with its chain-of-custody reason. T3: the anti-poaching clause and the double word. G5: the Guests uploaded; the home economy died. B4 and B5: the Brokers' wall was big enough to send a Broker, and their first word was one. H2b: the sync burst. H3: the ignored private knocks of 2049 and 2050. H4 and H5: the 2063 Twins letter, the "seize" translation, the 2090 attempt to rotate Ting. H6: Ting's two grammar points, Linear B, half an hour to Ceres, the shared crystal, twenty great beams and the seed seal. H7: thirty years of waved-through audits, the 2155 click, Leonor queued into the *Gesang* and killed in 2170, Pema Drolma as Sol's first word. H8: Okeke's and Ting's 2291 testimony, the vote per line, the primer only where no relay covers, the faked Broker tapes. H9: the three-year recall most people refused, the Brokers moving early, the lease that lets boarders in, recall tokens. H10: navigators in bodies by law; "word" translated as "message". H11: the debt book, the line vote and the lost Index, the 2580s pictures refused, the old light reaching Twins before Leonor, a Lyran mirror wide enough to send a Lyran. Numbers check: four new rows.
+- **`bible.md`.** Rule 2 reworded. New one-layer-down facts (the ignored knocks, the anti-poaching clause, two grammar points, the refused pictures). Bedrock 6 rewritten honestly. Pema in the ages table, war table and Drolma thread. Quantum rules 1 to 3 updated. Recall tokens everywhere keys were. Brokers hold "the Bond paper", not "Sol's remaining debt" (the old text said both that Sol paid and that it still owed). New rows in the wrong-history table. The Lightsend ends in 2168, not 2171.
+- **`stories.md`.** All five pitches carry the fixes. The old "Connections" lines are replaced by a "How the stories join" section. *Collateral* now has three Sunils. *The Lightsend*'s mystery moved from "did the Mirror fire?" to "mistake or choice?", and Leonor now has a reason to stay silent in 2168. *The Ward* has the Brokers' crime, a catalogue sale, and Tenzin Drolma.
+- **`classes.md`.** Not touched, on instruction.
+
+### How the stories join
+
+- Causes: the Wall's stray photons lead to the 2155 stray click that starts the Array War. The funder who had Tomás reported is the ignored private knocker of 2049. The Bond Sol took on to keep the Mirror is the debt whose repudiation pauses 600 million in *Collateral*. Leonor's shot is *The Lightsend*'s case, and her testimony swings Sol's vote in *The Ward*. Varma's padding and boarding are the tricks the Lyrans and the Office use in *The Ward*.
+- Places and objects: the Wow! printout (2033 coffee room, 3100 museum, beside the 2063 Guest refusal); the Mirror (site, engine, then a heritage scan sold to the Lyrans); arrival rooms (trap, crime scene, the first one done right); Archer (source, counter, camera, lawbreaker).
+- People: Ting (*The Mirror*, *The Lightsend*, and the choice repeated in *The Ward*); the Drolmas (Gesang, Pema as Sol's first word, Tenzin at the Lyran Office); the Sás and the Demirs (Teodora flies for Deniz's ferry firm).
+- Grudges and legends: "safety reviews", the Brokers' Lagrange grudge, and "Who sheltered you?" asked of Pema and of Leonor.
+
+### The loop
+
+**Round 1.** A newcomer would ask: why did Leonor stay silent for two years before she died? (Fixed: confessing would have lost the war; she sent a witness for a time when it couldn't.) Why didn't the Brokers wait for the actual default? (Fixed: they called the vote a default and moved three weeks early, which the bench argued for fifty years.) Why didn't the Guests at Twins quietly lose an inconvenient arrival? (Fixed: the *Gesang*'s passenger list was public.) How could the Office sell the Mirror's pattern by accident? (Fixed: a catalogue nobody vetted.) The join list also claimed Ting was in four stories; it's three. The Wall-to-Mirror link said a single wall timed the click like a two-lab measurement; reworded.
+
+**Round 2.** Two slips: the 2291 ruling still said "its own word reached a relay", and the Lightsend still ran "by 2171" though its last beam left in 2168. Both fixed. The "why can't they just" questions checked: why not let Ting or the Guests send a human (it must be the ward's own wall); why not send a cheaper person by many hops (the first hop is the expensive one, and Earth's first hop is 410 or 930 light years); why did the Council not want freedom (its elite lived on Broker salaries). All answered in the files.
+
+**Round 3.** Nothing serious. A banned-word search was clean.
+
+### Left open
+
+- `tests.md` wasn't in my brief. Its fixes 10, 11 and 12 now describe older versions (the Mirror found by an inspector; Leonor as "the only record left"). The next builder pass should update them.
+- `stories.md` grew about 23 per cent, a little past the 20 per cent limit, because the join section is new. Each pitch is shorter than before.
+- `classes.md` still assumes things the history no longer says (see above). The class redesign should replace it.
+- The toll economy across 130,000 relays, and the bench's talk with Andromeda, are still asserted more than modelled, as the red team said.
+
+### Score
+
+**8 out of 10.** Airtight: the wardship's door now needs the 1,000-km Mirror for a reason the physics sets (a letter is cheap, a person is dear), nobody else may tell Earth, and Lagrange Hall has exactly one witness to the one question pictures can't answer. Natural: each fix is a law, a scandal or a refusal with a real analogue, and the five stories now hand each other causes, objects and families. It isn't a 9 because the classes are pending, `tests.md` lags the other files, and the galaxy's economics are still sketched.
