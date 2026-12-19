@@ -17,7 +17,8 @@ A science-fiction mystery video game that is not point-and-click and not walls o
 | Universe 1 revision | Paused by the owner after the dice were rolled; choices logged | `universes/u1/revision.md` |
 | Plausibility | Owner found U1 to U3 contrived. New framework: how real worlds form, 16 tests, a history engine | `process/PLAUSIBILITY.md` |
 | Universe 4 | Done. Grown from real 2026 with no departure from known physics: 20 ticks, 13 dice rolls, 46 details tested | `universes/u4/` |
-| Next | Owner reads Universe 4 (start with `bible.md`, then `stories.md`) and says whether it feels real enough to develop | |
+| Universe 5 | Done. Universe 4's history as the naive surface, over one hidden theory (the Crumpled Sheet) that explains real anomalies and allows crossing between folds of space | `universes/u5/`, start with `physics.md` |
+| Next | Owner reads Universe 5 and says whether to develop it, and which pitches | |
 
 ## How to continue
 
