@@ -274,3 +274,7 @@ The four research threads (worldbuilding and Halo, expansion methods, where writ
 **Owner (December 19, 2026):** push it further and generate universe 6
 
 *[Launched Universe 6: a new, bolder hidden theory with effects up to the scale of the whole cosmos, still bound by the plausibility tests.]*
+
+**Owner (December 19, 2026):** But also follow the other 3 dice threeads and generate more 5.x universes from those
+
+*[Launched three builders, one per losing theory from Universe 5's roll: 5.1 the Two Speeds, 5.2 the Thin Vacuum, 5.3 Woven Space.]*
