@@ -84,3 +84,70 @@ No pitch was replaced, so no dice were rolled in this pass.
 
 - **Airtight: 8 out of 10.** All five fatal holes are closed inside the world's own rules, mostly by making someone's choice the cause: a war-zone order, a lapsed damper, a fed forecast, a moved door. What keeps it from a 9 is the dark-matter question and the untested rows of `tests.md`.
 - **Natural: 8 out of 10.** The pitches now read as one history, joined by one family, one farm and one machine, and each late reveal is set up by a small thing in an earlier story. The density of new detail in `history.md` H8 and H10 is the main risk: a cold reader may find those ticks crowded.
+
+## Pass 2 (2026-12-19)
+
+The cold reader said ANOTHER ROUND (7 out of 10). The owner has approved the class redesign, so `classes.md` is canon and this pass edits it. This pass fixes every cold-read point first, then reworks the pitches so the classes lead them.
+
+### Step 1: the cold-read points
+
+| # | Point | Ruling | What went in |
+|---|---|---|---|
+| A | The Quick aren't apex against machines | Accepted, sharpened | A battlefield reason, from rules 2 and 5. In 2336 the Authority sent combat minds through its relays; Landfall had bought a leaked build, ran each one ten thousand times and beat them all. Navies call it the Rehearsal. Anything that exists as a file can be stolen and rehearsed against, and erasing the file doesn't help, because the recipe grows a near-twin. A Quick was never a file, and a captured processor gives up nothing. So machines fly the ships, and whatever goes into enemy reach or holds a door's gear runs once. In `history.md` H10, `classes.md` (the power, Why a person, C1, C14) and the bible's iceberg. |
+| B | Answerers can't hear snaps across a galaxy | Accepted | The Wall clause runs both ways: every post rings its alarm through its own pinholes when a door snaps in its reach, and the alarm goes to the Answerers (`history.md` A5). At the Burst, the untouched post at the Ninth did the one thing it was built for. New limit: snaps far from any post go unheard. |
+| C | Answerers open and land doors for free | Accepted, sharpened | Opening: a snap leaves the pinch swinging for a day or so, and a small door opened at the top of a swing costs a sliver of the store (`physics.md` Part 3, a consequence of the sheet, not a new law). Only a very old ear catches it, and only that day. It moves crews, not 200,000 people. Landing: fleets link their doors into one winding net; Long Quiet landed it from its open hub, the stores drained into the fleet's reactors, and the surge burned out every reactor and winding rig. The fleet waited thirty years for gear sent three light years at a tenth of light speed (numbers in `history.md`). |
+| D | Long Quiet takes a side | Changed | Neither of the cold reader's options alone. The Old Weight calls it an act of war and the Silent open a case. The truth, which became the new pitch: the blockading fleet's own captain asked. Bound by Wall law to starve the port, he left the hub open and keyed an ask into the port's post. Long Quiet won't name him, because naming who asked is taking a side. The case closes in 2964 when the post log is published and the captain names himself. |
+| E | The Near Chase doesn't fit lens physics | Accepted | Creases crowd where mass crowds (`physics.md` hard limit 2), so the Near Chase lives in bulges and galaxy centres, such as Second Harbour's (now in Side Two's inner bulge). Near catches are days to years old; hours-old only in the densest harbours. Sealed one-person cutters skip the stillness. White dwarf focus fixed to about a tenth of an AU. Joon-ho's Tuesday, the first hour, the Arrival and the 2319 founding chase all rewritten to match. |
+| F | "Read in transit" can't happen | Accepted | Someone read a sliver of the pair stock at the last relay. The rebuild came through wrong in that sliver, error checks mended it, and the glass went amber. They learned nothing; they wanted her doubted. Added to the glass, the counter and the first hour. |
+| G | The Side Four flash has two dates | Accepted | The flash stays in 2191, which Beijing calls a reactor test. The message comes in January 2193, fourteen months later, because the rooted Lanterns took a year to agree what to say. "Four years on" is now "five years on". |
+| H | Twelve years of door war and no Answerer | Accepted | Until 2346 every snap at the rim took crewless rigs and Quick shells, whose minds drop back to their processors. The Burst was the first snap with people cut off. |
+| I | Why not ask the Archive for the Burst's light? | Accepted | Landfall asked. The Archive trades records for records, and its price was a copy of every Landfall mind. Landfall refused, the first human quarrel over sending copies. In H10 and *Burst Title*. |
+| J | The once-run guarantee is witnesses | Accepted | "Exist once" now says the seals show a stream was read, not whether a copy was stored before the rig; since 2512 all three peoples witness every capture. |
+| K | Small things | Accepted | Bible Tuesdays in order. Creases are "routes only they know" in the bible's powers table. The Sun-Chasers' "Why a person" now leads with working alone where nothing can check on them, and admits the Painter. |
+
+**The cold reader's notes on pass-1 rulings.** Ruling 2 against H8: fixed (point G). Rulings 12 and 22: `physics.md` row 7 now says small made doors are heard only nearby and troop doors and snaps carry light years to a listening lookout. Ruling 19: its second half is the Rehearsal (point A). T9 and T10 were rerun on `classes.md` alone; the results are in its plausibility paragraph.
+
+**Rulings on what `classes.md` assumes and invents.** It assumes pass-1 fixes 2, 6, 7, 19 and 21: all stand. Its new events are accepted and already in `history.md`: the Quick's founding (2203), the Islander envoy (2225), human capture rigs (2240s), Holm's crossing (2302), the Chase (2320), First Answer (2346), the Twin Signature (2512), the Painter (2590s), Carried shells (2620s), Sato-Ncube (2741), Long Quiet and Haugen (2963). The failed copies and bans (sealed minds in the 2400s, Free Lakes contracts in the 2480s, the Own Stars ban of 2290, the Keepers' of 2830, the Roof's of the 2850s) stay in `classes.md` as lore; none contradicts the history.
+
+### Step 2: what changed in each file
+
+- **`physics.md`.** Creases crowd in bulges and galaxy centres. A snap leaves the pinch swinging for a day. Row 7 split into small doors and big ones.
+- **`history.md`.** A5: posts alarm the Answerers, and Wall keys can send asks. H8: Side Two in a creased bulge; the flash called a reactor test; the message fourteen months later. H9: the white dwarf's focus; the 2319 chase at Second Harbour. H10: machine door battles, the Rehearsal, Quick hired, snaps before 2346 took no bodies, Tomasz Iyer named and promoted, the post's alarm brings First Answer, the Archive's price. H11: Ama hunts Iyer. H14: Long Quiet lands the hub, the reactors burn out, the Silent's case, Haugen lands Low Ice's door. Numbers: white dwarf focus, Near catches, the stranded fleet.
+- **`bible.md`.** Tuesdays reordered; the Rehearsal in the iceberg; the Answerers' alarm; watch posts and nets in the technology table; a wrong-history row for Long Quiet; Iyer in the Marathe thread.
+- **`classes.md`.** Everything under points A, B, C, D, E, F, J and K; the tests table (C1, C14, C16) and plausibility paragraph rerun; "Where the classes are in the pitches" rewritten.
+- **`stories.md`.** One pitch replaced, three reworked, the join table rebuilt (below).
+
+### Step 3: the pitches
+
+**Replaced.** *The Gap* (Pune, 2049) was the weakest pitch for this pass: no class could appear in it, and its job (starting the Marathe line and the forty-times pull) is done by `history.md`. The dice chose its replacement among four class-led open cracks (step `judge: replacement pitch for The Gap`: the Burning Side, the Twin Signature, the Quiet Margin, the Painter). They chose (c), *The Quiet Margin*. Nilufar Haugen, a Quick, spends the whole story doing Quick work: jumping into a besieged Tide port, landing a door by hand, holding four hundred children through thirty dark hours, reading the fleet's winding net, boarding the stranded flagship and chasing Old Weight agents through Europa's ice towns. Its mystery is point D.
+
+**Reworked.**
+- *Burst Title*: the light now shows a boat fleeing the winding hall. Ama's net leads to a real hunt: the order's paper trail, the boat's flare, a registry, then a chase and a boarding. The man is Tomasz Iyer, the deputy who signed in Rhea Marathe's place, listed dead for 110 years. His testimony and the grandmother's confession show both sides did it.
+- *The Slow Colony*: Holm acts. She saves the sail through three shells at ten times speed, hunts the lie through her own briefing, and signs the truth under the Quick's oath.
+- *The Nearest Earth*: Anika is shot inside the forecast and walks back in an hour later, the first person there who comes back.
+- *Side Four*: dates fixed; Leela Marathe's line now enters here.
+
+**Two pitches now star a class doing its signature work all story:** *The Quiet Margin* (Quick) and *Burst Title* (Sun-Chaser). Two more co-star a Quick. Answerers decide one and walk into another.
+
+**How the stories join (new links).** The heartbeat's alarm in *Side Four* teaches the player what the racing post means in the dark tank at Low Ice. Rhea Marathe's refusal now names the man Ama hunts. Ibrahim's asylum ruling is what Sol's court cites for the Tide copies. Sato-Ncube's 2741 landing trains Nilufar. Lantern neglect runs from the flash to the forfeit claim, the Burning Side, the Neutrality and Sol as refuge. A Near Chaser's net catches the fleet rewiring its hub, so Asha's net reaches the last pitch.
+
+### Step 4: the loop
+
+**Round 1 (newcomer reread).** Four points. Iyer fled into Landfall space through a door Landfall controlled during the war: now his boat runs into Rimside traffic and he moves to Landfall after the 2351 peace, the last place anyone would look. Low Ice had to be a Wall junction or it would have no post: said so. "Nobody risks a body at the rim" clashed with Landfall's crews holding the station's dock: now nobody sends a body into a door battle. A wrongly rebuilt sliver of a Quick read as harm to her mind: the processor's error checks now mend it.
+
+**Round 2 (tests on the changes).** C1 and C14: a sealed machine mind with its file erased would still be beatable, because its recipe grows a near-twin; written in. C15 and C16: the Near Chase works daily in creased bulges; the Quick lead or co-lead three pitches and appear in every era from 2198. T9: Iyer is past 150 in 2461, plausible beside a 131-year-old grandmother; the stranded fleet's thirty years; white dwarf and neutron star focus distances. T10: two new consequences (crowded creases, a swinging pinch), no new law. T14: the captain's motive is plain. T15: the ask stays secret because Long Quiet won't name askers and only the council's key opens the post's log. A clash found: the Silent's case was "still open" in Long Quiet's 2990 Tuesday while the pitch closes it in 2964; the Tuesday went back to the Teller argument.
+
+**Round 3 (contrivance hunt).** Nothing serious. The Chaser who catches the flagship rewiring its hub works because Low Ice sits in a creased bulge, which the setup says first. The children sensing the post's beat is Tide biology already in the files.
+
+### Left open
+
+- `stories.md` is at the 20% limit over pass 1's length.
+- `classes.md` grew about 11%, inside the guide.
+- `tests.md` was not rerun line by line (same as pass 1).
+- Open cracks: the Heartbeat (2131), the Twin Signature (2512), the Painter (2650s), the Burning Side (2730s). The Burning Side is the strongest next pitch: the Quick's own war, with Sato-Ncube's landing as its set piece.
+- Dark matter against microlensing stays argued in-world.
+
+### Score
+
+- **Airtight: 8.5 out of 10.** Every cold-read must-fix is closed with a cause inside the world: a stolen build, a two-way Wall clause, a swinging pinch, a fleet's linked net, creases where mass crowds. What stops a 9 is the untested `tests.md` rows and the argued dark-matter case.
+- **Natural: 8.5 out of 10.** The classes now carry two whole stories and co-star two more, and each fix made someone's choice the cause (Landfall's purchase, a captain's ask, Iyer's flight). The risk is density: H10 now holds a lot.

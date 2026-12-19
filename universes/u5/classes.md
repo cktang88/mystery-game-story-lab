@@ -77,7 +77,7 @@ The body changes. The disc and the mark never do. Every shell built for a Quick,
 
 ### Why a person
 
-Two reasons, one from war and one from law. War first: a machine mind starts as a file, and every file leaks in the end. Whoever holds a copy can run it ten thousand times and learn what it will do. A Quick's mind was never a file. Nobody, not even her own side, has a copy to rehearse against, and a captured Quick's processor gives up nothing, because reading a quantum state destroys it. That's why she, not a machine, goes behind enemy lines. Then law: the chaos rule and no-cloning. A machine mind built from scratch was chosen from countless drafts, and any saved mind can be re-run until it agrees. The elders accept neither for acts that can't be undone. A human Quick's mind was grown by one life, lived in public, then captured under seal, and it runs once. The Free Lakes tried "sealed minds" in the 2400s: machine minds on hardware that can't be saved. The Wardens refused them, because nobody can prove how many runs came before the seal.
+Two reasons, one from war and one from law. War first: a machine mind starts as a file, and every file leaks in the end. Whoever holds a copy can run it ten thousand times and learn what it will do. A Quick's mind was never a file. Nobody, not even her own side, has a copy to rehearse against, and a captured Quick's processor gives up nothing, because reading a quantum state destroys it. Erasing a machine's file doesn't help: its recipe survives, and the same training grows a near-twin to rehearse against. A life lived once has no recipe. That's why she, not a machine, goes behind enemy lines. Then law: the chaos rule and no-cloning. A machine mind built from scratch was chosen from countless drafts, and any saved mind can be re-run until it agrees. The elders accept neither for acts that can't be undone. A human Quick's mind was grown by one life, lived in public, then captured under seal, and it runs once. The Free Lakes tried "sealed minds" in the 2400s: machine minds on hardware that can't be saved. The Wardens refused them, because nobody can prove how many runs came before the seal.
 
 Why not a living body? Distance. A body at Rimside is weeks from Second Harbour and years from a far column. The Quick are the only once-run humans who arrive in time.
 
@@ -178,7 +178,7 @@ You wake in a vacuum shell on a dock you've never seen, under a sky full of stra
 
 You wake in the processor, take another shell, and walk into the stillness hall to report. A Tide clerk lays her hand on your glass and says, "Heavy."
 
-Then the hook. The station's technician pulls you aside and shows you the reading. At the last relay, someone read a sliver of the pair stock before you used it. Reading a stored pair breaks it, so a sliver of you came through rebuilt wrong, and your glass is faintly amber. They learned nothing about you. They didn't need to: an amber Quick's acts float. You've existed for one hour, and someone at that relay already wants you doubted.
+Then the hook. The station's technician pulls you aside and shows you the reading. At the last relay, someone read a sliver of the pair stock before you used it. Reading a stored pair breaks it, so a sliver of you came through wrong. The processor's error checks caught and mended it, but your glass is faintly amber. They learned nothing about you. They didn't need to: an amber Quick's acts float. You've existed for one hour, and someone at that relay already wants you doubted.
 
 ---
 
