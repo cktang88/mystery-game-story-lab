@@ -1,159 +1,136 @@
-# Universe 5.2: cold read (second)
+# Universe 5.2: cold read (after judge round 3)
 
-Read cold, in the pipeline's order: `CLAUDE.md`, `BRIEF.md`, `process/PLAUSIBILITY.md`, then `bible.md`, `stories.md`, `classes.md`, `history.md` and `physics.md`, with the class tests in `process/ICONS.md`. I wrote sections 1 to 4 before opening the first cold read, `rulings.md` or `redteam.md`. The first cold read is in git history.
+A fresh read of `bible.md`, `stories.md`, `classes.md`, `history.md` and `physics.md`, in that order, as a smart player and fan would read them. I wrote sections 1 to 4 before opening `rulings.md`, `redteam.md` or the earlier cold read. The old report is in git.
 
 ---
 
 ## 1. First impressions
 
-**What hooked me.** A clock technician in Delhi files a printout of a sweep that looked faster than light. Somebody wins a Nobel for calling it dark matter. 120 years later, a water engineer inside an alien pump goes to a village festival, and five months after that every clock on Earth jumps. The Sweep was the sound of a harvest festival. I didn't see it coming, and once I had it, I could see it had been in the first story all along. That is the brief's "of course, it was there all along" done right.
+**What hooked me.** Every atomic clock on Earth jumps in 2041, and the jump turns out to be an alien village's harvest festival. That is still the best single idea in the project. It sits on a spine that a 14-year-old can follow: space can be thinned along a lane, a lane must be laid slowly and tended forever, and our Sun is a stone in somebody's canal. Humanity's first message from another people is a maintenance bill. I'd lead with that line in any pitch.
 
-**What I'd tell a friend.** "Faster-than-light travel is real, but only on roads someone dug and has to keep tending forever. We're the tenants. The aliens' first message to humanity is a maintenance bill. And there are pilots in black suits with a white line down the back that turns violet when the road under them is about to break. If it breaks, they can cut it behind them."
+**What I'd tell a friend.** "There's a road through space where ships go thirty thousand times faster than light. Aliens dug it, and our Sun is silting it up, so they send us the bill. The fastest people in the galaxy are human pilots who kneel in a needle with their faces bare and push the road until it nearly breaks. Their arm glows violet when it's about to go. If they get it wrong, the road drops behind them in a flash you can see from another galaxy."
 
-**What works best.**
+**What works better than last round.**
 
-- One rule really does carry the rest: roads, rent, slow villages, the quiet sky, the Hubble tension and the one kind of time travel. This is the Dune model, and it holds.
-- The flash grammar. A big flash then a small one means a Rider lived. A small flash before a big one means someone cut it. The player learns it in the first hour, and *Dark Stretch* is solved with it at the tribunal. That is a fair mystery built on a rule.
-- The tribunal by dated prediction. Two Warden lords sign what the light will show, and office goes to whoever is right. It grows straight from a paddy succession crisis 200 million years earlier.
-- The wrong history books table. Each lie helps someone specific.
-- The classes are now people I'd want to be. The Riders are the best icon this project has made. The Inheritors, a heron-like giant on one leg with a hanging weight who will die with her road, are the best alien class.
+- The Deep Riders now read as the people the story is about. Ika's first hour (a rescue run, then a cut with a crew on it, then a chase down the cutter's wake) is the best first hour in any universe so far.
+- The lit-channel rule is the best rule added in three rounds. A Rider can't beat news; she beats everyone who has to hear the news first. It turns every raid into a forecast that crews can read, and it gives the Inheritors their way to fight. It is honest physics, and it creates scenes.
+- The keel's sliding pocket quietly fixes the energy problem. Ships ride at rest, so there is no kinetic bill, no g-force and no time dilation. It reads as one more consequence of thinning, not an extra gadget.
+- The Tenth Head is the best recurring character in the project. She logs the chips, beats a count onto Earth's clocks, races her own board, fights her own heir, and dies a year after the last Sweep. One alien life crosses four stories.
 
-**What snagged.** A clue in *Harvest* that the files themselves contradict. The Riders' signature feat, the backburn, has a "why didn't they just" hole. "Line Rider" is the name of a famous browser game about a sled rider on a drawn line, and these Riders lie face down in their needles like sled racers. And the case for "why a body, not an upload in the needle" doesn't survive one follow-up question.
+**What snagged on first read.** Three set pieces don't survive the rules the files teach: the Tenth Head's race to the Hare, the flash evidence that clears Mele in *Dark Stretch*, and the Slate Trunk Head waiting for Leilani. All three are big moments, and all three need only a paragraph each. Details below.
 
 ---
 
-## 2. What still feels contrived, inconsistent or unanswered
+## 2. What still feels contrived, convenient or inconsistent
 
 ### Blocks NATURAL
 
 A fan would notice these in the first week, or they break a mystery's fairness.
 
-**N1. The Tenth Head's signature clue contradicts three files.** (`stories.md`, *Harvest*, wow 4; *The Line*; `classes.md`, the Tenth Head and the era table; the join table)
-*Harvest*'s twist rests on a planted clue: "in 150 years of Near Lane bills, not one carries her signature." But *The Line* has the 2097 offer "signed by the Warden who rides that reach", and `classes.md` and the join table say flatly that she "signed the bill of 2097". A player who played *The Line* will catch this, and the twist will feel cheated.
-*Fix:* make the difference the clue. She signed the *offer* of 2097, the honest first contract, with the original formula behind it. She never signed a single *table update* or bill after it. Change "signs the bill" to "signs the offer" in `classes.md` (two places), the join table and *The Line*, and reword the *Harvest* clue: "Every Near Lane bill since 2097 carries a board signature. Hers is only on the first one." Now the clue is planted in *The Line* itself, which makes the reveal stronger.
+**B1. The Tenth Head's race to the Hare breaks the lit-channel rule.** (`stories.md`, *Harvest*; `classes.md`, the Tenth Head; `history.md` H8)
 
-**N2. Why does anyone need a backburn?** (`physics.md` §7; `classes.md`, the backburn, Rosario's feat, the Inheritor first hour; `history.md` H8 and H11)
-A running drop's front moves at a tenth of the lifted speed or less, and its flash runs ahead at full speed, giving the stretches ahead hours of warning. So why don't the crews ahead, or the Inheritor, simply let the lift down before the front arrives? A stretch at ordinary depth "shrugs off" the shake. The Inheritor's own first hour does exactly this: she "drops the lift in the right order, back to front" in minutes and the drop stops dead. If that works, nobody ever needed Cora in 2153 or Rosario in 2588, and the Riders' origin and record are both unnecessary.
-*Fix:* one rule in §7. A lifted stretch stores energy in its walls, and it can only be let down slowly, over days, because lowering it fast sheds that energy as a shake that tips it. So a lift can't be undone ahead of a running front. Only a cut is fast: drop a short gap on purpose, which a front can't jump. Then rewrite the Inheritor first hour: she can't let the lift down in time, so she forecasts where the gap must go and calls in the Rider to cut it. The scene gets better: the alien lord and the human Rider need each other in the same minute.
+The board's update is three days from the Hare. She is four days away at trunk speed. So she "sends a lift ahead of herself down 300 light years" and docks two days ahead of the update. But `physics.md` §9, rule 4, says the order to lift travels at trunk speed like everything else. Her lift order takes four days to reach the Hare end, so the lit road can't get there before the update, and neither can she. The classes file says it itself: "A Rider can't beat news." Here an Inheritor beats news, in the scene meant to show what Inheritors are. A player who learned the rule in hour one, from Ika's run, will catch it. There is a second, smaller problem: she "hears of it the same day" the update is sent, though that news also travels at trunk speed.
 
-**N3. "Line Rider" is a famous game, and the picture matches it.** (`classes.md`, the headline; everywhere)
-*Line Rider* (2006) is a browser and console game, played by millions, in which a little sled rider slides along a line the player draws. These Riders lie "face down, like a sled racer" on a long black needle with a line drawn down it. Anyone aged 20 to 40 will make the joke in the first week, and the class will never shake it.
-*Fix:* rename the class and keep everything else. Options in the files' own plain style: **the Cutters** (what everyone fears they'll do; "a Cutter's spark"), **the Lancers** (from the lance; but *Lancer* is a known tabletop game), or simply **the Riders**, with "the line" kept only as the suit's stripe. Fans can keep "violets" as the nickname. "Run it, ride it" works with any of them.
+*Fix, using Warden law:* Warden officials must sign a dated prediction before any act. The house board files its update a week ahead, with its send date, as every board must. The Tenth Head reads the filing, sends her lift order down her reach that hour, and catches up with her own order near the Hare's end. Now it is a race against the send date, won by a forecast, which is how the files say Inheritors fight. The gap shrinks to hours, not days, which is better drama.
 
-**N4. "Why a body?" fails one follow-up question.** (`classes.md`, "Why not a machine", point 0, and the Riders' "Why a person"; `history.md` H8)
-The answer is "you can count a body; nobody can prove software was never forked." But that only proves the Rider is *on the stretch*. It doesn't prove she has *no backup*, which is what run it, ride it demands. A body with a hidden brain scan at home is exactly as unprovable as forked software. The Last Scan "before witnesses" can't show other scans don't exist. And a fan's next question has no answer: "Fine, so upload a Rider into the needle's own computer. That copy is on the stretch, runs dark and dies if it drops. Why is that worse?" Point 2 ("capture one machine and you have them all") doesn't apply, because an uploaded human is no more "one design" than a body is.
-*Fix:* root the answer in the physics the files already have, so it isn't only law. Two pieces, both already half there:
-1. **The ring breaks clocked machines.** §3 says each pump stroke nudges nearby clocks. Near violet, the ring is violent. Every computer runs on a clock, so near the line its timing slips and it crashes. A brain doesn't keep a clock; its chemistry is slow and loose, and the ring passes through it. That's why the stripe down the suit is clock fibre: it shows the ring that would kill a machine pilot. It's why dead needles can carry orders but can't run violet, why an upload in the needle can't either, and why no one has ever matched Leilani's violet run by machine. This also gives the Riders a real C14 apex: past blue, nothing that thinks in software can follow.
-2. **A mind must learn its body.** The technology table already says so. A printed body with a copy of a great Rider in it starts clumsy and takes years to learn the line by feel. So printing a thousand of Cora doesn't give you a thousand Coras. That answers "why don't the Wardens just grow bodies?" better than "their politics won't allow it", which is weak when they already raise 12,000 Inheritor bodies.
-Keep "you can count a body" as the *law* (an old disaster taught everyone not to trust copies), and stop claiming it as proof.
+**B2. The flash that clears Mele looks like a cut by the rule the player learned.** (`stories.md`, *Dark Stretch*; `history.md` H11)
 
-**N5. The Board holds trunks, and the Inheritors' file says nobody but Heirs does.** (`classes.md`, Inheritors, "Why rivals don't copy, buy or ban them"; against `history.md` H12, `bible.md` powers table, and the Riders' own cost section)
-H12 and the bible give the Board about a tenth of the trunks near human space, and the Riders' section says Riders sprint freely on them. Then the Inheritors' section says "Nobody else holds trunks... Humans own roads and threads but no trunk", and that a held trunk "must have someone on it who would die with it". So who rides the Board's trunks? If nobody does, the Inheritors aren't needed. If someone does, they're a human class the files never mention.
-*Fix, and it adds a story:* the Board's trunks have no heads, so by law nobody may lift them past needle channels. They can be held and run, never lifted for a fleet. That's why the Board still pays Heir houses to lift (the 2847 vaccine relay ran on Heir reaches), and why the Reopening would need the first human Heads, which the Inheritors fear and veto. Delete "Humans own roads and threads but no trunk."
+The rule from hour one: a small flash *before* a big one is a cut; a small flash *after* a big one is a spark. `physics.md` §9 gives the cause: a pump fed past the line tips its own core first, in a small flash. But the dead needle's surge order fed pump 17 past the line too, so its light should show a small flash and then a big one. That is a cut's signature. Instead the climax says "pump 17 flashes first, brightest", which matches no rule in the files. Then Mele's spark after it "clears" her, but a spark only proves she lived. Baek Jun-seo sparked after his cut too (Hemi Walker's reading). So the decisive clue of a mystery points the wrong way.
+
+*Fix, using a clue the files already plant:* the light shows a small flash before the big one, so it *was* a cut. But it sits at pump 17, while Mele's spark places her needle at another pump light-minutes away. And the surge's ring has no lance tuning in it at all, because it came from the station's own drive on an order, not from any lance. Hemi Walker's reading in 2761 already teaches that a surge rings with its lance's tuning, so the player is ready for "no tuning means no Rider". The Tenth Head's dated prediction then names the order of the flashes *and* the place.
+
+**B3. Why does the Slate Trunk Head wait for Leilani?** (`stories.md`, *The Tilted Lane*; `history.md` H12; `classes.md` era row)
+
+The strikers fire their drives for three months in public. The Head knows a loop will close. Cutting his own trunk at any time before the loop closes would stop the passage *and* the galaxy-wide flash that ends the war, and his trunk burns anyway once the loop closes. Instead he waits, forecasts her to the minute, and cuts under her a second too late. "Why didn't he cut it a month earlier?" is the first thing a fan will ask after the climax. Round 3's answer ("cutting gives the strikers the burned trunk they want, minus nothing") is wrong, because an early cut denies them the tilt flash, which is the weapon.
+
+*Fix, using "the pump's crew decides":* a cut must be ridden through an open intake. The Slate Trunk's crews are strikers. They weld every intake on the trunk except the ones on Leilani's channel, and they open those only in the minutes before she arrives. So the only place and time anyone can cut the Slate Trunk is her channel, at her minute. That forces the Head to forecast her, and it makes her violet run the only answer. One sentence in the pitch and one in H12.
 
 ### Polish
 
-Quick fixes, worth doing in the same pass.
+Fine to leave for the story round, though most are one line.
 
-**P1. Ayu is software but stands in a room.** (`classes.md`, Inheritor arrival scene; *Harvest*)
-Ayu "went over to software at forty", and the crew live inside the village sim at a tenth of real time. Yet the Tenth Head ducks into a physical meeting room on the drum and Ayu "breaks first". *Fix:* one line: the crew print bodies at the drum for the meeting, the first bodies they've worn in years. It's a good beat: Ayu meets the alien who rides in a body by putting one on.
+**P1. Can a crew stop a cut or not?** (`classes.md`, "Why not a machine", point 1; Ika's first hour; open-intake law)
+"A cut drops the pump's own station, so its crew must copy out first and agree." But open-intake law makes every intake open to licensed runners in peace, and Ika's first hour has someone cut a stretch with a Tender crew still on it. *Fix:* in peace a crew can't refuse a licensed runner, so a cutter can drop a station with its crew aboard, which is why the cut is a crime and why crews weld in war. Drop "and agree".
 
-**P2. "Waiting for the Hare" and "the songs work" can't both be true.** (`bible.md`, "Any day, the Hare" and the Hare thread; *Harvest*; `history.md` H11)
-In *Harvest* the elder asks if the songs will still work, and Ayu says yes. After 2432 the Hare runs on Sol's spur "at Sol's expense", its pump dark. Does its harvest move any silt? If it does, Earth's clocks should hear its festivals again, much closer, and "waiting for the Hare" makes no sense. If it doesn't, Sol is keeping the village in a sim whose work is fake, which breaks Ayu's promise. The bible's "Any day, the Hare" also says the elder "doesn't know it's a pump schedule", though Ayu told her elder in 2174. *Fix:* decide. My pick: Sol wires the village to a short stretch of its spur, run smoothly by Sol's own pumps around it, so the songs move real silt but no festival is loud enough to hear. The elder of 3000 knows what the village is, because her great-grandmother was told. The bible line becomes "She knows it's a pump schedule. She sings it anyway."
+**P2. The welded intake stops Kadek's letters, then her letters keep coming.** (*Harvest*)
+"The update bounces off. So do Kadek's letters." Then "letters arrive in batches, a year of them every five weeks". Also, an intake feeds power to pumps; a table update is software. *Fix:* she seals the station's link, not the intake, for the weeks until the proof is read, and the first batch after it opens is the one where Kadek is fourteen and angry. That turns the slip into a beat.
 
-**P3. The Sweep's calendar drifts.** (`history.md` H4; *The Slant*; the last Sweep)
-"Every four years and a month" from 14 March 2041 gives April 2045, May 2049, June 2053 and July 2057. The files say May 2045 and September 2057. The last Sweep in 2432 doesn't fall on the cycle either (2429 or 2433). This is the Slant's famous sticky note, so fans will check it. *Fix:* make it "every four years and two months" and date the sweeps from it, or put the last Sweep in 2433, a few months before the Tenth Head dies.
+**P3. Why does the 2847 relay need Inheritors?** (`classes.md`, best feat; `history.md` H13)
+Riders can pre-light runs with a week's notice, and stations light needle channels to 300,000 on request. The reason they couldn't here is that the route ran on Near Lane house reaches, where a head can cap any sprint. Say so in one clause. "The Board's own trunks have no heads, so nobody could lift them" reads as if the vaccines ran on Board trunks.
 
-**P4. A seal can't show *when* it was read.** (`bible.md`, the leaked letter; `history.md` H13; *The Tilted Lane* last wow)
-The quantum rule is that a read leaves a mark showing *that* someone looked, never who. Nothing in it gives a date. "Its seal shows it was read once, in 2729" needs a reason. *Fix:* the Watch checks every sealed item on intake and again each year, and logs the checks. The mark is absent at intake in 2729 and present at the first yearly check. That's fair and uses the rule the player already knows.
+**P4. "Nobody holds a whole lane past thirty thousand."** (`physics.md` Part 4, limit 4; `bible.md`, quantum rule 1)
+An Inheritor's lift holds a whole hundred-kilometre core at about 300,000 for days, and tunnelling odds rise with width and time. *Fix:* "Nobody holds a whole lane past thirty thousand, except in a ridden lift, which is why lifts tip and running drops happen."
 
-**P5. Heirs, heir-designates and Inheritors.** (all files)
-A newcomer meets "the Heirs", "the Heir boards", "Heir houses", "the Inheritors", "the heir-designate" and "the Tenth Head", and they're four different things. The good guys and the bad guys of the Warden houses have nearly the same name. *Fix:* rename the party, not the class. Call the billing side "the Houses" or "the Old Houses" (their boards are "house boards"), keep **Inheritors** for the riding heads, and call the successor "the second rider" or "the far rider".
+**P5. The ring that crashes computers "falls away within metres"**, yet Nuka catches a dead needle's ring light years away. (`physics.md` §9; *Dark Stretch*)
+Say that the violent part falls away in metres while the weak ripple travels at light speed, like the Sweep.
 
-**P6. Why is she the *Tenth* Head?** (`classes.md`; *Dark Stretch*)
-Reaches have had heads for 90 million years, and a Warden body lives about 600 years, so "Tenth" can't count succession. Yet her heir-designate is "the Eleventh", which reads like succession. *Fix:* one line. The number is the reach's (the Near Lane's tenth reach from its root), and a heir-designate takes the next number as a courtesy title until the Watch Year. Or number successions since the Near Lane house took this trunk, and say when.
+**P6. "Most of them travel as copies"** in the bible's surface paragraph sits right after a sentence about Riders, who never travel as copies. Make it "Most people travel as copies".
 
-**P7. Did the 2431 dead needle teach crews to weld, or did they always?** (join table, *Dark Stretch* to *The Tilted Lane*; `classes.md`, "The pump's crew decides"; `history.md` H9, 2266)
-The join table says the Eleventh's dead needle is "why crews weld their intakes against machines". `classes.md` says crews have shut out machines "in every war for 90 million years", and they shut out a machine needle in 2266. *Fix:* "why crews in human space stopped trusting even licensed machine couriers in peacetime", or drop the "why".
+**P7. Head counts.** `classes.md` test row C4 says about 2,500 Inheritor heads; the bible and the class text say 2,400 (2,500 reaches less the Board's headless trunks). Use 2,400.
 
-**P8. Rosario's numbers.** (`classes.md`, best feat)
-The Inheritor "lifted forty light years" of trunk, and the wall "stopped forty light years short" of Varuna, after a cut "two light years ahead of the front". A running drop can only run on the lifted stretch, so a lift of forty light years can't threaten a city more than forty light years past its start. *Fix:* make the lift four hundred light years, ending at Varuna's landing.
+**P8. "The only bill" or "the last bill".** The join table says the 2097 offer is "the only Near Lane bill she ever signs"; `classes.md` says "the last Near Lane bill that ever carried her name". Pick "the last". The clue works either way.
 
-**P9. The energy of ordinary travel.** (`physics.md` Part 4; left open twice by the judge)
-To cross 340 light years in four days on a 30,000 times light trunk, a ship must move near light speed locally. A 10,000-tonne freighter at nine-tenths of light speed carries about 10^24 joules, five times the 2738 tilt the files call the biggest act in the universe. A Rider's needle at 0.9*c* carries more than a decade of 2026 human energy use per sprint. A hard-SF fan who does this sum will stop trusting the numbers. *Fix:* one paragraph. The trunk accelerates and brakes ships itself, by beamed push at the ends, and gets most of the energy back at the far landing, like a regenerative railway. The toll pays for the loss. Needles can't brake that way, which is one more reason a needle costs a small town's power for a year.
+**P9. Which legs does Leilani ride, and how long?** (*The Tilted Lane*)
+The pitch says the loop holds "only days" and that she sprints the still leg. A loop needs her to come back along the tilted leg as well, 900 light years at trunk speed, eleven days. Say which part of her trip runs on the tilted leg, or that the passage leaves the loop at the tilted leg's near end.
 
-**P10. First Inheritor humans stood beside.** (`history.md` H8; *Harvest*)
-`classes.md` says most Warden runners are young Inheritors in training. The sick Warden runner who talked Cora through the 2153 run at Varuna was very likely one. *Fix:* "the first riding head" instead of "the first Inheritor".
+**P10. How does the Watch know an arrival is loose before the licence count?** *The Tilted Lane* says "the Still Watch hunts every arrival, so she runs dark". If an arrival makes a small flash in the receiving branch, say so; if not, the double licence is the first sign, which is better.
 
-**P11. Harvest is a three-and-a-half-pillar story.** (`stories.md`, *Harvest*)
-The brief wants two stories with humans who travel in time. *Harvest* has living slow, which is time dilation, forward only. The judge ruled it enough; I think a fan will call it a stretch. *Fix, cheap:* the stone in the Hare's temple holds, alongside the contract, one sealed passage that arrived from another branch two million years ago, which the Hare's Tender crew were ordered never to open. Reading it would break Warden law. Ayu doesn't open it; the player learns it's there. That plants the mailbag in story 3 and pays off in 2931.
+**P11. Nuka is a passenger in his own story.** (*Dark Stretch*)
+Mele flies him, the two Heads fight over his route, and the case is won by the Tenth Head's dated prediction. Nuka chooses crossings and reads. For a pitch that "stars a Chaser", give him the decisive act: he is the one who reads the missing lance tuning (B2) and puts it in front of the tribunal, and he picks the last crossing against Mele's advice.
 
-**P12. Where are the other tenant peoples?** (`bible.md`, aliens)
-The Wardens have "ten billion tenants" and roads through a fortieth of the galaxy, yet only the Tenders ever appear. *Fix:* name one more tenant people in the Tenants' War and the Board, even in a single line, so the galaxy feels populated.
-
-**P13. Small unexplained flash.** (`classes.md`, the keel and the cut)
-The small flash *after* a big one is the keel's pocket collapsing. The small flash *before* a big one, a cut, has no stated cause. *Fix:* the cut pump's own small pocket, or the lance's burst, gives a small flash a second before its stretch tips.
-
-**P14. *Dark Stretch*'s spur.** (`stories.md`; `history.md` H11)
-Sol shut its spur on day three; stretch 17 dropped on day twelve. Silting closes a lane in "months to years", so nine days later the spur is still re-lightable, and a Chaser riding it could get side-on to the flash's light in days, not five months. *Fix:* the spur's root sat on stretch 17 and died with it, or the collectors that fed the spur were the ones the flare destroyed.
-
-**P15. The Tilted Lane traitor and the vault.** (`stories.md`)
-"The one person who could have rigged the vault is the traitor", and the traitor is a Digger envoy. Plant early why a Digger envoy built or serviced the strikers' vault (the Diggers sold the strike its quantum gear), or the reveal will feel convenient.
-
-### "Why can't they just..." questions with good answers already
-
-I checked these and the files hold: why the Heirs don't cut the Grey Trunk first; why no Chaser reads the 2431 flash end-on; why the Tenders didn't find the formula in 600,000 years; why Leilani goes; why the Still Watch files arrivals; why the Sun is billed at all.
+**P12. Who pays for false distress calls?** A call lights a free road back to the caller. Somebody will fake one to get a free sprint. One line on the penalty, or on the Watch tracing calls, covers T6.
 
 ---
 
 ## 3. One history, or pieces stuck together?
 
-**One history.** This is the strongest thing about 5.2. The 2041 printout is on Kiran Iyer's wall in 3000. The village sang the 2092 chips as forty sparks. The Tenth Head appears across 340 years and dies a year after the last Sweep. *Dark Stretch* causes *The Tilted Lane* through the reroute, cheap pumps, the thread web and the slow terrace village. The classes now feel grown, not bolted on: the Riders come from a Warden law and a solar-storm-era freight pilot; the Chasers come from Meenakshi's curve through three generations of her family. That chain from *The Slant* to the Chasers is the best class-to-story link in the project.
+**One history.** The joins are the strongest thing here. The 2041 printout hangs on Kiran Iyer's wall in 3000. The village sang the 2092 chips as forty sparks. Meenakshi's curve becomes the Chasers' first rule through her great-great-granddaughter. The 2431 reroute makes humans dig, cheap pumps make the thread web, the web makes the strike, and Sol crews rerouted in 2431 found the slow village that refuses to move in 2738. The Tenth Head crosses four stories. The classes grow out of laws and accidents already in the history; none of them feels bolted on.
 
-**Names and ideas too close to well-known works.**
+**Names and looks against well-known works.** I checked the new ones by look and plot, not only by name.
 
-- **Line Riders** and the 2006 game *Line Rider*. Must fix (N3).
-- **The black suit with one glowing line that changes colour** is close to *Tron: Legacy*'s suits. One stripe, white to violet, is distinct enough if the rest of the silhouette (the needle, the crown marks) leads.
-- **Wardens** and a **Grey Trunk** sit near *Dragon Age*'s Grey Wardens, and Halo has the Warden Eternal. Neither is fatal. Renaming the Grey Trunk (the Slate Trunk, the Long Grey) would remove the echo for free.
-- **The Still Watch** and the **Watch Year** will remind GoT fans of the Night's Watch. It's a common word, and the Watch is a police force, not a sworn brotherhood at a wall, so I'd keep it.
-- **Inheritors** is a Golding novel title, not a famous class. Fine.
-- **Ancient road network with landlords** is the territory of Mass Effect's relays and Halo's Forerunners, and the bible names its nearest works honestly. The difference (the road is alive, in debt, and our Sun silts it) is real.
+- **The Deep Riders' look.** The bare face, the kneeling slot and the dark needle are fresh. The single arm stripe that turns white, blue, then violet is the one weak point. It is a status light that changes colour, the same kind of echo `ICONS.md` flags in *Detroit: Become Human*. And a figure with one arm held out, glowing blue to violet, will read to many players as a *Mass Effect* biotic. Neither is fatal. The stripe is clock fibre, and its colour comes from the ring, which is grown. To lead with the original part, make the poster image the bare violet-lit *face* in the clear helmet, and let the fibre show the ring as a pattern of pulses (the rhythm fans learn to read) as well as a colour.
+- **The Slate Trunk.** Clean.
+- **The Old Houses.** Close to *Dune*'s Great Houses in feel (noble houses holding the key resource, with heirs and boards), but "house" is a common word, and these houses are defined by riding, not by blood. Keep.
+- **The Singers.** Too close to Brandon Sanderson's *Stormlight Archive*, where "the singers" are a people held in servitude who rise up. Here the Singers are tenants who strike. Same word, same arc. They are one paragraph, so rename them cheaply now (for example by what their crews do or by their world).
+- **The keel's moving pocket.** This is the Alcubierre bubble, which *Star Trek* fans know as a warp bubble. The files credit the real paper and use it inside a lane, not as a drive, which is different enough. Keep.
+- **The Light Chasers' coat** of scales that lift into a swarm is fresh. Seeing the past by outrunning its light is an old idea in short fiction, but not tied to any famous franchise.
+- **The Inheritors' heron on one leg with a pole and hanging weight** is the most original silhouette in the set.
+- **The Still Watch and the Watch Year** still nod at *Game of Thrones*' Night's Watch. It's a common word and a police force, so keep.
 
-### 3b. Main character energy (ICONS.md, C13 to C18)
+### 3b. Main character energy (`ICONS.md`, C13 to C18)
 
-| Class | C13 agency | C14 apex | C15 always on | C16 everywhere | C17 want to be one | C18 a whole game | In the pitches, doing the signature work? |
+| Class | C13 agency | C14 apex | C15 always on | C16 everywhere | C17 want to be one | C18 a whole game | Signature work in the pitches |
 |---|---|---|---|---|---|---|---|
-| Line Riders | Pass. Licensed, never ordered; free to refuse a contract | Pass only with N4 fixed. Today an Inheritor caps any sprint on Heir trunks, and the "why not an upload" hole leaves the apex open | Pass. Rescues, hunts, raids, races, feeding pumps | Pass from 2153 | Strong pass. The first hour is a rescue that turns into a chase | Pass | Yes. *The Tilted Lane* is a Rider story from raid to loop to courier chase. Mele in *Dark Stretch* is a suspect who carries the hero |
-| Light Chasers | Pass. Free hunters with a code against selling silence | Pass in their field. Nothing under open sky can hide | Pass. A chase or a scene a day | Pass from 2209 | Pass. Rebuild a crime, then race the light | Pass. Every mystery is a chase with a deadline | Yes. Nuka chases ring after ring in *Dark Stretch* |
-| Inheritors | Pass. Lords who outrank their own boards | Pass on a trunk | Pass now: trimming against stars, lifts, duels | Pass: 90 million years, four pitches | As an alien chapter and as the rival, yes | A 400-year house saga, yes | Yes in *Dark Stretch* (the forecast duel) and *The Tilted Lane* (the Head cuts his own trunk). In *Harvest* the Tenth Head still only offers a key, and in *The Line* she only signs |
+| Deep Riders | Pass. Licensed, never ordered; Answerers, Hunters and Free Riders choose | Pass. Past blue nothing on a clock follows; only an Inheritor's reach or a shut crew slows them | Pass. Rescues, hunts, raids, backburns, races | Pass from 2153, every era since | Strong pass. Ika's hour is the best in the project | Pass. Own wars, traitors, a schism over Leilani | Yes. *The Tilted Lane* is a Rider story from raid to loop to courier chase. Mele carries *Dark Stretch* |
+| Light Chasers | Pass. Free hunters with a code | Pass in their field | Pass. A chase or a scene a day | Pass from 2209 | Pass. Rebuild a scene, then race the light | Pass | Half. Nuka chases well, but the climax is won by an Inheritor (P11) |
+| Inheritors | Pass. Lords above their own boards | Pass on a trunk | Pass. Trimming, lifts, duels | Pass. 90 million years, four pitches | Pass as the rival and in alien chapters | Pass. A 400-year house saga | Yes, once B1 and B3 are fixed. Right now two of their three big acts break the rules |
 
-All three have main character energy. None is a clerk, courier or keeper. The Riders feel like what the owner asked for: the people in the story, not around it. The one class whose screen time is still partly paperwork is the Inheritors, in the first two stories they appear in.
+None of the three is a clerk, courier or keeper. The owner's "one job once a decade" test is passed: each class has an ordinary Tuesday full of action. The one class at risk is the Chasers, whose verb is still "watch". The first hour and the arrival scene sell them as hunters. The pitches need to do the same.
 
 ---
 
 ## 4. Verdict
 
-**ANOTHER ROUND. Score: 8 out of 10.**
+**ANOTHER ROUND. Score: 8.5 out of 10.**
 
-The world and the stories are natural. The classes have main character energy. The second round fixed nearly everything the first cold read raised. What's left is a short list, and every item is a sentence or a paragraph, not a redesign. But N1 breaks a mystery's fairness, N2 and N4 are the first questions a fan would ask about the headline class, N3 is a name collision people will joke about, and N5 is a contradiction inside the classes file. I wouldn't ship them.
+This is close. The world is natural, the classes have main character energy, and the stories are one history. But B1, B2 and B3 are each the climax or the headline act of a pitch, each breaks a rule the player is taught in the first hour, and B2 breaks a mystery's fairness. They are three paragraphs of work, not a redesign. With them fixed, I'd call it NATURAL.
 
-**Must fix (blocks NATURAL):**
+**Blocks NATURAL:**
 
-1. **N1.** "Signs the bill" becomes "signs the offer"; the *Harvest* clue becomes "her signature is only on the first one".
-2. **N2.** Lifts can only be let down slowly, so only a cut stops a running drop; rewrite the Inheritor first hour around calling in the Rider.
-3. **N3.** Rename the Line Riders.
-4. **N4.** Ground "why a body" in the ring crashing clocked machines and in a mind needing years to learn a body. Keep body-counting as law, not proof.
-5. **N5.** Board trunks have no heads and can't be lifted; delete "humans own no trunk".
+1. **B1.** The Tenth Head can't outrun her board's update with a lift, because her lift order travels at trunk speed. Make it a race against the board's filed send date.
+2. **B2.** A surged pump shows a cut's signature, and a spark doesn't clear a Rider. Clear Mele by the place of the first tip and the missing lance tuning.
+3. **B3.** The Slate Trunk Head could cut his trunk any time before the loop closed. Have the striking crews weld every intake except Leilani's, open only at her minute.
 
-**Polish:** P1 to P15 above. The best value for the effort: P2 (what the Hare's songs do after 2432), P3 (the Sweep's calendar), P4 (how a seal shows a date), P5 (Heirs against Inheritors) and P9 (the energy of travel).
+**Polish:** P1 to P12 above, plus renaming the Singers and shifting the Riders' poster image toward the lit face.
+
+**The travel rule's numbers agree across files.** A day's notice lights about 90 light years (33,000*c* × a day); a rescue takes 1.1 times the news; 300,000*c* needs pumps still to 2 km/s and 610,000 to under 1; 100 light years is 2.9 hours against 29; a reach is twelve days; Ika's ten light years in twenty minutes, the Shuilu seven light years in fifteen, Rosario's 11.7 and 4.9 hours, and the 2847 relay's 2.3 days all check. The one place a story breaks the rule is B1.
 
 ---
 
 ## 5. Notes on `rulings.md` (read after sections 1 to 4)
 
-The round 2 rulings are good, and they fixed almost all of the first cold read. Three notes.
+The round 3 rulings fixed every point of the last cold read, and the keel (P9) and the ring (N4) are better than what my predecessor proposed. Three notes.
 
-- **Ruling B1 (why a body) and ruling 10 (copies) went one step too far.** The first cold read said "you can prove a body is one; you can't prove software is", and the judge adopted it. I think that was my predecessor's mistake, and the judge inherited it. Counting a body proves presence, not the absence of a backup, so it can't carry run it, ride it alone, and it doesn't answer "why not an upload riding in the needle". Keep it as law and add the physics reason (N4).
-- **Ruling C3 (first Inheritor met)** traded one slip for another. "First Inheritor" still clashes with the 2153 runner, who was most likely an Inheritor in training (P10).
-- **"Left open: the energy of ordinary lane travel... never drives a plot."** It does now. Every Rider sprint is a needle at 0.9*c*, and the files price a needle at a small town's power for a year. The gap is about ten million times. It deserves the paragraph in P9.
-- **Round 3's "nothing serious left"** missed N1 and N2, which are both inside text the round 2 pass wrote or touched (the *Harvest* clue next to the "signs the bill" rows, and the Inheritor first hour next to the backburn rule). The next pass should read each class's first hour against `physics.md` §7 to §9 line by line.
+- **Round 3 loop, round 2: "Why not lift ahead of the update? Her orders and the update both travel at trunk speed, so she came from the other side."** This is the right question and the wrong answer. Coming from the other side doesn't help, because her lift order still has to cross her four days of reach before her road is lit. The text kept a race the rule forbids (B1).
+- **Round 3 loop, round 3: "Could the Heirs cut the Grey Trunk before the loop? ... cutting their own trunk gives the strikers the burned Heir trunk they want, minus nothing."** Not so. An early cut stops the loop closing, so the strikers get no tilt flash, and the flash is what ends the war. His trunk burns either way. The earlier cold reader also listed this as answered; I think we both missed it (B3).
+- **P13, the small flash before a cut.** A good ruling, but it was never run back through *Dark Stretch*, whose climax depends on what a surged pump's light looks like (B2). Each new rule about flashes should be read against every flash in the pitches.
