@@ -20,9 +20,9 @@ A science-fiction mystery video game that is not point-and-click and not walls o
 | Universe 5 | Done. Universe 4's history as the naive surface, over one hidden theory (the Crumpled Sheet) that explains real anomalies and allows crossing between folds of space | `universes/u5/`, start with `physics.md` |
 | Universes 5.1 to 5.3 | Done. The three theories Universe 5's roll skipped: the Two Speeds (a faster second light, messages and copied minds only), the Thin Vacuum (tended fast lanes), Woven Space (roads carried slowly by ship) | `universes/u5.1/`, `u5.2/`, `u5.3/` |
 | Universe 6 | Done. The Mirror Bang: black holes bridge to a backward-running twin universe past the Big Bang; you can write only the parts of the past nobody saw. Six-level Clarke ladder | `universes/u6/` |
-| Red teams | One fresh agent per universe pokes holes ("why can't they just..."). U5 done: 30 holes, airtight 5/10 now, 8/10 after fixes. 5.1, 5.2, 5.3 and 6 running | `redteam.md` in each folder; prompt is Stage 3b |
-| Iconic classes | Owner wants classes fans love, like Space Marines or Spartans, never low tech. Designers running for 5, 5.1, 5.2, 5.3 and 6 | `process/ICONS.md`; `classes.md` in each folder; prompt is Stage 3c |
-| Next | Owner reads the universes, red teams and classes, and picks one to develop | |
+| Red teams | One fresh agent per universe pokes holes ("why can't they just..."). All done, 25 to 30 holes each. Airtight now: U5 5/10, 5.1 5, 5.2 5, 5.3 4, U6 5; all 8/10 after fixes. No fixes applied yet | `redteam.md` in each folder; prompt is Stage 3b |
+| Iconic classes | Owner wants classes fans love, like Space Marines or Spartans, never low tech. All done. Headline classes: U5 the Openers, 5.1 the Boarders, 5.2 the Layers, 5.3 the Carriers, U6 the Dark Hands. Several classes assume red-team fixes not yet applied (marked in each file) | `process/ICONS.md`; `classes.md` in each folder; prompt is Stage 3c |
+| Next | Owner picks which universe(s) to keep; then a fix pass applies the red-team fixes the classes depend on | |
 
 ## How to continue
 
