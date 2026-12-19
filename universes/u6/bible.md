@@ -264,7 +264,7 @@ This universe answers with acts that cost something, never with a speech.
 - **Fighting a battle you'll lose so it stays lost.** A Martian officer chooses to let a defeat be recorded, because a dark battle would be won by Earth's stronger future (*Dark Battle*).
 - **Choosing with full knowledge.** The envoy who came home eleven years early tells her younger self everything, including what turning costs. Her younger self goes anyway (*The Envoy Who Came Back First*).
 - **Refusing to delete the people in a test.** The Draft Rights Law of 2384, passed by a human parliament against the Timetable's advice: a person run to check a message is a person.
-- **Not looking.** Couples who marry on a dark day. A people that chooses, in 3260, how much of the universe's ledger to leave blurred (*The Last Margin*).
+- **Not looking, and then looking.** Couples who marry on a dark day, on purpose. And an auditor in 3260 who chooses to read the universe's hardest number, so her people can live inside a known limit rather than a comfortable blur (*The Last Margin*).
 
 Humanity here is something you do. Drylanders, Linekeepers, Answerers and draft people do it too, sometimes better.
 
