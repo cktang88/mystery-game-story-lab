@@ -93,3 +93,7 @@ Banned as headline, rival or alien class: anyone whose job is to carry, keep, te
 | C18 Main character | Could a whole game, a whole book series, star one of them? Does the class come with its own enemies, its own wars and its own mysteries? |
 
 A price and a code still matter, but the price must make them more admirable, not pitiful. Rarity should read as power, not fragility.
+
+### Original by look, not only by name
+
+Name checks are not enough. Echoes that slipped through earlier rounds: a light-named sworn order with a gold ring and coloured chapters (Green Lantern), a glowing disc in the chest (Iron Man's arc reactor), a status light that turns amber (Detroit: Become Human), mind-beaming Envoys and "stacks" (Altered Carbon), "the Burn" in the 3190s (Star Trek: Discovery), an ancient relay past Pluto with Keepers (Mass Effect), a class named after a 2006 game (Line Rider). Check every silhouette, signature object, power and plot against well-known works too.

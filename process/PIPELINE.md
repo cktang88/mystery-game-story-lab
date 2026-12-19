@@ -218,7 +218,7 @@ For each new class, keep the full write-up that ICONS.md and the old file use (s
 - where they are in every era of history.md, to prove C16;
 - the first hour of playing one, to prove C17.
 
-Run all three through C1 to C18 in a table, and fix every fail.
+Run all three through C1 to C18 in a table, and fix every fail. Then check every name, look, power and plot against well-known books, films, comics and games, by look and plot as well as by name. Earlier rounds let through a Green Lantern order, an Iron Man chest disc, Altered Carbon's Envoys and stacks, Star Trek: Discovery's "Burn", Mass Effect's relay Keepers and a 2006 game's title. Change anything that close.
 
 Then weave them in. Edit history.md so each class has its origin and is present in every era after it. Edit stories.md so that the classes drive the pitches: at least three of the five pitches should star a member of a new class or put one at the centre of the mystery, and in at least two the lead must spend the story doing the class's signature work (the fighting, hunting, breaking in, landing), never only carrying a message or making a cameo. Check that the class's everyday feats obey physics.md: travel times, costs, waits and distances. Rework pitches, keeping each mystery fair and each human anchor intact. Update the "How the stories join" section. Edit bible.md's summary of the factions. Keep the files' word counts within about 15%.
 
