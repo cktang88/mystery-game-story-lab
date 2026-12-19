@@ -44,3 +44,54 @@ Totals: 17 accepted, 9 changed, 0 rejected outright. Parts of four fixes were re
 ### Step 1b: red-team fixes the classes assumed
 
 `classes.md` leaned on holes 1, 2, 4, 5, 6, 7, 9, 10 and 17. All are adopted above on their own merits. Of the events `classes.md` invented, only one is used, because the universe needs it without any class: the Harbour War's Range roads flown from a human colony ten light years from Lupus (now named Sagar). Everything else in `classes.md` is left for the class redesign.
+
+### Step 2: what changed in which file
+
+**`physics.md`.** New decay table with three states (open, closed, asleep in deep code). Refills carry their ship's clock and shift a road's skew; off-speed flying is a crime. Hubs stitch roads by entanglement swapping. The carried end always lags, stated outright. The burn now covers any closed path, through links, ships or radio, and tears the thinnest weave on it; skew zoning is the rule every network lives by. New limit: one road between two places unless the second was flown at the same speed. A burn is felt within about a light year, not seen. Scars look exactly like small black holes from outside; a moon-weight one is the width of a hair; caught scars are clock wells. Pockets: doors are seams that spend nothing, open only when clocks match, heat leaves through the skin, and no spool may sit inside a pocket at another speed. The time rate is logged as the one stretch. Fast radio bursts and the 16-day beat dropped to "none" (five anomalies explained fully, two in part). Waste-heat answer added. Slips fixed: ten kilograms, not grams; the mind's 10^17 threads explained; a few hundred-billionths, not a ten-billionth; a pocket town needs a small hill of spool.
+
+**`history.md`.** Omega Centauri neighbours moved to a third of a light year, drift a degree a century. Posts sleep in deep code on a paid trickle; the Sleep Law. Sol's post is a future harbour round a million tonnes of spool. Third Well's note now marks the two-million-year Count as the Keepers' own story. Scars the width of a hair. Food Law dated 3200 BCE, the warm age 4000 BCE. Vault decay and *Pathik*'s lost third. Arcadia now burns when an off-speed refill docks on day eleven; Mira Zhou-Iyer named as the inspector; refill law in the residue. The post felt the burn thirteen days later and took three years to wake. The Trust knew the post as a dead end, heard Earth's radio about 2048, voted down a Range ship, and writes to Earth through the Keeper as "the hub". The post's reserve belongs to the Trust; its first refill arrived in 2375 and was billed anyway. Hired Accords ban waking copies from sale files. Body Banks cost a few percent, paid in bonds that later fail. Swarm is twenty billion times 2026's energy use. Harbour War: Sagar's ships give the Range its roads; Sol can never fly its own road to Lupus. Two Tides: golden-share chair for the Seventh Shelf; Sagar gives up its harbour road. 2537 is the first person alive twice, stepping into Sol's past. H12 skew directions fixed, with colony-built roads. Inside hull links drift daily. Gates need clock wells; Sol's failed 2990s gate. Burn War "brightest fortnight" replaced. Seaward's history (spoke from Sagar, burned, then its own 67-year road). "Sol wants neither" marked as Sol's line. Two new rows in the numbers check.
+
+**`bible.md`.** Every red-team fix mirrored: the Tree Law vestige, the shared lie, the felt burn, scars as black holes, pocket lock days, the corrected speed-up line, the Harbour War row (Sagar, failed bonds, golden share), nanoseconds not seconds, two months since breakfast, the Keeper is not a Keeper of the Count, a few hundred-billionths, loops through any path, stitching, skew direction, zoning and one road per pair, settlers and traders the right way round, Seaward and Sagar in the powers table, the decay table in the technology table, clock wells, Body Banks cost, refill speed vestige, Rosa in the Zhou-Iyer line, the Seventh Shelf's full arc, two new wrong-history rows (Weshet's death, the Count's two million years) and one new rumour (the 16-day beat). The 2105 Shenzhen Tuesday moved to 2125, after the Mars link opened.
+
+**`stories.md`.** *Arcadia*: the refill on day eleven, Visser's ring missed rather than unread. *The Keeper*: the post as a million tonnes of sleeping spool that felt the burn; the crew walk in at matched clocks; the shared lie with the Trust. *Hired*: the tenth Rahimi woken from the sale file, the weigh-in of the nine, the key log rather than the seal. *Fifty Times*: Rosa is Garden's clock officer; the town is sealed between lock days; the aged spool can only weld into a burn; the threat lands three outside days before lock day; the tea. *Last*: Seaward flew its own road; the third will booked for the first open hour; why six hours was enough. A new "How the stories join" section.
+
+**`tests.md`.** Rows 11, 13, 50, 52 and 53 updated, fix 8 updated, fix 19 added pointing here. The pocket time rate is marked STRETCH.
+
+**`classes.md`.** Not touched, by the owner's change of plan.
+
+### Step 3: how the stories join
+
+| From | To | Link |
+|---|---|---|
+| *The Arcadia Burn* (2168) | *The Keeper* (2179) | The post felt the burn and began to wake; the last shot of *Arcadia* is the first frame of *The Keeper*. |
+| *The Arcadia Burn* | *Fifty Times*, *Last* | Mira's report makes clock officers. Rosa learned from a Zhou-Iyer; a Zhou-Iyer's name is on Seaward's closure. |
+| *The Arcadia Burn* | *Fifty Times* | An accidental clock difference burned a ring at Arcadia; Garden's burner builds one on purpose. |
+| *The Keeper* | *Hired* | The copies cross the post's road; Rahimi grew up on Kavya's book; the Trust's head start built the labour market. |
+| *The Keeper* | *Last* | The Keeper testifies; Sol's first lesson about its door was that its owner lies. |
+| *The Keeper* and *Last* | each other | Both turn on a seal that shows it was read, never by whom. |
+| *Hired* | *Last* | The Seventh Shelf's frame, its Harbour War switch and the hereditary chair Weshet leaves; Copy Seven tells Ilse about the tenth Rahimi. |
+| *Fifty Times* | *Last* | Spool sweeps at every lock, including the gate-house court. |
+| Harbour War | *Last* | Sagar's roads; Seaward's first road from Sagar burned; Seaward's own road is the one Weshet walks. |
+
+Family lines: Zhou-Iyer (1, 4, 5), Rahimi (3, 5), Seventh Shelf (3, 5). No pitch needed replacing, so no dice were rolled.
+
+### Step 4: the loop
+
+**Round 1** (a stale-line sweep across all five files after the edits). Found only lines the edits had already covered; a few leftover phrasings were fixed in place. Read as a newcomer, three things still felt convenient: the Trust impersonating a hub with no motive (fixed: it wants its client, she wants to stay awake), Arcadia's warning ignored by people who knew wormholes make time machines (fixed: they policed single links and missed rings), and Weshet's posthumous will simply vanishing (fixed: the governor's people took custody of the house).
+
+**Round 2.** Pocket courts: at thirty times speed a dawn-to-dusk sitting gives about two weeks, not a month; judges now sit from dawn to the next dawn. The Inside answering "by evening" doesn't fit a three-month committee at a hundred times speed; now "at the next day's lock". The 2105 Shenzhen Tuesday sent a message to Mars eleven years before the Mars link opened; moved to 2125. Sagar's name had no stated origin; added.
+
+**Round 3.** *Fifty Times* had a broken clock: lock day is monthly, so a threat posted the morning after the door sealed left a month outside, not three days, and Ada's mother couldn't be "four years" older at the end. Fixed: the threat lands three outside days before lock day, and the spool welds the moment the town slows for it. A final read of *The Keeper* and *Hired* found nothing serious. Stopped.
+
+### Left open
+
+- The pocket time rate is a stretch: a machine sets how fast real space inside it runs. It's logged, not solved.
+- The Keeper is called an "Outside" clerk, though she was copied before the Inside and Outside split. Humans' label; harmless, but a sharp fan will notice.
+- Waking a million-tonne spool from deep sleep in three years is asserted, not derived.
+- The unused crack *Ring* (a Ward in the Burn War) and the Range's never-launched ship to Earth are open hooks.
+- `classes.md` still describes the old classes and some pre-ruling details (Sol-launched Rider ships, Copy Four laying a road). The class redesign should start from this pass's `physics.md` and `history.md`.
+
+### Score
+
+- **Airtight: 7.5 out of 10.** The time rules now hold together: skew direction, zoning, refill skew, decay and pocket doors all follow from the one rule and agree across the files. The remaining softness is the pocket time rate and a few asserted rates.
+- **Natural: 7 out of 10.** Most fixes added a cost, a law, a grudge or a failed attempt rather than a ban (the Sleep Law, off-speed refills, Sagar's lost door, the 2990s gate that burned). The stories now read as one history. *Fifty Times* still asks the player to accept a lot of rules in a short space before its climax pays them off.
