@@ -25,7 +25,7 @@ The player always starts with two rules: nothing goes faster than light, and a m
 - She asks the lab AI why it chose ten microns. It says she asked it, two years ago, to "find where gravity hasn't been checked." It had read a 1999 paper on folded universes. Nobody else had read it in forty years.
 - At the end she signs the paper as its human signer, knowing she can't follow every step, and says so in the paper. The last shot is the scrapbook, open on the kitchen table, next to a printout of a line pointing at Cygnus.
 
-**How it plays.** Lab forensics, not dialogue. The player runs the experiment on a bench, tunes lasers, watches beads, reads raw signal traces as sound and graph, and hunts the saboteur through file timestamps, door logs and power use. Stealth sections inside the institute at night. The physics is taught by doing: move the source closer and the pull grows.
+**How it plays.** Lab forensics, not dialogue. The player runs the bench, tunes lasers, reads signal traces as sound and graph, and hunts the saboteur through timestamps, door logs and power use, with stealth in the institute at night. Move the source closer and the pull grows.
 
 **Connections.** Leela's great-granddaughter is Kuafu's science officer in *Side Four*. The Gap is what the Lanterns add to the Nearest Earth in *The Nearest Earth*, and the player will recognise the forty-times pull the moment it appears there.
 
@@ -65,7 +65,7 @@ The player always starts with two rules: nothing goes faster than light, and a m
 
 At 03:12 one morning, every short-range gravity sensor on her Earth jumps to forty times Newton's pull at once.
 
-**The mystery.** Inside the forecast, physicists blame a fault, then sabotage, then "a phase change of the universe". Cults say the world is ending. Later Ninth Authority histories say the forecast's people "accepted the correction calmly". All wrong. The Seen added the true physics without asking anyone inside, and its people found out within a week. They also found that it was the second edit.
+**The mystery.** Inside the forecast, physicists blame a fault, then sabotage. Later Ninth Authority histories say its people "accepted the correction calmly". All wrong. The Seen added the true physics without asking anyone inside, and its people found out within a week. They also found that it was the second edit.
 
 **The human anchor.** Sadia and Ibrahim. He asks if their world is real. She has to answer him truthfully, and she has to decide what to tell eight billion people.
 
@@ -101,7 +101,7 @@ At 03:12 one morning, every short-range gravity sensor on her Earth jumps to for
 - In the 2302 news she finds the Authority's own technical annex, which says plainly that no anchor lies near Alpha Centauri. The promise in the headline contradicts the annex below it.
 - She publishes her proof to the colony. They vote to stay slow on purpose, and to beam their records home every year, as the Lanterns do. The last scene is Asha recording a nine-year letter to her mother, which ends: "Write back slowly."
 
-**How it plays.** Navigation and astrometry puzzles to brake the fleet on its sail and find the colony site. Radio archaeology: decoding years-old news, cross-checking dates by light delay. Colony politics in assemblies and corridors, with the player as a young officer nobody takes seriously until her maps do the talking.
+**How it plays.** Astrometry puzzles to brake the fleet on its sail and time two suns. Radio archaeology: decoding years-old news by light delay. Colony politics, with the player as a young officer nobody takes seriously until her maps do the talking.
 
 **Connections.** Asha's letters reach her mother's farm and become a well-known text at Landfall. The Slow Colony is the one human world where the surface rule is the whole truth, by choice. The farm's title is the one *Burst Title* fights for.
 
@@ -113,7 +113,7 @@ At 03:12 one morning, every short-range gravity sensor on her Earth jumps to for
 
 **Frame.** A lawyer from humanity's first colony in another galaxy buys back the light of the war that destroyed her family's land title, and finds the alien seller wants a price that could bring down the treaty her title rests on.
 
-**Setup.** Ama Owusu, 36, is a title lawyer at Landfall. Her family holds the old Brekke farm, the one Asha Brekke left for the stars. In 2346 the Rim Burst destroyed the Ninth Record and the farm's quantum-sealed title with it. Paper copies exist, but the 2201 Treaty says only the sealed original counts. The Burst also destroyed every close-up record of the war: the Authority had declared the rim a war zone, made every nearby instrument file sealed originals, and made copying them a crime. Sol's telescopes, 480 AU away, saw only a flash. Ama has spent ten years on "burst title" cases she can't win. Then, in 2448, the Free Lakes arrive. A clerk had read the backlog of their unstaffed lookout, a neutron star 110 light years from the Sun on our own fold, and heard a war at a Wall junction. The light of the Rim Burst will pass the lookout in 2456. They'll sell the view.
+**Setup.** Ama Owusu, 36, is a title lawyer at Landfall. Her family holds the old Brekke farm, the one Asha Brekke left for the stars. In 2346 the Rim Burst destroyed the Ninth Record and the farm's quantum-sealed title with it. Paper copies exist, but the 2201 Treaty says only the sealed original counts. The Burst also destroyed every close-up record of the war: the Authority had declared the rim a war zone, made every nearby instrument file sealed originals at the station, and made copying them a crime. Landfall's own logs sat at the station dock its crews held, and died there too. Sol's telescopes, 480 AU away, saw only a flash. Ama has spent ten years on "burst title" cases she can't win. Then, in 2448, the Free Lakes arrive. A clerk had read the backlog of their unstaffed lookout, a neutron star 110 light years from the Sun on our own fold, and heard a war at a Wall junction. The light of the Rim Burst will pass the lookout in 2456. They'll sell the view.
 
 **The mystery.** Earth's histories call the Burst a Landfall atrocity. Landfall's call it an accident. Ama believes her grandmother was a farmer who had nothing to do with it.
 
