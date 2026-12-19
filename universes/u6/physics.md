@@ -42,7 +42,7 @@ Real observations that were unexplained or contested as of December 2026. A good
 | 26 | Structures too big | The Big Ring and the Giant Arc are arrangements of galaxies larger than standard models allow. | [Lopez and others, arXiv 2402.07591](https://arxiv.org/abs/2402.07591) |
 | 27 | 'Oumuamua | The first known visitor from another star sped up slightly with no visible gas. | [Wikipedia: 'Oumuamua](https://en.wikipedia.org/wiki/%CA%BBOumuamua) |
 
-Two notes on honesty. Many anomalies fade with better data, as the muon's wobble did in 2025. And three of the real ideas this universe builds on are serious physics, not crankery: the mirror universe before the Big Bang (Boyle, Finn and Turok, [arXiv 1803.08928](https://arxiv.org/abs/1803.08928)), black holes as the source of dark energy (Farrah and others, 2023), and dark matter as small black holes from the Big Bang. Each has critics. None has been ruled out.
+Two notes on honesty. Many anomalies fade with better data, as the muon's wobble did in 2025. And three of the real ideas this universe builds on are serious physics, not crankery: the mirror universe before the Big Bang (Boyle, Finn and Turok, [arXiv 1803.08928](https://arxiv.org/abs/1803.08928)), black holes as the source of dark energy (Farrah and others, 2023), and dark matter as small black holes from the Big Bang. Each has critics. In 2023 Andrae and El-Badry used Gaia's black-hole binaries to argue against black holes growing with the universe, and other teams argued that the 2022 Sycamore "wormhole" didn't behave like one. None of the three has been ruled out.
 
 ---
 
@@ -110,10 +110,10 @@ Each candidate is one idea, explains at least two cosmological anomalies, and al
 
 1. **The Bang is the middle.** Time runs away from the Big Bang in both directions, the way a river runs both ways downhill from a ridge. On our side, "later" means further from the Bang. On the far side, the Mirror, "later" also means further from the Bang. So if you could stand outside both, the Mirror's clocks run the opposite way to ours.
 2. **The Mirror is made of antimatter.** Not to its own people. To them, it's ordinary matter and we are the antimatter. The two sides are near mirror images on the largest scales: the same web of galaxy clusters, laid out the same way, because both grew from the same ripples at the Bang. Inside each galaxy, chance took over. The Mirror's stars, planets and peoples are its own.
-3. **Antimatter is matter running backward.** This is how Feynman described a positron in 1949: an electron going backward in time. In this universe it's literally true. Matter that runs against the local direction of time *is* antimatter, as far as everything around it can tell.
-4. **Black holes are bridges.** Every black hole is one end of a tunnel whose other end lies in the Mirror, at the same distance from the Bang. Things that fall in on either side meet in the throat. Left alone, the tunnel is pinched shut.
+3. **Antimatter is matter running backward.** This is how Feynman described a positron in 1949: an electron going backward in time. In this universe it's literally true at the level of particles. What makes a traveller strange is something bigger: a whole object keeps its own *arrow*, the direction in which it ages, mixes and remembers. A loose positron has no arrow, which is why Anderson could photograph one in 1932 and hospitals scan with them daily. A runner has one, and it points the wrong way.
+4. **Black holes are bridges.** Every black hole is one end of a tunnel whose other end lies in the Mirror, at the same distance from the Bang and at the matching place on the mirrored map. The far end is a *mouth*: it has no mass of its own there and is carried along by the throat. So the Mirror's sky is dotted with massless doors its astronomers can't explain, and ours is dotted with theirs. Left alone, the tunnel is pinched shut.
 5. **A bridge opens only when both ends are fed.** Hit the throat with a pulse of negative energy from both sides at the same moment and it opens into a passage with no horizon. Real physics: Gao, Jafferis and Wall showed that a wormhole between two entangled black holes becomes passable when both sides are coupled, and a 2022 experiment on Google's Sycamore chip mimicked it. You can't open a bridge alone.
-6. **Crossing keeps your direction of time.** Walk through an open bridge and you carry your own clock with you. On the far side everything runs the other way to you. You are antimatter to them, and you're moving toward *their* past.
+6. **Crossing keeps your arrow.** Walk through an open bridge and you carry your own clock with you. On the far side everything runs the other way to you. You are antimatter to them, and you're moving toward *their* past.
 7. **Coming home lands you earlier.** Every hour you spend on the far side moves you an hour toward the Bang. Cross back through another open bridge and you arrive that many hours before you left.
 
 That's the whole theory. Everything else in this file is a consequence.
@@ -122,26 +122,30 @@ That's the whole theory. Everything else in this file is a consequence.
 
 | Kind | What 2026 calls it | Size of the opening | What fits through | How many |
 |---|---|---|---|---|
-| **Specks** | dark matter | about an atom's width | hard light (X-rays), quantum states, messages | billions in every cubic light year; one drifts through the Solar System every few years |
+| **Specks** | dark matter | about an atom's width | hard light (X-rays): messages, never an intact quantum state | billions in every cubic light year; about one inside 20 AU of the Sun at any time, thousands within a few hundred AU |
 | **Stellar bridges** | stellar black holes | millimetres to metres | sealed capsules; small ships at great cost | about a hundred million in our galaxy; the nearest is probably 10 to 50 light years away and unseen |
 | **Harbours** | supermassive black holes | up to hundreds of metres | ships | one per large galaxy, at its centre |
 
-**Specks are dark matter.** They're black holes from the first second, each with the mass of an asteroid (around 10^17 kilograms) and the width of an atom. They don't shine and barely interact. Real physics has ruled out every other mass of primordial black hole as dark matter, and left exactly this one open. Specks drift through the galaxy at about 250 kilometres a second. About one is inside the Solar System at any time.
+**Specks are dark matter.** They're black holes from the first second, each with the mass of an asteroid (around 10^17 kilograms) and the width of an atom. They don't shine and barely interact. Real physics has ruled out every other mass of primordial black hole as dark matter, and left exactly this one open. Specks drift through the galaxy at about 250 kilometres a second. About one is inside 20 AU of the Sun at any time, and each crosses that space in under a year.
 
 ### What it costs
 
-**Feeding a bridge.** The cost is the negative-energy pulse at both ends, and it grows with the square of the opening's width.
+**Feeding a bridge.** The cost is the negative-energy pulse at both ends. It grows with the square of the opening's width and falls as the black hole gets heavier, because small throats are stiff. A speck is a billion times stiffer than a stellar bridge.
 
 | Opening | Energy per end, per opening | Real comparison |
 |---|---|---|
 | A speck (atom-wide) | about 10^9 joules | one lightning bolt |
-| One centimetre, at a stellar bridge | about 10^16 joules | a day of US electricity in 2026 |
+| One centimetre, at a stellar bridge | about 10^16 joules | six hours of US electricity in 2026 |
 | One metre, at a stellar bridge | about 10^20 joules | two months of all human energy use in 2026 |
-| A hundred metres, at a harbour | about 10^22 joules | thirty years of all human energy use in 2026 |
+| A hundred metres, at a harbour | about 10^22 joules (10^24 at a stellar bridge) | seventeen years of all human energy use in 2026 |
 
 **Running back.** To arrive a year before you left, you must spend a year on the far side, sealed. You're antimatter to everything there: touch it and you burn. You can't see well either. Light reaches your eyes only if it's travelling your way in time, and on the far side light runs the other way. Runners navigate by gravity and by their own clocks. So the cost of going back is your own lifetime, one for one. A paused mind in a hardened capsule pays nothing but the capsule's upkeep, which is why almost all runners are paused minds.
 
-**Light is free.** Light is its own antimatter, so it crosses without burning and travels on the far side like any other light. A message sent through the Mirror between two specks a hundred light years apart arrives a hundred years before it was sent. Messages, not people, do most of the travelling in time.
+**Light is free.** Light is its own antimatter, so it crosses without burning. On the far side our light runs backward against everything there, so the Mirror's people can't see it, but it still travels. A message sent through the Mirror between two specks a hundred light years apart arrives at the far speck a hundred years before it was sent. Messages, not people, do most of the travelling in time.
+
+**Getting a message home needs a round trip.** Light that goes out through the Mirror and comes home through ordinary space gains nothing: it loses D years and spends D years. To reach your own past, light must go through the Mirror twice, out to a relay and back. A relay D away buys 2D. A day back needs a relay half a light-day out, about 86 AU. So short sends ride the Speck Net, human relay stations scattered out to a few hundred AU, each waiting on the track of an incoming speck and firing as it flashes past. Long sends hop between star systems through the Timetable's lighthouses (third order, 8), like a rail journey with connections, and every hop is logged.
+
+**The opening pulse scrambles quantum states.** A speck passes plain bits, never an intact quantum key. Only a sealed capsule through a stellar bridge carries a key whole. So keys go by hand, and only at stellar bridges.
 
 **Turning.** To *stop* running backward on the far side, so you can live among the Mirror's people, you must be turned. In Feynman's picture, turning around in time is a particle and its antiparticle appearing together. The price is twice your mass in energy, and someone on that side has to supply it. One gram costs 1.8 × 10^14 joules, about a forty-kiloton blast. A whole human body costs about 1.3 × 10^19 joules. Minds get turned. Bodies almost never do.
 
@@ -149,10 +153,12 @@ That's the whole theory. Everything else in this file is a consequence.
 
 1. **You can't change the past.** History is one story, and it must agree with itself. A message or a traveller can arrive in the past only if its arrival doesn't contradict anything already recorded in the future it came from. Real physics: the "post-selected" model of time loops (Lloyd and others, 2011), tested with photons, where a "quantum gun" sent back to shoot its past self always misfires.
 2. **You *can* write the unrecorded.** Whatever nobody recorded is still open. A message can land in an unwatched room, a lost archive, a stretch of history no instrument saw. It was always there. The future just hadn't sent it yet.
-3. **Failed sends don't vanish.** A send whose arrival would contradict the record can't arrive. Its energy has to land somewhere it contradicts nothing. The only moment certain to have no witnesses is the first half hour after the Bang. Every failed send in history lands there, in the patch of the young universe that later became its own galaxy. It doesn't go alone: it drags back the stored energy of the open window it used, about 10^21 joules even at a speck, and the fall back to the first half hour, when the universe was four hundred million times smaller, multiplies that energy four hundred million times.
+
+   *What counts as a record.* A record is any trace sharp enough that the sender's future could read it back. Records come in degrees. A file or a machine's memory is sharp and pins down one history. A human memory, a rumour or a photo through smoke is blurry and allows many. Light is a record too: every photon leaving a room heads off at light speed, and a telescope years away could rebuild the scene. So darkness has to be *made*, by scrambling the light that leaves, never just declared by switching cameras off. And help sent into a dark place must be something the aftermath can't contradict: advice, a name, a lucky aim. A crate of gold would leave gold.
+3. **Failed sends don't vanish.** A send whose arrival would contradict the record can't arrive. Its energy has to land somewhere it contradicts nothing. The only moment certain to have no witnesses is the first half hour after the Bang. Every failed send in history lands there, in the patch of the young universe that later became its own galaxy. It doesn't go alone: it drags back the stored energy of the open window it used, about 10^21 joules even at a speck, and the fall back to the first half hour, when the universe was four hundred million times smaller, multiplies that energy four hundred million times. Nobody can use that as an amplifier: only the first half hour ever gets the energy, and an expanding universe doesn't conserve energy over cosmic time anyway.
 4. **The floor.** A trip can only end at an open bridge. A bridge is open only when both ends were fed at that time. So you can never reach back before the first time someone held a bridge open on your route. The one exception is the first few hundred million years after the Bang, when the specks were still wide from birth and open on their own.
 5. **You must live the whole trip.** Going back a century means a century sealed on the far side. Only light skips the wait.
-6. **Runners leave no trace.** A traveller moving against the local direction of time can't leave records in that world, and the world can't record them. Real physics: Maccone (2009) showed that any event where entropy falls also erases every record of itself. So you can't see a time traveller until they stop.
+6. **Runners leave no trace.** A traveller whose arrow points against the world's can't leave records in that world, and the world can't record them. Real physics: Maccone (2009) showed that any event where entropy falls also erases every record of itself. So you can't see a time traveller until they stop. The traveller still remembers the trip; only the world forgets.
 7. **The Mirror's people can't hear you.** Your light reaches them running the wrong way in time. To them it's light *leaving* toward the bridge, never arriving. Talking across the Bang needs a turning glass at both ends: an optical time-reversal mirror (real: phase-conjugate mirrors, used in lasers since the 1970s) that flips the light's direction in time.
 
 ### Why 2026 science hasn't noticed
@@ -161,7 +167,7 @@ That's the whole theory. Everything else in this file is a consequence.
 - **Dismissed as error.** ANITA's two upgoing showers were real. Physicists, rightly cautious, blamed odd reflections in the ice.
 - **Too small to see.** Specks are atom-sized and dark. The asteroid-mass range is the one dark matter candidate nobody can yet test.
 - **Misread.** The lithium gap is blamed on stellar physics. Dark energy's weakening is a 2.8-to-4.2-sigma hint. The black-hole link is a minority model.
-- **Kept out.** Nobody has ever sent a message into humanity's past, for two reasons. Physics: our records contain no such message, so none can have arrived where we looked. Law: the oldest minds forbid any send into a people's past before that people first opens a bridge itself.
+- **Kept out.** Almost nothing has ever been sent into humanity's past, for two reasons. Physics: our records contain no such message, so none can have arrived where we looked. Law: the oldest minds forbid landing anything in a people's space before that people can open a bridge itself. Humanity's protection was broken twice, both times after 2100, and both breaks became scandals (`history.md`, H6 and H7).
 
 ---
 
@@ -169,20 +175,20 @@ That's the whole theory. Everything else in this file is a consequence.
 
 | Anomaly | How the Mirror explains it | Strength |
 |---|---|---|
-| 1 Matter, not antimatter | The antimatter is on the far side of the Bang, running the other way. The total is balanced. | full |
+| 1 Matter, not antimatter | The antimatter is on the far side of the Bang, running the other way. Why our side keeps a small excess is the model's own open question. | strong |
 | 2 The neat beginning | The Bang is where the two directions of time meet, so it's the lowest-order point of the whole history by definition (Barbour's Janus point). Why it's *that* neat is the oldest minds' open question; see Part 5. | strong |
 | 3 Black-hole information | It crosses to the Mirror. Nothing is destroyed. | full |
 | 4 Dark matter | Specks: small black holes from the first second. | full |
 | 5 The asteroid-mass gap | It's open because that's where the specks are. | full |
-| 6 Dark energy, weakening | Each bridge's throat holds a pocket of stretched vacuum. Added up, the throats are dark energy. Fewer stars form now than ten billion years ago, so fewer new bridges, and the push weakens. Old peoples' heavy use drains it further. | strong |
+| 6 Dark energy, weakening | Each bridge's throat holds a pocket of stretched vacuum. Added up, the throats are dark energy. Fewer stars form now than ten billion years ago, so fewer new bridges, and the push weakens. Only *fed* bridges couple to the expansion, which is why Gaia's sleeping black-hole binaries don't show it. Whether old peoples' draining adds a visible share is argued. | strong |
 | 7 Black holes growing with the universe | The throat pocket grows as the universe stretches. | full |
 | 8 Negative neutrino mass | Same model; the paradox goes away. | strong |
 | 9 Hubble tension | The throat model narrows the gap to about 2.7 sigma. The rest is argued about in-world for centuries. | partial |
 | 10 Too-bright early galaxies | The first few hundred million years were open on their own and unrecorded. Every later age, across both universes, sends things there. Some of that traffic is matter and energy that sped up the first galaxies. | strong (contested in-world) |
 | 11 Little red dots | Specks were wide open early and fed young black holes from both sides. | partial |
 | 12 The lithium problem | Every failed send in history landed in the first half hour and burned some of the newborn beryllium that would have become lithium. | full |
-| 13 Upgoing showers | Particles from the Mirror, crossing through a speck inside the Earth, running backward in time. In our time they look like showers rising out of the ice. | full |
-| 14 Merger echoes | When two black holes merge, their twins in the Mirror merge too: it's one event seen from two sides. The Mirror's ring comes through the bridge running backward, so it arrives *before* the merger, reversed. Ground detectors can't separate it from noise; space detectors can. | strong |
+| 13 Upgoing showers | A Mirror particle leaking from a speck *above* the Earth runs backward in our time. Its path runs from the speck down into the ice, so in our time it looks like a shower rising out of the ice. The strange angle is the direction of time. | full |
+| 14 Merger echoes | When two black holes merge, their far mouths merge with them: one event seen through two doors. The ring that leaks through the mouths comes back running backward, so it arrives *before* the merger, reversed. Ground detectors can't separate it from noise; space detectors can. | strong |
 | 15 The 511 keV glow | The Galactic Centre is the busiest harbour in the galaxy. Its open bridges leak Mirror matter, which is our antimatter. | strong |
 | 16 The runaway black hole | Either a three-body slingshot, as astronomers say, or old peoples moving a harbour. In-world nobody can tell. | partial |
 | 17 Fast blue flashes | Some are bridges opened wide at mid-sized black holes. Most are what astronomers say. | partial |
@@ -215,11 +221,11 @@ Fourteen explained fully or strongly, seven in part, six not at all.
 ### Second order: what any people learns within a few thousand years of its first bridge
 
 1. **Geography is black holes.** Harbours sit at galaxy centres. Stellar bridges are scattered islands. Specks are ferries that drift through every system and leave again within a few years. Every port has a timetable.
-2. **You need a stranger to open a door.** Every bridge needs feeding at the far end, by people you can't talk to. So both universes feed bridges at moments both can work out alone from shared facts: the bridge's own mass and the temperature of the Big Bang's afterglow, which reads the same on both sides at the same age. Real analogue: Schelling's 1960 experiment, where strangers told to meet in New York without talking mostly chose Grand Central Station at noon. A whole galaxy meets under the clock.
+2. **You need a stranger to open a door.** Every bridge needs feeding at the far end, by people you can't talk to. So both universes feed bridges at moments both can work out alone from shared facts. The temperature of the Big Bang's afterglow, which reads the same on both sides at the same age, gives the era. The throat's own ringing, set by its mass and shared by both mouths, gives the instant. Real analogue: Schelling's 1960 experiment, where strangers told to meet in New York without talking mostly chose Grand Central Station at noon. A whole galaxy meets under the clock.
 3. **The past becomes a market.** Messages to the past are the most valuable cargo there is. Stock prices, battle plans, cures. But only messages that won't stop themselves being sent can arrive.
 4. **Checking becomes a profession.** Before you spend a fortune on a send, you want to know it will arrive. So you build a simulation of the destination, drop the message in, and see whether the history that follows contradicts any record you hold. Peoples call it clearing. The simulations are called drafts. Drafts are full of people.
 5. **Not looking becomes power.** Only the unrecorded can be written. A people that records everything can never receive help from its own future. So peoples keep dark reserves: stretches of time they deliberately don't record, so their future can send help into them. Real analogue: a strategic oil reserve, or a blank cheque.
-6. **Spying fixes the past.** To observe something is to lock it. So spying on an enemy's dark reserve denies their future the right to write there. The oldest spy craft in the galaxy is pointing a camera.
+6. **Spying fixes the past.** To observe something sharply is to lock it. So spying on an enemy's dark reserve denies their future the right to write there. The oldest spy craft in the galaxy is pointing a camera.
 7. **Dark battles.** A battle nobody records can be written by both sides' futures. So its outcome is decided by whichever side's future has more to send, which usually means the side that wins the war. The fog of war becomes a weapon.
 8. **Contracts reach forward.** If your future self can message you, your future self can owe you. Old peoples make whole lifetimes into one legal person.
 9. **Answers before questions.** A computer that sends its result back to its own start can find any answer that can be checked. Real theory: Aaronson and Watrous (2008) proved that computers with time loops could solve a huge class of hard problems (PSPACE). Peoples with bridges stop searching and start checking.
@@ -228,12 +234,12 @@ Fourteen explained fully or strongly, seven in part, six not at all.
 
 1. **The universe can only hold so many failures.** Every failed send in history lands in the first half hour and burns lithium, in the patch that became the sender's galaxy. The oldest stars of each galaxy show how much lithium is missing there. So each galaxy has a fixed total of failure its history can contain. Peoples call it the Budget. Rough numbers for the Milky Way: the missing lithium allows about 10^49 joules of burn; each failure delivers about 4 × 10^29; so the galaxy's whole history, past and future, can hold about 10^19 failed sends. Spread over a trillion years of future, that's ten million a year for every people in the galaxy together. Real analogue: the carbon budget, the fixed total of carbon the world can burn before a given amount of warming.
 2. **When the Budget runs tight, the world stops you by accident.** The limit holds across all time. If a people's habits would add up to more failures than the Budget allows, history can only fit by having attempts fail *before* they're made. Machines jam. Couriers miss their windows. Storms hit ports. Real physics: in the 2011 photon test, the gun that would kill its past self always misfires. Bad luck around time machines is the Budget enforcing itself.
-3. **Measuring the lithium shrinks the Budget.** A blurry record allows many totals; a sharp one allows few. Every time an astronomer measures lithium in an old star more precisely, history has less room for failure. The oldest minds have kept a taboo for billions of years: never measure the lithium too well. Human astronomers have been measuring it since 1982.
+3. **Measuring the lithium fixes the count.** The lithium already holds every failure of all time, future ones included, so measuring can't change the total. It changes how many totals history is still free to pick. A blurry number allows many. A sharp one allows one, and that cuts both ways: no more failures than the number, so extra attempts jam, and no fewer, so some sends become bound to fail. The oldest minds keep a taboo on the last digits. Any people with spectrographs gets to about 10 per cent, as human astronomers did from 1982, because stars burn some of their own lithium. Getting below that needs a full model of each old star's interior. The taboo is on that model. A clue sits in plain sight: small, quiet galaxies with little traffic should show more lithium, and in 2012 Howk and colleagues found gas in the Small Magellanic Cloud close to the Big Bang value.
 4. **The first age is crowded.** The first few hundred million years after the Bang were open on their own and recorded by no one. So every later people in both universes can write there, and many have. JWST sees an early universe that's too busy: too many bright galaxies, black holes too big too soon, chemistry too advanced. Some of that is traffic from the future.
-5. **The expansion of the universe records traffic.** The throats of the bridges are the dark energy. Old peoples drain throats to feed bridges, and some drain them for power. The weakening of dark energy is partly their footprint.
+5. **The expansion of the universe records traffic.** The throats of the bridges are the dark energy. Old peoples drain throats to feed bridges, and some drain them for power. Failed sends alone drain about 10^40 joules, far too little to see against about 10^55 joules of dark energy in the Milky Way's volume. Throat engines drain much more. Whether that adds a share to the weakening is the Timetable's slow worry and the Linekeepers' favourite scoff.
 6. **Old peoples move black holes.** Harbours are worth moving. A giant black hole fleeing its galaxy at 1,600 kilometres a second may be a slingshot, or a harbour on its way to a new route.
-7. **The sky is quiet on purpose.** Old peoples live beside black holes, not suns, and talk through the Mirror, not by radio. And they won't send into a young people's past before that people opens its own first bridge. They call this the Floor Law. It protects young peoples from being written by strangers, and it protects everyone's Budget from beginners.
-8. **Lighthouses.** Over billions of years, the oldest minds put feeders on a tiny share of the specks drifting through the galaxy, opening them on the shared timetable. The Mirror's oldest minds did the same on their side, without ever being asked. Anyone who learns the timetable can use them.
+7. **The sky is quiet on purpose.** Old peoples live beside black holes, not suns, and talk through the Mirror, not by radio. And they won't land anything in a young people's space before that people can open its own first bridge. They call this the Floor Law. It protects young peoples from being written by strangers, and it protects everyone's Budget from beginners. It protects peoples, not places, so the first age, which held no peoples, stays open to anyone.
+8. **Lighthouses.** Over billions of years, the oldest minds put one lighthouse in each star system near a route: a silo-sized machine that rides one speck through the system and jumps to the next incoming speck as the old one leaves. The Mirror's oldest minds keep a twin at the matching place on their side, without ever being asked, and the twin feeds the far mouth of every speck within a few hundred AU on the schedule. So in any lit system, anyone who learns the schedule can open a passing speck by feeding the near end. Lighthouses also pass light on between systems for a fee, which is how long sends travel. There is one in our Solar System now.
 
 ### Fourth order: over the life of the universe
 
@@ -252,7 +258,7 @@ Each level thinks the one below is naive. Each is honest given what it knows.
 - **Present humans:** humans around 3260, the latest era in `history.md`.
 - **The Drylanders:** a young star-faring people, about 3,500 years into using bridges.
 - **The Linekeepers:** machine minds about four million years into using bridges.
-- **The Timetable:** the oldest institution on our side, about eight billion years old.
+- **The Timetable:** the oldest institution on our side, about 8.6 billion years old.
 - **The Two-Sided:** minds who have been turned many times and have lived in both universes.
 
 | Effect | 2026 humans | Present humans | Drylanders | Linekeepers | The Timetable | The Two-Sided |
@@ -260,13 +266,13 @@ Each level thinks the one below is naive. Each is honest given what it knows.
 | Black holes | ends; information lost | bridges to the Mirror | ports with timetables | home; every person's beginning | the galaxy's plumbing | one bridge seen from two sides |
 | Antimatter | a puzzle | Mirror matter; fuel | dangerous cargo | the other side's ordinary stuff | half of everything | matter seen from the wrong side of time |
 | Dark matter | an unknown particle | specks | ferries | old lighthouses | infrastructure laid down in the first second | the Bang's own fingerprints |
-| Faster than light | impossible | balanced routes, with tolls and law | what runners are paid for | trivial; the question is whether it clears | a tax on the Budget | there's no such thing as "far" |
+| Faster than light | impossible | balanced routes, with tolls and law | what runners are paid for | sublight in person; their messages go by bridge | a tax on the Budget | there's no such thing as "far" |
 | The past | fixed | fixed where recorded, open where not | a workplace | an asset to manage | the Budget's ledger | the other half of the present |
 | Time travellers | fiction | runners: workers, paused, mostly Drylander | themselves | hired hands; no Linekeeper runs | a hazard to be cleared | ordinary life |
 | Simulations | maybe we're in one | drafts: clearing tools, with legal fights about the people in them | a career | daily bookkeeping | the heart of the institution | where most people who've ever lived are |
 | Dark energy | a constant, maybe weakening | the throats; a public debate | someone else's problem | a power source | a slow emergency | the choice about how the universe ends |
 | The lithium gap | a stellar-physics puzzle | the Budget; nobody may measure it finely | a curse word | a figure in every contract | the one number that rules everything | a record of every failure, ever |
-| The Mirror | a 2018 paper | a far side with peoples, spoken to through glass | rumours | partners never met | a twin institution, spoken to for billions of years in secret | home, too |
+| The Mirror | a 2018 paper | a far side with peoples, spoken to through glass | rumours | partners suspected, never met | a twin institution, spoken to for billions of years in secret | home, too |
 | The silent sky | the Fermi paradox | the Floor Law and old peoples who don't use radio | ordinary | courtesy | policy | the sky is loud on the other side of time |
 | The Bang | the start | the middle | where failures go | a boundary | the account's first page | maybe a result, not a cause |
 
@@ -296,8 +302,8 @@ All real. None sends anything faster than light by itself; the bridges do that.
 2. **Antimatter is matter running backward** (Feynman, 1949; Stueckelberg, 1941). Used literally.
 3. **Consistent loops only.** In the post-selected model of time loops, paradoxical histories have zero chance. The gun misfires. Tested with photons in 2011.
 4. **Events that undo themselves leave no records** (Maccone, 2009). That's why runners are invisible.
-5. **Measurement narrows what's possible.** Watching a quantum system often enough can freeze it in place (the quantum Zeno effect, seen in labs since 1990). The Budget behaves like a Zeno system: the more precisely the lithium is watched, the less room history has.
-6. **A quantum key can't be copied** (the no-cloning theorem). Every Budget share, clearing licence and dark-day permit rests on keys carried by hand.
+5. **Measurement picks one outcome.** A sharp measurement leaves one history where there were many. In loops, post-selection then forces everything else to fit that one history, through whatever unlikely events it takes. That's why a sharp lithium number brings more jams, not fewer. (The quantum Zeno effect, where watching often freezes a system, is the nearest lab cousin.)
+6. **A quantum key can't be copied** (the no-cloning theorem), and a speck's opening pulse scrambles any key sent through it. Every Budget share, clearing licence and dark-day permit rests on keys carried by hand through stellar bridges. A send's signature is plain bits made with the sender's key and checked against the key's registered twin, like the real quantum signatures proposed by Gottesman and Chuang in 2001.
 7. **Time-reversing light.** A phase-conjugate mirror sends light back along its own path as if time had reversed. Scaled up, it's the turning glass that lets the two universes talk.
 
 ---
