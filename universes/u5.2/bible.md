@@ -8,9 +8,9 @@ Everything here was grown in `history.md`, tick by tick, from real Earth in 2026
 
 The Game of Thrones and Halo test:
 
-- Sides: Earth's powers and their Tending Office; human colonies along the road; the Wardens, who dug the road, and their Inheritors, who ride its great trunks; the Tenders, who have kept it as tenants for 4.3 million years. Between them run the Line Riders, the fastest people in the galaxy, and the Light Chasers, who can see the past.
+- Sides: Earth's powers and their Tending Office; human colonies along the road; the Wardens, who dug the road, and their Inheritors, who ride its great trunks; the Tenders, who have kept it as tenants for 4.3 million years. Between them run the Deep Riders, the fastest people in the galaxy, and the Light Chasers, who can see the past.
 - Prize: the road itself, and who pays to keep it open.
-- Who we follow: in each story, one person standing where history breaks: a clock technician, a mission controller, a water engineer living inside an alien village, a Light Chaser hunting the order that dropped a road, a Line Rider who rides a forbidden road into the past.
+- Who we follow: in each story, one person standing where history breaks: a clock technician, a mission controller, a water engineer living inside an alien village, a Light Chaser hunting the order that dropped a road, a Deep Rider who rides a forbidden road into the past.
 
 ## The two surface rules, and what lies under them
 
@@ -42,7 +42,7 @@ How the deeper rule is revealed, in order:
 
 ### The surface (what every player sees)
 
-By 3000, humans live on about two hundred worlds along roads that reach 20,000 light years from the Sun. Every child knows the black suit with the white line down its back: a Line Rider, who can run a trunk at ten times its speed or cut it. Riders are among the few people who choose to die for good, and, with the Warden Inheritors, the people whose single life the galaxy can check: you can count a body, but nobody can prove a piece of software was never forked. Most of them travel as copies; bodies rarely leave home. Sol is a branch town on its own spur, rerouted off the main road in 2431. The roads are run by the Water Board, on which humans hold about a fifth of the shares. Two alien peoples are part of everyday life. The Wardens are tall marsh-walkers who dug the roads and still hold the great trunks. The Tenders are four-winged flyers whose crews keep roads all over the galaxy.
+By 3000, humans live on about two hundred worlds along roads that reach 20,000 light years from the Sun. Every child knows the grey suit, the bare face behind clear glass and the one lit arm: a Deep Rider, who can run a trunk at ten times its speed or cut it. Riders are among the few people who choose to die for good, and the only pilots who fly past blue: that near the line, the ring of a stretch crashes anything that thinks on a clock, and a brain keeps no clock. Most of them travel as copies; bodies rarely leave home. Sol is a branch town on its own spur, rerouted off the main road in 2431. The roads are run by the Water Board, on which humans hold about a fifth of the shares. Two alien peoples are part of everyday life. The Wardens are tall marsh-walkers who dug the roads and still hold the great trunks. The Tenders are four-winged flyers whose crews keep roads all over the galaxy.
 
 ### One layer down (what a curious player finds)
 
@@ -56,7 +56,7 @@ Every big institution has a humbler origin than the schoolbooks give it.
 - The Charter of Shares, which ended tenancy, was won by a crime: a tilted road and its flash.
 - Sol's spur, which every human history calls a consequence of the superflare of 2431, was set up by an order nobody on the crew gave.
 - The Long Reach drop of 2738, which started the tilt that ended the Tenants' War, was foretold in a letter the Still Watch received in 2729, read and filed.
-- The Heir "landlords" humans hate are mostly board copies. The Inheritors who ride the trunks live and die in their bodies aboard them, and many despise their own boards.
+- The Old House "landlords" humans hate are mostly board copies. The Inheritors who ride the trunks live and die in their bodies aboard them, and many despise their own boards.
 
 ### Bedrock (what changes how the player sees their own world)
 
@@ -81,7 +81,7 @@ Science speeds up visibly, and each leap is owed to the one before. The big jump
 | The Reading | 2038 to 2050 | archives read by AI; old codes broken (2044); the Sweep (2041) | AI, quantum computers, the clock network |
 | The Hare Years | 2050 to 2088 | clocks on the Moon and at Mars (2050s); the source found (2058); the Ice War (2061); the thickness theory (2071); Signature Laws (2074); the Bow (2075 to 2088) | the clock network, lunar bases, cheap lasers |
 | The Line | 2088 to 2124 | first upload (2089); chips cross the Near Lane (2092); the offer (2097); envoys (2101); the storm and the Charter (2118 to 2119); the Signing War | the Bow, uploads, a solar storm |
-| The Tending | 2124 to 2200 | human pump crews (2125); the Landing (2131); first ship on the trunk (2136); Varuna (2151); the first human Line Rider (2153); the Harvest Proof (2174); the Free Thread to Alpha Centauri (2178 to 2200) | Warden teaching, cheap uploads |
+| The Tending | 2124 to 2200 | human pump crews (2125); the Landing (2131); first ship on the trunk (2136); Varuna (2151); the first human Deep Rider (2153); the Harvest Proof (2174); the Free Thread to Alpha Centauri (2178 to 2200) | Warden teaching, cheap uploads |
 | The Banks | 2200 to 2318 | thirty colonies; the Shift; the first Light Chaser (2209); fallow ground understood (2230s); first ship to the Tender home (2268); the Lane War | passage, human-owned threads |
 | The Tenancies | 2318 to 2431 | direct contracts; stored power at every pump | the Accord of Varuna |
 | The Re-dig | 2431 to 2600 | the superflare (2431); Sol's spur; human pumps a hundred times cheaper | the reroute's cost |
@@ -100,8 +100,8 @@ Each peace plants the next war.
 | The Ice War | 2061 to 2063 | Russia against the Nordic states and Canada | an ice-free Arctic, tolls, a weak America | Treaty of Tromsø: the open Arctic Settlement | It covered the Arctic, not space, so rivalry moved to the Moon. The Lunar Compact built the Bow and held the only link to the Hare. |
 | The Signing War | 2121 to 2124 | Earth's coalition against the Lunar Compact | the Compact signed the Charter alone during the storm | Treaty of Colombo: the Tending Office, quotas by state, votes by hours served | Colonies founded under the Office paid quotas without matching votes. |
 | The Lane War | 2306 to 2318 | the colonies along the trunk against the Office | tolls and quotas without a fair say | Accord of Varuna: every colony a direct tenant | Separate tenants could be played off one another. Rents rose. After the 2431 reroute, every tenant had the same grievance. |
-| The Tenants' War | 2694 to 2741 | human and Tender tenants against the Heir boards | rents, reroutes, the padded tables | Charter of Shares: the Water Board; tenancy ends; the Heirs keep their trunks and a veto on the Long Dig | The veto blocks the Reopening. |
-| The Reopening quarrel | 2960 to now | human Reopeners and some Diggers against the Heirs and the Tenders | how fast, and at what risk, to dig across the fallow ground | none yet | |
+| The Tenants' War | 2694 to 2741 | human and Tender tenants against the house boards | rents, reroutes, the padded tables | Charter of Shares: the Water Board; tenancy ends; the Old Houses keep their trunks and a veto on the Long Dig | The veto blocks the Reopening. |
+| The Reopening quarrel | 2960 to now | human Reopeners and some Diggers against the Old Houses and the Tenders | how fast, and at what risk, to dig across the fallow ground | none yet | |
 
 Wars here reach across the galaxy, but they're fought mostly by not tending. A road is only as real as the hands that keep it, so the deadliest weapon is a strike, and the worst crime is a tilted road.
 
@@ -115,15 +115,15 @@ Wars here reach across the galaxy, but they're fought mostly by not tending. A r
 
 **Mind.** Their marshes flooded on schedule, so they learned to be where the water would be before it got there. "True" means "on time". Their deepest question about any promise is "by when?" Office goes to whoever predicts correctly.
 
-**History in brief.** Paddy farmers whose first states were sluice councils. A succession crisis made office follow correct prediction and gave them "first dug, first owed". Cheap pumps gave them water boards and "untended is unowned". Slow colonies broke their Grand Board into a league. A pandemic, about 205 million years ago, made them time a dying colony's signal so closely that they found a dead river under it. They dug it out. They learned the hard way that a tilted road makes a loop. They took tenants. Their Heir party claimed descent from the old river's peoples, until their own tenants' scholars dated the ruins.
+**History in brief.** Paddy farmers whose first states were sluice councils. A succession crisis made office follow correct prediction and gave them "first dug, first owed". Cheap pumps gave them water boards and "untended is unowned". Slow colonies broke their Grand Board into a league. A pandemic, about 205 million years ago, made them time a dying colony's signal so closely that they found a dead river under it. They dug it out. They learned the hard way that a tilted road makes a loop. They took tenants. Their trunk-holding party, the Old Houses, claimed descent from the old river's peoples, until their own tenants' scholars dated the ruins.
 
 **Law.** First dug, first owed. Untended is unowned. Every road stays still.
 
-**Quarrels.** The Heirs, who hold the trunks and the old claim, and within them the riding heads, the Inheritors, against their own billing boards. The Heirs against the Diggers, who push the Long Dig and side with tenants when it helps. Both against anyone who tilts.
+**Quarrels.** The Old Houses, who hold the trunks and the old claim, and within them the riding heads, the Inheritors, against their own billing boards. The Old Houses against the Diggers, who push the Long Dig and side with tenants when it helps. Both against anyone who tilts.
 
-**An ordinary day.** A Digger board clerk at the Long Dig's front, 60 million light years out, checks the front's progress: 0.4 light years since last month, as predicted to the hour. She posts the next month's prediction, signed, as every Warden official must. She reads a Delta broadcast that left its source 1.2 billion years ago, files it, and argues by thread with an Heir cousin about whether humans should get more shares.
+**An ordinary day.** A Digger board clerk at the Long Dig's front, 60 million light years out, checks the front's progress: 0.4 light years since last month, as predicted to the hour. She posts the next month's prediction, signed, as every Warden official must. She reads a Delta broadcast that left its source 1.2 billion years ago, files it, and argues by thread with an Old House cousin about whether humans should get more shares.
 
-**What they want.** The Heirs want the trunks, the rents and the veto. The Diggers want the Long Dig to reach the Delta, and know they need tenants' pumps to get there faster.
+**What they want.** The Old Houses want the trunks, the rents and the veto. The Diggers want the Long Dig to reach the Delta, and know they need tenants' pumps to get there faster.
 
 ### The Tenders (the surface, and the stations beneath it)
 
@@ -133,13 +133,17 @@ Wars here reach across the galaxy, but they're fought mostly by not tending. A r
 
 **Mind.** "True" means "steady". Their deepest question: which way does it blow? They built stone wind roads that let flyers work upwind, and honoured the keepers of those roads long after engines made them useless. A road, to a Tender, is something you keep.
 
-**History in brief.** Wind roads, then a long peace and a slow climb to space through thick air. About 4.3 million years ago their clocks began to jump. Their star was sliding past a Warden trunk. They signed the standard tenancy, and kept it long after their star moved on, because by then the roads were their living. Their Copies Reform, meant to spare citizens the duty, made copies in stations the majority without a vote, until a station strike won them seats. The Wardens hired Tender crews everywhere. A superflare 600,000 years ago dropped their home stretch and took the head station that held their only copy of the contract. Since then the Heirs' table updates have crept up, and the Tenders couldn't prove it, until humans went into the Hare.
+**History in brief.** Wind roads, then a long peace and a slow climb to space through thick air. About 4.3 million years ago their clocks began to jump. Their star was sliding past a Warden trunk. They signed the standard tenancy, and kept it long after their star moved on, because by then the roads were their living. Their Copies Reform, meant to spare citizens the duty, made copies in stations the majority without a vote, until a station strike won them seats. The Wardens hired Tender crews everywhere. A superflare 600,000 years ago dropped their home stretch and took the head station that held their only copy of the contract. Since then the Old Houses' table updates have crept up, and the Tenders couldn't prove it, until humans went into the Hare.
 
-**Quarrels.** Station-born against originals, for four million years. The assembly against the Heirs, for 600,000. And since 2268, a new one: whether humans are allies, or the next tenants to undercut them.
+**Quarrels.** Station-born against originals, for four million years. The assembly against the Old Houses, for 600,000. And since 2268, a new one: whether humans are allies, or the next tenants to undercut them.
 
 **An ordinary day.** A station-born Tender crew chief on a stretch 3,000 light years from home wakes in her sim's twilight valley. The wind-fields need steering: a gas cloud is drifting toward the lane, and the silt is up. She spends the shift guiding the wind across the crops, which is how her pumps push back the silt. She argues by thread with a human crew two stations down about whose turn it is to cover the night. At the end of the shift she logs the silt in two books, the Board's and her own, out of a habit 600,000 years old.
 
 **What they want.** Their hours counted honestly. Their stations remembered. And, quietly, the original contract back.
+
+### The other tenants
+
+The Wardens hold about ten billion tenancies, most of them peoples humans will never meet. One more matters here. The **Singers** are a sea people of an ocean world toward the galactic centre, tenants for thirty million years, whose station sims are reefs and whose crews talk in sound. They joined the Tenants' War in 2701 and hold a seat on the Board beside humans and Tenders.
 
 ### The station villages (one layer down)
 
@@ -168,7 +172,7 @@ Simulations here grow from one fact: roads need minds to tend them, for longer t
 | Uploads | humans from 2089; Wardens and Tenders for ages | living longer, working faster, travelling by thread | are copies citizens where they run? (Settled by 2300: yes.) |
 | Station villages | every tenant people; humans from 2125 | minds must tend, and minds need a world to live in | are crews free to leave? Who pays for a crew's return to a body? |
 | Slow villages | old stations far from anywhere | to cut wages | their people forget they're stations; may anyone tell them? |
-| The Hare | a Tender station, two million years old, bought by Sol in 2431 | it tended the Sun's stretch; now it is kept out of debt and guilt | who it belongs to, and whether it can vote |
+| The Hare | a Tender station, two million years old, bought by Sol in 2431 | it tended the Sun's stretch; now it tends a short, quiet stretch of Sol's spur, kept out of debt and guilt | who it belongs to, and whether it can vote |
 | The Delta's mailbag | the Delta | not a simulation; letters from real other branches | whether any of it is true, and whether it counts as history |
 
 **"We live in a simulation."** For the people in the station villages, it's literally true, and they make up a large share of all the minds on the network. Human crews know it when they sign on. Some forget after centuries, and their children, born in the sim, may never be told. Two stories follow such people. The drama isn't "is it real?" It's who owns the village, who may tell its people what they are, and what happens to a harvest that holds a road open in real space.
@@ -179,7 +183,7 @@ Simulations here grow from one fact: roads need minds to tend them, for longer t
 
 Real effects, used as rules. None sends anything faster than light by itself. Lanes do that.
 
-1. **Tunnelling.** A lane thinned too far tunnels to a deeper state and drops. The odds rise steeply near the line, so nobody holds a lane past thirty thousand times light speed. Line Riders push a ten-metre channel ten or twenty times deeper, for minutes, and the law makes them ride what they push.
+1. **Tunnelling.** A lane thinned too far tunnels to a deeper state and drops. The odds rise steeply near the line, so nobody holds a lane past thirty thousand times light speed. Deep Riders push a ten-metre channel ten or twenty times deeper, for minutes, and the law makes them ride what they push.
 2. **A quantum key can't be copied.** Every toll seal, pump permit and tenancy contract rests on keys carried by hand. That's why the Tenders' contract was lost for good in a single flash: it couldn't be backed up.
 3. **Reading a sealed record leaves a mark.** It shows *that* someone looked, never who. The Hare's scripture, sealed jointly by Wardens and Tenders two million years ago, shows it was never opened before 2163.
 4. **Entanglement plus a thread.** Entanglement alone sends nothing. With a classical message along a thread, a quantum state can be teleported between stars at road speed.
@@ -190,12 +194,11 @@ Real effects, used as rules. None sends anything faster than light by itself. La
 
 Matter never reaches its own past. Along still roads, every trip respects one natural "now": inside a galaxy, the rest frame of its halo of dark matter, which doesn't spin. So no loop of still roads can return before it left. Pumps hover still in that frame while the galaxy's stars stream past them.
 
-Humans travel in time four ways.
+Humans travel in time three ways. Lane travel isn't one of them: a ship slides along a lane at rest inside its keel's pocket, so its clocks keep pace with home (`physics.md` Part 3 §10).
 
 1. **Living forward.** Cold sleep, pausing an upload, and near-light flight, as in Universe 4.
-2. **Riding fast.** Inside a road, a ship still obeys ordinary relativity; it just has a thousandfold less space to cross. Couriers who ride at nine-tenths of light speed inside it age less than the people at home, by a factor of two or three. It costs double tolls, because hard riding silts more.
-3. **Living slow.** Enter a slow station's sim and live a day while ten pass outside. The Harvest crew spent sixteen months in the Hare and came out thirteen years later. It's the network's commonest form of time travel, and the one that splits families.
-4. **The tilted road.** Move a stretch's pumps together, faster than its margin (about 20 km/s for a trunk), so the road carries a tilted "now", and close a loop through it. One passage goes back, a year to a few decades, before the loop drops. Both legs burn, and the still leg is usually someone else's road. The passage arrives in the past of another branch. The sender's world doesn't change. The receiver's world does. And other branches' passages land in ours.
+2. **Living slow.** Enter a slow station's sim and live a day while ten pass outside. The Harvest crew spent sixteen months in the Hare and came out thirteen years later. It's the network's commonest form of time travel, and the one that splits families.
+3. **The tilted road.** Move a stretch's pumps together, faster than its margin (about 20 km/s for a trunk), so the road carries a tilted "now", and close a loop through it. One passage goes back, a year to a few decades, before the loop drops. Both legs burn, and the still leg is usually someone else's road. The passage arrives in the past of another branch. The sender's world doesn't change. The receiver's world does. And other branches' passages land in ours.
 
 **What it does to a society.**
 
@@ -210,12 +213,12 @@ Humans travel in time four ways.
 
 | Power | Born from | Wants | Holds |
 |---|---|---|---|
-| The Water Board | the Charter of Shares (2741) | to keep the roads open and the peace | every stretch within 20,000 light years of Sol, by shares, except the Heir trunks; the trunks tenants held in 2741 |
-| The Heir boards | the Heir houses' billing offices, mostly copies | rents, their veto | the trunks' accounts; a veto on the Long Dig |
+| The Water Board | the Charter of Shares (2741) | to keep the roads open and the peace | every stretch within 20,000 light years of Sol, by shares, except the house trunks; the trunks tenants held in 2741, which have no heads and can't be lifted |
+| The house boards | the Old Houses' billing offices, mostly copies | rents, their veto | the trunks' accounts; a veto on the Long Dig |
 | The Digger boards | the Long Dig | to reach the Delta | the Long Dig's front, the Delta broadcasts |
 | The Still Watch | the Wardens' first tilt, 150 million years ago | no loops, ever | the power to close any road |
-| The Inheritors | run it, ride it (90 million years ago); the Heirs' claim after 38 million years ago | to hold their reaches still, and their boards in check | about 2,400 riding heads, one per reach of every Heir trunk; the lift, and the power to slow any sprint on their reaches |
-| The Line Riders | Cora Villanueva's run of 2153 | the open intakes, and no one's orders | about 4,000 licensed bodies in needles; the cut; free running on the Board's trunks |
+| The Inheritors | run it, ride it (90 million years ago); the Old Houses' claim after 38 million years ago | to hold their reaches still, and their boards in check | about 2,400 riding heads, one per reach of every house trunk; the lift, and the power to slow any sprint on their reaches |
+| The Deep Riders | Cora Villanueva's run of 2153 | the open intakes, and no one's orders | about 4,000 licensed bodies in needles; the cut; free running on the Board's trunks |
 | The Light Chasers | Anjali Iyer's reading of 2209 | to be where the light will be | about 2,500 swarms; readings that topple boards |
 | Sol | Earth, the Moon and the old Tending Office | to matter again; a cheaper spur | nine billion people in bodies, the Hare, the oldest human seat on the Board |
 | The colonies | the Accord of Varuna (2318) | cheaper passage, more shares | two hundred worlds, most human shares |
@@ -235,7 +238,7 @@ Humans travel in time four ways.
 - **2700, a striking station.** A Tender and a human share a night shift on a stretch held at minimum. They play a word game by thread with a station two hundred light years away, which, a century ago, they couldn't have reached without a Warden relay.
 - **2900, Shuilu.** A contractor sends a copy to a job in another star system. It works there for a month, then comes home to merge, after two more weeks lost to the light-speed legs at the landings. Bodies stay home. Her grandmother calls it lazy.
 - **Any day, the Warden home moon.** An official publishes her prediction for next month's trunk silt, to the hour, and signs it.
-- **Any day, the Hare.** A village elder leads the evening song that says how much wind each field may take. She doesn't know it's a pump schedule. The songs work.
+- **Any day, the Hare.** A village elder leads the evening song that says how much wind each field may take. She knows it's a pump schedule; her great-grandmother was told. She sings it anyway, and on Sol's spur the silt moves.
 
 ## The human question
 
@@ -259,6 +262,7 @@ Humanity, here, is something you do by keeping something. Wardens, Tenders and c
 | Pumps | alien engines, or lighthouses | machines that hold the thickness of space down around them, hovering still against the galaxy's halo | power forever; one every few light-hours | silted by stars, gas, traffic; must stay inside the margin |
 | Threads | faster-than-light radio | narrow lanes for messages and copies | about a megawatt per light year | only carry light; must be laid slowly first |
 | Roads and trunks | hyperspace highways | wide lanes at 1,000 to 30,000 times light speed | gigawatts to terawatts per light year | must avoid stars; tolls by the tonne |
+| Keels | engines | a small pump in every hull that thins a pocket at the bow and lets it relax at the stern, so the pocket slides along the lane with the ship at rest inside | silt, paid as toll by the tonne | grips only in a lane; minutes outside one, from stored power |
 | Spurs and landings | ports | short lanes to a point far out from a star | expensive: stars silt hard | ships cover the last leg at sublight, in weeks to months |
 | Station sims | games, or prisons | worlds in which tending looks like farming, run for crews | the computing of the station | crews forget; slow ones forget faster |
 | Slow stations | time machines, to the young | sims run at a tenth of real time to cut wages | outside years | forward only |
@@ -320,10 +324,10 @@ What's new at the root: faster-than-light travel as farming. It must be dug slow
 | The Charter (2119) | Bakr, mother of the Charter (Moon); Bakr the thief (Earth) | the envoys had argued for signing for nine years; Bakr chose the day | each side |
 | Votes by hours (2124) | the first government of the workers | a dodge so rich states could buy their quotas | the rich states |
 | The Harvest Proof (2174) | the Office's audit | the Tenders' second log and one slow village | the Office |
-| Varuna (2318) | a revolution | a move from one landlord to many | colonial pride; the Heirs |
-| The reroute (2431) | the flare's fault | an order nobody on the crew gave: the Office's director begged for a harder push, and an Heir official sent it knowing a drop would suit his board | the Heirs and the Office |
+| Varuna (2318) | a revolution | a move from one landlord to many | colonial pride; the Old Houses |
+| The reroute (2431) | the flare's fault | an order nobody on the crew gave: the Office's director begged for a harder push, and a house official sent it knowing a drop would suit his board | the Old Houses and the Office |
 | The Long Reach drop (2738) | nobody could have known | the Still Watch had a warning in 2729, read it and filed it | the Watch |
-| The Charter of Shares (2741) | won by negotiation | won by the flash of a tilted road and the Heir trunk it burned | the Board |
+| The Charter of Shares (2741) | won by negotiation | won by the flash of a tilted road and the house trunk it burned | the Board |
 | The fast flu (2847) | a colony's carelessness | a market every world traded with | every other world |
 
 ## Rumours left by the dice
@@ -338,7 +342,7 @@ Each dice roll left losing options behind. In the world they live on as things s
 - **The supernova seen twice.** A stock plot of 2050s fiction.
 - **The cosmic-ray line.** Half true: the hotspot is a pool of the old river.
 - **The 2066 hoax.** A student faked a probe's fast radio link. Two years later the real thing turned out stranger.
-- **The Wardens are the river's heirs.** The Heirs' founding story. Disproved 38 million years ago; still taught to Heir children as "poetic truth".
+- **The Wardens are the river's heirs.** The Old Houses' founding story. Disproved 38 million years ago; still taught to Old House children as "poetic truth".
 - **The Wardens are machines.** A Tender heresy. They're tall marsh-walkers, mostly copies.
 - **Desert diggers.** For a century after 2097, human artists drew the Wardens as desert canal-builders. They come from a marsh.
 - **The returning farmers.** A human hope that the Delta is coming to rescue us. Its front is a billion years away, and it isn't coming for us.

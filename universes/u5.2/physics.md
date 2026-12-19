@@ -85,7 +85,9 @@ When a stretch tips, it **drops**. The energy stored in its walls flashes out at
 
 The dice decided how bad a drop is (step `u5.2-the-line`). **A drop is local and heals.** It doesn't eat the universe. It ends a stretch of road and makes a flash that people in other galaxies can see.
 
-**Running drops.** There is one way a drop spreads. A drop's flash shakes the field on either side of it. A stretch at ordinary depth shrugs that off. A stretch already pushed near the line, as a lifted trunk is (§9), may tip from the shake, and its own flash shakes the next. Each tip takes seconds to a minute while the shake builds, so the front of a running drop moves at a few hundredths to a tenth of the lifted road's own speed. News of it, carried by the flash along the live road ahead, outruns it by ten times or more. That gap is what makes a **backburn** possible: someone gets ahead of the front and drops a short gap on purpose, which the front can't jump, because a dead stretch has nothing left to tip. On ordinary roads a drop stays where it is.
+**Running drops.** There is one way a drop spreads. A drop's flash shakes the field on either side of it. A stretch at ordinary depth shrugs that off. A stretch already pushed near the line, as a lifted trunk is (§9), may tip from the shake if it was already ringing hard (§9, the ring). Once two or three have gone, their shakes pile up, flash on flash, and the front feeds itself. Each tip takes seconds to a minute while the shake builds, so the front moves at a few hundredths to a tenth of the lifted road's own speed. News of it, carried by the flash along the live road ahead, outruns it by ten times or more. On ordinary roads a drop stays where it is.
+
+**A lift can't be let down fast.** A lifted stretch stores energy in its walls. Eased down over days, the energy bleeds off as the pumps relax. Let down in minutes, it comes out as a shake, and the shake tips the stretch it came from. So nobody can undo a lift ahead of a running front. The only fast way to stop one is a **backburn**: get ahead of the front, where the ring is quiet, and drop a short gap on purpose. A single cut is one flash, not a pile-up, so it seldom tips its quiet neighbours, and the front can't jump the gap, because a dead stretch has nothing left to tip. Seldom isn't never. A backburn cut where the ring is loud can start a second front, which is why reading the ring is the whole skill.
 
 ### 8. One "now", unless you tilt the road
 
@@ -103,7 +105,7 @@ The margin shapes every network. Trunks can't move, so they hover. Roads and thr
 
 The same margin caps how deep a stretch can be pushed for a moment: **as deep as it's still**. A stretch run at 300,000 times light needs its pumps still to about 2 km/s; the record, 610,000, needed them under 1. A stretch whose pumps drift at 20 km/s, which is legal on a trunk, can't go past ordinary trunk speed at all. Roads that ride with their stars can't be pushed past their rating.
 
-**Small pockets.** Anything that carries its own thinning moves its own "now". A needle's keel (§9) holds a pocket a few tens of metres long round a ship moving at most of the local light speed. Its tilt reaches back about a ten-millionth of a second, far too little to pass anything, and the pile-up below drops it within a second. The Still Watch ignores pockets under a kilometre long: they can't send anything back and burn nothing but themselves.
+**Small pockets.** Anything that carries its own thinning moves its own "now". Every ship's keel (§10) holds a pocket a few tens of metres long and slides it along the lane at up to the local light speed. Its tilt reaches back about a ten-millionth of a second, far too little to pass anything, and the pile-up below drops it within a second. The Still Watch ignores pockets under a kilometre long: they can't send anything back and burn nothing but themselves.
 
 Such a loop never lasts. As it closes, quantum fluctuations of the vacuum pile up along it, the way Stephen Hawking guessed they must in any time machine (Hawking, Physical Review D 46, 603, 1992). The pile-up drops the whole loop, both legs, and the still leg is almost always someone else's road. If the loop reaches back less than about a year, the pile-up wins and nothing gets through: just a flash. Longer loops let one passage through before they drop: a message, or a small ship.
 
@@ -115,7 +117,7 @@ So: **you can send one warning to the past, once, and it goes to someone else's 
 
 ### 9. Needles: pushing a channel deeper, never longer
 
-A narrow channel inside a lane can be pushed much deeper than the lane for a short time. A channel ten metres wide stores little energy, so it can be held far nearer the line than a trunk's hundred-kilometre core. This is what the Line Riders do (`classes.md`).
+A narrow channel inside a lane can be pushed much deeper than the lane for a short time. A channel ten metres wide stores little energy, so it can be held far nearer the line than a trunk's hundred-kilometre core. This is what the Deep Riders do (`classes.md`).
 
 The rule that governs it is the first hard rule in small. **A pump only deepens when the order to deepen reaches it, and that order travels no faster than the lane it's in.** A needle's power beam, its lance, moves at the speed of the channel ahead of it. So a needle can push a lit channel deeper, but it can never make the channel longer. The length has to be lit, ahead of time, by a signal that went first. There are four ways.
 
@@ -126,9 +128,21 @@ The rule that governs it is the first hard rule in small. **A pump only deepens 
 
 **Ratings.** A trunk is held at up to 30,000 times light. Stations may light a needle channel to about 300,000 on a call or a licensed request, for up to two days. Past that, toward the line, is "violet", and only a Rider on the stretch may push it there: run it, ride it. The odds of tunnelling rise with depth, width and time, so violet lasts minutes.
 
-**The keel.** A needle carries a small pump that fires only when the stretch around it drops. It holds a pocket round the hull while the flash goes past, then the pocket collapses in a small flash of its own (§8, small pockets). The ship is left in natural space, light-hours from a live pump: **put out**.
+**The ring.** Every pump stroke nudges nearby clocks (§3). Near the line the nudges get violent and short: inside a channel run violet, clock rates differ by parts in a thousand across a few millimetres, for billionths of a second at a time. A computer is billions of parts that must agree on one beat to within trillionths of a second. In violet ring they fall out of step and crash. A brain keeps no beat. Its chemistry works in thousandths of a second and never notices. So past blue, nothing that thinks on a clock can fly: not a machine pilot, not a mind uploaded into the needle, not a dead needle's orders. A machine slow and loose enough to survive would think at a brain's pace and have to learn the line by feel for years, which is building a person the hard way. The Wardens built a few such "slow pilots" eighty million years ago; they flew no better than a middling runner and cost a station each. The ring falls away within metres of the channel, so stations and passing ships ride it out.
 
-**The cut.** Feed one pump past the line on purpose, and its stretch drops: a short gap for a backburn, or a road cut behind you.
+**The keel.** Every ship carries one (§10). A needle's also has a store that fires when the stretch around it drops: it holds the pocket round the hull while the flash goes past, then the pocket collapses in a small flash of its own (§8, small pockets). The ship is left at rest in natural space, light-hours from a live pump: **put out**. A full store can also slide a needle a few light-minutes through natural space; a spent one can't.
+
+**The cut.** Feed one pump past the line on purpose. Its own core tips first, a second ahead of the rest, in a small flash; then its whole stretch drops in a big one. That is a short gap for a backburn, or a road cut behind you. A cut is the deepest push there is, so run it, ride it applies: whoever cuts must be on the stretch.
+
+### 10. Ships slide; they don't push
+
+A ship can't cross a trunk by pushing itself. Varuna in four days means close to light speed inside the lane. A 10,000-tonne freighter at nine-tenths of light speed would carry about 10^24 joules, more than the tilt of 2738, and reaching it in hours would crush anyone aboard.
+
+So ships ride the lane itself. Real seed: in 1994 Miguel Alcubierre described a bubble that thins space ahead of a ship and lets it thicken behind, so the bubble moves and the ship inside sits still (Alcubierre, Classical and Quantum Gravity 11, L73, 1994). His bubble needed negative energy. A pump's thinning is exactly that: vacuum below its natural energy. The **keel** is a small pump in the hull that holds a pocket a few tens of metres long, a little thinner at the bow than the lane around it, and lets it relax at the stern. The pocket slides along the lane, and the ship rides inside it in free fall, feeling nothing. The ship gains no speed of its own, so there is no kinetic energy to pay and nothing to brake. When the pocket stops, the ship is at rest.
+
+Three limits keep this honest. The pocket can't slide faster than light crosses the lane, because the keel's own field moves no faster. It can't make the lane any faster: a 40-metre pocket shortens 40 metres. And it only grips space that is already thin. In natural space a keel's pocket costs as much as lighting a new lane, so it works there only for minutes, from stored power. Laying fleets still fly on sails at a fifth of light speed. The first hard rule holds.
+
+The cost is silt. A sliding pocket stirs the thickness around it, more for a heavier hull, and the pumps must push that back. That is what the toll per tonne pays.
 
 ---
 
@@ -155,7 +169,7 @@ What the speeds mean:
 
 Three more costs:
 
-1. **Traffic silts.** Every tonne that moves along a lane stirs the thickness and adds to tending. A message adds almost nothing. A ship adds a lot. So tolls are charged per tonne per light year. Minds travel as copies over threads; bodies travel rarely.
+1. **Traffic silts.** Every tonne that slides along a lane stirs the thickness and adds to tending (§10). A message adds almost nothing. A ship adds a lot: about ten gigajoules of extra tending per tonne per light year, a thousandth of a second of a trunk light year's upkeep. So tolls are charged per tonne per light year. A one-tonne body berth to Varuna costs about 3 × 10^12 joules of tending, what a 2026 town of a thousand people uses in a fortnight: years of wages for most people in 2250. Minds travel as copies over threads; bodies travel rarely.
 2. **Stars silt.** A star drifting toward a lane raises the tending load on the nearest stretch. A star within half a light year of a trunk can raise its stretch's load by a tenth or more.
 3. **Laying is slow, and its price is time.** A new lane is laid by a fleet moving at about a fifth to a third of light speed. It drops seeds, not finished machines: a folded pump, a few kilograms for a thread or a few tonnes for a road, with a magnetic sail that brakes for free on the thin gas between stars (a real idea). Braking is strong at high speed and weak at low speed, so the last few hundred kilometres a second take years. Each seed lights when it's still enough. The cost is the energy to launch the seeds: for a thread to Alpha Centauri, about a quarter of a year of all human energy use in 2178. A road costs a thousand times more and takes three to five centuries per hundred light years. Trunks aren't laid; they're deepened from roads, with big pumps shipped down the road once it's lit.
 
@@ -287,12 +301,11 @@ Each column is one level of understanding. Each level thinks the one before it w
 
 ## Part 10: time travel under this theory
 
-Four kinds, from the ordinary to the forbidden.
+Three kinds, from the ordinary to the forbidden.
 
-1. **Living forward.** Real relativity, cold sleep and pausing a mind, as in Universe 4. Unchanged.
-2. **Riding fast.** Inside a road, a ship still moves under ordinary relativity; it just has less space to cross. A courier who rides at nine-tenths of light speed inside the lane ages less than the people at home, by a factor of two or three. Limit: the faster the ride, the more it silts, so hard riders pay double tolls.
-3. **Living slow.** A pump station's sim can run slower than real time. It saves little power. It saves wages: crews are paid for the hours they live, while the owner is credited for the hours the pump runs. Copies inside live one day while ten pass outside. Coming out of a slow station is a jump forward, years at a time. Limit: it's only forward, and the people outside go on without you.
-4. **The tilted loop.** One passage into the past of another branch, up to a few decades back, before the loop drops. Limit: it doesn't change the sender's world, it destroys the road, and it is the gravest crime in every network.
+1. **Living forward.** Real relativity, cold sleep and pausing a mind, as in Universe 4. Unchanged. Lane travel adds none of it: a ship slides in its keel's pocket at rest (Part 3 §10), so its clocks keep pace with home.
+2. **Living slow.** A pump station's sim can run slower than real time. It saves little power. It saves wages: crews are paid for the hours they live, while the owner is credited for the hours the pump runs. Copies inside live one day while ten pass outside. Coming out of a slow station is a jump forward, years at a time. Limit: it's only forward, and the people outside go on without you.
+3. **The tilted loop.** One passage into the past of another branch, up to a few decades back, before the loop drops. Limit: it doesn't change the sender's world, it destroys the road, and it is the gravest crime in every network.
 
 The ban that covers everything: matter and messages never reach their own past. The loop reaches someone else's.
 
