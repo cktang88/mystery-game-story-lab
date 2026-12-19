@@ -155,7 +155,7 @@ The Islanders live on option (a): a super-Earth of 1.5 g around an orange dwarf,
 
 **Shock: a leap in communication.** Mirror and smoke chains, then drum-and-call relays across the water, let a message cross an island chain in hours.
 
-**Moves.** Island states join into federations. A message can now be checked against a rival's copy the same day, so the double record speeds up instead of slowing trade. The keeper guilds become the most powerful groups on the planet.
+**Moves.** Island states join into federations. A message can now be checked against a rival's copy the same day, so the double record speeds up instead of slowing trade. The keeper guilds become the strongest groups on the planet.
 
 **Residue.** The Matched Councils: federations ruled by pairs of rival keepers, each holding half the record. Politics is two parties by design. A ruler alone is a frightening idea.
 
@@ -393,7 +393,7 @@ Then, in 2171, the Lunar far-side array, built in the radio-quiet shadow of the 
 
 **Dice: who holds the signal?** Options written before the roll (step `H7-who-holds-the-signal`): (a) the Lunar Compact keeps it secret for years; (b) the Compact announces it at once; (c) an Earth state learns first through a spy; (d) the private firm that runs the array claims it as property. The dice chose (c).
 
-In 2174, Rhea Vashisht, an Indian-born data engineer on the array, copies the raw data to a drive and sends it to New Delhi. India publishes all of it to the world. Her motive is plain: her family lives in a city on the Ganges plain that the Compact's power prices are bleeding dry, and she doesn't believe the Moon should own the sky.
+In 2174, Rhea Vashisht, an Indian-born data engineer on the array, copies the raw data to a drive and sends it to New Delhi. India publishes all of it to the world. Her motive is plain: her family lives in a city on the Ganges plain that the Compact's power prices are bleeding dry, and she doesn't believe the Moon should own the sky. She was not the only risk. Over two hundred staff knew, and Earth's agencies were already sniffing; the secret had months left at most. She chose the day.
 
 **Residue.** The Islander package, now everyone's. Since it's ordinary data, every lab can copy it. What nobody can copy is the ability to answer, which needs a giant laser and a clear sky. Those exist only off Earth. The Compact jails Vashisht. Earth makes her a hero. The losing options live on as things people believe: many still say the Compact had the signal for decades before the leak.
 

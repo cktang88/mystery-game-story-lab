@@ -40,7 +40,7 @@ Every big institution has a humbler origin than the one in the schoolbooks.
 
 ### Bedrock (what changes how the player sees their own world)
 
-1. **The sky was never silent.** Islander packages have swept past Earth about every 300 years since 700 BCE. One passed while Rome was a village. Humanity was deaf, not alone.
+1. **The sky was never silent.** Islander packages have swept past Earth about every 300 years since 700 BCE. One passed while Rome was a village. Nobody on Earth had a receiver big enough to notice.
 2. **The oldest minds in the galaxy are asleep.** The Night People paused almost their whole civilisation, waiting for the universe to cool, because thinking will be cheaper then. This is a real hypothesis (Sandberg, Armstrong and Ćirković, 2017). The galaxy looks empty for the same reason a city looks empty at 3am.
 3. **The Night People humanity trusted for twelve centuries were the losers.** Their copy came from a faction that lost a war around 2500 BCE and didn't know it, because its message left before the end.
 4. **Your century survives best in an alien computer.** A superflare in 2231 wiped much of Earth's stored data. The best surviving copy of the 21st century is the one humanity beamed to the Islanders in 2199, and the Islanders' reconstruction of it is more complete than anything left at Sol.
@@ -90,7 +90,7 @@ Each peace plants the next war.
 
 **World.** A small rocky planet, 0.6 g, around an old orange dwarf, 1,100 light years from Earth. It turns so slowly that each night lasts about eight Earth days and freezes the surface.
 
-**Bodies.** Descended from gliders: light bones, skin flaps between four limbs, very large eyes for the long dusk, fat stores along the spine. In low gravity, gliding is cheap. They are graceful and odd, never near-human. Almost none have bodies now.
+**Bodies.** Descended from gliders: light bones, skin flaps between four limbs, huge eyes for the long dusk, fat stores along the spine. In low gravity, gliding is cheap. They are graceful and odd, never near-human. Almost none have bodies now.
 
 **Mind.** Their animals stopped every night, so their lives were strings of wakings. They expect to arrive late and wake to change. They wrote early, to leave notes for their waking selves. Their deepest question about anyone: who kept watch while I slept?
 
