@@ -38,6 +38,12 @@ Constraints from the project owner, in priority order.
   - far better alien civilisations: truly alien minds with their own history, politics and quarrels, neither humans in masks nor monsters.
 - These pillars must grow from the root like everything else, so the player still learns one rule and watches its consequences unfold (see "Simple to understand").
 
+## Plausible, never weird for its own sake (owner, December 2026)
+
+- The owner found Universes 1 to 3 contrived: details "weird for the sake of being weird", decisions that don't feel real or plausible. Every world must grow the way real worlds and civilisations grow: from geography, resources and incentives, through accidents, shocks and compromise, leaving vestiges and wrong history books behind.
+- Every important detail passes the test suite in `process/PLAUSIBILITY.md` (real analogue, who gains and who pays, second-order effects, decay, many hands, numbers, one departure, an ordinary Tuesday).
+- It should not feel alien. It should make people feel how naive their own view of the world was, the way learning about deep time or the size of the universe does.
+
 ## Deeply human (owner, December 2026)
 
 - Super deep, wild and glorious, but built on the story principles that make people care: a person we know, what they want, what it costs them, choices under pressure. See `research/REPORT.md` and `research/notes/alien_civilisations_and_staying_human.md`.
