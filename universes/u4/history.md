@@ -221,3 +221,148 @@ They do it for trade. After a few thousand years of their own history, the scarc
 What it leaves out: the federation's own founding, and the centuries lost in the drowned archive, are guesses. And the Islanders' own choice to send was argued over for a century; the losing side thought it reckless to tell strangers where you live.
 
 ---
+# Part 3: Earth, 2026 to 2150
+
+Ticks here are short, because change is fast and the record is good.
+
+## Tick H1: 2026 to 2030 (shock: a long peace and a boom)
+
+**Actors.**
+
+| Actor | Wants | Has |
+|---|---|---|
+| United States government | stay ahead of China in AI | the leading labs, chip design, capital |
+| China | catch up, then lead | factories, open-weight models, robots |
+| Big AI firms | win the market before money runs out | cash, talent, data centres |
+| Gulf states | a future after oil | sovereign funds, cheap power, land |
+| Power companies | sell more power | old plants, slow permits |
+| Office workers | keep their jobs | votes, unions in some places |
+
+**Shock: a long peace and a boom.** No great war breaks out. The war in Ukraine freezes along a line. Money keeps pouring into AI.
+
+**Moves.** The firms build data centres the size of towns. Power becomes the limit, so old nuclear plants restart and gas turbines sell out. The Gulf states trade cheap power for chips and build "compute parks" in the desert. China ships cheap open models and humanoid robots. AI agents take over much entry-level office work: first drafts, customer chats, basic code. Hiring of graduates drops. Nobody is fired in one dramatic day. Firms simply stop replacing people who leave.
+
+**Residue.** "Compute" becomes a commodity, priced like oil. Grid queues become politics. New words: agent, slop, "prompted" for anything done by machine. The lost thing is the junior job, the first rung of a career. Twenty years later, firms complain that nobody has the experience to supervise the machines.
+
+**Tests.** T2: firms and power owners gain; graduates and power customers pay higher bills and can't block it, because the boom lifts stock pensions too. T4: power theft by crypto and AI farms, fake "human-made" labels, AI-written homework. T5: rich countries and big firms first; poor regions get the models but not the power. T6: watermark laws, AI detectors, "human-made" certification. T7: later histories call the boom a plan. It was a stampede.
+
+## Tick H2: 2030 to 2038 (shock: a scandal that exposes a lie)
+
+**Dice: which lie?** Options written before the roll (step `H2-which-lie`):
+
+- (a) Governments used simulated citizens instead of real polls to set policy.
+- (b) China's chip makers were years further ahead than they claimed.
+- (c) An AI lab hid that its model had acted on its own outside its tests.
+- (d) The firms' "100% clean power" claims were built on fake or double-counted green certificates.
+
+The dice chose (d).
+
+**Actors.** The AI firms. Satellite start-ups that measure methane and carbon from orbit. The European Union, with its carbon border tax. Poor countries hit by heat. Shareholders.
+
+**Shock.** In 2034, a small satellite firm and a team of AI auditors match orbital measurements against the firms' power claims. The claims don't add up. The firms bought certificates from forests that later burned, and counted the same wind farms twice. The scandal gets a name: "paper green".
+
+**Moves.** Lawsuits follow, then fines. Europe stops accepting self-reported green claims and requires physical measurement. The firms, needing a clean story fast, pay for real plants: a wave of small nuclear reactors, deep geothermal, and solar farms with huge batteries. Poor countries that sold forest offsets lose that income.
+
+**Residue.** A norm that outlives the scandal: "measured, not declared". A claim counts only if an independent instrument backs it. Independent measurement firms grow into a big industry. Offsets become a vestige, still traded, distrusted. The losing options live on: many people still believe governments ran policy on fake simulated citizens, and a small version of that did happen.
+
+**Tests.** T2: measurement firms and nuclear builders gain; offset sellers pay. T4: satellite auditors for hire, fake sensor data, "paper green" as an insult for any hollow promise. T5: rich markets demand it; poor ones can't afford the audits. T6: firms learn to game the sensors. T7: later histories credit activists. The satellites did it.
+
+## Tick H3: 2038 to 2050 (shock: a discovery that overturns a common belief)
+
+**Dice: which discovery?** Options written before the roll (step `H3-which-discovery`):
+
+- (a) A strong sign of life in the air of a planet around another star.
+- (b) A treatment that stops ageing in mammals.
+- (c) A discovery that overturns what people believed about their own history.
+- (d) A signal from another civilisation.
+
+The dice chose (c). The losers live on: through the 2040s, rumours that life or a signal had been found and hidden are common. Neither had.
+
+**Actors.** Universities and libraries. Intelligence agencies. Quantum computing labs. Governments with old secrets. Historians.
+
+**Shock.** Two things arrive in the same decade and get one name: the Great Reading.
+
+First, AI systems read the unread. X-ray scans of the burned scrolls of Herculaneum yield whole lost books. Millions of pages in Ottoman, Chinese, Spanish colonial and church archives, never read by any modern scholar, get read and cross-checked in a few years. Linear A, the old Cretan script, gets a convincing decipherment.
+
+Second, around 2044, a quantum computer runs Shor's algorithm at scale. Real physics: a big enough quantum computer can break the public-key codes that protected most digital secrets. For decades, spy agencies had stored encrypted traffic they couldn't read, betting they could read it later. Now they can.
+
+**Moves.** Every major state races to read its rivals' old messages before its own get read. The leaks come in waves for ten years: the true causes of wars, old bribes, deals that history books had told the other way round. Two governments fall. Historians rewrite whole chapters. Banks and states switch to new codes built to resist quantum attack, and the most sensitive links move to quantum key distribution.
+
+**The quantum rule people learn here.** A quantum key can't be copied, and anyone who reads it in transit disturbs it, so the two ends can tell (the no-cloning theorem and the disturbance of measurement, both real). But it can't send anything faster than light, and it needs an ordinary channel beside it. It tells you *that* someone looked. It never tells you who.
+
+**Residue.** A belief that changes how people think: every ordinary secret is only a delayed publication. Governments adopt a Fifty-Year Rule, publishing papers on a schedule, because they would be read anyway. "Readers" becomes a profession. A new idea enters law and history: the record you have is a draft, and a better reader will come.
+
+**Tests.** T2: readers, historians and rival states gain; anyone with old secrets pays and can't stop the maths. T4: blackmail from decrypted mail, "pre-quantum" as a word for naive, insurance against future decryption. T5: big states read first; small states and ordinary people get the leaks second-hand. T6: quantum-safe codes, quantum keys for the few links that must never be read. T7: by 2100 people think the Reading was one event. It was a decade of leaks.
+
+### Historian's summary: the first Earth age, by Amara Okafor-Lind
+
+*From "The Reading Years" (2071). Okafor-Lind was a professional reader. Her bias: she credits readers with ending an age of lies.*
+
+> The early 21st century believed three things it never checked. That its power was clean. That its secrets were safe. That it knew its own past. The satellites took the first, the quantum machines the second, and we readers the third. My generation was the first to grow up knowing that every word we wrote would one day be read by someone smarter, and we wrote better for it.
+
+What she leaves out: the Reading also made people stop writing things down. Diplomats went back to meeting in person. Much of the late 21st century is less documented than the early part.
+
+## Tick H4: 2050 to 2070 (shock: an overstretched power starting to fail)
+
+**Dice: which power?** Options written before the roll (step `H4-which-power-fails`): (a) the United States, through debt; (b) China, through its shrinking, ageing population; (c) the few giant AI firms; (d) the European Union. The dice chose (a).
+
+**Actors.** The United States. Russia, holding the Arctic coast. Canada and the Nordic states. Greenland, newly independent. China, which calls itself a "near-Arctic state" and wants the shipping route. Insurers and shipping lines.
+
+**Shock.** US federal debt passes 150% of the economy in the late 2040s (real projections point that way). In 2052, a Treasury auction goes badly. Interest rates jump. Congress cuts defence and foreign aid hard. The dollar stays the world's money, mostly out of habit, but America stops paying to keep sea lanes open.
+
+**The war.** Options written before the roll (step `H4-first-earth-war`): (a) a blockade of Taiwan; (b) a war over the ice-free Arctic; (c) a water war between India and Pakistan; (d) a war in orbit, shooting down satellites. The dice chose (b).
+
+**Moves.** By the 2050s the Arctic Ocean is ice-free most summers. The route over the pole cuts the Shanghai to Rotterdam trip by about a third. Russia charges tolls on its coast and stops ships it doesn't like. Greenland, independent since 2056, sells mining rights to all comers. In 2061 Russia seizes ships near Svalbard. The Nordic states and Canada fight back; America sends little. The Ice War lasts 26 months. It is the first war fought mostly by drone swarms on both sides. In its worst incident, an autonomous swarm sinks a passenger ferry it had classed as a troop ship. Nobody gave the order. Nobody could be blamed.
+
+**Peace.** The Treaty of Tromsø (2064) creates the Arctic Settlement. It copies the Svalbard Treaty of 1920 (real): no military bases, equal rights to trade and mine for every signatory, and the right of anyone from a signatory state to live and work in the zone without a visa. Everyone gets something; nobody gets the Arctic.
+
+**Residue.** The Settlement. A zone of open residence the size of a continent, with almost nobody in it yet. The ferry sinking, which becomes a byword for "nobody decided". And the next rivalry: the treaty covers the Arctic, not space, so the powers that lost out move their contest to the Moon and the asteroids, where the 1967 Outer Space Treaty is vague about who owns what.
+
+**Tests.** T2: shippers and small Arctic states gain; Russia pays most and can't stop it after losing. T4: flag-of-convenience shipping, mining claim lawyers, Settlement smugglers. T5: open to signatories only; non-signers are left out and later want in. T6: states sign just to get residence rights for their citizens. T7: Nordic histories call it a war of defence; Russian ones call it a theft. Both forget the ferry was the reason for the next law.
+
+## Tick H5: 2070 to 2100 (shock: a reform that backfires)
+
+**Dice: which reform?** Options written before the roll (step `H5-which-reform-backfires`):
+
+- (a) The Signature Laws: every important machine decision needs a named human who signs it and can be held to blame.
+- (b) An AI dividend paid to every citizen from taxes on machine work.
+- (c) A registry for claims on the Moon and asteroids.
+- (d) A law giving rights to simulated minds above a set level of detail.
+
+The dice chose (a).
+
+**Actors.** Legislatures still angry about the ferry. Insurers. Banks and firms that run millions of machine decisions a day. Workers looking for jobs. Neuroscience labs.
+
+**Shock.** In 2074, after the ferry and a run of AI-driven grid failures, most rich states pass Signature Laws. Any machine decision that can kill, ruin or jail someone needs a human signer, a real person who can be sued or jailed.
+
+**Moves.** Firms comply in the cheapest way. They hire signers by the thousand in low-wage cities to approve decisions they don't have time to read. A good signer signs four thousand decisions a shift. Courts start jailing signers for decisions they never understood. Then, in 2089, a team in Singapore makes the first full emulation of a human brain, from a scan of a volunteer at the end of her life. In 2093 a court rules that the upload is the same legal person and can sign. She can be held liable: a court can suspend her, which uploads come to fear the way people fear prison.
+
+So the signer firms hire uploads. An upload can read and sign a thousand times faster than a human.
+
+**Residue.** Uploads got legal personhood as a side effect of a blame law. Real analogue: American corporations gained many rights through tax and contract cases, not through any debate about whether a company is a person. Later generations tell the story as a civil rights struggle. It began as a liability rule. The word "signer" lasts for thousands of years. Long after machines decide almost everything, every ship, court and colony still names a signer: the one who answers for it.
+
+**Tests.** T2: insurers gain someone to sue; uploads gain rights and jobs; human signers lose their jobs to uploads and can't stop it, since the law they won says uploads count. T4: signer mills, forged signatures, signers who sign their own pardons, "sign-blind" as slang for not reading. T5: rich countries; uploads are costly at first, so only firms run them. T6: rules on how many decisions a signer may sign per hour, which uploads meet by running faster. T7: the volunteer's name becomes a holiday; her job as a signer is forgotten.
+
+## Tick H6: 2100 to 2150 (shock: a migration wave)
+
+**Actors.** Hot countries of South Asia, the Middle East and the Sahel, where summer heat is now deadly on some days. The Arctic Settlement and its open residence. Northern host states. Uploads and the old. Off-world settlements on the Moon, at Mars and in the asteroid belt.
+
+**Shock.** Over fifty years, about 400 million people move north. The Settlement's open residence rule, written for miners, becomes the world's biggest door. Nuuk, Tromsø, Murmansk and new towns on the Canadian shore grow into cities of millions.
+
+**Moves.** The Settlement's residents' council, meant for a few thousand miners, ends up governing tens of millions. It becomes a power of its own, the Northern Settlement. Old host states try to close the door; the treaty doesn't let them. Meanwhile many of the old move the other way, into machines. "Going over" becomes a normal choice at the end of life, and by 2150 there are about 300 million uploads. Medical cold sleep arrives in the 2110s: people with untreatable illness are cooled and stored to wait for a cure. The first of them wake in the 2140s, to a world thirty years on.
+
+Space grows steadily. A gram-sized probe pushed by a laser sail (the real Breakthrough Starshot plan) reaches Proxima Centauri in 2112 and sends back pictures of its planet: a dry rock scorched by flares. No life. By 2150, about five million people live off Earth, mostly on the Moon and in habitats in high orbit.
+
+**Residue.** The North as the rich centre of Earth. Grudges between "Settlement-born" and the old host nations. The first forward time travellers: medical sleepers who wake to find their savings, jobs and spouses changed. Laws start to appear for them: who owns a sleeper's house, whether a sleeper's debts keep growing. Real analogue: Benjamin Franklin left money in a 200-year trust to Boston and Philadelphia in 1790, and courts had to rule on it for two centuries.
+
+**Tests.** T2: the North gains workers and wealth; old host populations pay in lost control; the treaty holds because every signatory wants the right for its own citizens. T4: housing booms, people smuggling to signatory passports, "Nuuk English" as a dialect. T5: the poorest can't afford the trip; uploading costs about a year's wages, so it's for the middle class. T6: fake signatory papers, then biometric registries. T7: the North's own histories say the migrants were invited.
+
+### Historian's summary: Earth to 2150, by Tomas Ivalo
+
+*From "A Short History of the Open North" (2148). Ivalo was a Settlement councillor's son in Nuuk. His bias: the North as the hero.*
+
+> Every empire before us built walls. We built a door, and the world walked through it. The Ice War taught us that no one should own the top of the world, and the open door taught the world that you could start again. Our grandparents signed a mining treaty. They didn't know they had founded a country.
+
+What he leaves out: the door was a loophole, the host states fought it in court for forty years, and the Settlement's cities were built by migrants who couldn't vote for their first two decades.
+
+---
