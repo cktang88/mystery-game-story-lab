@@ -481,7 +481,7 @@ What he leaves out: Lagrange Hall. The Builders' own logs for May 2168 are among
 
 **Shock.** In 2409 the Compact repudiates the rest of the Array Bond as an **odious debt**, one signed by a government that didn't freely represent its people. Real analogue: the doctrine of odious debt, set out by Alexander Sack in 1927 and argued over ever since.
 
-**Moves.** The vote takes effect at the next payment date, in 2412. Sol spends three years asking its people on Broker machines to come home. Most refuse: their jobs are there. The few who move make the biggest traffic spike in centuries, and Ear House clerks at Archer count it. Three weeks before the payment date the Old Houses move first.
+**Moves.** The vote takes effect at the next payment date, in 2412. Sol spends three years asking its people on Broker machines to come home. Most refuse: their jobs are there. The few who move make the biggest traffic spike in centuries, and Ear House clerks at Archer count it. Three weeks before the payment date the Old Houses move first, calling the vote itself a default. Whether they moved early is argued at the bench for fifty years.
 
 In 2412 the Brokers reply under the Bond's own terms, which pledged "all assets of the people of the third planet abroad". They pause 600 million human copies running on Broker machines and hold them as collateral. They don't delete them. By their law they've seized assets. By the Guest Law, which every member signed, they've taken hostages. The Guests, who wrote that law and have their own debt grudge, side with Sol.
 
