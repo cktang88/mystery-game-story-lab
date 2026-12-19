@@ -511,7 +511,7 @@ Ticks grow to centuries and millennia.
 
 **Shock: an overstretched power starts to fail.** The trustees run Sol's economy for their own benefit, and Sol slows. Colonies stop routing trade through Sol. Then, in 3390, a beam arrives from the Night People's home system. It was sent in 2290, on the Home Watch's routine schedule, before the Night People knew humans existed. Humans have been listening for it for centuries.
 
-It tells the Night People's history from the side that won. The Far Watch lost a war three thousand years before Christ. The copy humans had trusted for twelve centuries is a loser's copy, still arguing a case that ended before the pyramids. And the Home Watch's own law is the old Sleepers' Rule: nothing may be decided for the sleepers while they sleep.
+It tells the Night People's history from the side that won. The Far Watch lost its war around 2500 BCE. The copy humans had trusted for twelve centuries is a loser's copy, still arguing a case that ended when the pyramids were new. And the Home Watch's own law is the old Sleepers' Rule: nothing may be decided for the sleepers while they sleep.
 
 **Moves.** Sol's paused-rights movement takes the beam as proof that its cause is older than humanity. Under pressure, Sol adopts the Dawn Rule (3412): every 25 years, all the paused wake for a month, and no constitutional change may pass except during a waking. The trustees lose most of their power. Sol's economy recovers, but slowly, and the colonies never come back to depending on it.
 
@@ -530,7 +530,7 @@ It tells the Night People's history from the side that won. The Far Watch lost a
 
 The dice chose (a). This is a real proposal (Crane and Westmoreland, 2009).
 
-**Mechanism, cost, limit.** A black hole of about 200,000 tonnes is smaller than an atomic nucleus. By Hawking radiation it pours out about ten petawatts, roughly a thousand times humanity's power use in 2026, and would boil away in about twenty years unless fed. To make one, you focus about 10^25 joules of gamma rays on a point at once: a few seconds of a mature solar swarm's output. Feed it matter and it keeps running. Starve it and it gets smaller and hotter until it ends in a burst like a large bomb. Only a star-scale swarm can make one. Anyone can carry one.
+**Mechanism, cost, limit.** A black hole of about 200,000 tonnes is smaller than an atomic nucleus. By Hawking radiation it pours out about ten petawatts, roughly five hundred times humanity's power use in 2026, and would boil away in about twenty years unless fed. To make one, you focus about 10^25 joules of gamma rays on a point at once: a few seconds of a mature solar swarm's output. Feed it matter and it keeps running. Starve it and it gets smaller and hotter until it ends in a burst like a large bomb. Only a star-scale swarm can make one. Anyone can carry one.
 
 **Actors.** Sol, with the only swarm big enough to make holes. The colonies, which want them. Alpha Centauri's navy. Long-haul merchants. Feeders (the crews who keep holes fed).
 
@@ -593,7 +593,7 @@ What she leaves out: the Islanders themselves run as matched sets, and Lindqvist
 
 Rough Fermi estimates for the big numbers.
 
-**The Islander beam.** A 1-gigawatt laser with a 10-metre mirror has a beam that spreads to about two astronomical units across at 310 light years. A one-square-kilometre receiver catches about one part in 10^17 of the light, about 10^10 photons a second. At roughly one bit per photon, that's around 10 gigabits a second. One human-scale mind, at about 10^16 bits, takes under two weeks to send. A whole library of 10^18 bits takes about three years. So the "few years per target" schedule fits.
+**The Islander beam.** A 1-gigawatt laser with a 10-metre mirror has a beam that spreads to about two astronomical units across at 310 light years. A one-square-kilometre receiver catches a few parts in 10^18 of the light, about 10^10 photons a second. At roughly one bit per photon, that's around 10 gigabits a second. One human-scale mind, at about 10^16 bits, takes under two weeks to send. A whole library of 10^18 bits takes about three years. So the "few years per target" schedule fits.
 
 **Why nobody heard it before.** Packages passed Earth from about 700 BCE. Earth had no optical receiver near this size until the 22nd century. The Lunar array of the 2170s was the first.
 
