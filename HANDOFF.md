@@ -18,7 +18,11 @@ A science-fiction mystery video game that is not point-and-click and not walls o
 | Plausibility | Owner found U1 to U3 contrived. New framework: how real worlds form, 16 tests, a history engine | `process/PLAUSIBILITY.md` |
 | Universe 4 | Done. Grown from real 2026 with no departure from known physics: 20 ticks, 13 dice rolls, 46 details tested | `universes/u4/` |
 | Universe 5 | Done. Universe 4's history as the naive surface, over one hidden theory (the Crumpled Sheet) that explains real anomalies and allows crossing between folds of space | `universes/u5/`, start with `physics.md` |
-| Next | Owner reads Universe 5 and says whether to develop it, and which pitches | |
+| Universes 5.1 to 5.3 | Done. The three theories Universe 5's roll skipped: the Two Speeds (a faster second light, messages and copied minds only), the Thin Vacuum (tended fast lanes), Woven Space (roads carried slowly by ship) | `universes/u5.1/`, `u5.2/`, `u5.3/` |
+| Universe 6 | Done. The Mirror Bang: black holes bridge to a backward-running twin universe past the Big Bang; you can write only the parts of the past nobody saw. Six-level Clarke ladder | `universes/u6/` |
+| Red teams | One fresh agent per universe pokes holes ("why can't they just..."). U5 done: 30 holes, airtight 5/10 now, 8/10 after fixes. 5.1, 5.2, 5.3 and 6 running | `redteam.md` in each folder; prompt is Stage 3b |
+| Iconic classes | Owner wants classes fans love, like Space Marines or Spartans, never low tech. Designers running for 5, 5.1, 5.2, 5.3 and 6 | `process/ICONS.md`; `classes.md` in each folder; prompt is Stage 3c |
+| Next | Owner reads the universes, red teams and classes, and picks one to develop | |
 
 ## How to continue
 
