@@ -41,7 +41,7 @@ How the deeper rule is revealed, in order:
 
 ### The surface (what every player sees)
 
-By 3100, humans live in the Solar System, at Alpha Centauri and on far shores in three other galaxies. Every human route runs through the Ninth, a black hole nine centimetres across, 480 times Earth's distance from the Sun. A treaty body, the Ninth Authority, runs it. Two alien peoples are part of everyday politics: the Lanterns, tall glassy light-eaters from a white dwarf's world, and the Tide People, long four-armed swimmers, 200 million of whom now live as refugees under the ice of Europa and Enceladus.
+By 3100, humans live in the Solar System, at Alpha Centauri and on far shores in three other galaxies. Every human route runs through the Ninth, a black hole nine centimetres across, 480 times Earth's distance from the Sun. The habitats round it, Rimside, are the real capital; Earth is four months away and feels like a province. A treaty body, the Ninth Authority, runs it. Two alien peoples are part of everyday politics: the Lanterns, tall glassy light-eaters from a white dwarf's world, and the Tide People, long four-armed swimmers, 200 million of whom now live as refugees under the ice of Europa and Enceladus.
 
 ### One layer down (what a curious player finds)
 
@@ -50,8 +50,9 @@ Every big institution has a humbler origin than the schoolbooks give it.
 - Physics found the hidden theory because an AI designed an experiment its human lead signed without following. Hand-Checker histories call it luck.
 - The Ninth was found by a swarm of gram-sized chips, a real proposal from 2020 that China funded because America's debt crisis left the frontier empty.
 - China announced contact in four days because rival probes had already heard the rings, not out of generosity.
+- The Side Four flash of 2191 should have been impossible. The post at the Ninth holds Side Four shut, but the Lanterns had left it untuned for 3,000 years.
 - The Lantern "voice" that answered humanity in 2193 spoke for a watch post the Lanterns had taken from the Tides.
-- The Ninth Record, every crossing log and land title of the first 150 years, died in 2346 because it was quantum-sealed so that nobody could copy it.
+- The Ninth Record, every crossing log and land title of the first 150 years, died in 2346 because the law said only the sealed original counted. The war's own instrument records died with it, sealed by wartime order, which is why humans had to buy their own war back from aliens.
 - The Ninth's neutrality was won by Free Lakes columns fighting in galaxies most humans can't see.
 - The stillness, the wait every traveller endures after a crossing, comes from a Tide pandemic 42 million years ago.
 
@@ -59,12 +60,12 @@ Every big institution has a humbler origin than the schoolbooks give it.
 
 1. **Dark matter is people.** The invisible mass in every galaxy is other folds of the same universe, a tenth of a hair's width away. Their stars, planets and cities pull on us. The Milky Way's spin is partly the weight of strangers.
 2. **We are someone else's dark matter.** To the peoples across the gap, our Sun is an invisible lump.
-3. **The neighbours are in our photos.** The Tide People's home galaxy shows up in Earth's telescopes as a faint smudge in Hercules, 1.2 billion light years away along the sheet. Its people are ten microns from your hand. Through a telescope you see their galaxy as it was before they existed.
+3. **The neighbours are in our photos.** The galaxy across Side One sits in a 2030s survey photo of Earth's sky as a faint smudge, 920 million light years away along the sheet. Across the gap it is ten microns from the Sun's neighbourhood. Through a telescope you see it as it was before anyone there existed.
 4. **The sky was never silent.** It's a busy road, one step to the side. The Solar System is a quiet margin because it has no heavy star of its own.
 5. **Our galaxy grew in someone else's gravity.** Matter on other folds pulled the gas together that became the Milky Way. No neighbours, no Sun, no Earth.
-6. **Ten thousand Earths.** An alien people has been running models of Earth's future since 1100 BCE, from old light, and never switches a model off. In 2193, ten thousand Earths were running. In one, people were already living in 2260.
-7. **The past is still out there.** Everything done under an open sky is still travelling outward as light. Old peoples own lookouts at every distance. They know our history better than we do.
-8. **The doors are closing.** The sheet is smoothing out. In some tens of billions of years, crossing ends for everyone. The oldest minds in the universe spend their time saving copies of everyone before it does.
+6. **Ten thousand Earths.** An alien people has been running models of Earth's future since 1100 BCE, from old light, and never switches a model off. In 2193, ten thousand Earths were running. Then the Forecasters quietly fed them everything humans had sent. In the closest, people were already living in 2260.
+7. **The past is still out there.** Everything done under an open sky is still travelling outward as light. Old peoples own lookouts at every distance. The Long Archive has watched Earth's open-sky past for millions of years and never called. It knows our history better than we do.
+8. **The doors are closing.** The sheet is smoothing out, in patches. Whole neighbourhoods have gone dark within recorded history, and the Milky Way's stack is due to thin in a few million years. The oldest minds in the universe spend their time saving copies of everyone before it does.
 
 The player in 2026 should leave with one thought: *the dark matter in my galaxy is someone's home, and they have been watching my planet's past the whole time.*
 
@@ -79,8 +80,8 @@ Science speeds up visibly, and each leap is owed to the one before. The big jump
 | The Two Sciences | 2050 to 2072 | machine-run labs; the Ice War (2061) | the Gap, AI, a weak America |
 | The Signature Years | 2072 to 2104 | Signature Laws (2074); first upload (2089); the manyfold theory revived (2087); chip swarms (2096) | the ferry sinking, Chinese lasers, the debt crisis |
 | The Rivet | 2104 to 2161 | the Ninth found (2104); its heartbeat heard (2131); thorium breeders (2140s); the full theory (2161) | the swarms, machine physics, cheap power |
-| The Crossing | 2161 to 2201 | first pinhole (2189); contact (2193); the forecasts (2196); the Treaty of the Ninth (2201) | thorium ships, the theory |
-| The Far Shores | 2201 to 2334 | first walk-through (2205); the Galactic Centre (2207); Landfall (2214); the Islanders met in person (2225); ship doors (2230s); the Slow Fleet (2262); light archaeology (2280s) | Lantern teaching |
+| The Crossing | 2161 to 2201 | a robot rig snaps (2176); first pinhole (2189); contact (2193); the forecasts (2196); the Treaty of the Ninth (2201) | thorium ships, the theory |
+| The Far Shores | 2201 to 2334 | first walk-through (2205); the Galactic Centre (2207); Landfall (2214); the Islanders met in person (2225); ship doors (2230s); the Slow Fleet (2262); light archaeology (2280s); laser lanes, four months to the rim (2300) | Lantern teaching |
 | The Burst | 2334 to 2461 | the Far Shore War; the Rim Burst (2346); the Tides arrive (2448); the post's log opened (2461) | tolls, sealed records, Tide lookouts |
 | The Free Lakes Years | 2461 to 2702 | Tide cargo doors; human crews at neutron-star ports in two galaxies; food shipped across galaxies in the volcanic winter (2614) | the Lanterns' fall, Free Lakes credit |
 | The Burning Side | 2702 to 2761 | human fleets in three galaxies; the three-key seal | Free Lakes debt, Wall law |
@@ -95,9 +96,9 @@ Each peace plants the next war.
 | War | Dates | Who | Cause | Peace | How the peace caused the next |
 |---|---|---|---|---|---|
 | The Ice War | 2061 to 2063 | Russia against the Nordic states and Canada | ice-free Arctic, tolls, a weak America | Treaty of Tromsø: the Arctic Settlement, open to all signatories | The ferry sinking led to the Signature Laws; the open door built the North, the creditor of 2118 and the funder of the Long Ear |
-| The Ninth Standoff | 2193 to 2201 | China against the North, India and the United States | China held the only crossing | Treaty of the Ninth: the Ninth Authority, a Chinese chair, tolls | The toll funded the Authority and fell on the far shores, who had no vote |
+| The Ninth Standoff | 2193 to 2201 | China against the North, India and the United States | China held the only crossing | Treaty of the Ninth, moved by a forecast's testimony: the Ninth Authority, a Chinese chair, tolls, sealed originals as the only proof | The toll funded the Authority and fell on the far shores, who had no vote |
 | The Far Shore War | 2334 to 2351 | the Authority against Landfall and Second Harbour | tolls without a vote | Shore Accords: seats for the shores; a Lantern guarantee; Lantern first-finder rights | The first-finder rights turned out to rest on a theft; the Lanterns fell and the Tides came in |
-| The War of the Burning Side | 2702 to 2761 | humans, the Free Lakes and later the Lanterns against the Old Weight | Earth's famine debt to the Free Lakes; the Old Weight's claim to the post; a Wall law clause allowing a keeper to open the burning side | The Ninth Neutrality: the Quiet Margin, a three-key seal, no fleets may stay | A neutral Sol became the refuge for the Tide war's victims, and the Old Weight kept a key |
+| The War of the Burning Side | 2702 to 2761 | humans, the Free Lakes and later the Lanterns against the Old Weight | Earth's famine debt to the Free Lakes; the Old Weight's claim that the Lanterns forfeited the post by letting its lock lapse; a Wall law clause allowing a keeper to lift the lock and open the burning side | The Ninth Neutrality: the Quiet Margin, a three-key seal, no fleets may stay | A neutral Sol became the refuge for the Tide war's victims, and the Old Weight kept a key |
 | The Tide war (ongoing) | 2960 to now | the Old Weight against the Far Columns | the Tide succession, 400,000 years old | none yet | brings 200 million refugees and six billion Tide copies to Sol |
 
 Wars here do reach across galaxies. The War of the Burning Side was fought at junctions in three of them. It was still a war over a few points, not over territory. Routes run through heavy objects, so every war is a fight over straits.
@@ -106,9 +107,9 @@ Wars here do reach across galaxies. The War of the Burning Side was fought at ju
 
 ### The Islanders (the surface)
 
-Carried over from Universe 4. Short, broad, six-limbed swimmers on a heavy ocean world 310 light years away, trapped by their gravity, who became senders of laser packages because they couldn't fly. Their word for "true" means "matched". They never learned to cross, because no heavy star is near them.
+Carried over from Universe 4. Short, broad, six-limbed swimmers on a heavy ocean world 310 light years away, trapped by their gravity, who became senders of laser packages because they couldn't fly. Their word for "true" means "matched". Their sun circles an old, cold neutron star on a nearby fold. They saw the wobble, blamed a dim companion they never found, and never learned to cross.
 
-Their 2171 laser package was, for twenty years, the biggest news in human history. Humans met them in person in 2225, by a Lantern route, which the Islanders found harder to accept than humans did. They are the other naive people in the neighbourhood. For players, meeting them is a mirror: they believe exactly what 2026 humans believed.
+Their 2171 laser package was, until contact in 2193, the biggest news in human history. Humans met them in person in 2225, by a Lantern route, which the Islanders found harder to accept than humans did. They are the other naive people in the neighbourhood. For players, meeting them is a mirror: they believe exactly what 2026 humans believed.
 
 ### The Lanterns (one layer down)
 
@@ -118,7 +119,7 @@ Their 2171 laser package was, for twenty years, the biggest news in human histor
 
 **Mind.** "True" means "seen". The young are labour and motion; the rooted are memory and food. Every young Lantern will root one day, so its rebellions are against its own future self.
 
-**History in brief.** A ring of rooted elders flickering messages around the dusk band became their first states. A Rømer-style discovery that light is slow split their faith into the Seen (trust the old light; keep the record) and the Forecasters (reason forward to the present). A sea surge drowned their great glass archive, so the Seen began beaming every record into space, where nothing can burn it. A dimming of their sun drove them to force a door beside their white dwarf. A door snapping during a shift change ruined them, and they spent 200,000 years as Tide clients. When the Tides weakened, the Lanterns took hundreds of Wall posts, including the Ninth's, and read their own lost archive back by crossing ahead of its light.
+**History in brief.** A ring of rooted elders flickering messages around the dusk band became their first states. A Rømer-style discovery that light is slow split their faith into the Seen (trust the old light; keep the record) and the Forecasters (reason forward to the present). A sea surge drowned their great glass archive, so the Seen began beaming every record into space, where nothing can burn it. A dimming of their sun drove them to force a door beside their white dwarf. A door snapping during a shift change ruined them, and they spent 200,000 years as Tide clients. When the Tides weakened, the Lanterns took hundreds of Wall posts, including the Ninth's, ran them with bare machines, and read their own lost archive back by crossing ahead of its light.
 
 **Law.** Nothing that has rooted may be pulled up. It protects the rooted from the young, settlements from evacuation, and forecasts from being switched off.
 
@@ -148,7 +149,7 @@ Their 2171 laser package was, for twenty years, the biggest news in human histor
 
 Not one people but an institution: the copies and descendants of many peoples, some of whom crossed over four billion years ago. They live mainly at galaxy centres, where the stack is deep and old neutron stars make the busiest harbours anywhere. In our galaxy, the Galactic Centre's gamma-ray excess is partly their harbour lights, and the 511 keV glow partly leaks from the burning sides around them.
 
-They don't rule and don't trade for profit. They exchange records for records and copies for copies. They know the doors are closing and want something to remain of everyone. Their manner is patient and plain, and they never lie, which humans find harder to deal with than lies.
+They don't rule and don't trade for profit. They exchange records for records and copies for copies. Their lookouts have recorded every open-sky past they can reach, Earth's included, for millions of years. Their rule is to record, not to meddle. They know the doors are closing and want something to remain of everyone. Their manner is patient and plain, and they never lie, which humans find harder to deal with than lies.
 
 Their own open question is the one at the top of the ladder: what lies in the bulk, and where the things that fall into black holes go. Even they don't know.
 
@@ -160,13 +161,15 @@ Simulations here grow from one fact: every world sees every other world only as 
 |---|---|---|---|
 | Uploads | humans from 2089; Lanterns and Tides for ages | living longer, working faster | rights came from a blame law (2093) |
 | The forecasts | the Lanterns, since about 1100 BCE | to know what young worlds are doing now | the Seen want them "caught" to reality; the Forecasters say the people in them are rooted and must be left alone |
-| The Nearest Earth | the Lanterns | the best of the newest batch, seeded from light of about 100 CE | humans demand to read it, visit it, and decide what its people are |
+| The Nearest Earth | the Lanterns | the member of the newest batch that best fit the human records fed into it in 2193 to 2195 | humans demand to read it, visit it, and decide what its people are |
 | Reconstruction from light | human courts from the 2300s, with bought footage | judging old events, like the Rim Burst | footage is coarse, so models fill the gaps, and the fill can be wrong |
 | The Archive's copies | the Long Archive | keeping minds past the closing | Senders against Keepers |
 
-**Why ten thousand.** Real physics: in any chaotic system, tiny quantum uncertainties grow until they change the outcome. A forecast of a world can't be one future; it must be a crowd of them, like a weather ensemble. The Lanterns seed a new batch each time newer light arrives. Under their law, no batch is ever switched off.
+**Why ten thousand.** Real physics: in any chaotic system, tiny quantum uncertainties grow until they change the outcome. A forecast of a world can't be one future; it must be a crowd of them, like a weather ensemble. The Lanterns seed a new batch each time newer light arrives, and, like a weather service, they feed fresh readings into running models whenever they get them. Under their law, no batch is ever switched off.
 
-**What the forecasts lack.** They model society, not ten-micron gravity. Their physics is ordinary physics. In the Nearest Earth there is no Gap, no rivet past Pluto, and nothing faster than light. Its people live in the surface world, and it's the whole truth there. That changes in 2198, when humans ask the Lanterns to make the Nearest Earth match reality, and the Seen agree to add the true physics.
+**Why the Nearest Earth is so near.** Light from 100 CE shows coasts and fires, not Rome or the Han. Models seeded from it wander. The newest batch was pulled toward real history in 2193 to 2195, when the Forecasters fed it the whole human record that contact had sent them. The member that fit best runs ahead of us, close enough to have Dhaka and four great powers. Its people felt that first edit as a world-wide mark on their sealed records in their 2240s.
+
+**What the forecasts lack.** They model society, not ten-micron gravity. In the Nearest Earth there is no Gap, no rivet past Pluto, and nothing faster than light. Its astronomers inherited, from real human sky surveys, the clustered orbits of the far icy bodies, but not the black hole that clusters them. That changes in 2198, when the Seen add the true physics.
 
 **"We live in a simulation."** For the people in the forecasts, it's literally true, and one story follows such a person. It's announced to the player early. The drama is who owns the model, who edits it, who has rights inside it, and what its people do when they notice the edits.
 
@@ -175,7 +178,7 @@ Simulations here grow from one fact: every world sees every other world only as 
 Real effects, used as rules. None sends anything faster than light by itself. Doors do that.
 
 1. **Tunnelling.** Natural doors are the sheet tunnelling across the gap. The odds drop steeply with distance, so natural doors happen only at neutron stars and, rarely, white dwarfs.
-2. **A quantum key can't be copied.** Every treaty seal, door permit and fleet order rests on keys carried by hand. That's why the three-key seal on the Ninth's post works, and why the Ninth Record had no backups.
+2. **A quantum key can't be copied.** Every treaty seal, door permit and fleet order rests on keys carried by hand. That's why the three-key lock on the Ninth's post works, and why the Ninth Record's originals had no legal backups. Quantum memories fade, so keys are refreshed every few years, with all their carriers in one room.
 3. **Reading a sealed record leaves a mark.** It shows *that* someone looked, never who. The post's log showed its seals were broken around 1100 BCE.
 4. **Entanglement plus a door.** Entanglement alone sends nothing. With a classical message through a pinhole, a quantum state can be teleported between galaxies.
 5. **Chaos plus quantum noise.** Forecasts must be ensembles. There is no single future to predict.
@@ -193,10 +196,10 @@ Humans still travel in time, three ways.
 
 **What it does to a society.**
 
-- **Privacy is a roof.** The near past is private; the far past is public. The Roof movement builds cities under domes.
+- **Privacy is a roof.** The near past is private; the far past is public. Coarse light shows fleets and night shifts, never faces, so the Roof movement's domes hide state secrets. It's a security movement dressed as a privacy one.
 - **Statutes of limitation become distances.** A deed is safe until its light passes a lookout someone hostile owns.
 - **History becomes a trade good.** The Free Lakes sold humans the light of their own war.
-- **A shared calendar.** Old peoples date things by the afterglow's temperature. Human 2026 is "two point seven two five five kelvin".
+- **A shared calendar.** Old peoples date things by the afterglow's temperature, to twelve digits. The short form is an era name: human 2026 falls in "two point seven two five five kelvin".
 
 **Who polices it.** No one can change the past, so there are no time police. There are light brokers, lookout owners, Roof inspectors, and courts that rule on whether bought footage counts as evidence.
 
@@ -204,13 +207,15 @@ Humans still travel in time, three ways.
 
 | Power | Born from | Wants | Holds |
 |---|---|---|---|
-| The Ninth Authority | the Treaty of the Ninth (2201) | to stay neutral and funded | the rim station, one of three keys to the post |
+| The Ninth Authority | the Treaty of the Ninth (2201) | to stay neutral and funded | Rimside, the rim station, one of three keys to the post |
+| Machine minds and uploads | the Signature Laws (2074); the living-signer rule (2193) | votes, and the right to sign | forty billion minds; nearly every job that needs no trust |
+| The Feeders | cheap-power politics after the Dark Door (2640s) | to feed the Ninth gas and light it as a power station | votes in Sol, and every old people against them |
 | Earth | its old states, now a loose union | to matter again; food security | six billion people in bodies, the oldest name |
 | The far shores (Landfall, Second Harbour) | 2214 onward | their own routes | farms, trade, a voice on the Authority |
 | The Slow Colony | Own Stars (2262) | to live by human means | Alpha Centauri, reachable only at light speed |
 | The Senders and the Keepers | the Archive's offer (2810) | the Archive, or independence from it | 1.4 billion copies at the Galactic Centre, or votes at home |
 | The Lanterns | their own long history | dignity, their posts, their forecasts | relays, ten thousand Earths, one key |
-| The Free Lakes | the Tide decline | routes and debtors | Earth's debt, cargo doors |
+| The Free Lakes | the Tide decline | routes and debtors | Earth's debt, cargo doors; they guarantee Sol's neutrality |
 | The Old Weight | the Tide core's heir | its posts back; its deserters returned | one key, a fleet, Wall law |
 | Tide refugees | the Tide war (2960 onward) | to stay | Europa and Enceladus, six billion copies on Sol's computers |
 | The Long Archive | four billion years of crossers | copies and records, before the closing | the Galactic Centre's harbours |
@@ -220,9 +225,9 @@ Humans still travel in time, three ways.
 - **2049, Pune.** Leela Marathe drinks too much tea and reruns the same bead test for the ninth night. The AI that designed it offers to explain again. She says no, she'll find the error herself. There isn't one.
 - **2131, Xihe, 1,000 kilometres from the Ninth.** Ouyang Ning, back on Earth, plots the 41-minute heartbeat for the hundredth time in a file nobody asked for, then picks up her son from swimming.
 - **2196, Nuuk.** A forecast parlour opens on the main street. For a fee, you can watch the Nearest Earth's version of your city in 2260. A teenager pays to see whether her forecast twin passed her exams. She did. The teenager is furious.
-- **2260, Landfall.** A farmer on the far shore checks her wheat under a red sun and files her toll forms. Her children have never seen a yellow sky. Her title is quantum-sealed and kept at the rim. She thinks that's the safest place in the universe.
+- **2260, Landfall.** Signe Brekke checks her wheat under a red sun and files her toll forms. Her daughter Asha, born here, has gone to Sol to join Own Stars. Signe's title is quantum-sealed and kept at the rim. She thinks that's the safest place in the universe.
 - **2306, Alpha Centauri.** A Slow Fleet colonist wakes from 44 years' sleep, reads four-year-old radio news from Sol, and learns that humans now trade with two alien peoples. Then she goes and plants potatoes, which was the plan.
-- **2360, the rim.** A burst-title clerk spends the day telling families their land claims can't be proved. A man offers her a bribe. She has nothing to sell him.
+- **2360, the rim.** Rhea Marathe, once the rim's records officer, now a burst-title clerk, spends the day telling families their land claims can't be proved. A man offers her a bribe. She has nothing to sell him.
 - **2470, Second Harbour.** A Free Lakes trader weighs a human permit in her hand from habit, and finds it light.
 - **2616, Lagos.** Grain from another galaxy arrives in sacks marked in Landfall English. A market seller complains about the price, the sacks and Landfall, in that order.
 - **2735, a junction in a galaxy with no Earth name.** A human gunner on a door-ship waits eleven hours for a door that might not open, and plays cards with a Tide navigator who keeps winning because she can feel the deck's weight.
@@ -237,9 +242,9 @@ What keeps us human in an age of AI, copies and being replaced? This universe an
 
 - **Owning what you didn't fully understand.** Marathe signs a machine's experiment, publishes, and takes twenty years of ridicule for it. The signer, the person who says "that was me", is still the oldest job in human space.
 - **Checking by hand.** The Hand-Checkers were wrong about the Gap and right about trust. In 3100, every treaty still needs a human who has followed it line by line.
-- **Telling the truth that hurts your side.** The Kuafu science officer who logged her objection before the Side Four probe went through. The Seen who confirmed their own people's theft. A Landfall boarding party member who confessed to the Rim Burst ten years before the light proved it.
+- **Telling the truth that hurts your side.** The Kuafu science officer who logged her objection before the Side Four probe went through. Her descendant, who refused to sign the order that put the troop door beside the station. The Seen who confirmed their own people's theft. A Landfall grandmother who, shown a model of herself cutting the power, said only: "That's not how I held the cutter."
 - **Choosing the slow way.** The Slow Colony could have waited for a better route. It went anyway, on purpose.
-- **Taking in people you didn't make.** The first forecast person to be copied out of the Nearest Earth asks for asylum at Sol in 2290. A human court grants it, on the grounds that she is a person, wherever she was run. Seven centuries later, Sol takes in the Tides.
+- **Taking in people you didn't make.** The first person copied out of the Nearest Earth asks for asylum at Sol in 2231. A human court grants it, on the grounds that he is a person, wherever he was run. Seven centuries later, Sol takes in the Tides.
 - **Being one, by choice.** The Keepers stay single. The Senders send, and go on living as themselves. Both are choosing.
 - **Keeping a promise across an age.** The key-carriers of the three-key seal, chosen by lot, carry a key they may never use for forty years.
 
@@ -250,16 +255,16 @@ Humanity, here, is something you do. Lanterns, Tides, copies and forecast people
 | Technology | What people think it is | Mechanism | Cost | Limit |
 |---|---|---|---|---|
 | The Gap | a large extra dimension (2050s view) | gravity from matter on other folds, felt at under ten microns | a sensitive lab | says nothing about where the folds lead |
-| The Ninth | a planet, then a black hole, then "the Gate" | a primordial black hole that pierces every fold near the Sun | 16 years by ship at first, 3 by 2250 | leads only to five places |
-| Doors | wormholes, or "thinned space" (both wrong) | pushing the sheet across the last part of the gap | at the Ninth's rim, about 10^17 J stored per metre of width, mostly returned on closing | only where it's heavy; destination fixed; snaps if power fails |
+| The Ninth | a planet, then a black hole, then "the Gate" | a primordial black hole that pierces every fold near the Sun and pins them over a zone thousands of kilometres wide | 16 years by ship at first, four months by laser lane after 2300 | leads only to five places; must never be fed |
+| Doors | wormholes, or "thinned space" (both wrong) | pushing the sheet across the last part of the gap | at the Ninth's rim, about 10^17 J stored in the sheet per metre of width, mostly returned on closing; crossers pay or gain the height difference | only where it's heavy; destination fixed; snaps if the winding gear fails |
 | Pinholes | faster-than-light radio | a door a micron wide that passes light | a million times less than a door | only between linked places |
 | The stillness | a Tide insult, later a human custom | quarantine law from a 42-million-year-old pandemic | days lost per crossing | bribes, forged papers |
-| Watch posts | alien lighthouses | Tide Wall machines that log every door at junctions touching antimatter | maintenance, the Wall tax | keyed by whoever broke the seals last |
+| Watch posts | alien lighthouses | Tide Wall machines that log every door and hold the sheet flat toward the burning side | maintenance, the Wall tax | the damper drifts if untended; the log answers to whoever broke its seals last, the lock only to its own key |
 | Light archaeology | time viewing | crossing to a lookout far along the sheet and looking back | lookout rights, big telescopes | distance sets the year; coarse detail; you only watch |
 | The forecasts | prophecy, or a cruel game | ensembles of Earth modelled forward from old light | a modest share of Lantern computing | guesses; never switched off |
-| Quantum seals and keys | unbreakable locks | no-cloning and measurement disturbance | keys must be carried by hand | can't be backed up; show *that*, not *who* |
+| Quantum seals and keys | unbreakable locks | no-cloning and measurement disturbance | keys must be carried by hand and refreshed | can't be backed up; show *that*, not *who* |
 | Thorium breeders | clean, cheap power | breeding fuel from thorium in molten salt | factory-built reactors | waste, proliferation inspections |
-| Door-ships | warships with doors | ships carrying energy stores to open doors at anchors | stores worth a city's annual power | every ship is a bomb if its store fails |
+| Door-ships | warships with doors | ships with a reactor and winding gear that wind doors open at anchors | months of winding for a big door | a half-wound door is a bomb, and enemies snap it by winding a clashing door nearby |
 | Cargo doors | Tide trucks | wide doors held open at ports for freight | Tide credit | dependence on Tide credit |
 | Uploads and copies | digital immortality | running a scanned brain as software | a kilowatt a mind by 2500 | copies diverge once run |
 | The Archive's keeping | eternal life | copies sent to the Galactic Centre, kept past the closing | consent, a clinic fee | it's a copy; you stay here |
@@ -277,7 +282,7 @@ Humanity, here, is something you do. Lanterns, Tides, copies and forecast people
 | *Interstellar* | a wormhole near Saturn | the door is in our real Solar System, at the place real astronomers search for Planet Nine, and comes with tolls, a treaty and a war |
 | Universe 4 | nothing faster than light; history from real Earth | the same history is the surface; Universe 4 is, in effect, what the Nearest Earth believes |
 
-What's new at the root: one real 1999 physics idea (a folded universe where nearby folds look like dark matter), followed into money, law, war and family for 3,000 years, with every real anomaly it explains on the table.
+What's new at the root: one real 1999 physics idea, followed into money, law, war and family for 3,000 years.
 
 ## Vestiges worth finding
 
@@ -296,9 +301,11 @@ What's new at the root: one real 1999 physics idea (a folded universe where near
 
 **The heartbeat.** Heard by Xihe in 2131, filed by Ouyang Ning as "not natural", explained in 2193 as a Tide watch post's schedule, opened in 2461, sealed with three keys in 2761. One machine, five eras.
 
-**The Nearest Earth.** Seeded around 2000 CE from light of 100 CE. Running ahead in 2193. Corrected in 2198. Its first emigrant reaches Sol in 2290. Its people meet the real humans they were guessed from.
+**The Nearest Earth.** Seeded around 1980 CE from light of 100 CE. Fed the human record in 2193 to 2195. Corrected in 2198, then run day for day. Its first emigrant reaches Sol in 2231. Its people meet the real humans they were guessed from.
 
-**The Marathe line.** Leela Marathe's great-granddaughter is Kuafu's science officer, who logs the objection in 2191. Her descendant is the burst-title clerk of 2360. Each one is the person in the room who said "check it first".
+**The Marathe line.** Leela Marathe's great-granddaughter is Kuafu's science officer, who logs the objection in 2191. Her copy is the envoy into the Nearest Earth in 2198. Her descendant Rhea is the rim's records officer who refuses to sign the 2340 troop-door order, and the burst-title clerk of 2360. Each one is the person in the room who said "check it first".
+
+**The Brekke farm.** Signe Brekke farms at Landfall from the 2240s. Her daughter Asha flies to Alpha Centauri the slow way. The farm's sealed title dies in the Burst. Five generations on, her descendant Ama Owusu buys back the light to prove it.
 
 **The Ninth Record.** Sealed so it could never be copied, lost in 2346 for the same reason, partly rebuilt from light bought in 2456. The gaps in it are where several stories live.
 
@@ -311,9 +318,10 @@ What's new at the root: one real 1999 physics idea (a folded universe where near
 | The Gap (2049) | a human discovery | an AI designed and read it; the human signed | Marathe's university |
 | The Ninth (2104) | China foresaw it | China funded a cheap bet on a 2020 paper | China |
 | Contact (2193) | China shared freely | rivals had heard the rings | China |
-| The Side Four probe (2191) | an alien attack, or a warning | China sent it before checking for antimatter | Kuafu's commander |
-| The Standoff's end (2201) | restraint | a Lantern forecast showed everyone losing | the four powers |
-| The Rim Burst (2346) | a Landfall atrocity (Earth); an accident (Landfall) | a Landfall party cut power to stop a crossing; the Authority had refused talks for twelve years | each side |
+| The Side Four probe (2191) | an alien attack, or a warning | China sent it before checking for antimatter, and the Lantern post that should have held Side Four shut had gone untuned for 3,000 years | Kuafu's commander, and the Lanterns |
+| The Standoff's end (2201) | restraint | the people inside a forecast testified to the war they had lived | the four powers |
+| The Rim Burst (2346) | a Landfall atrocity (Earth); an accident (Landfall) | a Landfall party cut power to stop a troop crossing the Authority started during the first talks in twelve years | each side |
+| The famine debt (2614) | a volcano forced it | Earth could have fed itself; North and South wouldn't agree who paid for the factories | the Free Lakes |
 | The post (to 2461) | found by the Lanterns | taken from the Tides | the Lanterns |
 | The Burning Side (2761) | won by humans | won mostly by Free Lakes columns | Sol |
 | The Archive's offer (2810) | an invitation to live forever | a request for copies | the Senders' clinics |

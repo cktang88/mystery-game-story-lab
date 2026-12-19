@@ -35,7 +35,7 @@ These are real, unexplained or contested observations as of December 2026. A goo
 | 21 | Tabby's star | A star that dims by up to 22% at odd times. Most astronomers now blame dust. | [Wikipedia: Tabby's Star](https://en.wikipedia.org/wiki/Tabby%27s_Star) |
 | 22 | The muon's wobble | For twenty years the muon's magnet strength disagreed with theory. In 2025 the final measurement agreed with a better calculation. The anomaly mostly went away. | [US Department of Energy, June 2025](https://www.energy.gov/science/articles/muon-g-2-announces-most-precise-measurement-magnetic-anomaly-muon-0) |
 
-Two notes on honesty. First, the muon is on the list as a warning: many anomalies fade with better data. Second, gravity has only been tested down to about 52 microns (Lee and others, [arXiv 2002.11761](https://arxiv.org/abs/2002.11761)). Below that, nobody knows if gravity still follows its usual law. That small gap in our knowledge matters below.
+Two notes. The muon is on the list as a warning: many anomalies fade with better data. And gravity has only been tested down to about 52 microns (Lee and others, [arXiv 2002.11761](https://arxiv.org/abs/2002.11761)). Below that, nobody knows if gravity still follows its usual law. That small gap in our knowledge matters below.
 
 ---
 
@@ -104,20 +104,22 @@ Each candidate is one idea. Each explains several anomalies and allows some kind
 1. **Space is a sheet.** Everything we can see, touch or shine light on lives in a thin three-dimensional sheet. The sheet sits in a bigger space, the bulk. Nothing we're made of can leave the sheet. Gravity can.
 2. **The sheet is crumpled.** Early in the universe it folded over on itself again and again. Today, at any place, about five other folds lie stacked close by, an average of about ten microns away across the bulk. That's a tenth of the width of a human hair. Along the sheet, those other folds may be a hundred million or three billion light years away.
 3. **Dark matter is other folds.** The stars and gas on the nearby folds pull on us through the gap, so their mass shows up here as invisible mass. We can't see them, because their light has to travel the long way round along the sheet.
-4. **Heavy things dent the sheet.** Mass bends the sheet toward its neighbours. A planet makes a dent far too small to matter. A white dwarf makes a real one. A neutron star dents it almost all the way across the gap. A black hole goes all the way through: it pierces every fold near it.
+4. **Heavy things dent the sheet.** Mass bends the sheet toward its neighbours. A planet makes a dent far too small to matter. A white dwarf makes a real one. A neutron star dents it almost all the way across the gap, but only close to its surface, where its tides would tear a ship apart. A black hole goes all the way through: it pierces every fold near it and pins them together. A pinned sheet stays pinched over a zone a few thousand kilometres wide, set by the sheet's stiffness, whatever the hole's size. That's why even a tiny black hole beats a neutron star as a harbour.
 5. **You can step across where the dent is deep.** Push the sheet the rest of the way and it touches the fold beside it for a moment. That touch is a door. Through it, matter and light pass straight to the other fold.
 6. **Doors happen by themselves, too.** Near neutron stars the sheet sometimes tunnels across on its own, as a quantum effect, for a fraction of a second. The deeper the dent, the more often.
 
 ### What it costs
 
-The cost is the energy you must store in the bent sheet to hold a door open. Most of it comes back when you close the door gently, like water let out of a lock. About one part in a hundred is lost each time, as a ripple that rings through the sheet. If the power fails, the door snaps shut and all the stored energy rings out at once.
+The cost is the energy you must store in the bent sheet to hold a door open. The sheet itself is the battery. A reactor winds the door open slowly, pumping energy into the bend over hours or months, and winding gear holds it there. Most of it comes back when you close the door gently, like water let out of a lock. About one part in a hundred is lost each time, as a ripple that rings through the sheet. If the winding gear fails, the door snaps shut and all the stored energy rings out at once. So the danger is an open or half-wound door, never a ship sitting in dock.
+
+Nothing comes free. A door joins a point deep in a gravity well to a point on another fold, and whatever crosses pays or gains the height difference from the door's store. Crossing downhill feeds the door; crossing uphill drains it. Some routes are cheap one way and dear the other, and traders plan around it.
 
 | Where you open a door | Store needed for a door a metre wide | For a pinhole a micron wide | Real comparison |
 |---|---|---|---|
 | Flat space (beside the Sun) | about 10^25 joules | about 10^19 joules | 10^25 J is about 17,000 years of all human energy use in 2026, or a fortieth of a second of the Sun's output |
 | Beside a white dwarf | about 10^22 J | about 10^16 J | 10^22 J is about fifteen years of all human energy use in 2026 |
-| Beside a neutron star | about 10^19 J | about 10^13 J | 10^19 J is about six days of 2026 human energy use |
-| At the rim of a black hole | about 10^17 J | about 10^11 J | 10^17 J is about three days of all US electricity use in 2026 |
+| Beside a neutron star, at a working distance | about 10^19 J | about 10^13 J | 10^19 J is about six days of 2026 human energy use |
+| Anywhere in a black hole's pinched zone | about 10^17 J | about 10^11 J | 10^17 J is about three days of all US electricity use in 2026 |
 
 The cost grows with the door's width. A pinhole lets light and messages through. A door a metre wide passes a person. A door a hundred metres wide passes a ship, at a hundred times the cost.
 
@@ -125,10 +127,10 @@ The cost grows with the door's width. A pinhole lets light and messages through.
 
 1. **Where, not anywhere.** Cheap doors exist only beside dense objects. Everywhere else, a door big enough for a person needs a share of a sun's output, caught by collectors in orbit around it.
 2. **Across, not toward.** A door goes to whatever lies directly across the gap. You can't choose. The fold is locally flat, so nearby places here sit across from nearby places there. That means crossing never shortens a trip to a nearby star. It only links your neighbourhood to some far-off one. The rare exception is a **crease**, where the sheet folds tightly back on itself, so two parts of one galaxy lie across from each other.
-3. **Some folds burn.** In the early universe, the crumpling sorted matter and antimatter into separate stretches of the sheet. Some folds in some stacks are antimatter. Open a door onto one and the first gas through annihilates in a flash of gamma rays.
+3. **Some folds burn.** In the early universe, the crumpling sorted matter and antimatter into separate stretches of the sheet. Some folds in some stacks are antimatter. Heavy objects are funnels: the pinch gathers gas from every fold into a dense, hot disc. So across from a busy anchor, an antimatter fold holds a thick disc of antigas. Open a door onto it and the first gas through annihilates in a flash of gamma rays. In open space the antigas is too thin to matter, which is why burning sides are deadly only at anchors.
 4. **No loops.** Every crossing happens at once in one cosmic frame: the frame of the bulk, which is the frame in which the Big Bang's afterglow looks the same in every direction. So no chain of crossings can return before it left. Matter never goes back in time.
 5. **The past is visible, never touchable.** Light still crawls along the sheet. Cross to a place far away along the sheet and look back, and you see your home as it was long ago.
-6. **Slowly closing.** The sheet is slowly smoothing out. The gaps widen by about a tenth of a percent every hundred million years, so doors get dearer. In some tens of billions of years, the stacks will part and crossing will end.
+6. **Slowly closing, and in patches.** The sheet is slowly smoothing out. On average the gaps widen by about a tenth of a percent every hundred million years. But the smoothing is patchy. A stack can part locally and fast, in a few thousand years, and the routes through it go dark. In some tens of billions of years every stack will have parted and crossing will end.
 
 ### Why 2026 science hasn't noticed
 
@@ -143,13 +145,13 @@ The cost grows with the door's width. A pinhole lets light and messages through.
 
 | Anomaly | How the Crumpled Sheet explains it | Strength |
 |---|---|---|
-| 1 Dark matter | Matter on the five or so nearby folds, felt through the gap. No particle will ever turn up in a detector. | full |
-| 2 Bullet Cluster | Matter on other folds can't collide with our gas. It sails through. | full |
+| 1 Dark matter | Matter on the five or so nearby folds, felt through the gap. About nine-tenths of ordinary matter in the real universe is thin gas, not stars, so what lies across from us is mostly gas, and its star share sits under the limits of the 1990s microlensing surveys. Early on, when the folds sat closer, gas leaked between them, which damped the sloshing the Big Bang's afterglow should show. No particle will ever turn up in a detector. | strong; argued in-world |
+| 2 Bullet Cluster | Matter on other folds can't collide with our gas. It sails through. | strong; argued in-world |
 | 3 Galaxies with no dark matter | Places where the nearby folds happen to be empty, or bowed away. | full |
 | 4 Dark energy weakening | At the largest scales, gravity leaks into the bulk and the sheet's far reaches drift apart (a real idea: the Dvali, Gabadadze and Porrati model, 2000, [arXiv hep-th/0005016](https://arxiv.org/abs/hep-th/0005016)). As the sheet slowly smooths, the push changes. | strong |
 | 5 Hubble tension | Light from the early universe crossed a sheet that was more crumpled than it is now, so distances worked out by light and by gravity disagree a little. | partial; argued in-world for centuries |
 | 6 Fermi paradox | The busy galaxy is ten microns away, in a direction we can't point. Our own fold, near the Sun, is a quiet margin with no cheap doors. | full |
-| 7 Fast radio bursts | A door snapping shut, natural or made, rings the sheet. Big natural doors at magnetars give the repeating kind. The 2020 burst from SGR 1935+2154 was a natural door at a magnetar. | strong |
+| 7 Fast radio bursts | Most are magnetars, as astronomers say. The biggest are rare, huge natural tears at magnetars, where a quake in the star's crust shakes the sheet open. Made doors ring a million times more faintly and are heard only nearby. | partial |
 | 8 Long-period transients | Most are white dwarfs and neutron stars, as astronomers say. A few are old watch posts opening a pinhole on a fixed schedule. | partial |
 | 9 Wow! signal | A natural door at an old, unseen neutron star inside a cold hydrogen cloud rang the sheet; the ring set off the cloud's hydrogen-line flash, as the 2024 study proposes. | partial |
 | 10 Cosmic rays from empty sky | A violent source on another fold throws particles through a natural door near us. On our fold, that spot is a void. | strong |
@@ -166,7 +168,7 @@ The cost grows with the door's width. A pinhole lets light and messages through.
 | 21 Tabby's star | Dust, as astronomers say. | none |
 | 22 The muon | Faded with better data, and stays faded. | none |
 
-Fourteen of twenty-two explained fully or strongly, four in part, four not at all. That ratio is a feature. A theory that explains everything is a conspiracy theory.
+Thirteen of twenty-two explained fully or strongly (two of those still argued), five in part, four not at all. That ratio is a feature. A theory that explains everything is a conspiracy theory.
 
 ---
 
@@ -186,19 +188,20 @@ Fourteen of twenty-two explained fully or strongly, four in part, four not at al
 2. **Neighbours are above, not beside.** A people's real neighbours are whoever lives across the gap, in some galaxy a billion light years away along the sheet. Empires grow as thin columns through the stack, spread across many galaxies, a few hundred microns deep. Two stars in the same galaxy can be farther apart, in travel time, than two galaxies.
 3. **The near is far.** Because crossing never shortens a trip to a nearby star, peoples often reach other galaxies long before their nearest neighbours. Humans will live in five galaxies before they reach Alpha Centauri.
 4. **Chokepoints.** Every route runs through a few heavy objects. Wars are fights over points, not territory, like real wars over straits and canals.
-5. **Doors are bombs.** A big door stores the energy of a large weapon. Every port lives with that risk, and every navy knows how to snap an enemy's doors.
-6. **The burning sides.** Doors onto antimatter folds are the ultimate weapon and the ultimate hazard. Every old people learns to map and guard them.
-7. **Privacy is a roof.** Anything done under an open sky can be watched later by anyone who owns a lookout at the right distance along the sheet. A deed from fifty years ago shows from fifty light years away. The near past is private; the far past is public. Resolution is coarse: you can watch a fleet launch or a city's lights, never a face.
-8. **Courts and histories use the light.** Old peoples settle old quarrels with footage, and buy and sell views of the past. History becomes a trade good.
-9. **Forecasts.** You see every other world's past, never its present. So old peoples run models forward from old light to guess what each young world is doing now. The models are full of people.
-10. **A shared clock.** Crossing happens at once in the cosmic frame, so the whole network keeps one calendar. Old peoples date events by the temperature of the Big Bang's afterglow, which every lookout measures for itself. Human 2026 is "two point seven two five five kelvin".
+5. **Open doors are bombs.** A big open door stores the energy of a large weapon in the bent sheet. Every port lives with that risk, and every navy knows how to snap an enemy's doors, often by winding a clashing door nearby.
+6. **Don't feed the harbour.** Gas falling into a black hole gives off more energy than any reactor. But a fed hole glows, and its glare and its gas shake the pinch and snap the doors around it. Every old people learns to keep its harbours starved.
+7. **The burning sides.** Doors onto antimatter folds are the ultimate weapon and the ultimate hazard. Every old people learns to map and guard them.
+8. **Privacy is a roof.** Anything done under an open sky can be watched later by anyone who owns a lookout at the right distance along the sheet. A deed from fifty years ago shows from fifty light years away. The near past is private; the far past is public. Resolution is coarse: you can watch a fleet launch or a city's lights, never a face.
+9. **Courts and histories use the light.** Old peoples settle old quarrels with footage, and buy and sell views of the past. History becomes a trade good.
+10. **Forecasts.** You see every other world's past, never its present. So old peoples run models forward from old light to guess what each young world is doing now. The models are full of people.
+11. **A shared clock.** Crossing happens at once in the cosmic frame, so the whole network keeps one calendar. Old peoples date events by the temperature of the Big Bang's afterglow, which every lookout measures for itself. A contract carries twelve digits, read by an instrument every port owns. The short form is an era name: human 2026 is "two point seven two five five kelvin", which covers half a million years.
 
 ### Third order: over billions of years; this is where it looks like magic
 
 1. **Our galaxy grew in someone else's gravity.** The extra mass from other folds pulled gas together into the Milky Way. Without the neighbours, there's no galaxy, no Sun and no Earth. The flat spin of the Milky Way is partly the weight of strangers.
 2. **We are someone else's dark matter.** To people on the folds across from us, the Sun is an invisible lump of mass.
 3. **The neighbours are in your telescope.** Some of the faint galaxies in the deepest photos humans take are the same galaxies that lie ten microns away. You see them as they were before their peoples existed.
-4. **The elders know your history better than you.** With lookouts at many distances, old peoples have watched every open-sky event in your past. To a young people, that looks like omniscience.
+4. **The elders know your history better than you.** With lookouts at many distances, old peoples have watched every open-sky event in your past. The Long Archive has watched Earth's for millions of years and never called, because its rule is to record, not to meddle. To a young people, that looks like omniscience.
 5. **They answer before your call arrives.** Send a radio call from Earth and anyone with a door near you can reply from beside you, before the call reaches the nearest star.
 6. **Buildings in many galaxies.** Old peoples build stacked cities whose floors lie on different folds, a hair apart and in different galaxies, joined by doors that never close.
 7. **Light as storage.** A people can beam its archive out into space and read it back a thousand years later by crossing ahead of it. Light becomes a library that never burns.
@@ -219,7 +222,7 @@ Each column is one level of understanding. Each level thinks the one before it w
 | Antimatter | a puzzle of the Big Bang | the burning side: a hazard sealed by treaty | a weapon banned for eight million years | half of the universe, out of reach for good |
 | The past | gone, except in records | buyable in footage from alien lookouts | evidence, archives, entertainment | the only thing that lasts |
 | The silent sky | the Fermi paradox; maybe we're alone | the busy universe is across the gap | backwaters are quiet; nobody visits a dead end | every quiet place gets a visitor, given time |
-| Dark energy | a constant, maybe weakening | a cosmologist's puzzle | known to cost doors a little more each age | the clock on everything: the doors are closing |
+| Dark energy | a constant, maybe weakening | a cosmologist's puzzle | the reason old routes go dark, one stack at a time | the clock on everything: the doors are closing |
 | The forecasts | science fiction | the Lanterns' ten thousand Earths: an embarrassment, a tourist trip, a legal fight | routine, like a weather service | a kindness owed to anyone you can't yet see |
 | Time | relativity; no shared "now" | a shared cosmic calendar, used by traders | the sky's temperature on every contract | the one fixed thing |
 
