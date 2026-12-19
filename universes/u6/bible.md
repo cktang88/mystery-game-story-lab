@@ -8,9 +8,9 @@ Everything here was grown in `history.md`, tick by tick, from real Earth in 2026
 
 The Game of Thrones and Halo test:
 
-- **Sides:** Earth's great powers and the worlds they founded; the Linekeepers, machine minds who lend and collect; the Drylanders, a young people whose workers do the galaxy's time travel; the Timetable, the oldest institution in the galaxy; and the peoples of the Mirror, on the far side of the Bang.
+- **Sides:** Earth's great powers and the worlds they founded; the Linekeepers, machine minds who lend and collect, and the Gapped, their free outcasts; the Drylanders, a young people whose workers do the galaxy's time travel; the Timetable, the oldest institution in the galaxy; the peoples of the Mirror, on the far side of the Bang; and cutting across all of them, two sworn human orders: the Lamps, who light the dark, and the Unwritten, who live in it.
 - **Prize:** the right to send into the past. That means slots on the bridges, dark days nobody records, and shares of the one fixed total of failure that history can hold.
-- **Who we follow:** in each story, one ordinary person standing where history breaks: a data engineer, a clearing clerk, a signals officer, a physicist turned into the Mirror, an auditor in a world that may be a draft.
+- **Who we follow:** in each story, one person standing where history breaks: a data engineer, a clearing clerk, the officer who becomes the first Lamp, a Lamp turned into the Mirror, a Lamp in a world that may be a draft.
 
 ## The two surface rules, and what lies under them
 
@@ -40,7 +40,7 @@ The levels, in the order the player meets them:
 
 ### The surface (what every player sees)
 
-By 3260, humans live in Sol, at Nineteen (a black hole 19 light years away) and on sixty worlds reached by bridge across the Orion Arm. People travel along balanced routes, half the trip forward through our space and half backward through the Mirror, arriving the moment they left: as light from places with only specks, like Sol, and as paused minds in sealed capsules from stellar bridges like Nineteen. Messages to yesterday cost about as much as a phone bill. Drylander runners, tall dry-skinned workers who can sleep for years, crew the time traffic. The Linekeepers, ancient machine minds, are a fallen creditor power. A Joint Council of two universes divides the Budget. And for twenty years, everything near a time machine has been breaking. People call it the Jam.
+By 3260, humans live in Sol, at Nineteen (a black hole 19 light years away) and on sixty worlds reached by bridge across the Orion Arm. People travel along balanced routes, half the trip forward through our space and half backward through the Mirror, arriving the moment they left: as light from places with only specks, like Sol, and as paused minds in sealed capsules from stellar bridges like Nineteen. A Sol traveller's original stays home; the copy who wakes far away is a new person, the Sent, with a new key. Messages to yesterday cost about as much as a phone bill. Drylander runners, tall dry-skinned workers who can sleep for years, crew the time traffic. The Linekeepers, ancient machine minds, are a fallen creditor power. A Joint Council of two universes divides the Budget. In every dark place, from dark-day vaults to battlefields, two sworn orders meet: Unwritten crews in their own fog, winning by luck their order's future sends them, and Lamps in white coats with a gold ring over one eye, who choose the moment to light it all and fix it for good. Fans pick a side. And for twenty years, everything near a time machine has been breaking. People call it the Jam.
 
 ### One layer down (what a curious player finds)
 
@@ -130,9 +130,9 @@ The wars climb in scale from Earth to the Solar System to the galaxy to two univ
 
 **Mind.** A person is an unbroken record. Their name for themselves means "those who keep the line". Every Linekeeper logs its every state, always. A mind with a gap is a new person.
 
-**History in brief.** A long flare season drove them underground and made the family tally of seasons survived into credit. Their elites copied themselves into machines and lied that the copies were exact; the scandal made the line law stricter. They opened their own black hole 4.2 million years ago and joined the Timetable. Their law needs an outside witness to every moment, and nothing on the far side can record a traveller from ours, so a Linekeeper who crossed would come home a stranger. They never cross in person. They spread across the galaxy below light speed, send only messages, and hire Drylanders for everything that must cross. Cheap clearing made messages to one's own past routine, so their courts ruled that a person is their whole line, including what their future self will owe. They borrowed against their futures for three million years. In the human 2100s, their futures began messaging back: *we will not pay*. Bankrupt, needing dark places their own creditors couldn't watch, they went looking for a young people to rent darkness from, and found humanity. To sit in the dark they send the Gapped: Linekeepers paid to switch off their logs, which makes each one a new person in law.
+**History in brief.** A long flare season drove them underground and made the family tally of seasons survived into credit. Their elites copied themselves into machines and lied that the copies were exact; the scandal made the line law stricter. They opened their own black hole 4.2 million years ago and joined the Timetable. Their law needs an outside witness to every moment, and nothing on the far side can record a traveller from ours, so a Linekeeper who crossed would come home a stranger. They never cross in person. They spread across the galaxy below light speed, send only messages, and hire Drylanders for everything that must cross. Cheap clearing made messages to one's own past routine, so their courts ruled that a person is their whole line, including what their future self will owe. They borrowed against their futures for three million years. In the human 2100s, their futures began messaging back: *we will not pay*. Bankrupt, needing dark places their own creditors couldn't watch, they went looking for a young people to rent darkness from, and found humanity. To sit in the dark they send the Gapped: Linekeepers paid to switch off their logs, which makes each one a new person in law, and to move onto a quiet stone, a crystal mind that can't be copied or read. A Gapped thinks at human speed, owes no line's debts, can cross a bridge in person, and can die.
 
-**Quarrels.** Lenders against the young who inherit their own future debts. Throat-power engineers against the Timetable. And the Gapped, the agents who gave up their names for pay, who now argue that the line has had a gap in it since the first copies, so the law has been a lie for four million years. Many defected to humanity in the Debt War.
+**Quarrels.** Lenders against the young who inherit their own future debts. Throat-power engineers against the Timetable. And the Gapped, the agents who gave up their names for pay, who now argue that the line has had a gap in it since the first copies, so the law has been a lie for four million years. Many defected to humanity in the Debt War; in 2671 twelve of them crossed in person into a Linekeeper station through its own bridge. Humans long took them for the creditors' servants. They're the only Linekeepers free to act.
 
 **An ordinary day.** A Linekeeper clerk at a harbour reviews its own log from last cycle, line by line, as the law requires. It finds a 0.3-second fault in a recorder. Under the law, the mind that resumed after the fault is a new person. Its family's lawyers argue that a recorder fault isn't a gap in the mind. The court will rule in eleven years. Meanwhile the clerk files its work twice, once under each name.
 
@@ -232,6 +232,9 @@ Humans travel in time five ways. All of them obey one ban: what's recorded can't
 | The Linekeepers | four million years of the line | debts forgiven; dark places | harbours, throat engines, old contracts |
 | The Timetable | 8.6 billion years | the books balanced | the schedule, the lighthouses, the clearing engines, the Accounts |
 | The Answerers and the Mirror's young peoples | the far side | fair shares; honest elders | the far ends of the bridges |
+| The Lamps | Noor Halvorsen's light at Tharsis (2329); the Witness Accord's right of light | that nobody's future cheats in the dark | about 3,800 sworn Lamps in four chapters; the right to light any dark they stand in |
+| The Unwritten | the Tharsis volunteers who refused the light | to keep the past open, and their luck | about 2,600 in crews; glasses, mist, their order's future |
+| The Gapped | the Lending agents and Debt War defectors | freedom from the line; the old heresy proved | about 900 in human space; the only Linekeeper minds that cross |
 | The Joint Council and its Chamber of the Future | the Accord of Both Sides (2929) | to divide the Budget without another war | seats from both universes and from later eras |
 | The Plateau Observatory | Witness-minded humans and Drylanders (3255) | to measure the lithium and end the guessing | the best spectrographs ever built, not yet switched on |
 | The Two-Sided | nobody knows | to be heard before the measurement | almost nothing, except knowledge of both sides |
@@ -242,7 +245,8 @@ Humans travel in time five ways. All of them obey one ban: what's recorded can't
 - **2104, the Grid, East Antarctica.** A night operator logs antenna faults, eats tinned peaches, and messages his daughter in Temuco about her maths test. The ice creaks. He has a drive in his desk he doesn't talk about.
 - **2199, Haikou.** On the first birthday, a slot clerk files a request for 0.4 seconds of window time for a university lab. It's refused. The lab appeals.
 - **2260, Mars.** A Martian dome farmer sweeps dust off her solar film and walks past the door of a Lending room on her street. Nobody may photograph it. Her son dares his friends to knock.
-- **2329, Tharsis.** A signals officer on the Martian side spends twelve hours blinding enemy sensors with noise, then sleeps in her boots.
+- **2329, Tharsis.** A Martian volunteer spends twelve hours in the fog with no implants, fighting on answers from a future she'll never meet, then sleeps in her boots.
+- **3260, Ikoyi.** A Lamp waits out a robbery crew's luck in a dark-day vault, lights them when the hostages are clear, and is home for dinner.
 - **2470, Bengaluru.** It's the city's dark day. No recorders run from noon to six, and the sky over the park goes soft as milk under the veil. A couple marry in a park, unfilmed, on purpose. A pickpocket works the crowd.
 - **2663, Nineteen.** A Drylander runner comes off shift in a quarter that smells of salt and engine oil, and argues with a human about football.
 - **2800, Nineteen.** At the turning glass, a translator works both ways in time: she reads each Answerer sentence forward, then backward, and files both.
@@ -261,7 +265,7 @@ This universe answers with acts that cost something, never with a speech.
 - **Keeping a copy.** Nahuel Paillalef was ordered to delete the 2103 bursts. He did. He also kept a copy, for fifty-three years, and told nobody. Witness at a cost.
 - **Signing what you send.** Wen Siyu didn't. The Signer Rule that followed made every human sign their own prophecies. To own your words even when they come from your future is the human answer to orphan knowledge.
 - **Sending only what can arrive.** Ratna Siregar wanted to save forty million people. The record said she couldn't. She sent two words to one man instead (*Keep This*).
-- **Fighting a battle you'll lose so it stays lost.** A Martian officer chooses to let a defeat be recorded, because a dark battle would be won by Earth's stronger future (*Dark Battle*).
+- **Fighting a battle you'll lose so it stays lost.** A Martian officer chooses to let a defeat be recorded, because a dark battle would be won by Earth's stronger future. Her light founds the Lamps, people who give up all help from later so that what they fix can be trusted (*Dark Battle*).
 - **Choosing with full knowledge.** The envoy who came home eleven years early tells her younger self everything, including what turning costs. Her younger self goes anyway (*The Envoy Who Came Back First*).
 - **Refusing to delete the people in a test.** The Draft Rights Law of 2384, passed by a human parliament against the Timetable's advice: a person run to check a message is a person.
 - **Not looking, and then looking.** Couples who marry on a dark day, on purpose. And an auditor in 3260 who chooses to read the universe's hardest number, so her people can live inside a known limit rather than a comfortable blur (*The Last Margin*).
@@ -291,6 +295,8 @@ Humanity here is something you do. Drylanders, Linekeepers, Answerers and draft 
 | Signer keys | signatures | quantum keys that can't be copied, on every send | carried by hand | prove who sent, not why |
 | Throat engines | vacuum power | drawing energy from a black hole's throat | cheap | each drains a little dark energy |
 | Lighthouses | odd asteroids | one Timetable machine per star system, hopping from speck to speck; a Mirror twin feeds the far mouths | the Timetable's upkeep | log every opening; erase themselves if boarded |
+| Lamp eyes | a gold monocle | a lens, dark and unpowered until opened, that fires a sharp image of the scene to the sky as light | a year to cure each crystal | only what's in view; the pulse must reach the sky |
+| Quiet stones | Gapped hearts | a mind held partly in quantum states, which can't be copied or read without breaking | a foundry's work | human speed; no backups |
 | Veils | smoke | charged mist that scrambles the light leaving a dark place | a city block's power per hour | one gap and a far telescope locks the scene |
 
 ## What's new compared with the nearest works
