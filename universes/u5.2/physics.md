@@ -1,0 +1,275 @@
+# Universe 5.2: the hidden physics
+
+Universe 5.2 follows the thread the dice didn't take in Universe 5. Universe 5 listed four candidate theories (`universes/u5/physics.md`, Part 2) and rolled the Crumpled Sheet. This universe takes option (b), **the Thin Vacuum**, as fixed, and asks what would have grown if the dice had picked it.
+
+The surface is the same as Universe 4's: real Earth in 2026, real incentives, real shocks, and a humanity that believes nothing goes faster than light. Under it sits one deeper theory. Every gap in that theory was filled with options and dice, logged in `dice.log`.
+
+---
+
+## Part 1: the theory in one sentence
+
+> **Space can be thinned so light and ships go faster, but only along lanes someone first laid at less than light speed, and only while someone keeps tending them.**
+
+Everything else in this file follows from that sentence and from what it does to people over a billion years.
+
+---
+
+## Part 2: the anomalies
+
+Universe 5 gathered 22 real anomalies with sources. This file reuses that list by number (see `universes/u5/physics.md`, Part 1) and adds seven more observations that matter to this theory. Some are anomalies. Some are hard limits any theory must respect. Two are warnings.
+
+| # | Observation | In one plain line | Source |
+|---|---|---|---|
+| 23 | We live in an emptier patch | Galaxy counts suggest we sit in a region about two billion light years across with roughly a fifth fewer galaxies than average. Some astronomers link it to the Hubble tension. | [Keenan, Barger and Cowie, ApJ 775, 62 (2013)](https://arxiv.org/abs/1304.2884); [Haslbauer, Banik and Kroupa, arXiv 2009.11292](https://arxiv.org/abs/2009.11292) |
+| 24 | A cosmic-ray hotspot | The Telescope Array sees more of the highest-energy cosmic rays from one patch of sky, near the Big Dipper, than chance allows. | [Abbasi and others, ApJL 790, L21 (2014)](https://arxiv.org/abs/1404.5890) |
+| 25 | A burst that keeps time | One repeating fast radio burst, FRB 20180916B, goes active for about four days every 16.35 days. Another repeats from inside an old globular cluster in the galaxy M81, where young magnetars shouldn't be. | [CHIME/FRB, Nature 582, 351 (2020)](https://arxiv.org/abs/2001.10275); [Kirsten and others, Nature 602, 585 (2022)](https://arxiv.org/abs/2105.11445) |
+| 26 | Gravity and light keep pace | In 2017, gravitational waves and light from the same neutron-star collision arrived 1.7 seconds apart after 130 million years. Light and gravity travel at the same speed to one part in a thousand million million. | [Abbott and others, ApJL 848, L13 (2017)](https://arxiv.org/abs/1710.05834) |
+| 27 | Light has no speed bumps | Photons of widely different energies from one gamma-ray burst arrived together after billions of years, so ordinary empty space doesn't slow some colours more than others. | [Abdo and others, Nature 462, 331 (2009)](https://arxiv.org/abs/0908.1832) |
+| 28 | Sun-like stars flare big | Sun-like stars throw a superflare, a hundred to ten thousand times the worst flare on record, about once a century each. | [Vasilyev and others, Science 386, 1301 (2024)](https://www.science.org/doi/10.1126/science.adl5441) |
+| 29 | We live in a bubble, and stars pass close | The Sun sits inside the Local Bubble, a cavity of thin hot gas about a thousand light years across, blown by supernovae over the last 15 million years. Stars sometimes pass close to the Sun: Scholz's star passed 0.8 light years away 70,000 years ago, and Gliese 710 will pass within 0.2 light years in about 1.3 million years. | [Zucker and others, Nature 601, 334 (2022)](https://arxiv.org/abs/2201.05124); [Mamajek and others, ApJL 800, L17 (2015)](https://arxiv.org/abs/1502.04655); [Bailer-Jones and others, A&A 616, A37 (2018)](https://arxiv.org/abs/1805.07581) |
+
+Two warnings belong beside the list. In 2011 the OPERA experiment clocked neutrinos moving faster than light; it was a loose fibre-optic cable ([Wikipedia: Faster-than-light neutrino anomaly](https://en.wikipedia.org/wiki/Faster-than-light_neutrino_anomaly)). The Pioneer probes seemed to slow under a mystery force for thirty years; it was heat from their own power sources ([Turyshev and others, PRL 108, 241101 (2012)](https://arxiv.org/abs/1204.2507)). Any theory of faster-than-light travel must survive the fact that every past claim of it was a mistake.
+
+Rows 26 and 27 are the hardest limits. Whatever this theory does, it must leave ordinary empty space exactly as smooth and as fast as those measurements say.
+
+---
+
+## Part 3: the mechanism, in plain words
+
+### 1. Empty space has a thickness
+
+Empty space isn't nothing. Quantum physics says it seethes with fields that never fully go quiet. Real physics already says this "vacuum" can be changed. Squeeze it between two metal plates a hair apart and fewer kinds of fluctuation fit. In 1990 Klaus Scharnhorst worked out that light between such plates should move a tiny bit faster than *c*, by about one part in 10^36 (Scharnhorst, Physics Letters B 236, 354, 1990). In 1995 Latorre, Pascual and Tarrach found a general rule: wherever the vacuum holds less energy, light moves faster ([Nuclear Physics B 437, 60 (1995)](https://arxiv.org/abs/hep-th/9408016)).
+
+The hidden theory takes that rule seriously. There is one more field, everywhere, that sets how much energy the vacuum holds. Call it the **thickness** of space. Light's top speed is set by the thickness. The number we call *c* is just the speed of light through space at its natural thickness.
+
+### 2. In the empty plains the thickness lies still; in galaxies it's churned
+
+Matter stirs the thickness. Around every galaxy, the field is shaken into a slow churning that never settles. Real physics: a light enough field that oscillates acts, on average, exactly like invisible matter. This is the real "fuzzy dark matter" idea ([Hu, Barkana and Gruzinov, PRL 85, 1158 (2000)](https://arxiv.org/abs/astro-ph/0003365)).
+
+So the field explains both dark things at once:
+
+- In galaxies, the churned thickness weighs like matter. That is **dark matter**. Every galaxy sits in a hill of rough ground.
+- In the empty spaces between galaxies, the thickness lies almost still. Its leftover energy pushes the universe apart. That is **dark energy**. It's still settling, slowly, toward the bottom of its valley, so the push weakens over billions of years. That is the hint DESI saw in 2025.
+
+### 3. You can thin it, along a line
+
+Machines can push the thickness down along a line in space. Real seed: in 1995 Sergei Krasnikov described a tube in spacetime along which a ship can go faster than light, built by a first ship that flies the route below light speed ([Krasnikov, Physical Review D 57, 4760 (1998)](https://arxiv.org/abs/gr-qc/9511068)). Everett and Roman studied it and called it a "superluminal subway" ([Physical Review D 56, 2100 (1997)](https://arxiv.org/abs/gr-qc/9702049)).
+
+Inside a thinned line, a **lane**, light and everything else may go up to many times *c*. Nothing feels odd inside. Atoms, chemistry and clocks work exactly as before, because the whole local speed limit rises together. Only from outside does a ship in a lane look as if it moves faster than light.
+
+### 4. You can only thin where you've already been
+
+The thinning is done by **pumps**: machines placed along the lane, every few light-hours, that hold the thickness down around them. A pump has to be physically carried to its spot. In unthinned space nothing can go faster than light. So a new lane grows at the speed of the ship that lays it, below *c*, and only afterwards does it become fast.
+
+This is the first hard rule: **you can never outrun light into new country. You can only go fast where someone already went slow.**
+
+### 5. Every lane silts up
+
+The thickness seeps back through the lane's walls, the way a dug channel fills with mud. Anything with mass or energy near the lane makes it seep faster: a passing star, a gas cloud, the lane's own traffic. A lane left alone closes in months to years. So every lane needs pumps running forever, and someone to run them. That work is **tending**.
+
+Silting is fastest near stars. Lanes keep well clear of them and end at **landings**: points far out in a star's cold outskirts, usually five hundred to two thousand times Earth's distance from the Sun. The last leg is an ordinary sub-light trip of weeks to months.
+
+### 6. Nature left rivers
+
+Early in the universe's first second, the thickness froze unevenly. It left long natural streaks of slightly thin space, mostly in the empty plains between galaxies. Call them **rivers**. A river is wide (light years across), long (millions of light years), and only a little fast: from a thousandth faster than light to ten times faster. Rivers close slowly, over billions of years, and as they close they break into isolated **pools**.
+
+The first peoples who learned to thin found rivers first and dug side channels off them, the way the first farmers in Mesopotamia and Egypt dug canals off rivers that already flooded. Every great network in the universe began on a river.
+
+### 7. Thin too far and the lane drops
+
+There is a limit to how thin space can go. Past about a million times light speed, the lane sits close to a deeper state of the field, and quantum tunnelling starts to pull stretches of it over the edge. Real physics: a field resting in a "false vacuum" can tunnel to a lower one (Coleman, Physical Review D 15, 2929, 1977), and our own Higgs field may sit in such a state ([Degrassi and others, arXiv 1205.6497](https://arxiv.org/abs/1205.6497)).
+
+When a stretch tips, it **drops**. The energy stored in its walls flashes out at once. Then the stretch heals back to full thickness and is dead. It has to be laid again from scratch, below light speed.
+
+The dice decided how bad a drop is (step `u5.2-the-line`). **A drop is local and heals.** It doesn't eat the universe. It ends a stretch of road and makes a flash that people in other galaxies can see.
+
+### 8. One "now", unless you tilt the road
+
+The thickness has a natural rest frame: the frame in which the Big Bang's afterglow looks the same in every direction. A lane held still in that frame speeds things up equally both ways. Any loop of still lanes always returns later than it left, so there's no time travel. Relativity's rule that faster than light means time travel holds only when there is no favoured frame. Here there is one. Humans couldn't see it, because in ordinary space every frame looks alike.
+
+There is one exception, and it matters more than anything else in this file. A lane's pumps can all be moving together. Then the lane carries the pumps' own "now", tilted against the natural one. A loop that runs out along a still lane and back along a tilted lane can return before it left. How far back depends on the tilt and the loop's length: a loop a thousand light years long, with pumps moving at a hundredth of light speed, reaches back about ten years.
+
+Such a loop never lasts. As it closes, quantum fluctuations of the vacuum pile up along it, the way Stephen Hawking guessed they must in any time machine (Hawking, Physical Review D 46, 603, 1992). The loop drops. One passage gets through before it does: a message, or a small ship.
+
+That passage doesn't change its own past. It arrives in a past that then runs differently. Real physics: David Deutsch showed in 1991 that quantum mechanics stays consistent near a time loop if the traveller's arrival puts the receiver on another branch of a many-worlds universe (Deutsch, Physical Review D 44, 3197, 1991).
+
+So: **you can send one warning to the past, once, and it goes to someone else's world.** The sender never sees it arrive. The road burns as it's used.
+
+---
+
+## Part 4: what it costs, and the hard limits
+
+### Costs
+
+Lanes come in three common sizes. Each needs power fed to its pumps for as long as it stays open. These are the Wardens' figures, which humans had checked by about 2200.
+
+| Kind | Width of the fast core | Top speed | Power to tend one light year | What it carries |
+|---|---|---|---|---|
+| Thread | about 10 metres | 1,000 times light | about one megawatt, a small town's use | messages and copies of minds |
+| Road | about a kilometre | 1,000 times light | about ten gigawatts, a big city's use | ships up to ten thousand tonnes |
+| Trunk | about a hundred kilometres | up to 30,000 times light | about ten terawatts, half of all human power use in 2026 | everything |
+
+What the speeds mean:
+
+| Trip | Light | Road | Trunk |
+|---|---|---|---|
+| Along the Near Lane, the 0.41 light years from its nearest pump to the Sun's distance | 5 months | three and a half hours | under two minutes |
+| Across 100 light years | 100 years | five weeks | 29 hours |
+| To the Wardens' home, 6,400 light years | 6,400 years | six and a half years | 78 days |
+| Across the Milky Way, 100,000 light years | 100,000 years | a century | three years and four months |
+
+Three more costs:
+
+1. **Traffic silts.** Every tonne that moves along a lane stirs the thickness and adds to tending. A message adds almost nothing. A ship adds a lot. So tolls are charged per tonne per light year. Minds travel as copies over threads; bodies travel rarely.
+2. **Stars silt.** A star drifting toward a lane raises the tending load on the nearest stretch. A star within half a light year of a trunk can raise its stretch's load by a tenth or more.
+3. **Laying is slow and dear.** A new road is laid by a fleet moving at about a fifth to a third of light speed, dropping pumps as it goes. A hundred light years of road takes three to five centuries and the power of a small star system.
+
+### Hard limits
+
+1. **Slow first.** No lane reaches anywhere faster than the ship that lays it. A people's fast network can never grow faster than light.
+2. **Tended or gone.** An untended lane closes. Nobody owns a road forever; they own it while they keep it.
+3. **Away from stars.** Lanes stay clear of stars and end at landings in the outskirts. Inside galaxies, the churned thickness makes lanes dearer than in the empty plains, so the cheapest roads run between galaxies.
+4. **The line.** Thin past about a million times light speed and the lane drops. Nobody sensible tends a lane past thirty thousand.
+5. **Still roads only.** Any loop of still lanes respects one "now". A tilted lane allows one passage into another branch's past, then drops.
+6. **The headroom is shrinking.** As the thickness settles over billions of years, the gap between natural space and the line narrows. Lanes get slowly dearer, by about a tenth of a percent every ten million years. In some tens of billions of years, nobody will be able to thin at all.
+
+---
+
+## Part 5: why our region is quiet
+
+The dice decided why our neighbourhood of the universe has no busy roads (step `u5.2-why-fallow`): **a natural river dried.**
+
+About 1.1 billion years ago, a river ran through the region that now holds the Milky Way, Andromeda and the Local Group. Peoples who lived along it dug canals off it. Then it narrowed, broke into pools, and closed. Every canal cut off from the river was cut off from the rest of the universe, because a new road across a billion light years would take billions of years to lay. The canals' peoples left while the last stretches were open, or stayed and faded. Nobody tended the canals, and they silted shut.
+
+A field let go doesn't settle quietly. It overshoots, like a pendulum, and rings back over hundreds of millions of years. Across a region about two billion light years wide, the thickness swung back thicker than normal and is still ringing down. Thicker space holds more energy. More energy pushes harder. So the local universe expands a little faster than the universe as a whole, and over a billion years that push has thinned out the galaxies around us.
+
+That is **fallow ground**. We live on it. Our part of the universe is an abandoned farm, grown back thick.
+
+---
+
+## Part 6: why 2026 science hasn't noticed
+
+- **The plains are smooth.** Rows 26 and 27 prove ordinary empty space has one light speed with no bumps. That's true. Every such test looked through natural space. Nobody has looked along a lane, because no lane points at Earth.
+- **Lanes are invisible.** A lane is empty space with a different speed limit. It gives off nothing. Light crossing it sideways passes through in a moment and gains almost nothing. Only light travelling along it, inside it, arrives early.
+- **We're on fallow ground.** The nearest working lane is 0.41 light years from the Sun. The nearest busy network is thousands of light years away. Nearer than that, there's nothing to see.
+- **The search looks for particles.** Dark matter hunters look for a particle that hits a detector. The churned thickness is a field. A few teams do search for slow field waves with atomic clocks and magnetometers ([Derevianko and Pospelov, arXiv 1311.1244](https://arxiv.org/abs/1311.1244); the GNOME network, [Afach and others, Nature Physics 17, 1396 (2021)](https://arxiv.org/abs/2102.13379)). In 2026 their clocks aren't yet good enough. By 2041 they are. That's how humans find it.
+- **Misread as noise.** Drops and pump strokes show up as fast radio bursts and odd radio pulses. Most bursts are magnetars, as astronomers say. The rest look the same.
+
+---
+
+## Part 7: what the theory explains
+
+Numbers 1 to 22 refer to Universe 5's list; 23 to 29 are Part 2 above.
+
+| Anomaly | How the Thin Vacuum explains it | Strength |
+|---|---|---|
+| 1 Dark matter | The thickness, churned by galaxies, weighs like matter. No particle will ever hit a detector. | full |
+| 2 Bullet Cluster | Churned thickness doesn't collide like gas. It sails through with its galaxies. | full |
+| 3 Galaxies with no dark matter | Galaxies made from torn-off gas never gathered a churned halo of their own. | strong |
+| 4 Dark energy, maybe weakening | The still thickness of the plains is still settling toward its floor, so its push slowly fades. | strong |
+| 5 Hubble tension | We live on fallow ground. The thickness here overshot when the old canals were abandoned and is still ringing down, so the local universe expands faster than the whole. | partial; argued in-world for centuries |
+| 6 Fermi paradox | The busy roads run through the plains, far from stars, on rivers. Our river dried 1.1 billion years ago. Roads are invisible, and nobody can reach new ground faster than light. | full |
+| 7 Fast radio bursts | Most are magnetars. Some are drops: stretches of lane flashing out their stored energy. A handful are tilted loops burning. | strong |
+| 8 Long-period radio transients | Most are white dwarfs and neutron stars. A few are big pumps whose strokes leak radio every twenty minutes to an hour. | partial |
+| 9 Wow! signal | A ship leaving a lane at a landing near a cold hydrogen cloud made a flash; the cloud's hydrogen flared, as the 2024 study proposes. | partial |
+| 10 Cosmic rays from empty sky | Particles inside a lane or a pool can reach far higher energies, because the local speed limit is higher. They leak out at the ends. The Amaterasu particle came from a surviving pool of the old river in the Local Void. | strong |
+| 11 The 220 PeV neutrino | Same: a lane end leaking. | partial |
+| 12 Matter, not antimatter | Not explained. | none |
+| 13 511 keV glow | Not explained. | none |
+| 14 Galactic Centre excess | Not explained. | none |
+| 15 Little red dots | Not explained. | none |
+| 16 The Ninth Planet | Not explained. In-world cranks say it's a hidden pump. It isn't. | none |
+| 17 Black-hole information | Not explained. Even the oldest minds argue about it. | none |
+| 18 Voids and the Cold Spot | The old rivers ran through voids; some voids still hold pools. Thinned pools change how the Big Bang's afterglow crossed them. | partial |
+| 19 Lithium | Not explained. | none |
+| 20 'Oumuamua | Not explained. Popular belief in the 2100s says it was a dead pump. It was a rock. | none |
+| 21 Tabby's star | Dust. | none |
+| 22 The muon | Faded with better data. | none |
+| 23 Our emptier patch | The same fallow overshoot as row 5, pushing for a billion years. | partial |
+| 24 Cosmic-ray hotspot | A live pool of the old river in that direction, still leaking particles. | partial |
+| 25 Timed and misplaced bursts | The 16-day burst is a natural binary, as astronomers say. The burst inside M81's old cluster is a lane end, tended by someone, flashing on bad days. | partial |
+| 26 Gravity and light keep pace | Both travel through natural space at the natural speed. Only lanes differ. The theory passes this test. | a limit it respects |
+| 27 No speed bumps | Same: natural space is smooth. | a limit it respects |
+| 28 Superflares | No new physics. They matter because they cut power to pumps. | used, not explained |
+| 29 The Local Bubble and passing stars | Lanes run through bubbles of thin gas because gas silts. The Sun drifted into the Local Bubble about five million years ago, and toward a trunk that runs through it. | used, not explained |
+
+Of the 22 shared anomalies, nine are explained fully or strongly, six in part, and seven not at all. That's a smaller share than Universe 5's theory explains. It's the honest share for this theory: the Thin Vacuum speaks to the dark things and the quiet sky, not to antimatter or black holes.
+
+---
+
+## Part 8: higher-order effects
+
+### First order: what the theory allows
+
+- **Fast roads.** Travel and messages at up to 30,000 times light speed, along lanes.
+- **Slow frontiers.** Nobody reaches new ground faster than light.
+- **Upkeep forever.** Every road needs power and minds, always.
+- **Flashes.** Drops and loops are visible across the universe.
+- **One warning.** A tilted loop sends one passage into another branch's past.
+
+### Second order: over millions of years, for any people who learn it
+
+1. **Roads make owners, and owners make tenants.** Whoever dug a road and keeps it decides who uses it. Whoever's star silts it owes the work. Real analogue: the irrigation states of Mesopotamia, Egypt and China, where whoever ran the canals ran the state (Wittfogel argued this in 1957; historians still fight about how far it holds).
+2. **Water law becomes space law.** "First dug, first owed" and "untended is unowned" are the two oldest rules of every network. Real analogue: the American West's water law, where first use gives first right and water not used is lost.
+3. **Copies travel; bodies stay.** Tolls are by the tonne. Minds go by thread as copies. A people's citizens spread across a network as software; its bodies stay home.
+4. **Tending is the great job.** Pumps need minds that notice and answer. Whole populations of copies live in pump stations for thousands of years. Their sims become their homes.
+5. **Galaxies are the hills.** Roads run cheaply through the empty plains and expensively into galaxies. Peoples at the edges of galaxies, near the plains, grow rich. Peoples deep in a galaxy's centre stay poor and slow.
+6. **Stars are stones in the channel.** Every star drifts. When one wanders toward a road, the road's owner either pays more, reroutes, or finds someone at that star to make pay.
+7. **The frontier is a clock.** Every network grows at a fixed fraction of light speed. Peoples know, centuries ahead, exactly when a road will reach somewhere new.
+8. **Flashes are news.** A drop in a far galaxy is seen across the universe. Old peoples keep catalogues of every burst and know which are accidents, which are wars, and which are loops.
+9. **The ban on tilting.** Every people that learns to thin, learns, usually by disaster, that tilted roads make loops. The oldest law in every network is "keep the roads still". Its police check every pump's motion.
+
+### Third order: over billions of years; this is where it looks like magic
+
+1. **The sky is quiet because a river died.** The silence of the stars is a drought, not an emptiness. A billion years ago, our region was a farm country of roads, and now it isn't.
+2. **The local universe swells because a farm was abandoned.** The Hubble tension is the vacuum growing back thick over fallow ground, like weeds over an old field.
+3. **Life changes the dark.** In the oldest farmed regions, billions of years of tending have left the plains measurably thinner than nature made them. Some of the oldest minds claim life accounts for about one percent of the weakening of dark energy since the universe was half its present age. Others call that pride. The argument is three billion years old.
+4. **Your sun is somebody's weather.** A star drifting toward a road changes the tending on it for a quarter of a million years. Inside the pump sims that do the tending, it rises in the sky as a "heavy star" and changes their harvests.
+5. **News outruns light by centuries.** Along a road, word of an event can arrive centuries before its light does. Old peoples know about explosions you won't see for a thousand years.
+6. **The oldest archive is mail from futures that never happened.** Every tilted loop sends one passage into another branch. The receivers keep what arrives. Over billions of years, the oldest minds have gathered millions of warnings, confessions and letters from futures their own world never had. They read them the way we read history, and they can never check any of them.
+7. **The universe is rotating its fields.** Rivers form, carry networks for billions of years, and die. Regions go fallow and grow back. Looked at from the top, the history of life in the universe is crop rotation.
+8. **One day nobody can thin.** As the headroom shrinks, every road will close for good. The oldest minds know the date roughly. They plan the last harvest.
+
+---
+
+## Part 9: the Clarke ladder
+
+Each column is one level of understanding. Each level thinks the one before it was naive, and each is honest given what it knows. "Present humans" means humans around 3000. The users are the Wardens and the Tenders (see `bible.md`). The oldest minds are the Delta.
+
+| Effect | 2026 humans | Humans of the 2060s | Present humans (3000) | A people that uses it | The oldest minds |
+|---|---|---|---|---|---|
+| Dark matter | an unknown particle | maybe a wave field, from the clock results | churned vacuum; the reason roads avoid galaxies | rough ground; a tending cost | the shape of the thickness, mapped across the universe |
+| Light's speed | a law of nature | a law that something 0.4 light years away seems to break | the speed of natural space | the speed of unworked ground | a value that has been drifting since the first second |
+| The clock sweeps | nothing | a dark-matter wall, then a source | the pump nearest the Sun, dredging every four years | maintenance | a single pump in a branch canal |
+| Faster than light | impossible; it would break causality | the source's speed is unknown | roads, tolls, landings, tending debts | ordinary infrastructure, like canals | a network with a closing date |
+| The quiet sky | the Fermi paradox | maybe someone is out there, keeping quiet | a dead river; fallow ground | a backwater | one fallow field among millions, due back in rotation |
+| Hubble tension | a puzzle in cosmology | still a puzzle | the fallow overshoot, argued over | known; a reason the local ground is dear | a ring that will fade in a few hundred million years |
+| Fast radio bursts | magnetars, mostly | magnetars, mostly | drops and loops, mostly far away | accidents, wars and crimes | a record of everyone's mistakes |
+| Time travel | maybe wormholes; maybe impossible | still impossible | possible once, by crime, into someone else's past | the worst crime in any network | a mailbag of warnings that changed nothing for the senders |
+| The Sun | our star | our star | a stone in an alien road; the reason for the tending debt | a silting body, with a tenancy | one of ten billion such debts |
+
+---
+
+## Part 10: time travel under this theory
+
+Four kinds, from the ordinary to the forbidden.
+
+1. **Living forward.** Real relativity, cold sleep and pausing a mind, as in Universe 4. Unchanged.
+2. **Riding fast.** Inside a road, the local speed limit is a thousand times *c*. A ship that rides at nine-tenths of the local limit feels relativity's slowing of time, exactly as a near-light ship does in ordinary space. Couriers who ride hard age less than the people at home, by a factor of two or three. Limit: the faster the ride, the more it silts, so hard riders pay double tolls.
+3. **Living slow.** A pump station's sim can run slower than real time to save power. Copies inside live one day while ten pass outside. Coming out of a slow station is a jump forward, years at a time. Limit: it's only forward, and the people outside go on without you.
+4. **The tilted loop.** One passage into the past of another branch, up to a few decades back, before the loop drops. Limit: it doesn't change the sender's world, it destroys the road, and it is the gravest crime in every network.
+
+The ban that covers everything: matter and messages never reach their own past. The loop reaches someone else's.
+
+---
+
+## Part 11: the quantum rules this theory uses
+
+All real. None sends a signal faster than light by itself; the lanes do that.
+
+1. **Tunnelling.** Drops are the thickness tunnelling to a deeper state. The odds rise steeply near the line, which is why nobody tends past thirty thousand times light speed.
+2. **No-cloning.** A quantum key can't be copied. Every pump permit, toll seal and tenancy contract rests on keys someone carried by hand.
+3. **Measurement leaves a mark.** Read a sealed quantum record and it shows *that* it was read, never by whom.
+4. **Entanglement plus a thread.** Entanglement alone sends nothing. With a classical message along a thread, a quantum state can be teleported between stars at road speed.
+5. **Branches at a loop.** Near a time loop, quantum mechanics stays consistent only if the traveller arrives on another branch (Deutsch, 1991).
+6. **The loop breaks no-cloning, once.** In Deutsch's model, a time loop can let a quantum state appear twice in one world, which nothing else can do ([Brun, Wilde and Winter, PRL 111, 190401 (2013)](https://arxiv.org/abs/1306.1795)). So two copies of one uncopiable key in the same branch are proof that one of them came back through a loop. It's the only proof that ever works, and the only crime that leaves it.
