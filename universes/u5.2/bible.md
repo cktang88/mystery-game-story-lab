@@ -203,7 +203,7 @@ Humans travel in time four ways.
 - **Every tilt is a flash.** The Still Watch catalogues every burst in the sky. A loop's flash has a signature; when one appears, everyone knows someone, somewhere, broke the oldest law. Most are flash-cranks: loops too short to pass anything.
 - **History includes other worlds.** Since 2931, every faith and every court has had to decide what to do with letters from futures that didn't happen. Most courts refuse them as evidence. Most faiths can't.
 
-**Who polices it.** The Still Watch: a Warden-founded body, 150 million years old, that answers to no party and checks every pump on every road against one frame standard, the Warden calendar office's old shared clock. Since 2741 its inspectors visit tenant threads too. Its one weapon is closing any road on which a tilt is found. It also seizes every passage that arrives from another branch and seals it unused, so that tilting never pays. Its sealed mailbag is the oldest secret in the galaxy.
+**Who polices it.** The Still Watch: a Warden-founded body, 150 million years old, that answers to no party and checks every pump on every road against one frame standard, the Warden calendar office's old shared clock. Since 2741 its inspectors visit tenant threads too. Its one weapon is closing any road on which a tilt is found. It also seizes every passage that arrives from another branch and seals it unused, so that tilting never pays. Everyone knows the mailbag exists. Nobody outside the Watch knows what's in it, until an inspector leaks one letter in 2931.
 
 ## The powers of the present (3000)
 
