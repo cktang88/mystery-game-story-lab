@@ -267,7 +267,7 @@ Like Game of Thrones, the universe has lines that run through many eras and meet
 
 **The Late Fleet families.** Brandt-Okoro's crew settled at Alpha Centauri in 2466. Their descendants run its navy, keep their ancestors' 25th-century Sol slang as a badge, and still name their warships after the thirty ships that didn't fire. In the Library War, a Brandt-Okoro commands the colony fleet at the focal line.
 
-**The Far Watch copy.** It reached the Islanders around 1800 BCE and humanity in 2174 inside the Islander package. Humans ran it for twelve centuries as "the Night People", then learned it was the loser's copy. Alpha Centauri kept it running. In the Library War it advises the colonies and pursues a goal of its own: getting a copy of itself sent home, so its side of a 7,000-year-old quarrel is heard once more.
+**The Far Watch copy.** It reached the Islanders around 1800 BCE and humanity in 2174 inside the Islander package. Humans ran it for twelve centuries as "the Night People", then learned it was the loser's copy. Alpha Centauri kept it running. In the Library War it advises the colonies and pursues a goal of its own: getting a copy of itself sent home, so its side of a quarrel more than 7,000 years old is heard once more.
 
 **The modelled.** The Islanders' model of Earth holds millions of modelled people. A few hundred came to Sol in 2841. One of them, Ifeoma Adeyemi, a code reader from a modelled 2044 Rotterdam, appears in two stories: first inside the model, then at Sol, eight centuries after her own era and arguing for her right to exist.
 
