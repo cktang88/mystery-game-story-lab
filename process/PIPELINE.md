@@ -198,6 +198,35 @@ Write $REPO/universes/$U/classes.md (aim for 5,000 to 8,000 words). Commit with:
 Run no other git commands.
 ```
 
+## Stage 3c v2: the class redesign (after the integrating judge)
+
+The owner rejected the first classes as servants and side characters. This pass replaces the headline, rival and alien classes, and weaves the new ones into the universe. Set `$U` to the universe folder.
+
+```
+You redesign the iconic classes for one universe of an original sci-fi mystery game. The owner rejected the current classes.md: "they're kinda like side characters or servants, they don't have main character energy", and "if they all only do one job and then disappear, esp if that job is once every so years, it's hell weak." They want classes as loved as the Space Marines in Warhammer 40,000 or the Spartans in Halo, but better and cooler, and never low tech.
+
+Read $REPO/CLAUDE.md (follow its writing rules), $REPO/BRIEF.md, $REPO/process/ICONS.md (all of it, above all "Main character energy" and tests C13 to C18), $REPO/process/SEEDING.md and $REPO/process/PLAUSIBILITY.md. Then read every file in $REPO/universes/$U/, including rulings.md: the universe has just been fixed, and the rulings are now canon. Do not read $REPO/archive/.
+
+Start by writing, in two or three lines per class, why each current class fails C13 to C18. Then find the power in this universe: what is the most dangerous, most decisive thing a person can do under its physics, at the top of its Clarke ladder, every day? Who would grow up doing it, and who would fear them?
+
+Redesign three slots: the headline human class (the one the player becomes), the rival human class (fans argue which is better), and the alien class (awe-inspiring, misread by humans, a match for the humans). For each slot write 4 options that pass C13 to C18, each grown from a different part of this universe, and roll:
+  python3 $REPO/scripts/seeds.py roll 4 --step "classes v2: <slot>" --log $REPO/universes/$U/dice.log
+Keep up to two old quiet icons as background if they still fit; drop the rest. An old class may live on as the dull official version that the new class outshines.
+
+For each new class, keep the full write-up that ICONS.md and the old file use (silhouette, power with mechanism, cost and limit, best feat, why a person, origin, the making, price, code and traitor, inner sides, counter, why rivals can't copy them, arrival scene, play verbs, famous member), plus:
+- a day in the life: what one does on an ordinary Tuesday, to prove C15;
+- where they are in every era of history.md, to prove C16;
+- the first hour of playing one, to prove C17.
+
+Run all three through C1 to C18 in a table, and fix every fail.
+
+Then weave them in. Edit history.md so each class has its origin and is present in every era after it. Edit stories.md so that the classes drive the pitches: at least three of the five pitches should star a member of a new class or put one at the centre of the mystery. Rework pitches, keeping each mystery fair and each human anchor intact. Update the "How the stories join" section. Edit bible.md's summary of the factions. Keep the files' word counts within about 15%.
+
+Rewrite $REPO/universes/$U/classes.md in place. Commit with:
+  $REPO/scripts/commit.sh "Universe $U: classes v2" universes/$U/classes.md universes/$U/history.md universes/$U/stories.md universes/$U/bible.md universes/$U/dice.log
+Other agents commit in this repo at the same time: if commit.sh fails because of an index.lock, wait 20 seconds and retry. Run no other git commands.
+```
+
 ## Stage 3d: the integrating judge (one per universe, after its red team and classes)
 
 A fresh agent rules on the red team's holes and the class designer's assumptions, writes the accepted fixes into the universe's own files, and joins the stories and classes into one history. It loops until the universe reads as natural. Set `$U` to the universe folder.
@@ -227,7 +256,7 @@ Other agents commit in this repo at the same time: if commit.sh fails because of
 
 ## Stage 3e: the cold reader (after each integrating judge)
 
-A fresh agent with no stake checks whether the judge's result now feels natural. If it doesn't, the judge runs again with this report.
+A fresh agent with no stake checks whether the result now feels natural. Run it after the class redesign (3c v2), which runs after the judge. If it doesn't, the judge runs again with this report.
 
 ```
 You are a cold reader. You have never seen this universe. Read $REPO/CLAUDE.md, $REPO/BRIEF.md and $REPO/process/PLAUSIBILITY.md, then bible.md, stories.md, classes.md, history.md and physics.md in $REPO/universes/$U/, in that order. Do not read rulings.md, redteam.md or $REPO/archive/ until you have written your first impressions.

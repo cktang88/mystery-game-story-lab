@@ -70,3 +70,26 @@ A class fails if it fails any of these.
 | C10 Play | What does playing one feel like? List the verbs (not combat only). Does it fit a game that isn't point-and-click or text-heavy? |
 | C11 Poster | Would a fan buy the figure, wear the badge or argue over which group is best? |
 | C12 Human | Does one member's story, told small, answer what people are still for? |
+
+## Main character energy (owner, December 2026)
+
+The owner read the first classes and rejected all of them: "they're kinda like side characters or servants, they don't have main character energy", and "if they all only do one job and then disappear, esp if that job is once every so years, it's hell weak."
+
+The first designers turned "why a person?" into "what job needs a person?" and got clerks, couriers, notaries, judges, keepers and witnesses. Those are supporting cast. Space Marines, Spartans, Jedi and Witchers are the ones the story is about. They act, they win fights, they're feared, and they are in the thick of things every day.
+
+The fix is to turn the "why a person" answer into power. Whatever only a person can do in this universe is the most important thing in it. So the people who do it are the most dangerous and most free people in it, not its staff.
+
+Banned as headline, rival or alien class: anyone whose job is to carry, keep, tend, count, record, witness, sign, judge, wait, guard a door or serve another power. Such people can exist in the world as background.
+
+### The tests
+
+| Test | Question |
+|---|---|
+| C13 Agency | Do they choose, not serve? No one's employee, servant or tool. They answer to their own code and outrank or stand outside the law. Their choices change wars and history. |
+| C14 Apex | In their field, does nothing (no AI, no alien, no army) beat one of them one-on-one? Are they feared by enemies and needed by allies? |
+| C15 Always on | Do they use their power every day, in the field, in many kinds of situations: fighting, hunting, investigating, getting in and out of places, bargaining, rescuing? If the power gets used once a decade, or one mission and done, it fails. |
+| C16 Present everywhere | Are they in every era of the history and in most of the story pitches, at the front of every war and at the centre of every big mystery? A standing force, not a one-off event. |
+| C17 Want to be one | Would a 14-year-old want to BE one, not meet one? Write what you get to do in the first hour of playing one. If it's paperwork, waiting or travel, it fails. |
+| C18 Main character | Could a whole game, a whole book series, star one of them? Does the class come with its own enemies, its own wars and its own mysteries? |
+
+A price and a code still matter, but the price must make them more admirable, not pitiful. Rarity should read as power, not fragility.

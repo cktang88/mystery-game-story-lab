@@ -290,3 +290,9 @@ The four research threads (worldbuilding and Halo, expansion methods, where writ
 **Owner (December 19, 2026):** have a spearate judge agent read through each universe and adjudicate and integrate hte fixes and the stories joining them together until they seem natural
 
 *[Added Stage 3d (the integrating judge) and Stage 3e (the cold reader) to `process/PIPELINE.md`. For each of Universes 5, 5.1, 5.2, 5.3 and 6, a fresh judge rules on every red-team hole, writes the accepted fixes into the files, joins the stories and classes into one history, and loops; then a fresh cold reader checks the result, and the judge runs again if it says ANOTHER ROUND.]*
+
+**Owner (December 19, 2026):** also all teh classes u linked are not really cool htey're kinda like side characters or servants they dont have main character eenrgy smh
+
+**Owner (December 19, 2026):** if they all only do one job and then disappear esp if that job is once every so years it's hell weak
+
+*[Told the five running judges to leave the classes alone. Added "Main character energy" and tests C13 to C18 to `process/ICONS.md`, updated the brief, and added Stage 3c v2, the class redesign, to the pipeline. It runs on each universe after its judge and before the cold reader, and weaves the new classes into the history and stories.]*

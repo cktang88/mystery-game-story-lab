@@ -55,7 +55,8 @@ Constraints from the project owner, in priority order.
 
 - Every universe needs cool classes of people that fans would love, the way they love the Space Marines in Warhammer 40,000 or the Spartans in Halo. These should be better and cooler than those, and never hopelessly low tech.
 - Their power comes from the universe's best science, and each one answers "why does this need a person, not a machine?" from the world's own rules.
-- See `process/ICONS.md` for what makes a class iconic and the tests C1 to C12.
+- They need main character energy. They're never servants, clerks, couriers or keepers. They act every day, in every era, at the front of every war and mystery, and they don't do one job once a decade and vanish.
+- See `process/ICONS.md` for what makes a class iconic and the tests C1 to C18.
 
 ## Tone: cool, not spooky
 
