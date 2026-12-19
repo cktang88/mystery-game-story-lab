@@ -33,7 +33,7 @@ How the deeper rule is revealed, in order:
 2. A black hole sits where a planet should be (2104).
 3. The black hole is a door (2189).
 4. Someone is already on the other side (2193).
-5. The "dark matter" in every galaxy is other galaxies, a hair's width away (2190s onward).
+5. The "dark matter" in every galaxy is other galaxies, a tenth of a hair's width away (2190s onward).
 6. The past is still out there, and the old peoples have been watching it (2280s onward).
 7. The doors are closing, slowly, and the oldest minds are packing (2810).
 
