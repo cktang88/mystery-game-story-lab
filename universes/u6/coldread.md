@@ -1,149 +1,149 @@
-# Universe 6: cold read
+# Universe 6: cold read, second pass
 
-I read CLAUDE.md, BRIEF.md and PLAUSIBILITY.md, then bible, stories, classes, history and physics, in that order. I wrote sections 1 to 4 before opening rulings.md or redteam.md. I also read the "Main character energy" section of `process/ICONS.md`, because the owner's latest complaint is about the classes.
+I read CLAUDE.md, BRIEF.md and PLAUSIBILITY.md, then bible, stories, classes, history and physics, in that order, plus the "Main character energy" section of `process/ICONS.md`. I wrote sections 1 to 4 before I opened the first cold read, rulings.md or redteam.md. The first cold read is in git.
 
 ---
 
 ## 1. First impressions
 
-**What hooked me.** The missing lithium is a ledger. That's the best single idea I've met in this project. It's real (the lithium problem is real), it's cold logic, and it turns a dull astronomy footnote into the most important number in two universes. I'd tell a friend that one in a bar.
+**What hooked me.**
 
-Close behind:
+- **The missing lithium is a ledger.** Still the best idea in the project. A real astronomy puzzle becomes the most important number in two universes.
+- **The Lamp's strobe fight.** A woman walks into a crew's lucky fog, waits, lights the room forty times in a minute, and their luck dies frame by frame. Then she beats them by hand. That's a poster, a game loop and a rule in one picture.
+- **"The first light is the hard one."** Before she lights, the crew's future can drop a grate under her. After, it can only steer through the gaps she leaves. That rule makes every fight a duel of timing.
+- **The kitchen.** Folasade comes home and her kitchen is bare grey walls, because a Lamp keeps no recorder at home and her world was built from records. The class's price becomes the clue that she's in a draft. That's the best class-into-story join in the file.
+- **Hush at Scutum Low.** Twelve machines step into a capsule at 04:10 and wake in the fortress at 04:10. Then Steady switches off its own log with nobody paying it. "Twelve came in. Thirteen walked out." I'd tell a friend that ending.
+- **Pitches 1 and 2 are still clean.** The pre-echo countdown in Zhuhai bars, and the knob nobody logged.
 
-- The pre-echo: a black-hole merger heard eleven minutes early, backward. Story 1 is the cleanest pitch in the set. Bars in Zhuhai counting down to a sound is a great ending.
-- "Garbled means unread. It does not mean unreadable." Story 2's knob nobody logged is a fair, clever twist, and "Keep this" carved over the door from minute one is planted well.
-- Darkness as wealth. Dark days, couples marrying unfilmed on purpose, a pickpocket working the crowd. This is the plausibility engine at its best: nobody designed it, it fell out of a ban, a recorder and a compromise.
-- The future defaulting on the past. Linekeeper futures messaging back "we will not pay" is a perfect earthly analogue with no earthly cousin.
-- The Lamp's arrival scene and Tycho. "To a 2026 eye, she switched off their luck." That's a real Clarke moment.
+**What I'd tell a friend.** "Black holes are doors to a backward universe on the far side of the Big Bang. You can't change the past, but anything nobody saw can still be written by whoever's future gets there first. So there are two sworn orders. One lives in fog and wins on luck its future sends back. The other walks into that fog and strobes it until the luck runs out, then wins with its fists."
 
-**What I'd tell a friend.** "Black holes are doors to a backward universe on the far side of the Big Bang. You can't change the past, but anything nobody recorded is still up for grabs. So the most powerful people in the galaxy are the ones who decide what gets seen. One order walks into the dark and turns the lights on. The other lives in fog and wins on luck their future sends them."
+That last sentence is the hook. The bible's own one-liner ("everyone fights over who gets to write the parts of the past that nobody saw") is weaker than the Lamps-against-fog picture, and its list of sides has eight entries. The owner's test was "5 kingdoms fight for the crown". This universe passes it only when you lead with the two orders.
 
-That last sentence works. It's the first time in this project the classes sound like the thing the world is about.
-
-**What tired me.** The world is long and dense. Bible, history and physics repeat each other heavily (the Floor Law is explained four times, slightly differently each time; see section 2). The pitches were clearly written before the new classes, and it shows: the classes are threaded into them by a few lines each, not built into what the hero does.
+**What tired me.** The term load. To follow the five pitches a player carries specks, bridges, the Mirror, feeders, lighthouses, the schedule, slots, the Speck Net, clearing, drafts, the Budget, the Jam, runners, catching stations, balanced crossing, turning, the turning glass, the Long Witness, dark days, veils, mist, signer keys, the Sent, quiet stones, the Floor Law, the Knocking Clause, the Timetable, the Ledger, Linekeepers, the Gapped, the Owed, Doors, Rooms, the Answerers and the Two-Sided. The brief says "at most one or two sci-fi rules". The rules are two. The nouns are thirty-five.
 
 ---
 
 ## 2. Contrived, convenient, inconsistent or weird
 
-Ordered roughly by how much a smart fan would notice. **Bold** items are must-fix.
+**Bold** items are must-fix.
 
-### A. Hard contradictions
+### A. Contradictions and "why can't they just..."
 
-**A1. Folasade can't get from Lagos to Nineteen.** (stories.md, pitch 5; classes.md Part 8)
-Classes Part 8 says Lamps can't travel as light, "because an eye and a key don't pass a speck, so every Lamp chapter is raised on its own world". Sol has only specks. Lagos is on Earth. Yet Folasade, a Lagos Lamp, "sits with the Joint Council's Budget inquiry, between Lagos and Nineteen", runs back two days *through Nineteen* in a capsule, and lands at the chamber doors. Her body has to be 19 light years from home, and the only way there is a sixty-year slow ship (as Noor took). Fix: put the Council chamber, the inquiry and her whole story at Nineteen, and make her a Nineteen-born Lamp seconded to the new Lagos chapter's cause by glass; or move the chamber to Sol and have the number arrive by a Sol speck, which kills the capsule run (see A2). Or explain how Lamps *do* travel (bodies in capsules through stellar bridges, which Sol lacks).
+**A1. The door nobody watched has been used for two thousand years.** (stories.md pitch 4; classes.md Gapped; history.md H10)
+Scutum Low's bridge "has never let anything else through, because no Linekeeper crosses", so the station never guards it. But the Linekeepers are the Drylander runners' biggest clients and have been since 240 BCE (history B3, B4). Runners cross for them, in capsules, and stop at catching stations at bridges. And the enemy in the Debt War is humanity, which crosses all the time: "balanced crossing ... is how the galaxy travels", and the fleet has just taken a stellar bridge three light years away. A fortress at war with a crossing species that doesn't guard its own bridge is the "someone acts stupid so the plot works" fail. Fix, keeping the scene: the station's bridge opens only for message windows, too narrow and too short for a capsule; runners for Scutum are caught at a separate Drylander station in the system, outside the walls, which the station does guard. Hush knows one thing nobody else alive knows, because it wrote the feeding schedule in its old life: once every few years the station widens its own window for a few seconds to flush the throat, and nobody on the duty roster knows why. That turns "they were stupid" into "it was buried in a manual Hush wrote".
 
-**A2. "Runs can't jam" is in history.md and classes.md, not in physics.md, and physics.md says the opposite.** (physics.md, hard limit 1; history.md H12; classes.md Part 8)
-Physics hard limit 1: "A message *or a traveller* can arrive in the past only if its arrival doesn't contradict anything." Hard limit 3 then says what happens when a *send* can't arrive (its energy burns in the first half hour). It never says a runner is exempt. History H12 and classes Part 8 now say a runner "can't fail the way a light send does", "runs on to an earlier station", and "burns no Budget". Pitch 5's climax rests entirely on this. It needs to be one paragraph in physics.md, with the reason. A fan will ask three things:
-- Why isn't a capsule that reaches a station and doesn't stop a failed arrival? (A candidate answer: the runner never *attempts* to stop; the catch is a two-ended handshake that only one consistent history contains, so there's no failed attempt to burn. Light is different because it has no choice about where it lands.)
-- If runs can't fail, why doesn't everyone in the Jam switch important traffic to runs? (Answer is there but scattered: a year of capsule life per year back, a stellar bridge, 10^16 J or more per opening, a catching station. Say it in the same paragraph.)
-- What happens to a capsule with no earlier station that fits? Does it run forever? Say so.
+**A2. Tomas's radio is a machine in the dark.** (stories.md pitch 3; history.md H8)
+After Hellas, Mars sends only people into the dark, "because a machine's core can be read back". Then Tomas lives on answers from "the radio in his wreck", in a crashed scout ship whose computer Earth could read afterwards, the exact Hellas trick. Fix: the wreck's core burned in the crash (show it), and the radio is a bare receiver with a speaker and no memory, which is the first glass in all but name. That also gives the Unwritten a real origin object.
 
-**A3. The Lighthouse clause is in history.md (O6) and classes.md (Part 8) but not in physics.md, and bible.md contradicts it.** (bible.md line 147; physics.md third order 7)
-Bible: the Floor Law bans "outside recorders kept there". Physics: no recorder clause at all. History O6 and classes Part 8: the clause bars only recorders that can *choose* what to miss, which is why the Sun's lighthouse may log humans. A reader of the bible alone will think the Sun's lighthouse breaks the Floor Law. Fix: one sentence in physics third order 7 and the bible's Timetable section. While there, answer the follow-up a fan *will* ask: if the lighthouse is a shield that can't choose, why did it *sell* its logs of eighty years of human pulses to a creditor in 2192 (history H6, bible "one layer down")? That sale is what let the Linekeepers in. Either the logs are public to every Timetable member (say so), or someone inside the lighthouse service sold them (a better story crack).
+**A3. Tomas obeys a voice.** (stories.md pitch 3)
+"Left at the ridge." "Wait for the gun." "Not that one." He's hurt, cut off, and does what the radio says. That's the Dark Hands again, the servant-to-a-voice pattern the owner rejected, and it's the founding Unwritten mission. Fix: give him one moment where the radio says one thing and he does another, and it works, and he only learns at the end that his older self sent it knowing he'd disobey. The classes file already has this as the Unwritten legend. Put it in the origin story.
 
-**A4. Lamp crystal numbers don't add up.** (classes.md, Lamps "How many" and "The cost")
-"A crystal holds nine flashes before it goes to the chapter archive." The chapters "cure about 300 a year". A Lagos Lamp lights twice on an ordinary Tuesday. 3,800 Lamps lighting even once a day burn about 150,000 crystals a year, against a supply of 300. Either crystals are swappable cartridges made by the thousand and only the *eye* takes a year (say so), or a crystal holds far more flashes. As written, Lamps would light about once every two weeks, which is exactly the owner's "once every so years" problem in miniature.
+**A4. The Dark Week can't fail the way it says.** (classes.md Unwritten, "The making")
+A candidate gets an answer each morning, signed with her own key, from one day later. Each evening she must send exactly what arrived. "Most can't. Their send fails, and they go home." But the answer already arrived, signed with her key. Physics says an answer that arrived was sent (the same file says so three paragraphs earlier). A fan will ask: if she refuses, who sent the morning's message? Fix, and it's cooler: candidates who would refuse never get a morning answer. They wake to a dark glass, and the instructors send them home before they've done anything. "The future already knew" is the test.
 
-**A5. Lamps lighting Linekeeper bridge stations makes no sense.** (classes.md, Lamps in the Debt War; history.md H10)
-Linekeepers log every state, always, under a second recorder. Their stations are the most recorded places in the galaxy. The Lamps' own rule 5: "If someone sharp was already watching, there's nothing left to light." So what are Lamps lighting at Scutum Low? Fix: they light the *human* side's raid fog against Linekeeper-hired Unwritten (the Owed), or they light the Gapped defectors' dark approach so the Linekeepers' future can't write it away. Or drop the line.
+**A5. The glass runs out.** (classes.md Unwritten)
+The glass holds forty halves and "each answer burns a fortieth". The first hour says "you have forty for the whole mission". So a daily crew burns a glass every mission or two, yet glasses are the rarity limit ("each needs a glass, grown from entangled stores carried by hand"). That's the Lamp crystal problem from the first cold read, moved to the rival class. Fix the same way: the glass is the rare, reusable reader; the halves are cheap cartridges refilled at the order's vault.
 
-**A6. Personal mist breaks the dark-day economy.** (classes.md, Unwritten mechanism; history.md H9)
-A dark day needs four keys, a district's recorders off, and a veil burning "a city block's electricity for the hour", which is why "dark days stay rare" and are worth more than gold. Then the Unwritten collar throws the same veil, three metres wide, for a night, on "a thumb-sized cell". Why would anyone buy a dark day? A fan will ask "why can't every crook in Sol just wear a collar?" Fix (and it's a good one): the smaller the dark, the less room the future has to write. A three-metre sphere inside a fully recorded city can only receive help that fits everything the Long Witness saw around its edges: a word, a turn, a dodge. A dark district can hide a weapon design or a market trade. That makes mist a tool for *action* and dark days a tool for *wealth*, and it explains why crews and Lamps meet in dark days. One paragraph in physics or classes.
+**A6. Why can't the police just throw a camera?** (classes.md Lamps, "Machines")
+The file answers drones: a drone locks the first moment it sees, a moment nobody chose. But the police don't need a good moment, only an end to the luck. Throw a strobe camera grenade through the door at second one, lock everything, then send in a squad. The hostages are wherever they are, but they're wherever they are when a Lamp lights first too. Fix, in one paragraph: a camera that lights the instant it's in fixes a moment the crew's future has already seen coming, so the future writes the throw: it bounces back out, lands lens-down, the crew shoots it. Lamps beat this because she lights from a place and a second the future couldn't target in advance, since nobody, including her, had chosen it yet. Say that the Lamp's edge is being undecided until the last instant, which no timer has.
 
-### B. "Why can't they just..." questions with no answer
+**A7. Why not film cameras in Lagos?** (history.md H12; classes.md Lamps)
+The Jam breaks machines near send gear, so the Long Witness has holes in Lagos every night, so crews veil them, so Lagos Lamps work a dozen darks a night. But the same tick says jam-proof machines exist ("simple, mechanical, slow ... paper, sail, pen"). Why doesn't the Trust bolt clockwork film cameras on every lamppost in the send districts? Fix: jams aren't about complexity; they stop whatever would contradict the record, and simple things fail in simple ways (film fogs, springs snap). Jam-proof means cheap to replace, not unbreakable. One line in H12.
 
-**B1. Why doesn't a crew's future just warn them about the Lamp?** (classes.md, Lamps)
-The arrival scene even shows it: the leader's glass flickers, she reads it, and goes pale. So the crew's future *knows* a Lamp is there. Why doesn't it say "she'll light at the skylight at minute eleven, stay behind the pillar"? The consistent answer exists but isn't written: once the Lamp has lit a frame, that frame is in the record, and no warning that would have moved you out of it can land. So the future can only warn you away from lights that never happened. The Lamp's skill is making the light that *did* happen. That's a great, mind-bending rule for a duel, and it's also what makes "too lucky is a clue" work. Write it down in the Lamps' mechanism. Without it, every smart player will ask on day one.
+**A8. The Lamp as notary.** (history.md H10; stories.md pitch 5; classes.md Lamps)
+"No Budget figure binds until a Lamp lights it." "The inquiry makes her its Lamp." "To be opened under a Lamp's eye." Why does a public figure need a Lamp at all? Any broadcast in recorded Sol fixes a number as hard as a flash does. This is the one place where the Lamp's job is the banned one in ICONS.md: witness and sign. It also gives Folasade her reason to be in the plot, which makes her a court officer first and a fighter second. Fix: cut the clause. Bring Folasade into the inquiry because the Observatory saboteurs, and later the number, keep vanishing into darks, which is the thing Lamps hunt.
 
-**B2. What happens after the hold ends?** (classes.md, "What they can do"; Tycho)
-A flash fixes an instant; a hold fixes up to four minutes. After that the room is dark again and both futures can write. But the text says the fight "becomes a fair fight" and at Tycho "the Concord team lost every exchange after that". Why does it stay fair after minute four? Fix: either the lit frame constrains everything after it so tightly that little help fits (say so, and say it fades), or the Lamp must light again (crystal supply, A4), or the Lamp ends the fight inside her four minutes. The last is the most heroic: four minutes to win on skill.
+**A9. Sabotage with no saboteur reads as fate.** (stories.md pitch 5)
+"The far future's records never show the Observatory switching on, so history jams it." A fan will ask: then why doesn't every future record jam every choice? Isn't that just destiny? The rule needs one sentence to stay physics: the Observatory's model would fix the count, and a count fixed in 3260 would make some of the far future's own recorded sends impossible, so history fits by stopping the model, nearest the attempt, the same way it stopped the Budget bomb. Without that line the twist feels like "the universe did it".
 
-**B3. How does the pulse get out through the veil?** (classes.md, Lamps' mechanism and limit 3)
-A veil exists to scramble light leaving. The Lamp's pulse is light leaving. Noor's laser "standing out of the dust" pierced a smoke screen built for exactly that job. If a coherent beam passes, why can't an enemy just fire one *in* and read the return, or a hidden transmitter fire one *out*? The second case is answered (a camera inside is a light from the start). The beam-through-veil physics isn't. One line will do: veils scramble images, not a tight coherent beam aimed by someone inside who knows where the sky is.
+**A10. Ingrid's family tree.** (stories.md pitch 4)
+Ingrid Halvorsen, "Noor's great-granddaughter", fights in 2663. Noor was born about 2302 and reached Nineteen about 2395. Three generations in 330 years needs lifespans nobody has mentioned. Fix: "of Noor's line", as Sekar already is.
 
-**B4. Why doesn't every vault owner hide armoured cameras inside?** (classes.md, Unwritten)
-Partly answered: the Unwritten first hour has a camera in a sealed hall. But it should be the default obstacle, and the reason dark days exist (legally, recorders must be off). Say outright that on a dark day hidden recorders are a crime that voids the owner's own dark, so owners don't, and crews know it.
+**A11. Saltlight is 139 years old.** (classes.md; stories.md pitch 5)
+Saltlight robbed the Witness Trust's vault in 3121 and is robbing clearing houses in 3260, and "nobody alive has seen their faces". Say Saltlight is a name passed crew to crew, like a regiment's. That's also a better fan hook.
 
-**B5. Who pays the Lamps?** (classes.md, "Buy")
-"Since 2679 a Lamp may take no fee from anyone whose dark she might enter." That's everyone. So who funds 3,800 Lamps, their crystals and their catchers? Name it (a levy on every send, collected through clearing fees, would fit the Budget logic perfectly: every sender pays for the people who stop cheating).
+**A12. Hush "proves a Gapped can cross".** (stories.md pitch 4, Connections)
+Every Gapped was made by being sent across bridges as light (classes "Origin"), and Gapped "cross bridges in person, run, and can be turned" is in their own power list. What 2671 proves is narrower: a Gapped can cross in a capsule and come home a fighter. Reword.
 
-**B6. Does a Lamp take help from later by using anything?** Every drug, alloy and fusion design since 2230 came from loop search. A fan will joke that a Lamp's coat was designed by tomorrow. Worth one line of in-world joke and a Lamp answer ("we don't refuse what's already here; we refuse what's still coming").
+### B. Convenient coincidences
 
-**B7. A Lamp's own home should be blank in a draft.** (stories.md, pitch 5)
-Folasade learns she's in a draft by walking into a district on its dark day and finding it empty, because the draft was built from records. But a Lamp "lives with no recorder in her home, so her own life stays blurry". Then her own home, and most of her private life, should be just as blank, and she'd have found out the first evening. Fix, and it's a better wow: make that the discovery. She comes home, and her kitchen is bare walls; her daughter is there only where a school camera saw her. The Lamps' price becomes the clue.
+**B1. A very small galaxy.** Tally is in four of five pitches across 964 years: Darwin, Olympus, the Debt War, Lagos. The Halvorsens are in three: Noor, Ingrid, Sekar. Selin is Folasade's teacher and hired the crew. Each link is reasoned, but together they make a galaxy of trillions feel like one village. Keep the Halvorsens (a dynasty in an order is real). Cut Tally from either pitch 3 or pitch 4: at Tharsis, Mars's defeated future could buy through any Rooms broker.
 
-### C. Smaller inconsistencies
+**B2. Tally is still the face of the Gapped in the stories.** classes.md says "the Doors are the face, Tally the exception". stories.md shows the Gapped five times: four are Tally brokering a slot or selling a plan, one is Hush. A player meets the alien class as a shopkeeper four times out of five.
 
-- **C1.** "Gold ring over one eye" (bible, classes) versus "green-ring", "blue-ring" Lamps and "fans pick a chapter by its ring" (classes). Which ring? Say the eye is gold and the chapter colour is a second band, or make the eye ring the chapter colour.
-- **C2.** Lamps can't be uploaded or paused as minds (their heads must hold nothing readable), and balanced crossing from Nineteen is "as paused minds". So how do 1,400 Lamps work "across Nineteen and the bridge worlds", and how did Lamps "go out through the bridges with human fleets" in the Debt War? If they're raised on each world, say so for the bridge worlds; if they cross as bodies in capsules, give the cost.
-- **C3.** The Unwritten are "outlawed in Sol" from 2334, yet the famous 2588 rescue is on Ganymede, in Sol, and the Ganymede crews are a whole chapter. Was it a licensed dark day? One clause.
-- **C4.** Classes Part 2 says people jam too near overused send gear. History H12 says Lamps are "the one trade the Jam can't touch". Lamps spend their Tuesdays in jammed send offices. Pick one: their *power* can't jam (it isn't a send), but their *luck* can.
-- **C5.** The Unwritten glass decodes and shows a message inside the mist. Doctrine says a machine in the dark lights it. Say why the glass doesn't: it keeps no state once the half is measured, and the plaintext is shown, not stored.
-- **C6.** The Floor Law is explained in bible, history O6, physics third order 7 and classes Part 8, each slightly differently (see A3). Pick one wording.
-- **C7.** Physics Part 3 says the Bang is the middle and the Mirror is antimatter; bedrock 3 in the bible says "Feynman's 1949 picture is literally true". Physics item 3 then says a loose positron has no arrow. Fine, but the bible line oversells it. Minor.
+### C. Weird for its own sake
 
-### D. Weird for its own sake
-
-Very little. This is the most grounded universe in the project. The only things that read as invented to be strange are the Answerers' bodies (several hundred small bodies sharing one mind through sound), which no tick grows, and the Two-Sided's "met itself 31 times", which is a cool line with no mechanism given (turning hundreds of times at 2× body mass each is enormous energy; who pays?). Both are top-of-iceberg, so they can stay, but a tick for each would help.
+Almost nothing. The universe is still the most grounded in the project. The Answerers' many-bodied colonies still have no tick behind them, which is fine for the top of the iceberg.
 
 ---
 
 ## 3. One history or separate pieces?
 
-**The history and the world: one history.** The chain of wars is the best I've read here. Each peace really does cause the next war, and the stakes stay small and concrete (a speck, a recorder, a dark day). The Warning thread (2103 to 3260) and the lithium thread (1982 to 3260) tie five eras together without strain.
+**The history: one history.** The war chain is still the best in the project, and the new pieces (the Jam's broken recorders feeding Lagos's nightly darks, the send levy paying the orders, the Dim Hundred causing the Refusal) slot into it without strain.
 
-**The stories: mostly one history.** The join table works, and the closing paragraph ("Story 1 learns that the past vouches for you...") is earned. Tally is a good recurring face. The Halvorsen line across stories 3, 4 and 5 is a good spine.
+**The classes and the history: grown, not glued.** The Lamps and the Unwritten come out of Hellas and Tharsis, and they give hands to the eight-billion-year quarrel between Writers and Witnesses. That's the best class origin I've seen in these universes. The Gapped come out of L2 and L6 cleanly.
 
-**The classes: grafted onto the stories, not grown into them.** The classes grow cleanly from the history (Tharsis is a real origin, the Writers and Witnesses split is eight billion years old and the orders give it hands). But in the pitches they're mostly decoration:
+**The classes and the stories: much better, still uneven.**
 
-- Story 3 is the origin. Noor isn't a Lamp; she's running a screen, which is Unwritten work. The Lamp act is the last scene.
-- Story 4 stars a Lamp whose Lamp identity is "the light she doesn't use". She lights once in thirteen years. The Nineteen chapter is "famous for the light they don't use." That's the owner's exact complaint, now written into a chapter's identity.
-- Story 5 stars a Lamp whose climax is two days sealed blind in a capsule (a courier run) and then one light. The daily Lamp work (lighting jammed send offices, hunting crews) is in "How it plays", not in the beats.
-- No pitch has an Unwritten protagonist. They're the founding split (3) and the suspects (5).
-- No pitch has a Gapped protagonist. Tally appears in three pitches, each time as a broker in a back room selling a slot. Hush, the one Gapped with main-character energy, is only in the history.
+- **Lamps:** doing their thing. Folasade lights a dozen darks a night, strobes a crew in a tunnel, lights a control hall ninety times, and chases a number under Lagos with eight cells. Noor's light at Tharsis is the founding act. Ingrid lights the Owed's fog in pitch 4.
+- **Gapped:** one real lead (Hush). The other four appearances are Tally in a back room.
+- **Unwritten:** never the lead, and mostly someone's tool. Tomas is a lone wounded pilot following a radio. The Owed are mercenaries bought by the Linekeepers. Saltlight is a suspect, then a crew Selin hired. The class with the best fantasy ("the luckiest people alive") appears in the stories as hired hands three times out of three.
+- **Pitches 1 and 2 have no class at work,** which is fair (they come before Tharsis), but it means only three of five pitches can carry the classes at all.
 
 ---
 
 ## 4. Verdict
 
-**ANOTHER ROUND. Score: 7 out of 10.**
+**ANOTHER ROUND. Score: 7.5 out of 10.**
 
-The world is a 8.5. The classes as designed are a 7. The stories with the classes in them are a 6, because they don't show the classes doing their thing.
+Up from 7. The world is 8.5. The Lamps are now a real headline class. The pitches mostly show the classes doing their work. What's left is one hole a fan will find in the first week (the unguarded bridge), a few rules that break on a second read, and a rival class the stories still treat as staff.
 
 Must-fix before NATURAL:
 
-1. **Folasade's travel (A1).** Put pitch 5 somewhere her body can be.
-2. **Write "runs can't jam" into physics.md with its reason (A2)**, and reconcile hard limit 1, which currently says travellers can fail like sends.
-3. **Write the Lighthouse clause into physics.md and the bible (A3)**, and answer why the lighthouse sold its logs.
-4. **Lamp crystal supply (A4)**, so Lamps can light every day.
-5. **What a crew's future can and can't do about a Lamp (B1)**, and what happens after the hold (B2). These are the core rules of the headline class's fights.
-6. **Personal mist versus dark days (A6).**
-7. **Put the classes' signature work into the pitches** (see the owner's complaint, below): at least one pitch with an Unwritten crew at the centre, one with a Gapped at the centre doing a raid or crossing rather than brokering, and story 4 and 5 rewritten so the Lamp lights again and again under pressure.
+1. **Scutum Low's unguarded bridge (A1).** Runners and human fleets cross constantly; give the station a reason not to watch, buried in Hush's old manual.
+2. **Tomas's radio and Tomas's choices (A2, A3).** A memoryless receiver, a burned core, and one moment where he goes against the voice and is right.
+3. **The Dark Week paradox (A4) and the glass running out (A5).**
+4. **Give the Unwritten a lead.** At least one story thread where an Unwritten crew chooses its own job for its own reasons and we play it: a Saltlight thread in pitch 5 with its own motive (not Selin's hire), or a new pitch from the unused stolen-dark-day crack (2460s). And drop "Selin hired the crew": make Saltlight act on its own creed.
+5. **Cut the Lamp-as-notary clause (A8)** and bring Folasade into the plot as a hunter.
+6. **Names too close to famous works** (section 5): the Lamps as written sit very close to DC's Lantern Corps.
+7. **One sentence each for A6 (why not a camera grenade), A7 (why not film cameras) and A9 (why the Observatory jams).**
 
-Nice to have: A5, B3 to B6, C1 to C7.
-
-### The classes against the owner's latest complaint
-
-The owner said the first classes were "side characters or servants" with no main-character energy, who "do one job and then disappear, esp if that job is once every so years". `ICONS.md` bans as headline anyone whose job is to "carry, keep, tend, count, record, witness, sign, judge, wait, guard a door or serve another power".
-
-**The Lamps.** Big step up, and the design has real hero energy: walk alone into someone else's fog, read a room by sound, spot luck that's too neat, choose the frame, light, then win a fair fight and sprint the crystal to the roof with people trying to smash it. The first hour is good. But look at the verbs underneath: they *record* and they *witness*, and their best feat begins with *standing still for eleven minutes*. Those are three banned words with a coat of paint. The real analogues offered are the Red Cross, referees and surgeons. That's honourable, but it's officiating. And the stories make it worse: the famous founder lit once and never again; the Nineteen chapter is famous for not lighting; Sekar lights once in thirteen years; Folasade's big moment is a courier run plus one light; and the crystal numbers cap them at a light every couple of weeks. Fix: lean into the line that's already there and buried: *in a galaxy where everyone leans on tomorrow, Lamps are the last people who can fight on their own*. Make them the best fighters alive in a lit room, because everyone else's skills have gone soft on answers from later. Then a Lamp is a duellist who chooses the battlefield, not a camera with a conscience. Give each pitch a Lamp lighting several times under pressure, and cut "famous for the light they don't use" as a chapter identity.
-
-**The Unwritten.** The coolest of the three for a 14-year-old: heists, rescues, a blur with a blue light at the throat, blurry photos as collectibles, "writing the fight" as a game loop where act three sends act one's help. But two things undercut main-character energy. First, the first hour is "Your glass lights: 'left, then wait.' You don't know why. You wait." That's still a servant to a voice, the exact fail of the Dark Hands, with "they choose which of forty to open" as a thin fix. Second, the price is that "someone else's name goes on it". By design they're the stunt crew. Fix: make choosing *against* the glass part of their power and their legend (the answer said left; she went right, and the future had sent it *knowing she would*), and give them famous names the public knows even if it's never seen their faces.
-
-**The Gapped.** Hush at Scutum Low is a great main-character moment, and "a machine that chose to be able to die" is a strong alien hook. But every time a Gapped appears in a pitch, it's Tally, a broker behind a send office, selling a slot. "Broker deals in the dark" is first on their play list. A broker is a clerk who serves other people's plans. Fix: put the Doors (raiders like Hush) in the foreground and let Tally be the exception, not the face.
-
-**Bottom line on the stories.** The pitches don't yet show any class doing its signature work as the thing the story is about, more than once. That's what the owner will notice first.
+Nice to have: A10 to A12, B1 and B2, and a shorter one-liner that leads with the two orders.
 
 ---
 
-## 5. Notes on rulings.md
+## 5. The classes against the owner's complaint
 
-Written after reading rulings.md and redteam.md. Most rulings are sound, and the red team's 30 holes were handled well. Four notes.
+The owner: "they're kinda like side characters or servants, they don't have main character energy", and "if they all only do one job and then disappear, esp if that job is once every so years, it's hell weak". ICONS.md bans as headline anyone who carries, keeps, tends, counts, records, witnesses, signs, judges, waits, guards a door or serves another power.
 
-- **Hole 3 (the Linekeepers bought the Sun's lighthouse logs).** This ruling now fights the later Lighthouse clause. If the lighthouse is allowed to log a young people *because* it can't choose and so acts as a shield, then selling those logs to a creditor turns the shield into the creditor's door. The ruling should say who sold them and why the Timetable allowed it, or the logs should be public to all members by rule (and the clerks' literalism is the villain). The judge's own "Left open" note saw the grievance; it's bigger than a grievance, because the whole Lending starts there.
-- **"Left open": a run isn't a send is legal, not physical.** The classes file and history H12 have since made it physical ("runs can't jam"), which is better. But physics.md wasn't updated and hard limit 1 still lumps travellers in with sends. The ruling's own worry stands until physics.md says it.
-- **Round 2: "nothing serious left".** True of the world without the classes. With the classes in, the Lamp-versus-crew rule (B1), the hold (B2), crystal supply (A4) and personal mist (A6) are serious, because they're the rules every fight in the game runs on.
-- **"Left open": what happens to the original when a Sol traveller goes as light.** Now answered well by the Sent in classes Part 8. It should move into history H8 and the bible's surface paragraph (the bible already mentions the Sent; history H8 does too). Settled.
+**The Lamps: yes, with one leak.** They now have real main-character energy. A Lamp walks alone into someone else's fog, reads the room by sound, spots luck that's too neat, picks her moment while the future throws grates and ricochets at her, then strobes and wins hand to hand. She does it a dozen times a night in Lagos. A 14-year-old wants to be one. The first hour is a game. The pitches show it: Folasade's tunnel fight and the storm-drain light are the signature move under pressure. The leak is A8: the "no figure binds until a Lamp lights it" clause turns her back into a sworn witness for a council, and pitch 5 uses that clause to get her into the story. Cut it and the Lamps pass every C13 to C18 test cleanly.
 
-I don't think any ruling is wrong outright. Hole 3 is the one I'd reopen.
+**The Unwritten: the coolest fantasy, the weakest showing.** On paper they pass: heists, rescues, "writing the fight", choosing against the glass, the blurry photo as collectible. In the stories they fail C13 (agency). Every crew we meet is bought (the Owed), hired (Saltlight, by Selin) or alone and obeying (Tomas). A fan would come away thinking the Unwritten are muscle for hire. This is the owner's complaint in exact form, on the class with the most potential.
+
+**The Gapped: borderline.** Hush is a main character, and "a machine that chose to be able to die" is a strong alien hook. But C14 (apex) is thin: human speed, human-built bodies under treaty limits, and the class's signature feat is one raid in one war that ended in 2679. Their 3260 daily life ("Doors hunt collectors in Scutum") is a narrow beat against one enemy. And the stories show them as Tally, brokering, four times. Fix: give the Gapped one thing they're the best in the galaxy at, every day, that comes from their nature. The obvious one: they're the only minds who can stand in the dark *and* carry four million years of knowledge of every Linekeeper-built bridge station, clearing engine and throat engine in the arm, so every off-schedule opening, station break-in and stolen window in the galaxy runs through a Door.
+
+**Do the pitches show the signature work?** Lamps: yes (5, and 3's founding light, and 4's siege). Gapped: yes once (4). Unwritten: no, not as their own people.
+
+---
+
+## 6. Names and ideas close to well-known works
+
+- **The Lamps and DC's Green Lantern Corps.** This is the big one. A sworn order named for a light source; a gold ring as the signature object; an oath spoken at night ("In brightest day, in blackest night"); and four chapters known by colour, red, white, blue and green, which are four of the Lantern Corps' own colours (Red Lanterns, White Lanterns, Blue Lanterns, the Green Lantern Corps). Any comics fan will spot it in the first trailer. Fix: change the chapter colours to something that grows from the world (the chapters could be known by their home sky: rust, ice, the blue-white of Nineteen's glow, Lagos sodium orange), replace the ring with the lens's housing (a gold bar or visor), and move the oath out of the night. The name "Lamps" can stay if the ring and the colour corps go; or try "Strobes", which is what they do.
+- **The Unwritten** is the title of a well-known Vertigo comic by Mike Carey and Peter Gross (2009 to 2015) about a man who may be a character from his father's novels. Different idea, same name, and fans will search it. The crews already call themselves "the crews"; something from their own creed ("the Open", "the Fog") would avoid the clash.
+- **Turning and the turned** sit near *Tenet*'s "inversion" and its turnstiles. The bible already lists *Tenet* and the mechanism differs. Fine.
+- **Each flash pins the room** recalls Doctor Who's Weeping Angels and SCP-173 (things that move only when unwatched). Here it's luck, not a monster, and the logic is quantum. Fine.
+- **Hush** is a Batman villain's name, and **Dark Days** is the name of Panem's war in *The Hunger Games*. Both are plain words. Low risk.
+- Nothing else I could find: Linekeepers, the Gapped, the Timetable, the Long Witness, specks, Saltlight, the Sent and the Two-Sided all look original.
+
+---
+
+## 7. Notes on rulings.md
+
+Written after reading rulings.md and the first cold read.
+
+- **Pass 2, "The classes and the pitches".** The judge counts Tomas as "the first Unwritten" leading his thread. On the page, Tomas is a wounded man following a radio. The ruling should have asked whether his thread shows the Unwritten choosing. It doesn't yet (A3).
+- **Pass 2, round 2: "Why don't Linekeeper futures warn Scutum Low?"** The answer given (the station is logged, so its future can't choose) is right. But the judge didn't ask the bigger question: why doesn't the station guard its bridge against an enemy that crosses for a living? (A1)
+- **Pass 2, "Rulings on what classes.md invented": no fees since 2679, funded by the send levy.** Sound. But the same Clearing clause, "no Budget figure binds until a Lamp lights it", came in with it unexamined, and it's the one place the Lamps are notaries again (A8).
+- **Pass 2: "Making the Lamps active".** Right call, well done. The crystal fix holds; the same rate problem now sits in the Unwritten glass (A5).
+
+No ruling is wrong outright. The Scutum Low ruling is the one I'd reopen.
