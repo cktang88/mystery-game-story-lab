@@ -32,7 +32,7 @@ The first fix is stronger because it ties the Burst to the world's one rule abou
 
 A second layer makes it worse. The theory says folds are locally flat. Side Four lies across from the whole neighbourhood of the Sun, not just from the Ninth. A rich enough attacker could open a flat-space door onto it anywhere in the Solar System, if Side Four is the nearest fold there. The files never say which fold is nearest.
 
-**Where.** `history.md`, H5 tick text ("a listening machine and a sealed log"), H8 ("Side Four is sealed by treaty and watched by the Lantern post"), H12 (the Wall law clause and the Ninth Neutrality). `bible.md`, technology table ("Watch posts... log every door"; "The three-key seal... any one side can block everything").
+**Where.** `history.md`, tick A5 ("a listening machine and a sealed log"), H8 ("Side Four is sealed by treaty and watched by the Lantern post"), H12 (the Wall law clause and the Ninth Neutrality). `bible.md`, technology table ("Watch posts... log every door"; "The three-key seal... any one side can block everything").
 
 **Severity.** Fatal for the War of the Burning Side, the Neutrality, and the "three keys" thread that runs through the present day.
 
