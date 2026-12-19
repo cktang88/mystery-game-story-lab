@@ -278,3 +278,7 @@ The four research threads (worldbuilding and Halo, expansion methods, where writ
 **Owner (December 19, 2026):** But also follow the other 3 dice threeads and generate more 5.x universes from those
 
 *[Launched three builders, one per losing theory from Universe 5's roll: 5.1 the Two Speeds, 5.2 the Thin Vacuum, 5.3 Woven Space.]*
+
+**Owner (December 19, 2026):** And for ewch of the 5.x and 6 universe have an adversarial subagent poke holes into inconsistencies ef why cant blah or why didnt blah
+
+*[Added Stage 3b, the red team, to `process/PIPELINE.md`. A fresh agent attacks each of Universes 5.1, 5.2, 5.3 and 6 once its builder finishes, and writes `redteam.md` in that universe's folder.]*

@@ -117,6 +117,41 @@ Write $REPO/universes/VERDICT.md, and commit it with:
 Run no other git commands.
 ```
 
+## Stage 3b: the red team (one per universe, after its builder)
+
+A fresh agent that did not build the universe attacks it. It hunts for holes a sharp player would find: "why can't they just...", "why didn't anyone...", "if X is true, why hasn't Y already happened?" It writes findings only and does not edit the universe. Set `$U` to the universe folder, such as `u5.1`.
+
+```
+You are the red team for one universe of an original sci-fi mystery game. You did not build it. Your job is to break it.
+
+Read $REPO/CLAUDE.md (the writing rules apply to you), $REPO/BRIEF.md, and $REPO/process/PLAUSIBILITY.md. Then read every file in $REPO/universes/$U/. Do not read $REPO/archive/.
+
+Hunt for holes. Ask, for every rule, power, faction and event:
+- Why can't they just...? The obvious shortcut a smart player or a rival would try. If the world's physics allows it, why does nobody do it?
+- Why didn't anyone...? A move a real power with these motives would have made, and when.
+- If this is true, why hasn't that already happened? The second- and third-order effects the builder missed: economics, war, religion, crime, kids, bored teenagers, a hostile state.
+- Why is it still secret? With many hands, leaks, rivals and centuries, does the secret survive?
+- Does it contradict itself? Dates, distances, travel times, light-lag, numbers that don't add up, a rule stated one way in physics.md and used another way in stories.md.
+- Does it contradict real, current science or a real anomaly it claims to explain?
+- Does the hidden physics break the time order (causality) or let someone get something for nothing (energy)?
+- Does any story pitch only work because a character is stupid or the plot ignores a rule?
+
+Be adversarial but fair. Skip nitpicks a player would never notice. For each hole give:
+1. The hole, in one or two plain sentences, as a player would ask it.
+2. Where: the file and the claim it attacks.
+3. Severity: fatal (breaks the universe or a pitch), serious (a sharp player will notice and stop believing), or minor.
+4. The best answer the world could give, if one exists, and whether that answer is already in the files.
+5. A concrete fix, kept inside the world's own rules. Prefer fixes that make the world richer, such as a new faction, a cost or a reason someone tried and failed, over fixes that just forbid things.
+
+Order holes by severity. Aim for 15 to 30 real holes. End with:
+- the three holes that matter most, and
+- a score from 1 to 10 for how airtight the universe is now, and what it would be after your fixes.
+
+Write $REPO/universes/$U/redteam.md, and commit it with:
+  $REPO/scripts/commit.sh "Universe $U: red team" universes/$U/redteam.md
+Run no other git commands.
+```
+
 ## Stages 5 to 8: the story round
 
 These are the round-3 prompts, kept for when the owner picks stories. Before using them, point the writers at the chosen universe's `bible.md` and pitch, and save work under `stories/<story-name>/writer-{X}/` and `stories/<story-name>/reviews/`.
