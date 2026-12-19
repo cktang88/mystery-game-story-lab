@@ -107,7 +107,7 @@ As their roads pass inhabited stars, they meet young peoples whose stars silt th
 
 About 150 million years ago, a Digger board begins the Long Dig: following the old river bed out of the galaxy, toward the rest of the universe. Its front moves at four-tenths of light speed and has never stopped.
 
-The trunk-holding houses hold the trunks by a story, and call themselves the Old Houses because of it. Their ancestors, they say, were colonists of the great network beyond the dead river, stranded when it closed. So the whole bed is theirs by first digging, everywhere, dug or not. The ruins of old pumps along the bed are their proof.
+The trunk-holding houses rest their claim on a story, and call themselves the Old Houses because of it. Their ancestors, they say, were colonists of the great network beyond the dead river, stranded when it closed. So the whole bed is theirs by first digging, everywhere, dug or not. The ruins of old pumps along the bed are their proof.
 
 **Shock.** About 38 million years ago, a tenant people's scholars, paid by a Digger board, date the ruins. They are 1.1 billion years old, made of materials no Warden ever used, by a people whose bodies didn't fit Warden tools. The Wardens are a young people who found the bed by timing a sick colony. The Old Houses' claim was invented by an early calendar office to keep rivals off the bed.
 

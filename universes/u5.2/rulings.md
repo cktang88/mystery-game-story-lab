@@ -206,3 +206,91 @@ Word counts against the start of this round: `physics.md` 6,074 to about 7,050 (
 **Airtight: 8 out of 10.** The class physics now sits inside the root rule instead of beside it: the sprint obeys "slow first" in small, and the keel, running drops and the Grey Trunk all follow from the margin. What keeps it from 9 is the long list of numbers that must stay in step, and the unpriced energy of ordinary lane travel.
 
 **Natural: 8 out of 10.** The classes now carry the action: a Chaser chases, two Inheritors duel, a Head cuts his own road, and a Rider rides in both halves of her story. The seams left are small: *Harvest*'s Inheritor is still mostly a key-holder.
+
+---
+
+# Round 3: 19 December 2026
+
+The second cold reader said ANOTHER ROUND (8 out of 10): five points that block NATURAL, fifteen polish points, three names too close to famous works, and notes on three rulings. This pass deals with all of them. Four choices were rolled (`dice.log`, steps `judge round 3: ...`): the headline's new name (option b, **the Deep Riders**), its new look (option a, **the face shown**), the Grey Trunk's new name (option a, **the Slate Trunk**) and a third tenant people (option d, **the Singers**). No pitch was replaced.
+
+## Names and looks
+
+| Was | Now | Why |
+|---|---|---|
+| the Line Riders | **the Deep Riders**, for the deep channels they run | *Line Rider* (2006) is a famous game about a sled rider on a drawn line. "Violets" stays as the fans' word for the boldest. |
+| black suit, one white line down the spine, lying face down "like a sled racer" | **ash-grey heat-cloth suit; a clear, close helmet so the face shows; one clock-fibre stripe from the crown down the lance arm to the fingertips, white to blue to violet; kneeling upright in the needle like a jockey** | The old look sat near *Tron: Legacy* and, lying prone, near *Line Rider*. The bare face grows from the law: crews opening an intake want to see whose body is coming. Sides now wear a band at the shoulder, not a mark at the crown. |
+| the Grey Trunk | **the Slate Trunk** | Too near *Dragon Age*'s Grey Wardens. |
+| the Heirs, Heir boards, heir-designate | **the Old Houses**, **house boards**, **far rider** | P5. The Inheritors keep their name. "Old Houses" keeps the story the party told about its descent. |
+
+Checked against well-known works: Deep Rider, the Slate Trunk, the Old Houses, the Singers and the far rider match no famous class, place or title I know. A clear helmet is common in older science fiction; this one fits close, isn't a bubble, and pairs with a single lit arm, which no famous suit has. The keel's slide borrows a real paper (Alcubierre, 1994), not a story.
+
+## Step 1: one line per cold-read point
+
+| Point | Ruling | What went in |
+|---|---|---|
+| N1 Her signature contradicts three files | **Accepted** | She signs the **offer** of 2097, the first Near Lane bill, and no bill after. `classes.md` (famous member, era row, pitch list), the join table and *Harvest*'s clue: "Every bill since carries a board signature. Hers is on none of them." The clue is now planted in *The Line*. |
+| N2 Why a backburn? | **Accepted, extended** | `physics.md` §7: a lift stores energy in its walls and can only be eased down over days; let down fast, it tips. A lone flash seldom tips a quiet neighbour; a running drop is a pile-up. So only a ridden cut, made where the ring is quiet, stops a front, and a cut where the ring is loud can start a second one. The Inheritor first hour is rewritten: she can't let the lift down, so she quiets the ring and calls the Rider in to cut on her mark. Cora's 2153 run now goes up the trunk toward the front. |
+| N3 "Line Rider" | **Accepted, rolled** | See above. |
+| N4 Why a body, not an upload | **Accepted** | `physics.md` §9, "The ring": in a violet channel, clock rates differ by parts in a thousand across millimetres, so any computer falls out of step and crashes; a brain keeps no beat. No machine pilot, upload or dead needle has run violet; dead needles run blue. Slow machines that survive must learn by feel, and cost a station each (the Wardens' "slow pilots"). A printed copy is a beginner in its new body. "You can count a body" stays as law; the Last Scan is now an oath the Watch can punish, not a proof. `classes.md` "Why not a machine", "Why a person", "Copy"; bible surface paragraph; `tests.md` row 44. |
+| N5 Who rides the Board's trunks | **Accepted** | The Board's trunks have no heads, so by law nobody may lift them for a fleet. Crews hold them still and Riders run needle channels on them. The Board pays Old Houses to lift (the 2847 relay). "Humans own no trunk" is deleted. `classes.md`, `history.md` H12 and H13, bible powers table. |
+| P1 Ayu is software | **Accepted** | The crew print bodies at the drum to meet her, the first they've worn in years (arrival scene, *Harvest*). |
+| P2 What the Hare's songs do after 2432 | **Accepted, the cold reader's pick** | Sol wires the village to a short stretch of its spur, run smoothly by Sol's pumps around it. The songs move real silt; no festival is loud enough to hear. The elder of 3000 knows what she is and sings anyway. `history.md` H11, bible Tuesday and simulations table. |
+| P3 The Sweep's calendar | **Accepted** | Every four years and two months: May 2045, July 2049, September 2053, November 2057, and the last in November 2432, five months after the Hare's last festival. The Tenth Head dies late 2433. New numbers row. |
+| P4 A seal can't show a date | **Accepted** | The Watch checks every sealed item at intake and each year, and logs it: clean in March 2729, marked in December. `history.md` H13, *The Tilted Lane*. |
+| P5 Heirs and Inheritors | **Accepted** | Renamed (above). |
+| P6 Why "Tenth" | **Accepted** | Tenth head of the Sun's reach since the Near Lane house won it about 4,600 years ago; her far rider was called the Eleventh before he'd earned it. |
+| P7 Who taught crews to weld | **Accepted** | Join row now says the 2431 dead needle is why crews in human space stopped trusting even licensed machine couriers in peacetime. |
+| P8 Rosario's numbers | **Accepted** | Lift of 400 light years ending at Varuna's landing. Flash reaches Varuna in 12 hours with the front 360 light years out; she meets it five hours later and cuts about 340 light years from Varuna. Numbers row added. |
+| P9 The energy of travel | **Changed: a better fix than regenerative braking** | Braking recovery can't close the gap: even at 99 percent a pushed freighter loses 10^22 J a trip, and reaching 0.9*c* in a Rider's twenty-minute run needs tens of thousands of g, which the cold reader didn't raise. New `physics.md` §10: a keel thins a small pocket at the bow and lets it relax at the stern, so the pocket slides along the lane and the ship rides inside at rest, in free fall (Alcubierre 1994; a pump's thinning is the negative energy his bubble needs). No kinetic energy, no braking, no g. Limits: no faster than light crosses the lane, no deeper than the lane, and it grips only thinned space, so laying fleets still sail and "slow first" holds. The cost is silt: about 10 GJ of tending per tonne per light year, charged as toll. A berth to Varuna costs 3.4 × 10^12 J. A full keel store can slide a needle a few light-minutes in natural space, which is how a Rider reaches a put-out ship. "Riding fast" is gone as a kind of time travel, and the Riders' year-younger price with it. Numbers in `physics.md` Part 4 and four new rows in `history.md`'s numbers check. |
+| P10 First Inheritor met | **Accepted** | The 2153 runner is "an Inheritor in training"; the Tenth Head is the first *riding head* humans stood beside. |
+| P11 *Harvest*'s time pillar | **Accepted as a plant; the pillar ruling stands** | Beside the contract lies a Watch-sealed passage from another branch, two million years old, never collected because nobody may enter a slow station but its holder. Ayu leaves it shut; it pays off after 2931. The pillar itself is still carried by humans living slow, who come out thirteen years ahead. |
+| P12 Other tenants | **Accepted, rolled** | The Singers: a sea people toward the galactic centre, tenants for thirty million years, reef sims, crews that talk in sound. They strike in 2701 and sit on the Board. Bible and H12. |
+| P13 The small flash before a cut | **Accepted** | The fed pump's own core tips a second before its stretch. `physics.md` §9 and `classes.md`. |
+| P14 *Dark Stretch*'s spur | **Accepted** | The dark spur's root sat on stretch 17 and died with it. |
+| P15 The vault | **Accepted** | Digger engineers built the strikers' vault and serviced it all war; planted in the key wow. |
+| Main-character energy | **Accepted** | *The Line*: in 2096 the Tenth Head beats a count (one, two, three, then the primes) onto every clock on Earth by stroking forty pumps by hand, then sends the offer. *Harvest*: her board sends a table update to overwrite the Hare; she sends a lift ahead of herself down 300 light years of her reach, docks two days ahead of it, and welds the intake shut, which also stops Kadek's letters. |
+
+### Notes on the earlier rulings
+
+- **B1 and ruling 10.** The cold reader is right. Counting a body proves presence, not "no backup". The physics now carries "why a body"; counting is law.
+- **C3.** Fixed as P10.
+- **"The energy of travel never drives a plot."** Wrong once the Riders arrived. Fixed as P9.
+- **"Nothing serious left" in round 2's loop.** Fair. This pass read each first hour against §7 to §10 line by line (below).
+
+## Step 2: what changed, file by file
+
+Word counts against the start of this round: `physics.md` 7,055 to 7,810 (+11%), `classes.md` 9,734 to about 10,550 (+8%), `stories.md` 4,238 to about 4,590 (+8%), `history.md` 13,860 to about 14,440 (+4%), `bible.md` 7,692 to 7,850 (+2%), `tests.md` 6,232 to 6,600 (+6%).
+
+- **`physics.md`**: §7 slow let-downs, pile-ups and the quiet-ring backburn; §8 small pockets now every ship's; §9 the ring, the keel's store, the cut's small flash, cuts must be ridden; new §10 on keels; Part 4 the toll; Part 10 down to three kinds of time travel.
+- **`classes.md`**: the name, silhouette, arrival scene and shoulder bands; "Why not a machine" rebuilt on the ring; the backburn, keel, cut and Rosario; the Last Scan as an oath; price without time dilation; Copy bullet; first hours for Riders and Inheritors; Inheritor lift let-down, the Board's headless trunks, far rider, P6, the Tenth Head's 2096 and 2161 acts, era rows; tests C1, C3, C7, C11, C14, C16, C17; pitch list.
+- **`stories.md`**: the Sweep calendar; *The Line*'s count; *Harvest*'s race, welded intake, printed bodies, clue and unread passage; *Dark Stretch*'s spur root; *The Tilted Lane*'s vault and seal log; three join rows changed or added.
+- **`history.md`**: A5 the Old Houses' name; H4 sweep dates; H6 the count; H8 Cora's run toward the front, the trainee runner, the race to the Hare; H11 the spur root, the Hare on Sol's spur, Rosario; H12 the Singers, headless Board trunks; H13 the Board pays to lift, the seal log; five new numbers rows.
+- **`bible.md`**: surface paragraph; the Old Houses; the other tenants; three kinds of time travel; the Hare's song; keels in the technology table; Board powers row.
+- **`tests.md`**: rows 37, 38 and 44 rerun; fixes 17 to 19; three wow rows; coverage.
+
+## Step 3: how the stories join (new links)
+
+- *The Line* to *Harvest*: her signature is on the 2097 offer and on no bill after; that is why Ayu can trust her key. The count she beat onto Earth's clocks is the Sweep's kind of signal, made on purpose.
+- *Harvest* to 3000: the unread passage under the Hare's stone, argued over after the 2931 leak.
+- *Dark Stretch* to *The Tilted Lane*: the dead needle taught human crews to distrust machine couriers even in peace.
+- *Harvest* and *Dark Stretch*: the Tenth Head now acts in both, against her own board in 2161 and her own far rider in 2431.
+
+## Step 4: the loop
+
+**Round 1.** Read each class's first hour and best feat against `physics.md` §7 to §10. Found: Ika's freighter "half a light-hour off the live road" was unreachable in six hours once keels need a lane (fixed: four light-minutes past the road's end, reached on the keel's store, because its crew ran for the last pump); Cora "outran" a front she was running toward (fixed); Rosario "outran" it too (fixed: head-on); the Inheritor first hour's "trim pumps still" doesn't quiet a ring (fixed: steady them stroke by stroke); the classes keel paragraph still said the keel fires only in a drop (fixed). Also found that every sliding pocket tilts, and the old text said the pile-up drops a pocket within a second, which would drop every ship (fixed: the pile-up needs a closed loop and never builds on a reach that small; only a pocket left alone by a drop goes).
+
+**Round 2.** "Why can't they just" on the new rules. Why not clockless chips? Answered by the slow pilots. Why can't station crews cut ahead of a front? A cut must be ridden, and the Watch closes any road run hot unridden, which costs more than the front. Why didn't the Tenth Head ride to the Hare at trunk speed? Her board's update was three days out and she was four. Why not lift ahead of the update? Her orders and the update both travel at trunk speed, so she came from the other side. Why do keels not give laying fleets near-light speed? They grip only thinned space. T9 on every new number: freighter 1.2 × 10^24 J, needle 3.5 × 10^21 J, toll 10 GJ per tonne per light year, skew 10^-11 s, Rosario's 11.7 and 4.9 hours, the 50-month calendar. One slip fixed: a freighter's toll is a three-millionth of a year's tending on 340 light years, not a ten-thousandth.
+
+**Round 3.** Read as a newcomer for names and seams. The Old Houses needed one line saying where the name comes from (added in A5 and the bible). "Deep Rider" reads naturally beside "violets" and "going deep". Nothing serious left. Stopped.
+
+## Left open
+
+- The Singers have one paragraph. A later pass could give them a historian's summary.
+- Frames between galaxies, and one master table of speeds and costs, remain as in round 1.
+- Rows 1 to 33 of `tests.md` were not rerun except where this round touched them.
+
+## Score
+
+**Airtight: 9 out of 10.** The two biggest physics holes, the energy and the g-force of lane travel and "why a body", now close inside the root: thinning makes the pocket a ship rides in, and the ring a deep channel makes is what no clocked machine survives. What keeps it from a 10 is the long list of numbers that must stay in step.
+
+**Natural: 9 out of 10.** The names no longer point at other works, the mystery clue in *Harvest* is fair and planted a story earlier, and the alien lord acts in all four stories she's in. The Singers are still a line rather than a people.
