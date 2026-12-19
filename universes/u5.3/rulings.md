@@ -95,3 +95,72 @@ Family lines: Zhou-Iyer (1, 4, 5), Rahimi (3, 5), Seventh Shelf (3, 5). No pitch
 
 - **Airtight: 7.5 out of 10.** The time rules now hold together: skew direction, zoning, refill skew, decay and pocket doors all follow from the one rule and agree across the files. The remaining softness is the pocket time rate and a few asserted rates.
 - **Natural: 7 out of 10.** Most fixes added a cost, a law, a grudge or a failed attempt rather than a ban (the Sleep Law, off-speed refills, Sagar's lost door, the 2990s gate that burned). The stories now read as one history. *Fifty Times* still asks the player to accept a lot of rules in a short space before its climax pays them off.
+
+## Pass 2 (2026-12-19)
+
+Written after the cold reader's ANOTHER ROUND (`coldread.md`, score 7.5). The classes in `classes.md` are now canon, so this pass edits `classes.md`, `physics.md` and `tests.md` as well as the other files. One dice roll (step `judge: Out-sent body scene` in `dice.log`).
+
+### The must-fix points
+
+| # | Point | Ruling | What changed |
+|---|---|---|---|
+| M1 | Fold rate off by thirteen times | A | "A minute outside, a hundred minutes inside" everywhere; "a month in a second" became "a month in a night". `classes.md`, `bible.md`, `history.md` (A6). |
+| M2 | Why not drive a drone or body from home? | A, with a stronger answer | A control link closes a ring with the roads the drone came by, and the margin is the light time to the nearest mouth: days in open hills, minutes near a mouth, where any Ringer can burn it. A drone caught with its link whole is a live thread into its pilot's base. So at a mouth, the choice is a machine that can be rehearsed or a mind that exists once. The answer also explains why Whole can't open their hearts at a mouth. `physics.md` ("Small rings", point 5), `classes.md`, `bible.md`. |
+| M3 | *Hired* uses a right 250 years early | A | Soraya walks in on a court order as its one admissible witness. The houses must open their logs to her key, and every house knows a dead witness ends the case. `stories.md`, `history.md` H9. |
+| M4 | Why Meera waited eight years | C | She did go back at once, in 3182, and found the house and key in the governor's custody. Then Seaward's thin road couldn't spare thirty tonnes until a refill docked in 3189; the Partition can't make a road pass what it doesn't hold. A message from Ilse, sent in Seaward's 3178, triggers the 3190 crossing. This also gives the Thirty a real limit (M7). |
+| M5 | Meera booked as a witness | C, the owner's direction | The chair's golden share is a Climber key, passed hand to hand. Weshet took it to Seaward. She booked a Whole to take the key from her hand and take the gate's mouth for the Range, leaving Ilse a house instead of a war. The governor's six hours stopped a seizure. In 3190 Meera steals the key back and takes the mouth herself, holding it for a day with no swarm; the last choice is in whose name. The governor can't destroy the key: the share would lapse and the Range would take the chair. |
+| M6 | *Fifty Times* leaks and a fuse | A, with a different third fix | The threat is posted inside and at the Ceres port at once. The warm trigger needs a minute of warm air, so tea on the bare crystal wins. The cold reader's twin-spool idea fails: killing either half of a thread kills both, so either hero alone would save Garden. Instead Tomas cooks a round to burn Garden's power road on lock-day eve; a starved pocket must slow, and slowing fires the spool 25 inside days before Ada's 150 are up. Tove must stop the round and Ada must kill the spool. Tove crosses to the moonlet, calls her shot and burns its only road with both of them on it. Cargo bill fixed (it came in on the last lock day, four inside years ago, not nine months). |
+| M7 | Thirty Fund numbers | A | Tithe of one in a hundred on gate and hub traffic, topped up by three treasuries. 450,000 tonnes a year is a hundredth of about 45 million. Numbers row added to `history.md`. Thin colony roads can't pass a Whole every year. |
+| M8 | First hour needs a scan | A | The workers' copies are in the station's backup store. The choice is pour the copies home, or close the heart and walk to the weld, where no swarm can follow. |
+| M9 | A heart can't enter a fast court | A, the lock option | Pocket courts slow to the world's clock for one hour so a Whole can speak from the doorway: "the Whole's hour", when a Whole stands still longest. Fold drums may enter fast pockets because their threads pair only with each other; hearts and rounds may not. `physics.md`, `classes.md`, `history.md` H14. |
+
+### Should-fix and small points
+
+- **S1** Out-sent hands. Left Eye now spins Third Well's drums itself while the Keeper argues (`classes.md`, `history.md` H13). The dice chose *The Keeper* for the Out-sent's body scene (2 of 3; the others were Dry Month sealing Ilse in *Last* and an Out-sent saving Copy Four in *Hired*). Red Pair, ordered by its house to stand aside while the Trust deletes Kavya's copy, seals her in its fold, runs the fold slow, and outruns the Trust's guards along the strand that agreement tide uncovers, to the Range. Its house never lets it back in. This ties the Range to Kavya's copy for 49 years, before Liu climbs to the same Range.
+- **S2** Closing a road only picks the hour: in `physics.md` (point 3) and the Ringers' powers.
+- **S3** Why Weshet didn't cross back: an old woman with a key can be stopped in a corridor; a Whole can't, and a Whole's seizure can't be undone.
+- **S4** Ada turns Tove down on lock day, goes back in to finish school, and walks out at the next lock at 20.
+- **S5** The court has sat eight years, in all files.
+- **S6** Out-sent are twice a human's height everywhere; "nine-foot" removed.
+- **S7** Meera's Tuesday is "two of her dozen crossings for the year".
+- **S8** C16 now claims what the pitches show: Red Pair is opponent and then rescuer.
+- Small: "her ring's youngest"; "a few hundred lines a ring"; drums spin deep in a hub's gravity, so no rim speed is needed; the vial's frost is its own cooler, and a round lasts about a day off its rack; the tenth Rahimi's bill matches "to within a thousandth".
+- Open questions 6 and 7: armies train one mind and copy it, so a capture still teaches (`physics.md` point 4); the Trust never flew a second road to Sol because it already owned the only door (`history.md` H8).
+
+### The cold reader's notes on pass 1's rulings
+
+- Hole 3: the tea logic now sits in the pitch. Agreed.
+- Hole 25: replaced. Weshet booked a seizure, not a third will or a witness.
+- Hole 15: the Trust's own second road, answered in H8.
+- Hole 1 and M9: agreed; ruled above.
+
+### Physics moved from `classes.md`
+
+Weave thickness, the margin, rounds (with the closing line), rehearsal and remote hands are now `physics.md`, "Small rings: links on the move". A fold changing speed in seconds sits under pockets, with the reason (easing time grows with the seam's area), and is logged as a second stretch in `tests.md` row 58. Rows 55 to 57 cover the rest. `classes.md` now points to `physics.md`.
+
+### How the classes and pitches changed
+
+- **The Whole** gain "Take a mouth": a Whole with a holder's key or a court's order holds a mouth for a day by law. They can't open the heart at a mouth, so there they have a body, a key and a name. Meera now ends *Last* holding the Hidden Moon gate.
+- **The Ringers** get the story-turning shot: Tove burns the only road off Tomas's moonlet with herself on it, and Garden lives only because that shot and Ada's tea both land.
+- **The Out-sent** get a scene of body and defiance: Red Pair's run in *The Keeper*, against its own house.
+- New links between stories: the Range shelters Kavya's copy (2) and later Liu (3's prehistory); the chair's key travels to Seaward and back (5); the Whole's hour comes from the sweeps that began in *Fifty Times* (4 to 5).
+
+### The loop
+
+**Round 1.** Read the five pitches as a newcomer. Two "why can't they just" questions: why Ceres can't power Garden another way for a day (added: it draws a city's worth of swarm power, and nothing at Ceres replaces that inside a day), and why the governor didn't destroy the key (added: the golden share would lapse and the Range would take the chair). Checked that Saanvi at Ward Nine and Meera's Tuesday open their hearts far enough from mouths under the new margin rule: both fit.
+
+**Round 2.** Timelines. Kavya's copy (harbour 2148) reaches the Range 21 years before Liu climbs (harbour 2169). Ilse's message from Seaward's 3178 reaches the harbour in 3190, and Meera lands a day after Ilse sent it. Seaward's road holds Weshet's crossing (3176), Meera's round trip (3182) and, after the 3189 refill, Meera and Ilse's return. Ada: 16 at the tea, 20 at the next lock, about 57 when she founds the Cup. The *Last* frame was cut to sentences under 25 words.
+
+**Round 3.** Word counts and style. `stories.md` grew about 19% and was trimmed back; the others grew under 11%. No banned words. Nothing serious left.
+
+### Left open
+
+- Two stretches now, both about pocket clocks: the time rate, and a small seam easing in seconds.
+- Dry Month has rehearsal but no body scene in *Last*. The dice gave that scene to Red Pair. A later pass could give her one at the gate's mouth during Meera's day.
+- The Cup Ringer in *Last* still mostly reads a log; the Ringers' story-turning shot lives in *Fifty Times*.
+- The unused cracks (*Ring*, *The Singapore Lamp*) and the Range's never-launched ship stay open.
+
+### Score
+
+- **Airtight: 8 out of 10.** The class physics now sits in `physics.md` and answers the telepresence question from zoning, not law. The numbers add up. The softness is the two pocket stretches.
+- **Natural: 8 out of 10.** Each class now does its signature act at the turn of a story: Meera takes a gate, Tove burns a road with herself on the wrong side of it, Red Pair runs. The stories read as one history, with the Range as a new thread from *The Keeper* to *Last*. *Fifty Times* still asks the player to hold a lot of rules before its climax.
