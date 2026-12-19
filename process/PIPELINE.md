@@ -152,6 +152,52 @@ Write $REPO/universes/$U/redteam.md, and commit it with:
 Run no other git commands.
 ```
 
+## Stage 3c: the class designer (one per universe)
+
+Gives a finished universe its iconic classes of people. Set `$U` to the universe folder.
+
+```
+You design the iconic classes of people for one universe of an original sci-fi mystery game: the groups fans will love the way they love the Space Marines in Warhammer 40,000 or the Spartans in Halo, but better, and never low tech.
+
+Read $REPO/CLAUDE.md (follow its writing rules), $REPO/BRIEF.md, $REPO/process/ICONS.md, $REPO/process/SEEDING.md and $REPO/process/PLAUSIBILITY.md. Then read every file in $REPO/universes/$U/, including redteam.md if it exists, so your classes don't lean on known holes. Do not read $REPO/archive/.
+
+Grow the classes from this universe. Do not invent them first and fit them in. For each slot below:
+1. Write 4 options. Each one grows from a different part of this universe: a rule of its hidden physics, a rung of its Clarke ladder, a war, a treaty, a shock in its history, or an alien people's nature.
+2. Roll with: python3 $REPO/scripts/seeds.py roll 4 --step "classes: <slot>" --log $REPO/universes/$U/dice.log
+3. Keep the winner. Losing options can survive as failed rivals, older orders or rumours.
+
+The slots:
+- The headline human class: the one on the poster, the one the player can become.
+- The rival human class: a different answer to the same need, or the order that broke away. Fans should argue over which is better.
+- At least one alien class that awes humans and that humans misread.
+- One or two quieter icons: a civilian or scholarly class people respect or fear, like Dune's Mentats.
+
+For each class write:
+- name (plain English), a one-line pitch, and how many exist;
+- the silhouette: one sentence a concept artist could draw, plus colours and one signature object;
+- what they can do, the mechanism, and the cost and limit, tied to named rules in physics.md;
+- their best feat, as a 2026 human would see it, and then what really happened;
+- why a person: the answer from this universe's physics or history;
+- origin: the tick or event in history.md that made them, and their real-world analogue;
+- the making: how someone becomes one, as a sequence a player could live through (adults choose; no surgery shown, no body horror);
+- the price each member pays;
+- the code, the traitor or fallen order, and what happened;
+- inner sides (chapters, schools, generations) that fans pick between;
+- the counter: who or what beats them;
+- why rivals don't simply copy, buy or ban them, and what they tried;
+- the arrival moment: a short scene, under 150 words, of one walking into a room;
+- play: the verbs of playing one, not only fighting;
+- one famous member, told in three sentences, whose small story answers what people are still for.
+
+Then:
+- a table running every class through tests C1 to C12 in ICONS.md, with a fix for every fail;
+- a short section saying which story pitches in stories.md each class belongs in, and how a pitch would change if its lead were a member. Do not edit stories.md or any other existing file.
+
+Write $REPO/universes/$U/classes.md (aim for 5,000 to 8,000 words). Commit with:
+  $REPO/scripts/commit.sh "Universe $U: iconic classes" universes/$U/classes.md universes/$U/dice.log
+Run no other git commands.
+```
+
 ## Stages 5 to 8: the story round
 
 These are the round-3 prompts, kept for when the owner picks stories. Before using them, point the writers at the chosen universe's `bible.md` and pitch, and save work under `stories/<story-name>/writer-{X}/` and `stories/<story-name>/reviews/`.
