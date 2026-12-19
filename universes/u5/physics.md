@@ -127,10 +127,10 @@ The cost grows with the door's width. A pinhole lets light and messages through.
 
 1. **Where, not anywhere.** Cheap doors exist only beside dense objects. Everywhere else, a door big enough for a person needs a share of a sun's output, caught by collectors in orbit around it.
 2. **Across, not toward.** A door goes to whatever lies directly across the gap. You can't choose. The fold is locally flat, so nearby places here sit across from nearby places there. That means crossing never shortens a trip to a nearby star. It only links your neighbourhood to some far-off one. The exception is a **crease**, where the sheet folds tightly back on itself, so two parts of one galaxy lie across from each other. Creases are rare in a galaxy's thin outskirts and common where mass crowds: in galaxy centres and the dense bulges of big galaxies the sheet creases again and again, so anchors there, light hours to light years apart, are linked by short routes.
-3. **Some folds burn.** In the early universe, the crumpling sorted matter and antimatter into separate stretches of the sheet. Some folds in some stacks are antimatter. Heavy objects are funnels: the pinch gathers gas from every fold into a dense, hot disc. So across from a busy anchor, an antimatter fold holds a thick disc of antigas. Open a door onto it and the first gas through annihilates in a flash of gamma rays. In open space the antigas is too thin to matter, which is why burning sides are deadly only at anchors.
+3. **Some folds burn.** In the early universe, the crumpling sorted matter and antimatter into separate stretches of the sheet. Some folds are antimatter. Heavy objects are funnels: the pinch gathers gas from every fold into a dense, hot disc. So across from a busy anchor, an antimatter fold holds a thick disc of antigas. Open a door onto it and the first gas through annihilates in a flash of gamma rays. In open space the antigas is too thin to matter, which is why burning sides are deadly only at anchors.
 4. **No loops.** Every crossing happens at once in one cosmic frame: the frame of the bulk, which is the frame in which the Big Bang's afterglow looks the same in every direction. So no chain of crossings can return before it left. Matter never goes back in time.
 5. **The past is visible, never touchable.** Light still crawls along the sheet. Cross to a place far away along the sheet and look back, and you see your home as it was long ago.
-6. **Slowly closing, and in patches.** The sheet is slowly smoothing out. On average the gaps widen by about a tenth of a percent every hundred million years. But the smoothing is patchy. A stack can part locally and fast, in a few thousand years, and the routes through it go dark. In some tens of billions of years every stack will have parted and crossing will end.
+6. **Slowly closing, and in patches.** The sheet is slowly smoothing out. On average the gaps widen by about a tenth of a percent every hundred million years. But the smoothing is patchy. Folds can part locally and fast, in a few thousand years, and the routes through it go dark. In some tens of billions of years every fold will have parted from its neighbours and crossing will end.
 
 ### Why 2026 science hasn't noticed
 
@@ -157,7 +157,7 @@ The cost grows with the door's width. A pinhole lets light and messages through.
 | 10 Cosmic rays from empty sky | A violent source on another fold throws particles through a natural door near us. On our fold, that spot is a void. | strong |
 | 11 The 220 PeV neutrino | Same: a high-energy source on another fold, reaching us through a natural door. | partial |
 | 12 Matter, not antimatter | The universe has both, sorted into different stretches. We only see our own. | strong (explains what we see, not the total) |
-| 13 511 keV glow | At the galaxy's centre the stack is deep, natural doors are common, and some open onto antimatter folds. The leaking antimatter makes the glow. | strong |
+| 13 511 keV glow | At the galaxy's centre the folds lie deep, natural doors are common, and some open onto antimatter folds. The leaking antimatter makes the glow. | strong |
 | 14 Galactic Centre excess | A huge crowd of old neutron stars at the centre, as one school says. They're the galaxy's busiest harbours. | strong |
 | 15 Little red dots | In the young universe the sheet was more crumpled, and natural doors fed gas from many folds into young black holes, so they grew too fast. | partial |
 | 16 The Ninth Planet | It's a black hole of about five Earth masses, the size of a grapefruit, 480 times as far from the Sun as Earth. It pierces every fold near the Sun. | full, in this universe |
@@ -185,7 +185,7 @@ Thirteen of twenty-two explained fully or strongly (two of those still argued), 
 ### Second order: over millions of years, for any people who learn it
 
 1. **Geography is dead stars.** Neutron stars and black holes are the harbours of the universe. A supernova is the birth of a port. Old peoples guard heavy stars that will explode in useful places, the way real states guard river mouths.
-2. **Neighbours are above, not beside.** A people's real neighbours are whoever lives across the gap, in some galaxy a billion light years away along the sheet. Empires grow as thin columns through the stack, spread across many galaxies, a few hundred microns deep. Two stars in the same galaxy can be farther apart, in travel time, than two galaxies.
+2. **Neighbours are above, not beside.** A people's real neighbours are whoever lives across the gap, in some galaxy a billion light years away along the sheet. Empires grow as thin columns through the folds, spread across many galaxies, a few hundred microns deep. Two stars in the same galaxy can be farther apart, in travel time, than two galaxies.
 3. **The near is far.** Because crossing never shortens a trip to a nearby star, peoples often reach other galaxies long before their nearest neighbours. Humans will live in five galaxies before they reach Alpha Centauri.
 4. **Chokepoints.** Every route runs through a few heavy objects. Wars are fights over points, not territory, like real wars over straits and canals.
 5. **Open doors are bombs.** A big open door stores the energy of a large weapon in the bent sheet. Every port lives with that risk, and every navy knows how to snap an enemy's doors, often by winding a clashing door nearby.
@@ -205,7 +205,7 @@ Thirteen of twenty-two explained fully or strongly (two of those still argued), 
 5. **They answer before your call arrives.** Send a radio call from Earth and anyone with a door near you can reply from beside you, before the call reaches the nearest star.
 6. **Buildings in many galaxies.** Old peoples build stacked cities whose floors lie on different folds, a hair apart and in different galaxies, joined by doors that never close.
 7. **Light as storage.** A people can beam its archive out into space and read it back a thousand years later by crossing ahead of it. Light becomes a library that never burns.
-8. **The oldest minds became historians.** They know the doors are closing, over tens of billions of years. Every people they knew changed past recognition or ended. The one thing that lasted was the light. So the oldest minds race to record every people's past, and to copy every mind that will come, before the stacks part.
+8. **The oldest minds became historians.** They know the doors are closing, over tens of billions of years. Every people they knew changed past recognition or ended. The one thing that lasted was the light. So the oldest minds race to record every people's past, and to copy every mind that will come, before the folds part.
 
 ---
 
@@ -222,7 +222,7 @@ Each column is one level of understanding. Each level thinks the one before it w
 | Antimatter | a puzzle of the Big Bang | the burning side: a hazard sealed by treaty | a weapon banned for eight million years | half of the universe, out of reach for good |
 | The past | gone, except in records | buyable in footage from alien lookouts | evidence, archives, entertainment | the only thing that lasts |
 | The silent sky | the Fermi paradox; maybe we're alone | the busy universe is across the gap | backwaters are quiet; nobody visits a dead end | every quiet place gets a visitor, given time |
-| Dark energy | a constant, maybe weakening | a cosmologist's puzzle | the reason old routes go dark, one stack at a time | the clock on everything: the doors are closing |
+| Dark energy | a constant, maybe weakening | a cosmologist's puzzle | the reason old routes go dark, one neighbourhood of folds at a time | the clock on everything: the doors are closing |
 | The forecasts | science fiction | the Lanterns' ten thousand Earths: an embarrassment, a tourist trip, a legal fight | routine, like a weather service | a kindness owed to anyone you can't yet see |
 | Time | relativity; no shared "now" | a shared cosmic calendar, used by traders | the sky's temperature on every contract | the one fixed thing |
 

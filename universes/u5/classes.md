@@ -8,7 +8,7 @@ These are the people fans of Universe 5 would argue about, and the people the st
 
 **The Once-Sent** (single-copy minds sent as light to sign). The best idea in the file, wasted on paperwork. Their job was to sign and witness, both banned (C13, C17). They appeared in 2724, after every pitch, so no story could star one (C16).
 
-**The Wardens of the Wall** (Old Weight keepers of the posts). Keepers by name and by job. Most posts saw a Warden once a century, and the famous one kept a log that read "nothing" for four hundred years (C15). They served their government's law (C13).
+**The Wardens of the Chain** (Old Weight keepers of the posts). Keepers by name and by job. Most posts saw a Warden once a century, and the famous one kept a log that read "nothing" for four hundred years (C15). They served their government's law (C13).
 
 **The Walkers** (people who send a copy into a forecast and wait for letters). Their whole verb was waiting. The original sits at home and reads mail (C15, C17). Nobody wants to be the one who stays behind.
 
@@ -36,7 +36,7 @@ Three answers grew from that power. One is the person who exists once and moves 
 |---|---|---|
 | Headline human class | **The Quick**: people who exist exactly once, travel between galaxies as light, and wake in bodies built for wherever they land | The Breakers (door-fighters) became a skill: "breaking" is what a Quick in a war shell does. The Keyed live on as the Drawn, the dull official version. The Weighers' bead gauge is the Sun-Chasers' ear |
 | Rival human class | **The Sun-Chasers**: hunters who cross ahead of old light, catch it in nets of mirrors, and go after whoever it shows | The same three losers live on as above; door-ship crews keep the Breakers' name as "winders" |
-| Alien class | **The Answerers**: once-run minds hundreds of millions of years old, who answer wherever a door closes on someone | Free Lakes deep crews are the Tide door-fighters every war chapter needs. The Lantern young crew every Lantern door. The Wall hunters live on as a rumour: an order of Wardens who hunt burners, which the Old Weight denies exists |
+| Alien class | **The Answerers**: once-run minds hundreds of millions of years old, who answer wherever a door closes on someone | Free Lakes deep crews are the Tide door-fighters every war chapter needs. The Lantern young crew every Lantern door. The Chain hunters live on as a rumour: an order of Wardens who hunt burners, which the Old Weight denies exists |
 
 **Old classes kept as background.** Two still fit and stay quiet. **The Drawn**, chosen by lot to carry humanity's key to the post (canon since 2761, `history.md`, H12), are the dull official version that the Quick outshine: they hold a key they hope never to use, while a Quick holds hers and uses it on Tuesdays. **The Wardens** survive as the Old Weight's key-carrier and its post officers, whom humans mostly meet at stillness desks. The Openers, the Once-Sent and the Walkers are dropped. The Once-Sent's single-copy idea grew into the Quick.
 
@@ -102,7 +102,7 @@ Real-world analogue: the envoys of the age of sail, sent with full powers becaus
 
 ### The price
 
-No body of her own, ever. Her original keeps the house, the family and the name, and is often a stranger within ten years. No backup: when she ends, she ends, in a universe where forty billion software minds live forever on backups and 1.4 billion copies wait at the Galactic Centre. She lives in processors and shells that belong to others. The price buys her the stack.
+No body of her own, ever. Her original keeps the house, the family and the name, and is often a stranger within ten years. No backup: when she ends, she ends, in a universe where forty billion software minds live forever on backups and 1.4 billion copies wait at the Galactic Centre. She lives in processors and shells that belong to others. The price buys her every linked galaxy.
 
 ### The code, and who broke it
 
@@ -114,7 +114,7 @@ The oath: *"I run once. I choose for myself. What I sign, I did."*
 
 - **The Tethered** run in station processors and drive shells by radio. They can be killed only by finding their processor. **The Carried** have worn their processor inside a war shell since the 2620s, and can go where no station is, once. Fans argue: is a Quick who can't die really risking anything?
 - **The Fast** use the ten-times hour often and are old inside. **The Steady** refuse it except to save a life, and keep their inner age near their calendar age.
-- **The Envoy line**, from Anika Marathe, works peace and contact. **The Harbour line**, founded at Second Harbour, works in four-armed Tide shells and is loved by the Free Lakes.
+- **The Rim line**, founded by Anika Marathe at the rim, works peace and contact. **The Harbour line**, founded at Second Harbour, works in four-armed Tide shells and is loved by the Free Lakes.
 
 Fans argue Quick against Sun-Chasers the way older fans argued ships against planes: the person who can be anywhere now, or the person who can see what really happened.
 
@@ -164,7 +164,7 @@ In 2963 Nilufar Haugen was the only Quick in a snapped Tide port, in one shell, 
 | The Burst (2334 to 2461) | After the Rehearsal of 2336, both sides of the Far Shore War hire them, and both sides' talkers at the 2346 talks are Quick. Several die in the Burst, Anika's own processor among them. They meet the Free Lakes, 2448 |
 | The Free Lakes Years (2461 to 2702) | Four-armed Harbour shells; the Twin Signature, 2512; Carried shells, 2620s |
 | The Burning Side (2702 to 2761) | The front of every junction fight. Sato-Ncube lands the troop door, 2741 |
-| The Quiet Margin (2761 to 3100) | The stack's troubleshooters. They work the Tide war's snapped ports beside the Answerers; Nilufar Haugen at Low Ice, 2963 |
+| The Quiet Margin (2761 to 3100) | The troubleshooters of every linked port. They work the Tide war's snapped ports beside the Answerers; Nilufar Haugen at Low Ice, 2963 |
 
 ### The first hour of playing one (C17)
 
@@ -186,7 +186,7 @@ Then the hook. The station's technician pulls you aside and shows you the readin
 
 ### Name, pitch, numbers
 
-**The Sun-Chasers**, formally the Chase. *Hunters who cross to the far side of a dead star, throw a net of mirrors across its focus, watch the light of a crime arrive, and then go after the people it shows, in their own bodies, anywhere in the stack.*
+**The Sun-Chasers**, formally the Chase. *Hunters who cross to the far side of a dead star, throw a net of mirrors across its focus, watch the light of a crime arrive, and then go after the people it shows, in their own bodies, anywhere in the folds.*
 
 The name is a joke that stuck. Kuafu, the giant of Chinese myth who chased the sun, gave his name to the first human ship at the Ninth. The Chasers chase suns too, or rather the lines behind them where their light focuses.
 
@@ -290,7 +290,7 @@ Halima Bjørnstad spent thirty years chasing the light of the 2742 fight at Kett
 | The Burst (2334 to 2461) | Their instruments sealed by the war-zone order; the Long Wait for the Burst's light; the Free Lakes lookout (2448); Ama Owusu's net and her hunt for Tomasz Iyer (2456 to 2461) |
 | The Free Lakes Years (2461 to 2702) | Hired by every far shore; the Painter, 2590s |
 | The Burning Side (2702 to 2761) | Watch where enemy fleets were yesterday, from anchors behind the lines |
-| The Quiet Margin (2761 to 3100) | Police of the stack's ports; the Roof's enemy; the Deep catch the Old Weight's teaching text lying |
+| The Quiet Margin (2761 to 3100) | Police of the ports; the Roof's enemy; the Deep catch the Old Weight's teaching text lying |
 
 ### The first hour of playing one (C17)
 
@@ -308,11 +308,11 @@ Then the hunt. You know the boat's hull from the light. Back in the bulge you fi
 
 ### Name, pitch, numbers
 
-**The Answerers.** *Single minds hundreds of millions of years old, who cross the stack as light into bodies made for each place, and come wherever a door closes on someone: a snapped port, a broken route, a whole stack of galaxies going dark.*
+**The Answerers.** *Single minds hundreds of millions of years old, who cross the folds as light into bodies made for each place, and come wherever a door closes on someone: a snapped port, a broken route, a whole neighbourhood of folds going dark.*
 
 Humans named them at the Rim Burst, 2346, because one answered before anyone had called. Their own name translates as "those who did not split".
 
-About 900 work in the Milky Way's stack. About 40 work the region round the Ninth. The oldest are older than the first animals on Earth. What keeps the number low: they don't make new ones lightly, and only a mind that has run once for at least a million years may join.
+About 900 work in the Milky Way's folds. About 40 work the region round the Ninth. The oldest are older than the first animals on Earth. What keeps the number low: they don't make new ones lightly, and only a mind that has run once for at least a million years may join.
 
 ### Silhouette
 
@@ -323,13 +323,13 @@ The rings are **the count**: one line for every ten million years the mind insid
 ### What they can do, and how
 
 1. **Run once, for ages.** Each Answerer is a single quantum mind, never saved, moved only by teleportation, like a Quick. The oldest have run without a break for six hundred million years.
-2. **Hear every closing.** Rings crawl along the sheet at light speed, so nobody hears a far snap in time. The Wall does it for them. Every Wall post rings the alarm through its pinholes when a door snaps in its reach, and since the Burn that alarm goes to the Answerers too (`history.md`, A5). There are millions of posts. So Answerers hear most snaps at junctions within minutes, and almost nothing far from a post.
+2. **Hear every closing.** Rings crawl along the sheet at light speed, so nobody hears a far snap in time. The Chain does it for them. Every Chain post rings the alarm through its pinholes when a door snaps in its reach, and since the Burn that alarm goes to the Answerers too (`history.md`, A5). There are millions of posts. So Answerers hear most snaps at junctions within minutes, and almost nothing far from a post.
 3. **Answer before the call.** A distress call goes out by radio, at light speed. The post's alarm goes by pinhole, and an Answerer comes by doors, at once. So she is often standing beside you while your call is still crawling toward the nearest star (`physics.md`, Part 5, third order, point 5).
-4. **Know every road.** They have watched the stack for longer than Earth has had oceans. They know creases young peoples have never found, so they have routes nobody else has, and they know every burning side and which stacks are thinning.
+4. **Know every road.** They have watched the folds for longer than Earth has had oceans. They know creases young peoples have never found, so they have routes nobody else has, and they know every burning side and whose folds are parting.
 5. **Open in the swing.** A snap leaves the sheet around it swinging for a day or so, like a struck bell (`physics.md`, Part 3). At the top of each swing the sheet sits nearer the next fold, so a small door opened in time with it costs a sliver of the usual store. Only a mind that has listened for millions of years catches the swing. That's how an Answerer opens a way out beside a wreck, and why it must come within the day.
 6. **Land a fleet.** A fleet links its doors into one winding net, so a column can wind and hold together. An Answerer reads the net and lands it from its hub, so every door drains back into the fleet's own reactors at once, gently enough not to snap. The surge burns the reactors and winding rigs out. A Quick lands one door by hand from its own gear. An Answerer lands a fleet's.
 
-**Cost and limit.** They can go only where routes go: no Answerer has ever reached Alpha Centauri. They hear only what a post hears; a snap far from the Wall goes unanswered unless someone calls by pinhole. Their bodies can be destroyed; their minds sit in processors at Archive harbours, and if one of those dies, a mind that has run since before Earth had animals ends. Above all, their code binds them: they take no side.
+**Cost and limit.** They can go only where routes go: no Answerer has ever reached Alpha Centauri. They hear only what a post hears; a snap far from the Chain goes unanswered unless someone calls by pinhole. Their bodies can be destroyed; their minds sit in processors at Archive harbours, and if one of those dies, a mind that has run since before Earth had animals ends. Above all, their code binds them: they take no side.
 
 ### Best feat
 
@@ -341,11 +341,11 @@ Did it take a side? The Old Weight calls it an act of war, and in 2963 the Answe
 
 ### Why a person (why a once-run mind)
 
-They wrote the rule. Before the Tides built the Wall and before the Lanterns rooted their first elder, the Answerers had learned that a mind which can be re-run can't be trusted with an act that can't be undone: pulling a people out, closing a fleet's road home, or choosing whom to save first. Every elder people took the living-signer rule from them. The Lanterns told humans it was theirs.
+They wrote the rule. Before the Tides built the Chain and before the Lanterns rooted their first elder, the Answerers had learned that a mind which can be re-run can't be trusted with an act that can't be undone: pulling a people out, closing a fleet's road home, or choosing whom to save first. Every elder people took the living-signer rule from them. The Lanterns told humans it was theirs.
 
 ### Origin
 
-Older than every tick in `history.md`. The Long Archive grew from peoples who crossed four billion years ago (Part 3). The Answerers are the part of it that still walks. They were in the Tide ticks: they answered when the stacks under three old Tide columns parted (A6), and they offered to take the Lantern young out after the ring storm (B5), when the rooted refused to go. Humans first met their district in 2207 and first saw one at work in 2346.
+Older than every tick in `history.md`. The Long Archive grew from peoples who crossed four billion years ago (Part 3). The Answerers are the part of it that still walks. They were in the Tide ticks: they answered when the folds under three old Tide columns parted (A6), and they offered to take the Lantern young out after the ring storm (B5), when the rooted refused to go. Humans first met their district in 2207 and first saw one at work in 2346.
 
 Real-world analogue: lifeboat crews and the Red Cross, with the powers of an ancient navy, and the strict neutrality of the International Committee of the Red Cross written into their bodies.
 
@@ -360,19 +360,19 @@ An Answerer chapter would be lived by the youngest of them, the one with a handf
 
 ### The price
 
-They can never be copied into the Archive they built. They have watched every people they first knew change past recognition or end. They know which stacks are thinning, and whose home will go dark, and they aren't allowed to say until a door closes.
+They can never be copied into the Archive they built. They have watched every people they first knew change past recognition or end. They know whose folds are parting, and whose home will go dark, and they aren't allowed to say until a door closes.
 
 ### The code, and who broke it
 
 The oath, as humans translate it: *"Where a door closes on someone, answer. Take no side. Take only those who ask. Leave no copy of yourself."*
 
-**Wide Hand.** About ninety million years ago an Answerer pulled a whole people out of a parting stack against their will, sure they'd thank him later. Many didn't. Their copies have argued with the Archive ever since. Humans who fear the Archive ("it wants our minds the way others want gold") are repeating Wide Hand's victims, whether they know it or not. Wide Hand walked into the last door of a stack that was parting, and the door closed behind him.
+**Wide Hand.** About ninety million years ago an Answerer pulled a whole people out of folds that were parting, against their will, sure they'd thank him later. Many didn't. Their copies have argued with the Archive ever since. Humans who fear the Archive ("it wants our minds the way others want gold") are repeating Wide Hand's victims, whether they know it or not. Wide Hand walked into the last door out of folds that were parting, and the door closed behind him.
 
 ### Inner sides
 
 - **The Near Answer** take single snaps and broken routes, every week, all over the galaxy. Fans' favourites.
-- **The Last Answer** spend ten thousand years preparing to bring a whole stack's peoples out when it parts. They're already working on the Milky Way's.
-- **The Tellers** want to warn every people early that its stack is thinning. **The Silent** say warning is taking a side. That quarrel is why humans learned about the closing in 2810, from an offer, and not earlier.
+- **The Last Answer** spend ten thousand years preparing to bring every people out of a neighbourhood of folds when it parts. They're already working on the Milky Way's.
+- **The Tellers** want to warn every people early that its folds are parting. **The Silent** say warning is taking a side. That quarrel is why humans learned about the closing in 2810, from an offer, and not earlier.
 
 ### What humans get wrong about them
 
@@ -384,7 +384,7 @@ Their code: anyone who doesn't ask can't be taken, and anyone who isn't cut off 
 
 ### Why rivals don't copy, buy or ban them
 
-Every elder people has its own once-run travellers, and none is older than a few million years. The Old Weight barred Answerers from its ports in the Tide war. They came anyway, under a clause in Wall law from the Burn. After the three ports burned, Answerers carried the people of their neighbouring ports out, and the Wall swore never to close a door to them. Nobody can buy one. Nobody has tried to ban them twice.
+Every elder people has its own once-run travellers, and none is older than a few million years. The Old Weight barred Answerers from its ports in the Tide war. They came anyway, under a clause in Chain law from the Burn. After the three ports burned, Answerers carried the people of their neighbouring ports out, and the Chain swore never to close a door to them. Nobody can buy one. Nobody has tried to ban them twice.
 
 ### Arrival
 
@@ -408,15 +408,15 @@ The Answerer at the Rim Burst, whom humans call First Answer, pulled 212 people 
 
 ### An ordinary Tuesday (C15)
 
-*Long Quiet, 2990.* At dawn, rim time, a post's alarm reaches it from a Free Lakes port on Side Two: a snapped cargo door, eleven crew cut off on the far fold. It crosses by an old crease, walks the far side's dock, and brings the eleven home through a small door it opens in time with the wreck's swing. By noon it is at the Galactic Centre, arguing with a Teller about whether to warn a young people across Side Five that their stack is thinning. At night it walks a Tide refugee convoy through the Ninth, because the Old Weight has threatened to snap the door behind them.
+*Long Quiet, 2990.* At dawn, rim time, a post's alarm reaches it from a Free Lakes port on Side Two: a snapped cargo door, eleven crew cut off on the far fold. It crosses by an old crease, walks the far side's dock, and brings the eleven home through a small door it opens in time with the wreck's swing. By noon it is at the Galactic Centre, arguing with a Teller about whether to warn a young people across Side Five that their folds are parting. At night it walks a Tide refugee convoy through the Ninth, because the Old Weight has threatened to snap the door behind them.
 
 ### Where they are in every era (C16)
 
 | Era | The Answerers |
 |---|---|
 | Four billion years ago to the Tide core | The Archive grows from early crossers; the rule is theirs |
-| The Burn and the Wall (A5) | They pull out the neighbours of the burned ports; the Wall swears to keep doors open to them |
-| Tide decline (A6) | They answer the parting stacks under three old Tide columns |
+| The Burn and the Chain (A5) | They pull out the neighbours of the burned ports; the Chain swears to keep doors open to them |
+| Tide decline (A6) | They answer the parting folds under three old Tide columns |
 | The Lantern ring storm (B5) | They offer to take the young out; the rooted refuse; the law of the rooted hardens |
 | Earth before 2207 | Watching, through the Archive's lookouts. Never called |
 | The Far Shores | The Archive's outer district meets humans, 2207 |
@@ -440,7 +440,7 @@ C1 to C18 from `process/ICONS.md`. P is a pass. F is a fail, and every fail has 
 | C1 Why a person | P: no file of her exists, so no enemy can rehearse against her (the Rehearsal, 2336); elders accept only once-run minds; bodies can't arrive in time | P: they work alone where nothing can check on them, and lethal choices there need a once-run mind | P: they wrote the rule | |
 | C2 Grown | P: H8, the 2198 envoy | P: H9, the Long Ear, Lantern lookouts, Asha Brekke's paper | P: the Archive, A5, A6, B5 | |
 | C3 Silhouette | **F** at first: a shell that changes every scene has no outline | P: hood, quiver-case, eyepiece, snow of mirrors | P: seven metres, three arms, the tree-ring count | Quick: every shell is white by custom and carries the glass and the painted mark. The constant is the disc of light, not the body. Unlike a Spartan, you never see the same body twice |
-| C4 Rarity | P: 2,400; processor cost, capture failures, pair stocks | P: 1,300; nets, entry, years off-network | P: 900 in the stack; a million-year entry rule | |
+| C4 Rarity | P: 2,400; processor cost, capture failures, pair stocks | P: 1,300; nets, entry, years off-network | P: 900 in the Milky Way's folds; a million-year entry rule | |
 | C5 Price | P: no body, no backup, a stranger with her name | P: can't unsee, can't protect her own | P: never copied; knows who'll go dark | |
 | C6 Code and traitor | P: the Twin Signature | P: the Painter | P: Wide Hand | |
 | C7 Why doesn't everyone | P: sealed minds refused; owned Quick float; bans lost | P: Lanterns record, Free Lakes sell, Roof bans backfired | P: nobody else is old enough | |
@@ -451,12 +451,12 @@ C1 to C18 from `process/ICONS.md`. P is a pass. F is a fail, and every fail has 
 | C12 Human | P: Haugen sings for thirty hours | P: Bjørnstad publishes her father's flight | P: First Answer's "that is all I needed to know" | |
 | C13 Agency | P: an ordered Quick floats, so no state can command one | **F** at first: early Chasers worked for courts | P: no one commands them; they built the Archive | Sun-Chasers: the Chase licenses itself, takes cases from anyone including against governments, and its code makes it publish whatever it sees. Courts hire Chasers; they don't own them |
 | C14 Apex | P: a machine arrives as fast but can be stolen and rehearsed against; nothing that can't be predicted gets there sooner, and she lands doors navies can't stop | P: nobody finds out what happened faster or surer | P: nobody alive knows more roads or lands more doors | |
-| C15 Always on | P: jumps, raids, truces, snags, rescues, every day | P: snaps, smugglers, raids, every day | **F** at first: a stack parting is rare | Answerers: every snapped door is a small closing, and somewhere in the galaxy one snaps every day. The Near Answer work them weekly |
+| C15 Always on | P: jumps, raids, truces, snags, rescues, every day | P: snaps, smugglers, raids, every day | **F** at first: folds parting is rare | Answerers: every snapped door is a small closing, and somewhere in the galaxy one snaps every day. The Near Answer work them weekly |
 | C16 Present everywhere | P: every age from 2198; leads *The Quiet Margin*, co-leads two more | P: every age from 2320; leads *Burst Title*; a Near Chaser's net in *The Quiet Margin* | **F** at first: no human era before 2346 | Answerers: in the Tide and Lantern ticks; at the 2207 meeting; named at the Rim Burst; in *Burst Title* and at the centre of *The Quiet Margin*; present in every era of `history.md` after that |
 | C17 Want to be one | P: wake in a strange body and land a bomb by hand | P: throw a net at a dead star and see a crime | P: walk between two firing fleets | |
 | C18 Main character | P: a whole series; own enemies (the faction that read her), own wars | P: a detective series across galaxies | P: a series about the closing of the Milky Way | |
 
-**Plausibility checks on the new detail.** T1: envoys with full powers; detectives and eclipse-timers; lifeboat crews. T2: the Quick gain freedom and fees, the states that hire them pay; the Chase gains fees and fear, the Roof pays. T4: shell-rental firms, pair-stock smuggling, fake glass, net thieves, "counting the lines" as slang for being out of your depth. T9: a Quick through three relays in under an hour (pinholes are instant; the light-time between relays inside each galaxy is minutes); a white dwarf's focus starts about a tenth of an AU out and a neutron star's about 12 kilometres; one mirror per image point means a net of 100,000 for a sharp frame; in a creased bulge, dead stars light days apart make most Near catches days to years old; Long Quiet's stranded fleet waited thirty years for gear sent three light years at a tenth of light speed. T10, rerun in pass 2: no new physics. Star lensing, teleportation and the sheet's doors were already in `physics.md`. Creases crowding where mass crowds, and a snapped pinch swinging for a day, are consequences of the one theory, now written there. Answerers hear snaps through the Wall's alarms, not across the galaxy. T15: why Answerers' authorship of the rule stayed hidden: the Lanterns told it as theirs, and the Answerers take no credit, because claiming it would be taking a side.
+**Plausibility checks on the new detail.** T1: envoys with full powers; detectives and eclipse-timers; lifeboat crews. T2: the Quick gain freedom and fees, the states that hire them pay; the Chase gains fees and fear, the Roof pays. T4: shell-rental firms, pair-stock smuggling, fake glass, net thieves, "counting the lines" as slang for being out of your depth. T9: a Quick through three relays in under an hour (pinholes are instant; the light-time between relays inside each galaxy is minutes); a white dwarf's focus starts about a tenth of an AU out and a neutron star's about 12 kilometres; one mirror per image point means a net of 100,000 for a sharp frame; in a creased bulge, dead stars light days apart make most Near catches days to years old; Long Quiet's stranded fleet waited thirty years for gear sent three light years at a tenth of light speed. T10, rerun in pass 2: no new physics. Star lensing, teleportation and the sheet's doors were already in `physics.md`. Creases crowding where mass crowds, and a snapped pinch swinging for a day, are consequences of the one theory, now written there. Answerers hear snaps through the Chain's alarms, not across the galaxy. T15: why Answerers' authorship of the rule stayed hidden: the Lanterns told it as theirs, and the Answerers take no credit, because claiming it would be taking a side.
 
 ---
 

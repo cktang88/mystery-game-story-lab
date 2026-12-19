@@ -67,7 +67,7 @@ Every big institution has a humbler origin than the schoolbooks give it.
 5. **Our galaxy grew in someone else's gravity.** Matter on other folds pulled the gas together that became the Milky Way. No neighbours, no Sun, no Earth.
 6. **Ten thousand Earths.** An alien people has been running models of Earth's future since 1100 BCE, from old light, and never switches a model off. In 2193, ten thousand Earths were running. Then the Forecasters quietly fed them everything humans had sent. In the closest, people were already living in 2260.
 7. **The past is still out there.** Everything done under an open sky is still travelling outward as light. Old peoples own lookouts at every distance. The Long Archive has watched Earth's open-sky past for millions of years and never called. It knows our history better than we do.
-8. **The doors are closing.** The sheet is smoothing out, in patches. Whole neighbourhoods have gone dark within recorded history, and the Milky Way's stack is due to thin in a few million years. The oldest minds in the universe spend their time saving copies of everyone before it does.
+8. **The doors are closing.** The sheet is smoothing out, in patches. Whole neighbourhoods have gone dark within recorded history, and the folds around the Milky Way are due to part in a few million years. The oldest minds in the universe spend their time saving copies of everyone before it does.
 
 The player in 2026 should leave with one thought: *the dark matter in my galaxy is someone's home, and they have been watching my planet's past the whole time.*
 
@@ -86,7 +86,7 @@ Science speeds up visibly, and each leap is owed to the one before. The big jump
 | The Far Shores | 2201 to 2334 | first walk-through (2205); the Galactic Centre (2207); Landfall (2214); the Islanders met in person (2225); ship doors (2230s); the Slow Fleet (2262); light archaeology (2280s); laser lanes, four months to the rim (2300) | Lantern teaching |
 | The Burst | 2334 to 2461 | the Far Shore War; the Rim Burst (2346); the Tides arrive (2448); the post's log opened (2461) | tolls, sealed records, Tide lookouts |
 | The Free Lakes Years | 2461 to 2702 | Tide cargo doors; human crews at neutron-star ports in two galaxies; food shipped across galaxies in the volcanic winter (2614) | the Lanterns' fall, Free Lakes credit |
-| The Burning Side | 2702 to 2761 | human fleets in three galaxies; the three-key seal | Free Lakes debt, Wall law |
+| The Burning Side | 2702 to 2761 | human fleets in three galaxies; the three-key seal | Free Lakes debt, Chain law |
 | The Quiet Margin | 2761 to 3100 | the Archive's offer (2810); 1.4 billion copies sent; Tide towns under Europa's ice; human-held ports in three galaxies | neutrality, the Archive, the Tide war |
 
 The gaps show the speed-up. Fifty-five years from the Gap to finding the Ninth. Twenty-eight from the theory to the first pinhole. Twenty-five from the first pinhole to a settlement in another galaxy. Then the far shores, the Galactic Centre and the Islanders, all inside one human lifetime.
@@ -100,7 +100,7 @@ Each peace plants the next war.
 | The Ice War | 2061 to 2063 | Russia against the Nordic states and Canada | ice-free Arctic, tolls, a weak America | Treaty of Tromsø: the Arctic Settlement, open to all signatories | The ferry sinking led to the Signature Laws; the open door built the North, the creditor of 2118 and the funder of the Long Ear |
 | The Ninth Standoff | 2193 to 2201 | China against the North, India and the United States | China held the only crossing | Treaty of the Ninth, moved by a forecast's testimony: the Ninth Authority, a Chinese chair, tolls, sealed originals as the only proof | The toll funded the Authority and fell on the far shores, who had no vote |
 | The Far Shore War | 2334 to 2351 | the Authority against Landfall and Second Harbour | tolls without a vote | Shore Accords: seats for the shores; a Lantern guarantee; Lantern first-finder rights | The first-finder rights turned out to rest on a theft; the Lanterns fell and the Tides came in |
-| The War of the Burning Side | 2702 to 2761 | humans, the Free Lakes and later the Lanterns against the Old Weight | Earth's famine debt to the Free Lakes; the Old Weight's claim that the Lanterns forfeited the post by letting its lock lapse; a Wall law clause allowing a keeper to lift the lock and open the burning side | The Ninth Neutrality: the Quiet Margin, a three-key seal, no fleets may stay | A neutral Sol became the refuge for the Tide war's victims, and the Old Weight kept a key |
+| The War of the Burning Side | 2702 to 2761 | humans, the Free Lakes and later the Lanterns against the Old Weight | Earth's famine debt to the Free Lakes; the Old Weight's claim that the Lanterns forfeited the post by letting its lock lapse; a Chain law clause allowing a keeper to lift the lock and open the burning side | The Ninth Neutrality: the Quiet Margin, a three-key seal, no fleets may stay | A neutral Sol became the refuge for the Tide war's victims, and the Old Weight kept a key |
 | The Tide war (ongoing) | 2960 to now | the Old Weight against the Far Columns | the Tide succession, 400,000 years old | none yet | brings 200 million refugees and six billion Tide copies to Sol |
 
 Wars here do reach across galaxies. The War of the Burning Side was fought at junctions in three of them. It was still a war over a few points, not over territory. Routes run through heavy objects, so every war is a fight over straits.
@@ -121,7 +121,7 @@ Their 2171 laser package was, until contact in 2193, the biggest news in human h
 
 **Mind.** "True" means "seen". The young are labour and motion; the rooted are memory and food. Every young Lantern will root one day, so its rebellions are against its own future self.
 
-**History in brief.** A ring of rooted elders flickering messages around the dusk band became their first states. A Rømer-style discovery that light is slow split their faith into the Seen (trust the old light; keep the record) and the Forecasters (reason forward to the present). A sea surge drowned their great glass archive, so the Seen began beaming every record into space, where nothing can burn it. A dimming of their sun drove them to force a door beside their white dwarf. A door snapping during a shift change ruined them, and they spent 200,000 years as Tide clients. When the Tides weakened, the Lanterns took hundreds of Wall posts, including the Ninth's, ran them with bare machines, and read their own lost archive back by crossing ahead of its light.
+**History in brief.** A ring of rooted elders flickering messages around the dusk band became their first states. A Rømer-style discovery that light is slow split their faith into the Seen (trust the old light; keep the record) and the Forecasters (reason forward to the present). A sea surge drowned their great glass archive, so the Seen began beaming every record into space, where nothing can burn it. A dimming of their sun drove them to force a door beside their white dwarf. A door snapping during a shift change ruined them, and they spent 200,000 years as Tide clients. When the Tides weakened, the Lanterns took hundreds of Chain posts, including the Ninth's, ran them with bare machines, and read their own lost archive back by crossing ahead of its light.
 
 **Law.** Nothing that has rooted may be pulled up. It protects the rooted from the young, settlements from evacuation, and forecasts from being switched off.
 
@@ -139,9 +139,9 @@ Their 2171 laser package was, until contact in 2193, the biggest news in human h
 
 **Mind.** "True" means "heavy"; a lie "floats". They test valuable things by weight. They trust gravity over light, which turns out to be the wiser instinct in a universe where gravity crosses the folds and light can't.
 
-**History in brief.** Meteoric metal on lake ice gave them money and trade routes. Uranium-rich sky-stones made hoarders sick, so they kept their metal in weight-houses, which became banks. They crossed between galaxies before they visited the star next door. A crowded port gave them a pandemic and the stillness. A mania for flat-space doors gave them a crash, and the rule to build only where it's heavy. Eight million years ago a breakaway column opened burning sides on the core's ports. The core built the Wall: a watch post on every junction that touches antimatter. The Wall outlived its war by eight million years. Its cost helped break the Tide core into successor states.
+**History in brief.** Meteoric metal on lake ice gave them money and trade routes. Uranium-rich sky-stones made hoarders sick, so they kept their metal in weight-houses, which became banks. They crossed between galaxies before they visited the star next door. A crowded port gave them a pandemic and the stillness. A mania for flat-space doors gave them a crash, and the rule to build only where it's heavy. Eight million years ago a breakaway column opened burning sides on the core's ports. The core built the Chain: a watch post on every junction that touches antimatter. The Chain outlived its war by eight million years. Its cost helped break the Tide core into successor states.
 
-**Successors.** The Old Weight keeps Wall law and believes every post is Tide property. The Free Lakes are a merchant league that cares about routes. The Far Columns are distant and now at war with the Old Weight.
+**Successors.** The Old Weight keeps Chain law and believes every post is Tide property. The Free Lakes are a merchant league that cares about routes. The Far Columns are distant and now at war with the Old Weight.
 
 **An ordinary day.** A Free Lakes weight-house clerk at Second Harbour weighs a cargo permit in her hand, from habit; it's a quantum-sealed token weighing nothing. She checks a human freighter's stillness papers and finds them forged, not well. She lets it go with a fine, because the Free Lakes need human goodwill this year. She swims home through a warm tank corridor and argues by pinhole with her sister, who lives under Europa's ice and won't come back.
 
@@ -149,11 +149,11 @@ Their 2171 laser package was, until contact in 2193, the biggest news in human h
 
 ### The Long Archive (bedrock)
 
-Not one people but an institution: the copies and descendants of many peoples, some of whom crossed over four billion years ago. They live mainly at galaxy centres, where the stack is deep and old neutron stars make the busiest harbours anywhere. In our galaxy, the Galactic Centre's gamma-ray excess is partly their harbour lights, and the 511 keV glow partly leaks from the burning sides around them.
+Not one people but an institution: the copies and descendants of many peoples, some of whom crossed over four billion years ago. They live mainly at galaxy centres, where the folds lie deepest and old neutron stars make the busiest harbours anywhere. In our galaxy, the Galactic Centre's gamma-ray excess is partly their harbour lights, and the 511 keV glow partly leaks from the burning sides around them.
 
 They don't rule and don't trade for profit. They exchange records for records and copies for copies. Their lookouts have recorded every open-sky past they can reach, Earth's included, for millions of years. Their rule is to record, not to meddle. They know the doors are closing and want something to remain of everyone. Their manner is patient and plain, and they never lie, which humans find harder to deal with than lies.
 
-One part of the Archive still walks. **The Answerers** are single minds that have run unbroken for tens to hundreds of millions of years, moved only as light into bodies made for each place. They come wherever a door closes on someone: a snapped port, a broken route, a stack going dark. Humans named them at the Rim Burst in 2346, when one walked into the wreck before any radio call for help had left the Solar System. The post at the Ninth had rung the Wall's alarm, which has gone to the Answerers since the Burn. Humans think they're the Archive's collectors. They built it.
+One part of the Archive still walks. **The Answerers** are single minds that have run unbroken for tens to hundreds of millions of years, moved only as light into bodies made for each place. They come wherever a door closes on someone: a snapped port, a broken route, a whole neighbourhood of folds going dark. Humans named them at the Rim Burst in 2346, when one walked into the wreck before any radio call for help had left the Solar System. The post at the Ninth had rung the Chain's alarm, which has gone to the Answerers since the Burn. Humans think they're the Archive's collectors. They built it.
 
 Their own open question is the one at the top of the ladder: what lies in the bulk, and where the things that fall into black holes go. Even they don't know.
 
@@ -222,10 +222,10 @@ Humans still travel in time, three ways.
 | The Senders and the Keepers | the Archive's offer (2810) | the Archive, or independence from it | 1.4 billion copies at the Galactic Centre, or votes at home |
 | The Lanterns | their own long history | dignity, their posts, their forecasts | relays, ten thousand Earths, one key |
 | The Free Lakes | the Tide decline | routes and debtors | Earth's debt, cargo doors; they guarantee Sol's neutrality |
-| The Old Weight | the Tide core's heir | its posts back; its deserters returned | one key, a fleet, Wall law |
+| The Old Weight | the Tide core's heir | its posts back; its deserters returned | one key, a fleet, Chain law |
 | Tide refugees | the Tide war (2960 onward) | to stay | Europa and Enceladus, six billion copies on Sol's computers |
 | The Long Archive | four billion years of crossers | copies and records, before the closing | the Galactic Centre's harbours |
-| The Answerers | the Archive's walking part, older than the Tides | to answer every door that closes on someone, and take no side | about 900 in the Milky Way's stack; routes through creases only they know; every Wall post's alarm |
+| The Answerers | the Archive's walking part, older than the Tides | to answer every door that closes on someone, and take no side | about 900 in the Milky Way's folds; routes through creases only they know; every Chain post's alarm |
 
 ## An ordinary Tuesday in each age
 
@@ -267,7 +267,7 @@ Humanity, here, is something you do. Lanterns, Tides, copies and forecast people
 | Doors | wormholes, or "thinned space" (both wrong) | pushing the sheet across the last part of the gap | at the Ninth's rim, about 10^17 J stored in the sheet per metre of width, mostly returned on closing; crossers pay or gain the height difference | only where it's heavy; destination fixed; snaps if the winding gear fails |
 | Pinholes | faster-than-light radio | a door a micron wide that passes light | a million times less than a door | only between linked places |
 | The stillness | a Tide insult, later a human custom | quarantine law from a 42-million-year-old pandemic | days lost per crossing | bribes, forged papers |
-| Watch posts | alien lighthouses | Tide Wall machines that log every door, hold the sheet flat toward the burning side, and ring an alarm to the Answerers when a door snaps | maintenance, the Wall tax | the damper drifts if untended; the log answers to whoever broke its seals last, the lock only to its own key |
+| Watch posts | alien lighthouses | Tide Chain machines that log every door, hold the sheet flat toward the burning side, and ring an alarm to the Answerers when a door snaps | maintenance, the Chain tax | the damper drifts if untended; the log answers to whoever broke its seals last, the lock only to its own key |
 | Light archaeology | time viewing | crossing to a lookout far along the sheet and looking back | lookout rights, big telescopes | distance sets the year; coarse detail; you only watch |
 | The forecasts | prophecy, or a cruel game | ensembles of Earth modelled forward from old light | a modest share of Lantern computing | guesses; never switched off |
 | Quantum seals and keys | unbreakable locks | no-cloning and measurement disturbance | keys must be carried by hand and refreshed | can't be backed up; show *that*, not *who* |
@@ -304,7 +304,7 @@ What's new at the root: one real 1999 physics idea, followed into money, law, wa
 - "Found" means stolen. (2461.)
 - Every human treaty names a signer. (2074.)
 - Key-carriers are chosen by lot. (The Ninth Neutrality, 2761, borrowed from Athens by way of the Islanders.)
-- Some long-period radio transients in the human star catalogue carry the note "post". (Wall heartbeats.)
+- Some long-period radio transients in the human star catalogue carry the note "post". (Chain heartbeats.)
 - Old Tide and Lantern contracts are dated by the sky's temperature. (The cosmic frame.)
 
 ## Threads that cross the ages
