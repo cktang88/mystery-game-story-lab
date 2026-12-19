@@ -30,6 +30,7 @@ Usage
   python3 scripts/seeds.py ladder                     # print every step of the cascade
   python3 scripts/seeds.py sheet --root 7 > FILE.md   # worksheet: root + lenses per step
   python3 scripts/seeds.py roll 4 --step 3 --log DIR/dice.log   # dice for step 3
+  python3 scripts/seeds.py shock                      # one historical shock (history engine)
 
 Full method and rules: process/SEEDING.md.
 """
@@ -192,6 +193,20 @@ LADDER = [
 
 OPTIONS_PER_STEP = 4
 
+# ---------------------------------------------------------------------------
+# SHOCKS: real kinds of historical shock, for the history engine
+# (process/PLAUSIBILITY.md). Apply one to the actors as they stand.
+# ---------------------------------------------------------------------------
+SHOCKS = [
+    "a pandemic", "a climate shift or a run of bad harvests", "a new, cheaper energy source",
+    "a leap in communication (faster, cheaper or wider)", "a migration wave", "a succession or leadership crisis",
+    "a debt crisis or a default", "a split in a faith or an ideology", "a war between neighbours",
+    "an expensive technology becoming cheap", "a discovery that overturns a common belief",
+    "an overstretched power starting to fail", "a long peace and a boom", "contact with strangers",
+    "an archive or record lost", "a natural disaster", "a great work built that outlives its purpose",
+    "a new trade route, or an old one closing", "a reform that backfires", "a scandal that exposes a lie",
+]
+
 
 def draw_lenses(n=OPTIONS_PER_STEP):
     pool = list(LENSES)
@@ -242,6 +257,12 @@ def cmd_sheet(args):
         print("The losers live on as: _who in the world wrongly believes each one_\n")
 
 
+def cmd_shock(args):
+    pool = list(SHOCKS)
+    for _ in range(args.count):
+        print(pool.pop(secrets.randbelow(len(pool))))
+
+
 def cmd_roll(args):
     if args.n < 2:
         sys.exit("need at least 2 options")
@@ -274,6 +295,10 @@ def main():
     s.add_argument("--root", type=int, help="root number from `roots --list` (default: random)")
     s.add_argument("--text", help="use your own root sentence instead")
     s.set_defaults(func=cmd_sheet)
+
+    k = sub.add_parser("shock", help="draw historical shocks for a history-engine tick")
+    k.add_argument("--count", type=int, default=1)
+    k.set_defaults(func=cmd_shock)
 
     d = sub.add_parser("roll", help="roll the dice to pick one of N options")
     d.add_argument("n", type=int)
