@@ -134,13 +134,13 @@ What it leaves out: the Wall was built in panic after the core burned a port too
 
 **Options and roll.** For the second old people's world (step `alienB-world-from-remaining`), rolling among the three options left: the dice chose a world circling a white dwarf, with rare small natural doors. For their bodies (step `alienB-body`): (a) upright walkers with huge eyes; (b) herders who migrate round the dusk band; (c) hunters from the dark side; (d) slow, plant-like growers that track the light. The dice chose (d).
 
-**The world.** A rocky planet circling a white dwarf, 1,900 light years from Earth on our own fold, toward Sagittarius. A white dwarf is a dead star's hot core, the size of Earth. Its habitable zone sits very close in. Real: planets have been found around white dwarfs. This planet circles at about one hundredth of Earth's distance from the Sun, once every eleven hours, with one face always lit. Life lives in the dusk band between the burning day side and the frozen night side.
+**The world.** A rocky planet circling a white dwarf, 1,900 light years from Earth on our own fold, toward Sagittarius. A white dwarf is a dead star's hot core, the size of Earth. Its habitable zone sits close in. Real: planets have been found around white dwarfs. This planet circles at about one hundredth of Earth's distance from the Sun, once every eleven hours, with one face always lit. Life lives in the dusk band between the burning day side and the frozen night side.
 
 **Bodies.** Lanterns live two lives. The young are quick, four-legged and mobile, and roam the dusk band for about forty years. Then each one roots: it chooses a place, anchors itself, and grows a tall fan of glassy light-catching leaves. A rooted Lantern lives about a thousand years, thinks slowly and remembers everything, and makes a sweet sap from light that it shares with the young. Real analogue: sea squirts and corals have mobile young and fixed adults. Lanterns look like tall, clear sails turned to the light, never like anything wet or wounded.
 
 **Mind.** The young think fast and forget. The rooted think slowly and keep. Every Lantern will root one day, so every young Lantern is arguing with its own future. Their word for "true" means "seen". Their deepest habit is watching.
 
-**Natural doors.** A white dwarf dents the sheet partway across the gap. Very rarely, a natural door flickers open near it, too small and brief to pass anything but a ring and a speck of foreign dust. Lantern astronomers will notice the flickers long before they understand them.
+**Natural doors.** A white dwarf dents the sheet partway across the gap. Once in a long while, a natural door flickers open near it, too small and brief to pass anything but a ring and a speck of foreign dust. Lantern astronomers will notice the flickers long before they understand them.
 
 ## Tick B1: the ring of talk (shock: a leap in communication)
 
@@ -250,7 +250,7 @@ Nothing in that era touches the hidden physics, and nothing should. The gap betw
 
 **Options and roll.** How the hidden physics first touches humanity (step `u5-first-touch`): (a) a lab measures gravity going wrong below ten microns; (b) AI reading radio archives finds the long-period transients keep a timetable; (c) a probe to the Ninth Planet's predicted place finds gravity and no planet; (d) an alien people notices Earth and knocks. The dice chose (a).
 
-The losers live on. (b) becomes a cult belief in the 2060s, that "the pulsars are talking", which is mostly wrong; a handful of transients really are watch posts, and nobody can tell which until 2193. (c) happens anyway, decades later, by a different road. (d) becomes the plot of half the century's films.
+The losers live on. (b) becomes a cult belief in the 2060s, that "the pulsars are talking", which is mostly wrong; a handful of transients are watch posts, and nobody can tell which until 2193. (c) happens anyway, decades later, by a different road. (d) becomes the plot of half the century's films.
 
 **What happened.** The Great Reading's AI systems didn't just read archives. They re-ran old experiments. One of them, at a university lab in Pune, designed a test of gravity using glass beads a few microns wide, floated in laser light in a vacuum, with a gold-coated mass swinging past them. Real basis: levitated-sphere gravity tests were being built in the 2020s. The lab's human lead, Leela Marathe, signed off on the design without fully following it.
 
@@ -297,7 +297,7 @@ Meanwhile the background trends of Universe 4 continue. The Arctic is ice-free i
 
 First, as in Universe 4, the ferry sinking and a run of AI-driven grid failures produce the Signature Laws (2074): any machine decision that can kill, ruin or jail someone needs a named human signer. In 2089 a Singapore team uploads a human brain, and in 2093 a court rules that an upload can sign. Uploads get their rights from a blame law.
 
-Second, the big physics money moves east. China and India fund what America drops. In 2087 a joint machine-and-human group in Hefei revives a forgotten 1999 paper, the "manyfold universe": if our space is a folded sheet, matter on nearby folds would pull on us like dark matter, and its pull at very short range would carry the "dark matter wind" that Earth feels as it moves. The Gap's seasonal part fits. Hand-Checkers call it a story that fits one curve.
+Second, the big physics money moves east. China and India fund what America drops. In 2087 a joint machine-and-human group in Hefei revives a forgotten 1999 paper, the "manyfold universe": if our space is a folded sheet, matter on nearby folds would pull on us like dark matter, and its pull at tiny distances would carry the "dark matter wind" that Earth feels as it moves. The Gap's seasonal part fits. Hand-Checkers call it a story that fits one curve.
 
 Third, the Hefei group makes a prediction that can be tested. If the sheet is folded, black holes pierce it, and the Ninth Planet, if it exists, could be a black hole. They find a 2020 proposal by the physicist Edward Witten (real): fly a swarm of gram-sized laser-sail probes past the suspected position and measure how its gravity bends their paths. China has the lasers, built for its own space programme. In 2091 it decides to try.
 
@@ -527,7 +527,7 @@ The losers live on. (b) survives as the Roof movement, which builds human cities
 
 Asked what "the closing" means, the Archive answers plainly. The sheet is smoothing. The gaps between folds widen slowly, so doors cost a little more in every age. In some tens of billions of years, the stacks will part and no one will cross again. The Archive is gathering every people's record and every mind that wants to come, so that something remains of everyone when the universe goes quiet.
 
-**Moves.** Humans split. The Senders want a copy of themselves in the last library: the one future guaranteed to outlast the Sun, the doors and every human state. The Keepers say a copy sent isn't you; that the Archive wants minds as other peoples want gold; and that a billion human copies at the Galactic Centre give the Archive a human population it can speak for. Faiths split inside themselves. Families split over Waking Day dinners.
+**Moves.** Humans split. The Senders want a copy of themselves in the last library: the one future guaranteed to outlast the Sun, the doors and every human state. The Keepers say a copy sent isn't you; that the Archive wants minds as other peoples want gold; and that a billion human copies at the Galactic Centre give the Archive a human population it can speak for. Faiths split inside themselves. Families split over holiday dinners.
 
 **Residue.** By 2950, about 1.4 billion human copies have gone to the Archive. "Sent" becomes a word for families with a copy there. Clinics, consent law and quantum-sealed consent records, so no clinic can send a copy its original didn't agree to. And the first wide human sense of how small their time is: the doors are closing, slowly, and the oldest minds in the universe are packing.
 
@@ -543,7 +543,7 @@ Asked what "the closing" means, the Archive answers plainly. The sheet is smooth
 
 **Moves.** About 200 million Tide People in bodies arrive by 3100, and settle where the water suits them: under the ice of Europa and Enceladus, in cold, dark, salty oceans much like their home lakes. Humans had never found a use for those oceans. About six billion Tide copies run on Sol's computers. Sol's humans split again. Some welcome the Tides; their oceans were empty. Some fear them: they are older, richer in knowledge and loyal to nobody human. The Old Weight demands that Sol return "deserters" under Wall law. Sol refuses, under the Neutrality.
 
-Humans now impose the stillness on Tide arrivals, the very custom the Tides once imposed on humans.
+Humans now impose the stillness on Tide arrivals, the same custom the Tides once imposed on humans.
 
 **Residue.** The present. Tide towns under the ice of Jupiter's and Saturn's moons. Tide words in human slang: "floats" for a lie, "heavy" for true. A Sol that is at once the quietest place in the stack and the most crowded.
 

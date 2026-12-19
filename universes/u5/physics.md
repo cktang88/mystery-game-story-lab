@@ -45,7 +45,7 @@ Each candidate is one idea. Each explains several anomalies and allows some kind
 
 ### (a) The Two Speeds (lens: language)
 
-**Idea.** There are two speed limits. Light and ordinary matter obey one. Dark matter belongs to a hidden family of particles with its own limit, about a hundred thousand times faster. The two families touch only through gravity and a very weak link. Real cousins: "bimetric" gravity theories with two light cones (Drummond, 2001; Hassan and Rosen, 2012) and "portal" models of dark matter.
+**Idea.** There are two speed limits. Light and ordinary matter obey one. Dark matter belongs to a hidden family of particles with its own limit, about a hundred thousand times faster. The two families touch only through gravity and one faint link. Real cousins: "bimetric" gravity theories with two light cones (Drummond, 2001; Hassan and Rosen, 2012) and "portal" models of dark matter.
 
 **FTL.** Signals sent through the hidden family cross the galaxy in about a year. Matter can't ride along, except at huge cost. Minds travel as copies.
 
@@ -123,12 +123,12 @@ The cost grows with the door's width. A pinhole lets light and messages through.
 
 ### The hard limits
 
-1. **Where, not anywhere.** Cheap doors exist only beside dense objects. Everywhere else costs a star's output.
+1. **Where, not anywhere.** Cheap doors exist only beside dense objects. Everywhere else, a door big enough for a person needs a share of a sun's output, caught by collectors in orbit around it.
 2. **Across, not toward.** A door goes to whatever lies directly across the gap. You can't choose. The fold is locally flat, so nearby places here sit across from nearby places there. That means crossing never shortens a trip to a nearby star. It only links your neighbourhood to some far-off one. The rare exception is a **crease**, where the sheet folds tightly back on itself, so two parts of one galaxy lie across from each other.
 3. **Some folds burn.** In the early universe, the crumpling sorted matter and antimatter into separate stretches of the sheet. Some folds in some stacks are antimatter. Open a door onto one and the first gas through annihilates in a flash of gamma rays.
 4. **No loops.** Every crossing happens at once in one cosmic frame: the frame of the bulk, which is the frame in which the Big Bang's afterglow looks the same in every direction. So no chain of crossings can return before it left. Matter never goes back in time.
 5. **The past is visible, never touchable.** Light still crawls along the sheet. Cross to a place far away along the sheet and look back, and you see your home as it was long ago.
-6. **Slowly closing.** The sheet is very slowly smoothing out. The gaps widen by about a tenth of a percent every hundred million years, so doors get dearer. In some tens of billions of years, the stacks will part and crossing will end.
+6. **Slowly closing.** The sheet is slowly smoothing out. The gaps widen by about a tenth of a percent every hundred million years, so doors get dearer. In some tens of billions of years, the stacks will part and crossing will end.
 
 ### Why 2026 science hasn't noticed
 
@@ -197,7 +197,7 @@ Fourteen of twenty-two explained fully or strongly, four in part, four not at al
 
 1. **Our galaxy grew in someone else's gravity.** The extra mass from other folds pulled gas together into the Milky Way. Without the neighbours, there's no galaxy, no Sun and no Earth. The flat spin of the Milky Way is partly the weight of strangers.
 2. **We are someone else's dark matter.** To people on the folds across from us, the Sun is an invisible lump of mass.
-3. **The neighbours are in your telescope.** Some of the faint galaxies in the deepest photos humans take are the very galaxies ten microns away. You see them as they were before their peoples existed.
+3. **The neighbours are in your telescope.** Some of the faint galaxies in the deepest photos humans take are the same galaxies that lie ten microns away. You see them as they were before their peoples existed.
 4. **The elders know your history better than you.** With lookouts at many distances, old peoples have watched every open-sky event in your past. To a young people, that looks like omniscience.
 5. **They answer before your call arrives.** Send a radio call from Earth and anyone with a door near you can reply from beside you, before the call reaches the nearest star.
 6. **Buildings in many galaxies.** Old peoples build stacked cities whose floors lie on different folds, a hair apart and in different galaxies, joined by doors that never close.
