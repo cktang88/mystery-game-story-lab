@@ -87,3 +87,22 @@ Every few ticks, write a short **historian's summary** from inside the world, by
 ## Part 4: from history to stories
 
 Stories come from where a shock hits a person. Pick a tick where the world turns, and find one ordinary person standing where it breaks: a clerk who sees the numbers first, a pilot, a nurse, a teenager. The mystery is what the in-world historians got wrong. The wonder is the moment the player sees how much bigger history was than the story everyone was taught. That's test T13: the player should feel their own naivete, not the world's weirdness.
+
+## Part 5: hidden physics (owner, December 19, 2026)
+
+The owner wants more than known physics: faster-than-light travel, wormholes, cosmic mysteries and "way more insane stuff in our universe that humans haven't even seen yet", with higher-order effects humans can't comprehend that look magical but aren't. Departures from known physics are allowed again, under these rules. They keep the wonder from becoming fantasy.
+
+1. **One deeper theory, not a pile of gadgets.** All new physics comes from one hidden theory that our physics is a low-energy, small-scale approximation of, the way Newton is an approximation of Einstein. FTL, wormholes and the stranger effects are consequences of that one theory.
+2. **It must explain real open mysteries.** Each new effect must account for something real scientists can't yet explain. Examples: dark matter, dark energy and the Hubble tension, the Fermi paradox, fast radio bursts, the Wow! signal, 'Oumuamua's odd acceleration, the "Oh-My-God" cosmic-ray particle, the matter-antimatter imbalance, the lithium problem, the black-hole information puzzle and the Boötes void. That's what makes it not magic: the evidence is already in our telescopes, and we misread it.
+3. **It must hide in the gaps.** Explain why humans in 2026 haven't noticed: wrong energy scale, wrong distance, too rare, or misread as noise.
+4. **The Clarke ladder.** For each effect, write how it looks at each level: to humans in 2026, to humans who know a little more, to a civilisation that uses it, and to the oldest minds. Each level should think the one below is naive.
+5. **Higher-order effects.** Go past the first consequence. If FTL exists, what does it do to causality, war, trade, religion and the shape of the galaxy over a billion years? The third-order effects are where things look like magic.
+6. **Costs and limits still apply.** Every effect has a price and a hard edge, and somebody has exploited it, countered it and regulated it (test T6).
+
+New tests:
+
+| # | Test | The question |
+|---|---|---|
+| T17 | **Real anomaly** | Which real unexplained observation does this effect explain? |
+| T18 | **Why unseen** | Why hasn't 2026 science noticed it? |
+| T19 | **Clarke ladder** | How does it look at each level of understanding, and is each level's view honest given what it knows? |

@@ -43,6 +43,7 @@ Constraints from the project owner, in priority order.
 - The owner found Universes 1 to 3 contrived: details "weird for the sake of being weird", decisions that don't feel real or plausible. Every world must grow the way real worlds and civilisations grow: from geography, resources and incentives, through accidents, shocks and compromise, leaving vestiges and wrong history books behind.
 - Every important detail passes the test suite in `process/PLAUSIBILITY.md` (real analogue, who gains and who pays, second-order effects, decay, many hands, numbers, one departure, an ordinary Tuesday).
 - It should not feel alien. It should make people feel how naive their own view of the world was, the way learning about deep time or the size of the universe does.
+- Hidden physics is welcome (owner, December 19, 2026): faster-than-light travel, wormholes, cosmic mysteries and stranger things humans haven't seen yet, with higher-order effects that look magical but aren't. They must come from one deeper theory that explains real open mysteries (dark matter, the Fermi paradox, fast radio bursts and so on). See `process/PLAUSIBILITY.md`, Part 5.
 
 ## Deeply human (owner, December 2026)
 
