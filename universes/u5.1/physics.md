@@ -268,7 +268,7 @@ An astronomical unit of ring sees, in principle, about a metre at 40 light years
 
 All real quantum physics. The only new fact is that the fast channel carries quantum states intact.
 
-1. **No-cloning.** An unknown quantum state can't be copied. So a quantum seal or token can't be forged, and a sealed message can't be read and passed on unchanged. (A finished key is ordinary bits, and can be copied like any file. The seal is what can't.) Tokens held in cold memory slowly decay, so their owners must refresh them.
+1. **No-cloning.** An unknown quantum state can't be copied. So a quantum seal or token can't be forged, and a sealed message can't be read and passed on unchanged. (A finished key is ordinary bits, and can be copied like any file. The seal is what can't.) The same rule gives the Broker Voice houses their mark: a few photons from a house's token ride with every performance, and no one, a Voice included, can forge them. Tokens held in cold memory slowly decay, so their owners must refresh them.
 2. **Measurement leaves a mark.** Read a quantum seal and its errors jump. The reader is never named, but the reading always shows. A beam of single photons sent at light speed keeps that property for centuries: catch it and you can tell whether anyone read it on the way.
 3. **Keys across the galaxy.** Because the fast channel carries quantum states, two peoples 10,000 light years apart can make a shared key in days. Relays carry the key's photons but can't read them without being caught. So a relay can choose *who* talks, but never *what* they say.
 4. **Teleportation.** A quantum state can be moved by sending shared entangled pairs ahead and then a classical message. Both travel at the fast speed, never faster.

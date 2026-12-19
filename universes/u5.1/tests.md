@@ -1,6 +1,6 @@
 # Universe 5.1: the test suite
 
-Every major detail of Universe 5.1 run through the nineteen tests in `process/PLAUSIBILITY.md`. P means pass, F→P means it failed in a draft and was fixed (the fix is numbered below the tables), n/a means the test doesn't apply (for example, T15 on something that isn't secret).
+Every major detail of Universe 5.1, the classes included, run through the nineteen tests in `process/PLAUSIBILITY.md`. P means pass, F→P means it failed in a draft and was fixed (the fix is numbered below the tables), n/a means the test doesn't apply (for example, T15 on something that isn't secret).
 
 The tests: T1 real analogue, T2 who gains and who pays, T3 removal, T4 second order, T5 diffusion, T6 counter-move, T7 decay and drift, T8 many hands, T9 numbers, T10 one departure, T11 ordinary Tuesday, T12 three links, T13 naivete, T14 recognisable motive, T15 why still secret, T16 era change, T17 real anomaly, T18 why unseen, T19 Clarke ladder.
 
@@ -79,15 +79,33 @@ For T10, "two speeds" means the detail is a consequence of the one hidden theory
 | 45 | Sol as guardian | P: former colonies turned patrons | P: Office gains a sixth of the budget | P: no present crisis | P: "doing a Broker" | n/a | P: Lyrans build | P: "they asked" | P: an office, many votes | n/a | P: known | P: a translator's day | P: membership, catchment, ward | P: we became what we hated | P: money, fear | n/a | P | n/a | n/a | P |
 | 46 | Clock School | P: simulation arguments (Bostrom) | n/a | P: loses the bedrock question | P: pamphlets | n/a | n/a | n/a | n/a | n/a | P: an open question | n/a | P: two speeds, one now, machine | P | P: curiosity | n/a | P | n/a | P | P |
 
+### The classes and the events they made
+
+The class tests C1 to C18 are in `classes.md`. These rows run the classes, and the history they added, through the plausibility tests.
+
+| # | Detail | T1 | T2 | T3 | T4 | T5 | T6 | T7 | T8 | T9 | T10 | T11 | T12 | T13 | T14 | T15 | T16 | T17 | T18 | T19 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 52 | Seamwalkers: guests walking the wires of their rights | P: Underground Railroad; penetration testers | P: the held gain; jailers pay | P: no *Collateral*, no *Long Shot* rescue | P: boarding insurance, Roomwrights' find rooms | P: 2,400 keys | P: sandboxes, legal minimum, outlaw hosts | P: "broke the machines" myth | P: three halls, Old Road teachers | P: a walk is under a second of the Mirror | P: known law plus fast channel | P: a Centauri case, then supper | P: Guest Law, wires, seams | P: the jail is a guest house | P: get people out | n/a | P: war boarders, then the order | n/a | n/a | P |
+| 53 | The key and the finder's right | P: Wiesner's quantum money | P: the Kept gain; jailers pay | P: walkers can't free the unregistered | P: key refresh at halls | P: one per walker | P: jailers copy walkers; the key beats it | P: "walkers teleport" rumour | n/a | n/a | P: no-cloning | n/a | P: Kept, Guest Law, key | n/a | P | n/a | P | n/a | n/a | P |
+| 54 | The Flags | P: Liberia and Panama ship registries | P: the Flags gain fees | P: no lawful boarding | P: flag brokers | P: any traveller who pays | P: the fraud rule bars re-flagging | n/a | P: a small member people | n/a | P: known | n/a | P: Bond pledge, neutral law, flag | n/a | P: fees | n/a | n/a | n/a | n/a | n/a |
+| 55 | The Takers | P: privateers turned pirates | P: kidnappers and states gain | P: walkers have no dark twin | P: Taker hunts, ransom | P: few, hired | P: walkers watch them; keepers send them back | P: Quispe as hero to some | P: many clients | n/a | P: known | n/a | P: Quispe, pause, pay | n/a | P: pay | P: clients deny them | P | n/a | n/a | n/a |
+| 56 | Catchers and the standing rule | P: neutral observers; civil servants' oath | P: courts gain proof; lessees pay glass time | P: no *Long Shot*, no Hall catch | P: lodge purses, glass tolls | P: 2,500 rings | P: Lamplighters, then the Varga | P: Ferreira legend | P: seven lodges | P: glass costs a year's wages an hour | P: light plus fast channel | P: a deserter caught at Centauri | P: refused pictures, rule, ring | P: the past is still flying | P: show it | n/a | P: from Haddad to lodges | n/a | n/a | P |
+| 57 | Petals | P: radio interferometry; Gottesman, Jennewein and Croke 2012 | P: lodges and lessees seed them | P: catches blur to 230 km | P: petal tending | P: at working relays only | P: staged light still fools a lazy catch | n/a | n/a | P: 1 m at 40 ly, bright things only | P: quantum states cross intact | n/a | P | P | n/a | n/a | n/a | n/a | P: needs a fast channel | P |
+| 58 | *The Long Shot*: Bassi's hidden farm | P: offshore havens; company towns; the Kept | P: Bassi gains labour; 1,200 pay | P: catchers lose their great hunt | P: survey-probe audits after | n/a | P: salvage, finder's right | P: Bassi's yard records | P: father's seed, son's beam | F→P (fix 18) | P: known plus light | n/a | P: seed, laser, farm | P: a crime still flying | F→P (fix 19) | P: a 25-km glass at a dim star, silent until the beam lands | P | n/a | n/a | P |
+| 59 | The Voices and their mark | P: heralds; WWII deception units | P: houses gain contracts | P: no Hush, no staged peace | P: mark checkers, "a Ting" | P: 12,000 | P: seals, padding, catchers | P: humans think them liars | P: five houses | P: sixty years' training | P: no-cloning for the mark | P: a loan called quietly | P: overheard truth, mimics, band | P: liars only by our rules | P: contracts and pride | n/a | P | n/a | n/a | P |
+| 60 | Hush's night (2440) and corridor (2459) | P: back-channel diplomacy | P: Brokers keep their leases | P: no peace, a massacre | P: Hush as a byword | n/a | P: humans learn to check marks | P: Sol credits Varma alone | P: a lender, a Voice, lessees | n/a | P: known | n/a | P: lender, threat, overheard truth | n/a | F→P (fix 20) | n/a | P | n/a | n/a | n/a |
+| 61 | The Lindqvist rooms (2470s to 2490) | P: real care-home and detention cover-ups | P: the firm gains fees; Guests pay years | P: Roomwrights have no scandal | P: room audits | n/a | P: walkers break it | P: the firm says "comfort" | P: one firm, many staff | n/a | P: known | n/a | P | n/a | P: money | P: residents can't check | n/a | n/a | n/a | n/a |
+
 ### Story twists
 
 | # | Twist | T1 | T8 | T12 | T13 | T14 | T15 | Fair in hindsight? |
 |---|---|---|---|---|---|---|---|---|
-| 47 | *The Wall*: the funder's team reported Ferreira | P: patent and credit fights | P: a legal team, not a cabal | P: prize terms, credit, report | n/a | P: credit and money | P: a sealed court file | Yes: the prize terms are shown in hour one |
+| 47 | *The Long Shot*: Bassi's own copy is in the beam | P: owners who ride their own ships | P: one man and his yard | P: motive, token unused, copy | P: a criminal caught by his own past | P: to rule his farm | P: he never explains the token | Yes: he could have turned the collector and didn't |
 | 48 | *The Mirror*: the leak is infrared | P: satellite auditing | P: no traitor | P: heat, segments, strikes | n/a | n/a | n/a | Yes: "measured, not declared" taught early |
 | 49 | *Collateral*: they count, not read | P: traffic analysis in real wars | P: one clerk, routine work | P: keys, counts, rhythm | n/a | P | n/a | Yes: quantum rule 3 taught early |
+| 49b | *Collateral*: the Voice duels the walker, then saves the hostages from its own side | P: officers who refused a massacre | P: one Voice, one lender | P: mark, performance, threat | P: the enemy's spy is the one who saves them | P: keep its people's leases | n/a | Yes: the leases and the Kept rule are shown in the setup |
 | 50 | *The Lightsend*: the model is wrong; the seal list is in a drawer | P: family papers; BB84 | P: many record-keepers | P: records, model, mismatch | P: the official past is a model too | P: she wants her daughter | P: logs found blank in 2671 | Yes: the arrival room's sources are named on the title card |
-| 51 | *The Ward*: the Brokers sold the grammar; the Office sold the glass | P: arms sold to both sides | P: two sellers, separate motives | P: Broker grudge, sale, mirror | P: Sol repeats itself | P: money, spite | P: sales are routine | Yes: the Brokers' grudge and the heritage scans are both shown earlier |
+| 51 | *The Ward*: the Brokers sent the grammar; the Office sold the glass | P: arms sold to both sides | P: two sellers, separate motives | P: Broker grudge, sale, mirror | P: Sol repeats itself | P: money, spite | F→P (fix 21) | Yes: the Brokers' grudge, the heritage scan and the Voice mark are all shown earlier |
 
 ## Failures and fixes
 
@@ -106,19 +124,25 @@ For T10, "two speeds" means the detail is a consequence of the one hidden theory
 13. **Leonor's send date (story consistency).** *The Mirror* first put her sending in its last scene, in 2171. She has to leave in May 2168 to arrive in 3098. Fixed to three days after the Hall burns.
 14. **Seed-ship clock (row 44, T9).** A draft said a daughter aged "a week" between daily calls. At 0.9 c, a crew day is 2.3 Sol days. Fixed.
 15. **Score line (physics, T17).** The first score counted the horizon problem twice. Fixed: 3 full, 4 strong, 5 partial, 15 none.
-16. **Too close to Universe 5 (Original).** Universe 5's main time travel was watching the past by light, and its first pitch was a lab physicist whose data was tampered with. Here, watching the past is a coarse side effect (the photo album, the Broker tapes), and the new time travel is catching people who were beamed. *The Wall*'s mystery is illegal clock-sharing and an informant, not tampered data.
+16. **Too close to Universe 5 (Original).** Universe 5's main time travel was watching the past by light. Here old light is coarse (bright things only, never a face) and mostly serves the catchers' hunts; the new time travel is catching people who were beamed.
 17. **Anomalies the theory can't explain (T17, honesty).** Fifteen of 27 get no explanation, including dark energy, the Hubble tension in full, the lithium problem and 'Oumuamua. They're listed openly in `physics.md`. A theory that explains everything is a conspiracy theory.
+18. **Bassi's laser (row 58, T9).** A Lightsend beam carried 10,000 people in a week, yet Bassi drew nine days for 1,200. Fixed: his collector is 25 km wide, small enough to hide against a dim star, so it catches seven times less of the beam than a 1,000-km wall. Six days are needed; he sent nine for margin.
+19. **Bassi's motive (row 58, T14).** "Run them for ever" was no motive. Fixed: a private host nobody owns answers to no law; he meant to rule 1,200 workers who think it's 2809 and sell their labour. A seed slipped from his father's yard's seed ship in 2760 explains how a shipping family planted it without a state-sized launch.
+20. **Why the lender stands down (row 60, T14).** Erasing the store would make the relay an outlaw host and cost every Broker lease. Hush makes the lender overhear exactly that, which is true.
+21. **The Lyran secret at Sol (row 51, T15).** Ninety-two billion people know the grammar point. Fixed: the Office picks every traveller to Lyran machines and prosecutes contact; two translators sit in prison. The engineers, not the scan, hold the build order and tuning, so taking them matters.
+22. **Why a catcher needs a walker (row 58, T12).** A salvor may hold a derelict but not change what it does, so Shah can't stop the farm waking the 1,200 as hidden minds. Only a walker's key registers a hidden mind on the spot.
 
 ## Self-check against BRIEF.md
 
 | Brief item | Where it's met |
 |---|---|
-| Not point-and-click, solved by doing | Each pitch's "How it plays": bench physics and clock sync; heat-map counter-intelligence; a heist through a modelled relay; detective work inside a model of the past; an envoy's investigation by counting and overhearing |
+| Not point-and-click, solved by doing | Each pitch's "How it plays": heat-map counter-intelligence; a heist through a modelled relay against a playable Voice; a catcher's reconstruction, intercept and parallax duel; detective work inside a model of the past; an envoy's investigation by counting, overhearing and staging |
 | AGI, aliens, cloning | AI decoding and lab analysis; copies, uploads, landings and two Sunils; Brokers, Guests, the bench, the Lyrans |
 | Four pillars in at least two stories | *The Lightsend* and *The Ward*, plus *Collateral* |
+| Iconic classes with main character energy | Seamwalkers, Catchers and Voices (`classes.md`, C1 to C18); each leads a pitch and wins in it: Sunil and Ifeoma, Shah, Hush |
 | Each pillar fresh | Simulation: arrival rooms built from records that are wrong; quantum: relays that can count but not read, seals that prove a 930-year-old witness untouched; time travel: being caught, and living on a slow clock with the line open; aliens: a people that trusts only what it overhears, and a people of copies that wrote the law of guests |
 | Everything makes sense | One departure, two dice-chosen details; numbers checked in `history.md`; 17 fixes above |
-| Layered, converging threads | the Drolma line, Ting, the Mirror, the Lightsend, the Bond (`bible.md`) |
+| Layered, converging threads | the Drolma line, Ting, Ifeoma, Hush, the Mirror, the Lightsend, the Bond (`bible.md`; "How the stories join" in `stories.md`) |
 | Unveiled bit by bit | nine-step reveal order in `bible.md`; pitches follow it |
 | Big, futuristic, wide scale | a galaxy-wide network, wars at 70 relays over 6,000 light years, a 25-year link to Andromeda |
 | Spy and court intrigue | an informant, a defector, envoys, boarding parties, a court whose presider is chosen by quantum lot |
@@ -137,7 +161,7 @@ For T10, "two speeds" means the detail is a consequence of the one hidden theory
 | Something new | comparison table in `bible.md`, including Le Guin's ansible and Vinge's galactic net |
 | Naivete (T13) | the welcome is older than animals; the sky was never silent; your century's radio is for sale; your copies' law is 900,000 years old |
 
-Known weaknesses. The founders are seen only through the charter, which is deliberate. The Lyrans are thin, because their story is the one about to happen. The bench's 900-million-year conversation with Andromeda is mentioned and never used; a future story should go there.
+Known weaknesses. The founders are seen only through the charter, which is deliberate. The Lyrans are thin, because their story is the one about to happen. The bench's 900-million-year conversation with Andromeda is mentioned and never used; a future story should go there. The galaxy's toll economy is sketched, not modelled.
 
 ## Self-check against CLAUDE.md
 
