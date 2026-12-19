@@ -56,6 +56,25 @@ For T10, "vacuum" means the detail is a consequence of the one hidden theory, th
 | 32 | The tilted road (2738) | P: suicide missions in desperate strikes; Hawking's conjecture | P: strikers pay a road; all gain peace | P: no Charter of Shares | P: "a tilt" | n/a | P: Watch gets power everywhere | P: told as negotiation | P: 900 ly of stations agree | F→P (fix 6) | P: vacuum | n/a | P | P | P: save Long Reach | n/a | P | P: a few FRBs | n/a | P |
 | 33 | The fast flu (2847) | P: the 1918 flu and troopships | P: copy carriers gain; landings lose | P: bodies stay common | P: quarantine smugglers, body printers | P: forty worlds | P: tenfold tolls | P: "the colony's fault" | P: a market | P: 23,000c; 0.3% of bodies | P: known plus vacuum | P: copy commuter | P | n/a | n/a | n/a | P | n/a | n/a | n/a |
 
+### Classes and the physics they rely on (added by the integrating judge, round 2)
+
+The class designer added physics that never reached `physics.md` or this file. The cold reader found four holes in it (fixes 10 to 13). Each row below was run after the fix.
+
+| # | Detail | T1 | T2 | T3 | T4 | T5 | T6 | T7 | T8 | T9 | T10 | T11 | T12 | T13 | T14 | T15 | T16 | T17 | T18 | T19 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 34 | Deeper, never longer: channels lit by a call, a request, a wake or a lift | P: you can't send a train faster than the signal that sets the points | P: callers and Riders gain; stations spend stored power | P: no sprint without it | P: call-chasers, forged requests, "sent ahead" | P: every open intake | P: false calls; crews check the caller's key | n/a | P: every station lights its own stretch | F→P (fix 10) | P: vacuum (first hard rule in small) | P: the Rider's Tuesday | P: signal speed, lit length, sprint | P: even the fastest people can't beat news | P | n/a | P | n/a | P: no lanes near Earth | P |
+| 35 | Ratings: 30,000 held, 300,000 lit, violet only with a rider | P: speed limits by road class; boiler pressure ratings | P: owners save silt; Riders gain pay for risk | P: no reason Riders must ride | P: rating inspectors, "ran it violet" | P | P: Watch closes roads run hot unridden | n/a | n/a | F→P (fix 13) | P: vacuum (tunnelling) | n/a | P | n/a | P | n/a | P | P: FRBs from tipped channels | P | P |
+| 36 | Run it, ride it; open intakes | P: the captain stays with the ship; harbour pilots | P: Watch and crews gain safety; owners pay risk | P: no Riders, no Inheritors | P: intake logs, collared Riders | P: all Warden networks | P: dead needles shut out; Heirs try a ban | P: told as a Warden virtue, born of a disaster | P: millions of crews choose | n/a | P: known (law) | P | P: unridden drop, law, Riders | n/a | P: nobody trusts an order from afar | n/a | P | n/a | n/a | n/a |
+| 37 | The keel and small pockets | P: a boat's bow wave; a firebreak's own small fire | n/a | P: no "put out", no spark | P: spark catalogue, keel makers | P: every needle | P: the Watch's one-kilometre rule | n/a | n/a | F→P (fix 11) | P: vacuum (§8 margin) | n/a | P | n/a | n/a | n/a | n/a | n/a | P | P |
+| 38 | Running drops and the backburn | P: wildfire breaks; cascading grid failure | P: Riders gain glory; lifters pay risk | P: no Rosario, no veto reason | P: lift insurance, backburn medals | P: lifted trunks only | P: still houses refuse to lift | P: "the whole universe could tip" | P: a lift, a Rider, a Watch | F→P (fix 12) | P: vacuum | n/a | P | n/a | P | n/a | P | P: some FRB trains | P | P |
+| 39 | As deep as it's still | P: tyre ratings by road surface | P: Inheritors gain a lever over Riders | P: no Rider-Inheritor rivalry | P: drift logs, "loosened" | P | P: Riders run Board trunks | n/a | n/a | P: 2*c*/300,000 = 2 km/s | P: vacuum (margin) | n/a | P | n/a | P | n/a | P | n/a | n/a | P |
+| 40 | Hold the other leg still while a loop is open | P: don't open a second sluice in a flood | P: spur colonies gain; the still leg's holder pays | P: the Grey Trunk Head could just stop her | P: Watch drills | P | n/a | n/a | n/a | n/a | P: vacuum | n/a | P | n/a | P: save the spurs | n/a | n/a | n/a | n/a | P |
+| 41 | The Line Riders | P: smokejumpers, test pilots | P: Riders and callers gain; owners pay double tolls | P: no rescues, raids or tilt passage | P: Rider bars, crowns, licence scars | P: about 4,000; Filipino roots | P: dead needles; Hunters; cuts | P: Leilani split | P: thousands | P: 4,000 bodies, 1 in 15 die | P: known plus vacuum | P: answering call before breakfast | P: line, law, bodies | P: a person still beats every machine at one job | P | n/a | P: 2153 onward | n/a | n/a | P |
+| 42 | The Light Chasers | P: war photographers, Rømer | P: courts and victims gain; liars pay | P: no Long Reach reading | P: swarm makers, forged light | P: about 2,500 | P: Quiet Market; forgers; roofs | P: "the late" | P | F→P (fix 14) | P: known (light speed) plus lanes | P: a toll-dodger on the dock | P: light, roads, keys | P: the past is still out there, travelling | P | n/a | P | n/a | n/a | P |
+| 43 | The Inheritors | P: dike-reeves; captains; front-line nobility | P: Heir houses gain trunks; tenants pay | P: no lift, no Grey Trunk duel | P: Watch Year, house stripes | P: about 2,400 heads | P: Riders cut; strikes; their own code | P: "landlords in palaces" | P: heads against boards | F→P (fix 15) | P: known plus vacuum | P: trimming against a red dwarf | P: unridden drop, false origin, riding | n/a | P | n/a | P | n/a | n/a | P |
+| 44 | You can count a body; you can't prove software unforked | P: ballot fraud with ghost voters; ID by fingerprint | P: bodies gain trust; copies and the Licensed pay suspicion | P: no reason bodies ride | P: "the oath", body counts at intakes | P | P: the 2126 fraud | P | P | n/a | P: real no-cloning (keys only) | n/a | P | P: being one is the scarce thing | P | n/a | P | n/a | n/a | n/a |
+| 45 | The Board's trunks (2741) | P: nationalised railways after a strike | P: tenants gain open ground; Heirs keep the rest | P: Riders lose agency | P: two maps, two tolls | P: a tenth of the trunks near humans | P: Heirs loosen their reaches | n/a | P | n/a | P: known | n/a | P | n/a | P | n/a | P | n/a | n/a | n/a |
+
 ### Wow moments in the pitches
 
 Each wow moment must follow from a rule the player already knows (T12), and must not need a coincidence.
@@ -74,6 +93,10 @@ Each wow moment must follow from a rule the player already knows (T12), and must
 | The flash seen twice | road speed vs light speed | P |
 | Two keys entangled with one vault half | quantum keys can't be copied; only a loop breaks it | P |
 | The flash, not the warning, ends the war | loops go to other branches; flashes are seen by all | P |
+| The dead needle's ring | a ring crosses ordinary space at light speed and names its lance; machines can't ride | P |
+| The Heads' duel | orders travel no faster than the trunk; a loosened stretch caps a sprint | P |
+| The Grey Trunk cut, a second late | hold the other leg still; drop nothing you aren't standing on; violet beats a sane forecast | P |
+| Two bodies, one licence | the Watch counts bodies; a loop is the only way to have two | P |
 
 ## Fixes
 
@@ -86,6 +109,14 @@ Each wow moment must follow from a rule the player already knows (T12), and must
 7. **The reroute's villain.** A draft blamed one Heir official for the 2431 drop. Fixed for T8: the Office's own director begged for a harder push, and the Heir official sent it knowing a drop would suit his board. Two hands, two motives, and a lie that helps both.
 8. **Travel times.** Varuna was "four hours" by trunk in a draft; 340 light years at 30,000 times light speed is about four days. The Near Lane's 0.41 light years by trunk is about seven minutes, not two. Both fixed in all files.
 9. **Chips can't brake.** A draft had a gram chip "still drifting near the line" a year later to record the pump's next stroke. Chips at a fifth of light speed don't drift. Fixed: the photo shows the drum cooling from a stroke two years earlier, which matches Meenakshi's calendar.
+
+10. **A Rider can't outrun her own lance.** The class draft let a needle beam power ahead and ride the deepened channel ten times faster than the beam could travel. Fixed in `physics.md` Part 3 §9: a lance pushes a lit channel deeper, never longer, and the length is lit ahead by a call, a request, a wake or a lift.
+11. **The keel is a moving pump.** By the margin, every needle's pocket tilts. Fixed: the pocket reaches back a ten-millionth of a second, can't pass anything, drops within a second, and the Watch ignores pockets under a kilometre.
+12. **Running drops broke "a drop is local".** Fixed: they happen only on stretches already near the line, and each tip takes seconds, so the front runs at a tenth of the lifted speed or less, and the flash ahead gives warning.
+13. **Nobody tends past 30,000, yet Riders do it daily.** Fixed: nobody holds a lane past 30,000; stations may light a needle channel to 300,000 on a call; only a Rider on it may push past.
+14. **Chaser numbers.** Diffraction allowed 5 m at a light year, but gram chips gather too little light. Fixed: kilometres at a light year and metres at light-days in practice; ships and docks, not crowds. Rider numbers too: the first hour's call came from 30 light years (nine hours of news), now ten; the price of hard riding is a year, not ten.
+15. **Inheritors on screen.** Their days were signing and holding. Fixed with trimming against stars, lifts they ride, and two pitch moments: the duel across the Sun's reach and the Grey Trunk cut.
+16. **The tilt's energy.** Moving 2.3 million pumps at 3,000 km/s needs about 2 × 10^23 J if a pump and station weigh twenty tonnes: nine months of the stretch's tending, which the strike had saved. Added to `history.md`'s numbers check.
 
 ## Coverage of the brief
 
@@ -100,6 +131,7 @@ Each wow moment must follow from a rule the player already knows (T12), and must
 | Hard SF, Clarke's law | Clarke ladder in `physics.md`; technology table in `bible.md` |
 | Plausible, not weird | every detail has a T1 analogue; history grown by ticks with drawn shocks |
 | Hidden physics explains real anomalies | 29 observations with sources; 7 of the shared 22 explained fully or strongly, 5 in part, 10 not at all |
+| Iconic classes | Line Riders, Light Chasers and Inheritors in `classes.md`, rows 34 to 45 above, each acting in at least one pitch |
 | Deeply human | a brother's edited log, a grandmother's calendar, a daughter's letters, a copy's last eleven years, a son who is twelve again |
 | Cool, not spooky | no ghosts or horror; drops are flashes, deaths are off screen; sims are farm valleys; aliens are herons and flyers |
 | Simple to understand | one line; two surface rules; one deeper rule in one sentence |
