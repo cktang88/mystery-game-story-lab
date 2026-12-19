@@ -157,7 +157,7 @@ Leads doing their class's signature work: Hush (4) and Folasade (5), with Tomas 
 
 ### How the stories join, as changed
 
-New or changed links: Tomas's own key on his answers (3) beside the commander's key; Tally sells both sides at Tharsis (3), sells the Doors' raids and is fed a decoy (4), sells Saltlight its slots (5); the Halvorsen line runs Noor (3), Ingrid (4), Sekar (5); the two orders run Tomas (3), the Owed (4), Saltlight (5); the 2663 colony answers (4), turns Sekar (history) and votes in 2663's honour (5); the Gapped run from Tally in the dark (2, 3) to Hush crossing (4). The catch-cradle link went with the capsule run.
+New or changed links: Tomas's own key on his answers (3) beside the commander's key; Tally sells both sides at Tharsis (3), sells the Doors' raids and is fed a decoy (4), sells Saltlight its slots (5); the Halvorsen line runs Noor (3), Ingrid (4), Sekar (5); the two orders run Tomas (3), the Owed (4), Saltlight (5); the 2663 colony answers (4), turns Sekar (history) and votes beside Folasade (5); the Gapped run from Tally in the dark (2, 3) to Hush crossing (4). The catch-cradle link went with the capsule run.
 
 ### The loop
 
