@@ -19,7 +19,7 @@ The Game of Thrones and Halo test:
 The player starts with the two rules 2026 physics gives.
 
 1. **Nothing goes faster than light.** Every star you see, you see as it was.
-2. **A mind can be copied; a quantum key can't.** Software copies like a file. A quantum state can't be copied, and reading it leaves a mark.
+2. **A mind can be copied; a quantum seal can't.** Software copies like a file. An unknown quantum state can't be copied, and reading it leaves a mark.
 
 Rule 2 stays true to the end.
 
@@ -37,7 +37,7 @@ How the deeper rule is revealed, in order:
 4. Someone answers, and sends a mind (2051).
 5. Dark matter is the fast family's matter. Every galaxy hangs in it (2040s to 2060s).
 6. The network is 2.8 billion years old and has been calling Earth for 1.9 billion (learned from the Brokers' own sales, 2060s).
-7. The wardship has a door, and the guardian hid it (2112).
+7. The wardship has a door: send one of your own people, whole, by your own wall. The guardian hid it (2112).
 8. The past is still in flight, and the fast can catch it (3070s).
 9. Some of the oldest minds suspect there's a third speed (bedrock).
 
@@ -45,7 +45,7 @@ How the deeper rule is revealed, in order:
 
 ### The surface (what every player sees)
 
-By 3100, about 12 billion humans live in bodies across the Solar System and at Alpha Centauri. About 80 billion human copies run at Sol, and 5 billion more live abroad as guests on other peoples' machines. About 200 million live in bodies grown for them on 40 alien-run worlds and habitats. Sol's relay, the Mirror, sits between two older relays and collects tolls on the traffic between them. Sol hosts 30 billion copies of an alien people, the Guests. And Sol is guardian to a young people 140 light years away, the Lyrans, whose first word Sol's relay carried.
+By 3100, about 12 billion humans live in bodies across the Solar System and at Alpha Centauri. About 80 billion human copies run at Sol, and 5 billion more live abroad as guests on other peoples' machines. A person and all their copies share one vote. About 200 million live in bodies grown for them on 40 alien-run worlds and habitats. Sol's relay, the Mirror, sits between two older relays and collects tolls on the traffic between them. Sol hosts 30 billion copies of an alien people, the Guests. And Sol is guardian to a young people 140 light years away, the Lyrans, whose first word Sol's relay carried.
 
 ### One layer down (what a curious player finds)
 
@@ -55,8 +55,10 @@ Every big institution has a humbler origin than the schoolbooks give it.
 - The Earth Council was founded so that China wouldn't speak for Earth alone. Schoolbooks say it was founded so humanity could speak with one voice.
 - Human uploads got their rights from the Hosting Act of 2073, a law the Brokers demanded to protect their own envoys.
 - Earth's cheap solar glass was a Guest invention, sold to Earth by the Brokers, who held it as collateral from an old Guest debt.
-- The Ward clause doesn't need a vote. One point of the founders' grammar shows it, and an alien envoy gave it to humans because it had overheard a Tibetan family for three generations.
-- The Mirror won the Array War partly because Lagrange Hall burned. Sol's histories say the Hall's reactor failed.
+- China wasn't the first to knock. The Wall's own funder knocked in 2049. Nobody answered.
+- No one else could tell Earth the truth. The charter bars any member from speaking to another's ward except through its guardian. A Guest line from 2063, quoting that clause, hangs framed at Sol.
+- The Ward clause doesn't need a vote, and its "word" means a person as well as a message. Two points of the founders' grammar show it, and an alien envoy gave them to humans because it had overheard a Tibetan family for three generations.
+- The Mirror won the Array War partly because Lagrange Hall burned. Sol's histories say the Hall's reactor failed. Archer's old light, seen in the 2580s, shows the Mirror's beam move onto the Hall. The bench wouldn't admit the pictures.
 - The Wow! signal of 1977 was a test pulse down the Archer relay's beam to the Sun. Its log entry is framed in a museum at Sol.
 
 ### Bedrock (what changes how the player sees their own world)
@@ -66,7 +68,7 @@ Every big institution has a humbler origin than the schoolbooks give it.
 3. **Dark matter is a second universe's matter, and it's lifeless.** It obeys a faster speed, does no chemistry, and holds every galaxy together. Our galaxy grew inside it. It's the road surface of the network and nothing more.
 4. **The sky has one "now".** Relativity is right about everything made of atoms. It's blind to the other family. There is a shared present across the universe, and every contract on the network is dated by it.
 5. **Your planet's photo album.** Relays at many distances have caught old light from Earth for two billion years. Their surveys hold Earth's coastlines when all its continents were one. Nobody looked; Earth was a dull rock.
-6. **Your century's radio is for sale.** Human radio from the 1920s reached the Archer relay in the 2330s. The Brokers recorded it, and sold the lost broadcasts back to Sol.
+6. **Your century's radio is on file.** Human radio from the 1920s reached the Archer relay in the 2330s. The programmes were too faint to recover, but Archer knows to the second when your grandmother's station went on air. The Brokers sold Sol "restored" broadcasts anyway.
 7. **The law that protects your copies was written by people who now barely exist in bodies.** The Guest Law, which protects every traveller on the network, comes from a poor world's custom of three nights' shelter, written down 900,000 years ago.
 8. **There may be a third speed.** If there are two, why only two? The oldest minds don't know.
 
@@ -84,7 +86,7 @@ Science speeds up visibly, and each leap is owed to the one before. The big jump
 | The Knock | 2051 to 2055 | Qinghai's knock; the first alien mind on Earth (2051) | state wall programmes |
 | The Ward Years | 2055 to 2112 | glass solar (2058); first human upload (2071); the Hosting Act (2073); the Array Bond (2082) | Broker sales on credit |
 | The Defection | 2112 to 2155 | Ting's grammar; the Mirror begun (2120); the Lightsend (2140s) | Ting, Ceres industry |
-| The Mirror | 2155 to 2173 | the Array War; Sol's own word (2171) | the Mirror |
+| The Mirror | 2155 to 2173 | the Array War; Sol's own word, Pema Drolma walled whole to Twins (2171) | the Mirror |
 | The Bench | 2173 to 2380 | human copies abroad (2174); the first landing (2216); the Centauri relay (2382) | the Mirror, Guest hosts |
 | The Collateral | 2380 to 2461 | boarding; probes with 20,000-year fuses | the Bond, the Guest Law |
 | The Hub | 2461 to 2850 | near-light seed ships; relays to 150 light years; Sol as guardian (2688) | Sol's position between two relays |
@@ -99,8 +101,8 @@ Each peace plants the next war.
 | War | Dates | Who | Cause | Peace | How the peace caused the next |
 |---|---|---|---|---|---|
 | The Quiet War | 2052 to 2055 | America, India, the EU and Japan against China | China knocked first and claimed to speak for Earth | Treaty of Reykjavík: the Earth Council, one vote per state, China in the chair | The Council had to pay for a big wall, so it borrowed from its guardian, and the Bond's covenants handed the guardian control |
-| The Array War | 2156 to 2171 | the Earth Council and the Commission against the Ceres League, Mars and the belt | the Mirror, an unlicensed wall disguised as a power mirror | Sol's own word reaches Twins; the Sol Compact accepts the Bond as Sol's debt | Sol owed the Brokers money it hadn't chosen to borrow, and 600 million of its people lived on Broker machines |
-| The Collateral War | 2412 to 2461 | the Brokers against Sol and the Guests | Sol repudiated the Bond; the Brokers seized 600 million human copies | The Peace of the Knot: the Bond cut 70 per cent; Sol gains catchment and must host 30 billion Guests | Sol became a guardian, a hub and a host, and the Brokers kept a grudge and maybe a probe key |
+| The Array War | 2156 to 2171 | the Earth Council and the Commission against the Ceres League, Mars and the belt | the Mirror, an unlicensed wall disguised as a power mirror | a person of Sol reaches Twins by Sol's own wall; the Sol Compact accepts the Bond as Sol's debt | Sol owed the Brokers money it hadn't chosen to borrow, and 600 million of its people lived on Broker machines |
+| The Collateral War | 2412 to 2461 | the Brokers against Sol and the Guests | Sol repudiated the Bond; the Brokers seized 600 million human copies | The Peace of the Knot: the Bond cut 70 per cent; Sol gains catchment and must host 30 billion Guests | Sol became a guardian, a hub and a host, and the Brokers kept a grudge and maybe a probe's recall token |
 | The coming one | from 3100 | Sol against its ward, or Sol against itself | the Lyrans are building their own wall | none yet | |
 
 The Quiet War was a world war fought in wires. The Array War was the first war between worlds. The Collateral War was fought at 70 relays across 6,000 light years. No fleet crossed that distance. Every galactic war on this network is a war over roads, minds and money, because nothing made of atoms can follow the fast channel.
@@ -115,7 +117,7 @@ The Quiet War was a world war fought in wires. The Array War was the first war b
 
 **Mind.** For a Broker, what someone tells you is a performance, and what you overhear is the truth. Their word for "true" means "overheard". They distrust direct speech, value leaks, and believe a contract only once a third party has overheard it.
 
-**History in brief.** Gliding flock animals that survived by overhearing other species' alarm calls. Trading clans on a world of extreme seasons, where trade ran on credit and a failed season meant a chain of defaults, so knowing who could pay was life. Listening guilds that became credit houses. A privacy reform that drove the houses underground, where one of them caught the primer and told no one. A dark age in which that house alone kept the knowledge, and became the state. Twelve thousand years of listening to the network in secret, and a decision never to be anyone's ward. A wall grown in secret, and a first word spoken as full members. Then the purchase of the Guests' debt, and with it the Archer relay.
+**History in brief.** Gliding flock animals that survived by overhearing other species' alarm calls. Trading clans on a world of extreme seasons, where trade ran on credit and a failed season meant a chain of defaults, so knowing who could pay was life. Listening guilds that became credit houses. A privacy reform that drove the houses underground, where one of them caught the primer and told no one. A dark age in which that house alone kept the knowledge, and became the state. Twelve thousand years of listening to the network in secret, and a decision never to be anyone's ward. A wall grown in secret, big enough to send a Broker whole, and a first word that was a person. Then the purchase of the Guests' debt, and with it the Archer relay.
 
 **Quarrels.** The **Old Houses** lend; the **Ear Houses** listen and sell news. The Old Houses wanted the Array Bond. The Ear Houses wanted Earth kept ignorant. Ting's defection is still argued over: a traitor to one side, the only Broker who understood humans to the other. And one quarrel nobody voices: the Brokers keep wards under a translation they know is false, because they once read the true one.
 
@@ -147,13 +149,13 @@ The Quiet War was a world war fought in wires. The Array War was the first war b
 
 **The bench.** About 1,200 executors: copies sent by member peoples, chosen by quantum lot, serving 1,000-year terms. They sit at the Old Knot, a cluster of relays 14,000 light years from Sol where the founders' first relays stood. The presiding executor since 2284 is a Guest. The bench splits into the **Letter**, who read the charter word by word, and the **Purpose**, who read it for what the founders meant.
 
-**What they can and can't do.** They keep the registry, rule on disputes and hold deposits, such as the probe keys of the Collateral War. They have no ships, no army and no power to collect. Lessees ignore them when they can. They are patient, plain-spoken and slow, and they have kept a 25-year conversation with Andromeda's network for 900 million years.
+**What they can and can't do.** They keep the registry, rule on disputes and hold deposits, such as the probe recall tokens of the Collateral War. They have no ships, no army and no power to collect. Lessees ignore them when they can. They are patient, plain-spoken and slow, and they have kept a 25-year conversation with Andromeda's network for 900 million years.
 
 **Their open question.** If there are two speeds, why only two? A few executors, and Sol's Clock School, think one universal "now" and two fixed speeds look like the clock and signal limit of a machine. The bench says only that the founders wondered too.
 
 ### The Lyrans (the mirror)
 
-A young people 140 light years from Sol toward Lyra, on a warm, cloudy world, in their first space age. They caught Sol's primer around 2670 and knocked in 2688. Sol's relay carried their first word, so Sol is their guardian. They're the player's mirror: in 3100 they stand where Earth stood in 2112, and they're building what Ceres built in 2120.
+A young people 140 light years from Sol toward Lyra, on a warm, cloudy world, in their first space age. They caught Sol's primer around 2670 and knocked in 2688. Sol's relay carried their first word, so Sol is their guardian. They're the player's mirror: in 3100 they stand where Earth stood in 2112, and they're building what Ceres built in 2120: a power mirror wide enough to send a Lyran whole.
 
 ### How the aliens are "far better" and still hard SF
 
@@ -178,9 +180,9 @@ Simulations here grow from one fact: minds can cross the galaxy and bodies can't
 
 Real effects, used as rules the player learns. The only new fact is that the fast channel carries quantum states intact.
 
-1. **A quantum key can't be copied** (no-cloning). So a key can't be forged, and a quantum-sealed message can't be read and passed on unchanged.
-2. **Reading leaves a mark.** Read a quantum seal and its error rate jumps. It shows *that* someone looked, never who. A beam of single photons in random states keeps this property across 930 light years: catch it, compare the states with the sender's list, and you know whether anyone read it on the way.
-3. **Keys across the galaxy.** Because the fast channel carries quantum states, two peoples thousands of light years apart can make a shared key in days. A relay can carry the key's photons but can't read them without being caught. So a guardian can control *who* its ward talks to, never *what* they say. That's why guardianship works through roads, money and translations, not wiretaps.
+1. **A quantum seal can't be copied** (no-cloning). An unknown quantum state can't be copied, so a seal or a token can't be forged, and a sealed message can't be read and passed on unchanged. A finished key is ordinary bits and can be copied; the seal can't.
+2. **Reading leaves a mark.** Read a quantum seal and its error rate jumps. It shows *that* someone looked, never who. A beam of single photons keeps this property across 930 light years. The Lightsend drew its seal states, and a checksum over each mind file, from a short secret seed. Catch the beam, regenerate the states from the seed, and you know whether anyone read it in flight or changed it after.
+3. **Keys across the galaxy.** Because the fast channel carries quantum states, two peoples thousands of light years apart can make a shared key in days. A relay can carry the key's photons but can't read them without being caught. So a guardian can control *who* its ward talks to, never *what* they say. The charter does the rest: no other member may speak to a ward except through its guardian. That's why guardianship works through roads, money, law and translations, not wiretaps.
 4. **Teleportation needs a classical message too.** Nothing goes faster than the fast channel.
 5. **Entanglement is untouched.** It still looks instant and sends nothing. The Window School spends a century proving it.
 6. **Quantum lots.** The bench picks executors by quantum random numbers that no one can predict. People still accuse each other of rigging them.
@@ -211,13 +213,13 @@ Humans still travel in time, three ways.
 | Power | Born from | Wants | Holds |
 |---|---|---|---|
 | The Sol Compact | the Array War (2173) | to stay rich and free, and to be seen as just | the Mirror, the Centauri relay, relays to 150 light years, 12 billion in bodies and 80 billion copies |
-| The Lyran Office | Sol's guardianship (2688) | to keep the wardship | the Lyrans' only line, the translation of the Ward clause |
+| The Lyran Office | Sol's guardianship (2688) | to keep the wardship | the Lyrans' only line, the translation of the Ward clause, the Lyrans' debt book |
 | The Open Hand | the Builders' memory | to end the Lyran wardship | votes, Guest allies |
 | The Long Guardians | the Lyran Office's budget | to keep it | the treasury, fear of a Lyran war |
 | The Settled | Guests evicted in the Collateral War | citizenship at Sol | 30 billion copies |
-| The Brokers | their own long history | to hear first; to see Sol shamed | Archer, 300 leases, Sol's remaining debt |
+| The Brokers | their own long history | to hear first; to see Sol shamed | Archer, 300 leases, the Bond paper they say was paid late |
 | The Guests at Twins | their own long history | the Guest Law kept | the Twins relay, the arriving Lightsend |
-| The bench | the founders' charter | the charter kept | the registry, the probe keys, a Guest presider |
+| The bench | the founders' charter | the charter kept | the registry, the probe recall tokens, a Guest presider |
 | The Lyrans | their own short history | their own word | a world, Sol's primer, a mirror that isn't a mirror |
 | The Lightsend arrivals | Sol, 2140s to 2160s | to know what happened to everyone they left | their memories, and seals that show if they were read |
 
@@ -264,9 +266,9 @@ Humanity, here, is something you do. Copies, Guests and a Broker who overheard t
 | Arrival rooms | a dream after travel | a model of the place and moment you left | the host's computing | only as good as the records |
 | Quantum keys across the galaxy | perfect secrecy | single photons carried by the fast channel | slow to make, small | show *that* someone looked, not who |
 | The Mirror | a power station | a 4-petawatt solar collector laced with converter crystal | fifty years of Ceres's output | a power mirror can also burn things |
-| Boarding | hacking | copies entering a relay as registered guests and breaking its machines from inside | the boarders' lives, as copies | relays now sandbox every guest |
-| Slow probes | doomsday weapons | relay-killers at 2 per cent of light speed | a relay's output for a year | 20,000 years in flight; recallable only with the owner's key |
-| Seed ships | relay-planting fleets | near-light ships carrying relay seeds | enormous | crews live on a slow clock |
+| Boarding | hacking | copies entering a relay as registered guests, which the lease forces it to host, and freeing hostages from inside | the boarders' lives, as copies | relays now sandbox every guest |
+| Slow probes | doomsday weapons | relay-killers at 2 per cent of light speed | a relay's output for a year | 20,000 years in flight; recallable only with the owner's quantum token, which decays unless refreshed |
+| Seed ships | relay-planting fleets | near-light ships carrying relay seeds | enormous | a navigator in a body must ride from launch to first light; crews live on a slow clock |
 
 ## What's new compared with the nearest works
 
@@ -294,18 +296,18 @@ What's new at the root: one idea from real physics (a second light cone, with da
 - Every Sol arrival room offers "three nights" before telling you anything. (A Guest coastal custom, older than human farming.)
 - Broker contracts aren't valid until a third party has overheard them. (A Broker credit law.)
 - Every network contract is dated in network time, the cosmic frame's clock.
-- The framed Wow! printout in Sol's museum sits beside a Broker maintenance log entry for Earth year 1977.
+- The framed Wow! printout in Sol's museum sits beside a Broker maintenance log entry for Earth year 1977, and a one-line Guest reply from 2063 that quotes the Ward clause.
 - Sol's oldest charity still gives any traveller who asks a free message home. (The Wayfarer clause, by way of a Guest custom, by way of a hospital in Winchester the Guests never heard of.)
 
 ## Threads that cross the ages
 
-**The Drolma line.** Gesang Drolma interprets for Ting in Qinghai in 2051. Her granddaughter Pema hears Ting's defection in 2112. Pema's great-grandson is a junior translator at the Lyran Office in 3090, rendering the Ward clause the Office's way, and knowing better.
+**The Drolma line.** Gesang Drolma interprets for Ting in Qinghai in 2051. Her granddaughter Pema hears Ting's defection in 2112, follows Ting to Ceres, and in 2171, at 89, becomes Sol's own word: the first human walled whole to another star. A Drolma about thirty generations down is a junior translator at the Lyran Office in 3090, rendering the Ward clause the Office's way, and knowing better.
 
-**Ting.** The first envoy, the defector, then a supervisor on the Mirror's glass. It still runs at Ceres in 3100, a Broker who has lived among humans for over a thousand years. Under the Guest Law, nobody can make it go home. It has never asked to.
+**Ting.** The first envoy, the defector, then a supervisor on the Mirror's glass. In 2291 it testified that it heard nothing the night Lagrange Hall burned, which was true. It still runs at Ceres in 3100, a Broker who has lived among humans for over a thousand years. Under the Guest Law, nobody can make it go home. It has never asked to.
 
 **The Mirror.** A power station that was a wall, a weapon that may have burned Lagrange Hall, the relay that made Sol free, and the hub that made Sol rich. In 3100 the Lyrans are building their own.
 
-**The Lightsend.** Beamed from Sol between the 2140s and 2171, 180,000 people at light speed. Caught at Twins from the 3070s. Among them, arriving in 3098, the officer who aimed the Mirror in May 2168.
+**The Lightsend.** Beamed from Sol between the 2140s and 2171, 180,000 people at light speed, in about twenty great beams named like ships. Caught at Twins from the 3070s. Among them, arriving in 3098, the officer who aimed the Mirror in May 2168.
 
 **The Bond.** Signed in 2082, invoked in 2098, accepted in 2173, repudiated in 2409, cut in 2461. The last payment was due in 2661. Sol made it. The Brokers still hold the paper and say it was late.
 
@@ -315,11 +317,13 @@ What's new at the root: one idea from real physics (a second light cone, with da
 |---|---|---|---|
 | The speed measured (2036) | two labs confirmed each other openly | two researchers broke export law; one was convicted | both governments |
 | The Earth Council (2055) | humanity chose one voice | the powers stopped China speaking alone | the Council |
-| The Ward clause (to 2112) | the bench must vote | the wardship ends the hour you reach a relay with your own wall | the Brokers, and the Council's elite |
+| The first knock (2051) | China knocked first | a funder and a university knocked first and were ignored | China |
+| The Ward clause (to 2112) | the bench must vote | the wardship ends the hour you send one of your people, whole, by your own wall | the Brokers, and the Council's elite |
 | Upload rights (2073) | a civil rights victory | a clause the Brokers demanded for their envoys | uploads, who prefer a heroic origin |
 | The grammar (2112) | human scholars found it | Ting gave it | human pride |
-| Lagrange Hall (2168) | a reactor failure | the Mirror fired | the Builders and the Compact |
-| Sol's freedom (2171) | won by holding the Mirror | won by the Ward clause's grammar and a Guest lessee who saw a chance | Sol |
+| Lagrange Hall (2168) | a reactor failure | the Mirror fired; Archer's pictures showed it in the 2580s, and the bench refused them | the Builders and the Compact |
+| Sol's freedom (2171) | won by holding the Mirror | won by a wall big enough to send Pema Drolma, the Ward clause's grammar, and a Guest lessee who saw a chance | Sol |
+| The Broker tapes (2330s) | lost broadcasts recovered | carrier timing, padded out by Broker AI | the Brokers |
 | The Collateral War (2412) | a rescue | a default, and a rescue | Sol |
 | The Lyrans (2688) | they asked for protection | they knocked, and Sol's relay happened to carry them | the Lyran Office |
 | The network | a gift from the founders | a deal between relatives who couldn't beat each other | the bench |
@@ -332,7 +336,8 @@ What's new at the root: one idea from real physics (a second light cone, with da
 - **A relay in the Oort cloud.** Long-delayed radio echoes come from an alien relay out past Pluto. There's none within 300 light years.
 - **Fast headsets.** A 2040s fad for brain-scan headsets that "hear the fast". They hear nothing.
 - **Alpha Centauri watched Earth's television.** It didn't; there was no relay there until 2382.
-- **A private firm knocked first and was silenced.** It didn't.
+- **A private firm knocked first and was silenced.** Two private knockers came first. Nobody silenced them. Nobody answered.
+
 - **The Guests are Earth's true guardians.** Half true: they held the Archer lease until they sold it.
 - **The Himalayan war.** The century's favourite what-if.
 - **The registry answered the Mirror, not the Guests.** It didn't; a Guest consortium did.

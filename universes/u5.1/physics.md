@@ -144,7 +144,7 @@ A converter big enough to matter is a film of glass and crystal about 1,000 kilo
 - **Just too faint.** The link is about ten times weaker than the best light-through-a-wall experiments of the mid-2020s can see. The next generation, built in the early 2030s, crosses the line.
 - **Wrong kind of search.** Dark matter detectors look for a particle bumping into an atomic nucleus. Fast matter never bumps.
 - **Filed as noise.** The steady signal aimed at Earth spreads its energy across all frequencies, so any cavity catches only a thin slice. Some 2010s and 2020s dark-matter searches did catch slices. Each one, reasonably, called it background.
-- **Nobody timed it.** To see that something crosses the Earth faster than light, you need two converters thousands of kilometres apart, both seeing the same thing, timed to a tenth of a millionth of a second. Nobody had two.
+- **Nobody timed it.** To see that something crosses the Earth faster than light, you need two converters thousands of kilometres apart, both seeing the same thing, timed to a tenth of a millionth of a second. Single photons can't be matched that way. You need the primer's sync burst, a microsecond pulse fired once a cycle, caught at both ends. Nobody had two.
 
 ---
 
@@ -162,7 +162,7 @@ The first 22 rows are Universe 5's list of real, unexplained or contested observ
 | 6 | The Fermi paradox | An old, big galaxy, yet a silent sky | [Wikipedia](https://en.wikipedia.org/wiki/Fermi_paradox) | The galaxy talks on a channel you can only hear with a crystal you haven't built. Nobody visits in person, because matter is slow and nobody needs to | full |
 | 7 | Fast radio bursts | Millisecond radio flashes from far galaxies | [Wikipedia](https://en.wikipedia.org/wiki/Fast_radio_burst) | Almost all are magnetars, as astronomers say. See row 25 for the few that aren't | partial |
 | 8 | Long-period radio transients | Slow-pulsing radio sources | [Wikipedia](https://en.wikipedia.org/wiki/Long_Period_Radio_Transients) | Not explained | none |
-| 9 | The Wow! signal | A loud hydrogen-line flash, once, in 1977, from Sagittarius | [arXiv 2408.08513](https://arxiv.org/abs/2408.08513) | The Archer relay lies 410 light years in that direction. Every few centuries it fires a hard test pulse down its beam to the Sun. In 1977 the pulse crossed the ionised skin of a cold hydrogen cloud near the Sun, converted there, and made the cloud flash, as the 2024 study proposes for "some bright transient" | strong, in this universe |
+| 9 | The Wow! signal | A loud hydrogen-line flash, once, in 1977, from Sagittarius | [arXiv 2408.08513](https://arxiv.org/abs/2408.08513) | The Archer relay lies 410 light years in that direction. Every few centuries it fires a hard test pulse down its beam to the Sun. In 1977 the pulse crossed a cold hydrogen cloud near the Sun and converted in its own band deep in the cloud's dense core, where the plasma matched it. The heat set off the hydrogen flash, the "bright transient" the 2024 study proposes. Physicists in the story still argue about it | strong, in this universe |
 | 10 | Cosmic rays from empty sky | The Oh-My-God and Amaterasu particles | [Wikipedia](https://en.wikipedia.org/wiki/Amaterasu_particle) | A very rare, very heavy fast particle decays through the faint link into ordinary particles. Real "superheavy dark matter" models propose this (Berezinsky, Kachelriess and Vilenkin, 1997, [arXiv astro-ph/9708217](https://arxiv.org/abs/astro-ph/9708217)). The decay happens wherever dark matter is, including voids | strong |
 | 11 | The 220 PeV neutrino | Too energetic, too early | [Harvard Physics](https://www.physics.harvard.edu/km3net) | The same decays | partial |
 | 12 | Matter, not antimatter | Where did the antimatter go? | [Wikipedia](https://en.wikipedia.org/wiki/Baryon_asymmetry) | Not explained | none |
@@ -204,7 +204,7 @@ The first 22 rows are Universe 5's list of real, unexplained or contested observ
 3. **Migrants are copies.** Most travellers are minds running in someone else's machines. Every people becomes either a host or a guest. Laws of hospitality, older than any state, become the galaxy's main body of law. Real analogues: Greek *xenia*, the guest-right, diplomatic immunity.
 4. **Bodies built on arrival.** A traveller who wants a body asks the host to grow one. Hosts can refuse, charge, or build badly. Landing rights are a trade good.
 5. **The present is for sale.** Light tells you a world's past. The fast channel tells you its present. Whoever hears first can trade against whoever hears late. Real analogue: the merchant newsletters of the 1500s and the race for faster market data now.
-6. **Young peoples become wards.** A people that just learned to listen can't yet send. The old peoples decide what to do with it. Every answer they tried, from leaving newcomers alone to ruling them, left a law behind.
+6. **Young peoples become wards.** A people that just learned to listen can send a letter but not a person. The old peoples decide what to do with it. Every answer they tried, from leaving newcomers alone to ruling them, left a law behind. The law that stuck ties a ward's freedom to the costly thing: sending one of its own people, whole, by its own wall.
 7. **Wars are fought over roads and minds.** No fleet can cross the galaxy. So wars are fights to cut, reroute or seize relays, to hold or free copies, and to break each other's credit. The physical weapons are slow probes, launched as threats, that would arrive thousands of years after any peace.
 8. **The past is in flight, and the fast can catch it.** Anything sent at light speed, a broadcast, a beamed message, even a beamed copy of a person, is still out there, still moving at light speed. A relay ahead of it can catch it and read it. The past can be caught. It can never be changed.
 
@@ -212,10 +212,10 @@ The first 22 rows are Universe 5's list of real, unexplained or contested observ
 
 1. **A network older than animals.** The relays were built about 2.8 billion years ago. The network has beamed a welcome at the Sun for 1.9 billion years, since soon after Earth's air filled with oxygen and Earth showed up in its surveys as a world with life. It was beaming before there were animals, before there were plants on land, and through every human age.
 2. **Laws that outlive their makers.** The network runs under a charter written by a people gone for more than two billion years. Its guest-law was written by another people who now barely have bodies. A human court ruling in 2300 cites precedent from before Earth had multicellular life.
-3. **Your planet's photo album.** Relays at different distances have taken survey pictures of the Sun's planets on and off for two billion years, from whatever old light was passing. With a converter-sized telescope, kilometre-scale detail is possible. The record includes Earth's coastlines when all the continents were one, and the spread of farm fields 8,000 years ago. Nobody had looked at most of it. It was a dull planet.
+3. **Your planet's photo album.** Relays at different distances have taken survey pictures of the Sun's planets on and off for two billion years, from whatever old light was passing. With a converter-sized telescope, kilometre-scale detail is possible. The record includes Earth's coastlines when all the continents were one, and the spread of farm fields 8,000 years ago. Nobody had looked at most of it. It was a dull planet. The pictures carry no seal, so courts treat them as one party's word, not as proof.
 4. **Galaxies hang in a fast cloud.** Every galaxy sits in a halo of matter whose own light is a hundred thousand times faster. That halo gathered the gas that became the Milky Way. In the first moments of the universe, the same fast family evened out the whole sky. We exist in a structure built by a kind of matter we can't touch.
 5. **A universe that can talk to itself.** Light can never cross most of the observable universe; the expansion outruns it. The fast channel can, given hundreds of thousands of years. The network's executors keep a 25-year conversation with Andromeda's network that has run for about 900 million years: some 18 million exchanges.
-6. **Everyone already knows your name.** Human radio started leaking outward in the 1920s. It reaches the Archer relay in the 2330s, where its holders record it. Old peoples can, and do, buy and sell the lost broadcasts of a young people's childhood.
+6. **Everyone already knows when you started talking.** Human radio started leaking outward in the 1920s. It reaches the Archer relay in the 2330s. At that distance a programme is lost in the noise, but the carriers aren't: when each station went on air, its drift, the hum of the grid behind it. Old peoples sell young ones their own childhood, "restored" from that timing, and the buyers rarely check.
 7. **The question at the top.** If there are two speeds, why only two? Some of the oldest minds spend their time looking for a third.
 
 ---
@@ -234,8 +234,8 @@ Each effect seen at five levels. Each level thinks the one before it naive, and 
 | Copies | a research dream | something aliens do | the ordinary way to travel; 5 billion humans abroad as guests | the way most of us live | the only way anyone has ever crossed a galaxy |
 | Bodies grown on arrival | not imagined | a rumour from the primer | landings: costly, common, regulated | a host's service, priced by the kilo | a courtesy, never a right |
 | One "now" | "simultaneous" means nothing across space | the cosmic frame is real after all | every contract is dated in network time | the only clock there is | the one thing that has never changed |
-| Old light | astronomy | evidence for courts | a hobby, coarse but cheap; old broadcasts sold back as heritage | a trade good | a photo album of every world that ever passed |
-| Guardianship | not imagined | the Ward clause, as translated | a scandal, an independence war, and now a job humans do to others | a profitable lease | a rule written to protect newcomers |
+| Old light | astronomy | evidence for courts | a hobby, coarse but cheap; unsealed, so courts refuse it; "restored" broadcasts sold back as heritage | a trade good | a photo album of every world that ever passed |
+| Guardianship | not imagined | the Ward clause, as translated | a scandal, an independence war, and now a job humans do to others | a profitable lease | a rule written to protect newcomers, and to stop lessees poaching them |
 | The third speed | not imagined | not imagined | a fringe school | a pastime of old minds | the oldest open question |
 
 ---
@@ -260,7 +260,7 @@ Humans still travel in time, in three ways the theory allows. The third is new.
 
 All real quantum physics. The only new fact is that the fast channel carries quantum states intact.
 
-1. **No-cloning.** A quantum state can't be copied. So a quantum key can't be forged, and a quantum-sealed message can't be read and passed on unchanged.
+1. **No-cloning.** An unknown quantum state can't be copied. So a quantum seal or token can't be forged, and a sealed message can't be read and passed on unchanged. (A finished key is ordinary bits, and can be copied like any file. The seal is what can't.) Tokens held in cold memory slowly decay, so their owners must refresh them.
 2. **Measurement leaves a mark.** Read a quantum seal and its errors jump. The reader is never named, but the reading always shows. A beam of single photons sent at light speed keeps that property for centuries: catch it and you can tell whether anyone read it on the way.
 3. **Keys across the galaxy.** Because the fast channel carries quantum states, two peoples 10,000 light years apart can make a shared key in days. Relays carry the key's photons but can't read them without being caught. So a relay can choose *who* talks, but never *what* they say.
 4. **Teleportation.** A quantum state can be moved by sending shared entangled pairs ahead and then a classical message. Both travel at the fast speed, never faster.
@@ -277,4 +277,5 @@ So the player always has firm ground.
 - Dark matter is invisible, untouchable and lifeless.
 - No ship, no bullet and no person in a body ever goes faster than light.
 - Nothing ever reaches its own past.
-- A mind can be copied; a quantum key can't.
+- A mind can be copied; a quantum seal can't.
+
