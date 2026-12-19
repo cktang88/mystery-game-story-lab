@@ -293,4 +293,4 @@ Word counts against the start of this round: `physics.md` 7,055 to 7,810 (+11%),
 
 **Airtight: 9 out of 10.** The two biggest physics holes, the energy and the g-force of lane travel and "why a body", now close inside the root: thinning makes the pocket a ship rides in, and the ring a deep channel makes is what no clocked machine survives. What keeps it from a 10 is the long list of numbers that must stay in step.
 
-**Natural: 9 out of 10.** The names no longer point at other works, the mystery clue in *Harvest* is fair and planted a story earlier, and the alien lord acts in all four stories she's in. The Singers are still a line rather than a people.
+**Natural: 9 out of 10.** The names no longer point at other works, the mystery clue in *Harvest* is fair and planted a story earlier, and the Inheritors act in all four stories they appear in. The Singers are still a line rather than a people.
