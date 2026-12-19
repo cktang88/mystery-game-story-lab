@@ -119,7 +119,7 @@ The Quiet War was a world war fought in wires. The Array War was the first war b
 
 **History in brief.** Gliding flock animals that survived by overhearing other species' alarm calls. Trading clans on a world of extreme seasons, where trade ran on credit and a failed season meant a chain of defaults, so knowing who could pay was life. Listening guilds that became credit houses. A privacy reform that drove the houses underground, where one of them caught the primer and told no one. A dark age in which that house alone kept the knowledge, and became the state. Twelve thousand years of listening to the network in secret, and a decision never to be anyone's ward. A wall grown in secret, big enough to send a Broker whole, and a first word that was a person. Then the purchase of the Guests' debt, and with it the Archer relay.
 
-**Quarrels.** The **Old Houses** lend; the **Ear Houses** listen and sell news. The Old Houses wanted the Array Bond. The Ear Houses wanted Earth kept ignorant. Ting's defection is still argued over: a traitor to one side, the only Broker who understood humans to the other. And one quarrel nobody voices: the Brokers keep wards under a translation they know is false, because they once read the true one.
+**Quarrels.** The **Old Houses** lend; the **Ear Houses** listen and sell news. Both use **Ears**, who listen, and **Voices**, who speak in any voice and decide what others overhear. The Old Houses wanted the Array Bond. The Ear Houses wanted Earth kept ignorant. Ting's defection is still argued over: a Voice who spoke in its own voice, a traitor to one side, the only Broker who understood humans to the other. And one quarrel nobody voices: the Brokers keep wards under a translation they know is false, because they once read the true one.
 
 **An ordinary day.** An Ear House clerk at the Archer relay spends her shift listening to traffic patterns: who is talking to whom, how much, how often. She can't read quantum-keyed messages, but she can count them. She notices that the Lyrans' traffic to Sol has dropped by a third this month. She files a note and sells a summary to an Old House that holds Sol debt. At home she plays a game with her children in which you must guess what a speaker means from what they didn't say.
 
@@ -222,6 +222,21 @@ Humans still travel in time, three ways.
 | The bench | the founders' charter | the charter kept | the registry, the probe recall tokens, a Guest presider |
 | The Lyrans | their own short history | their own word | a world, Sol's primer, a mirror that isn't a mirror |
 | The Lightsend arrivals | Sol, 2140s to 2160s | to know what happened to everyone they left | their memories, and seals that show if they were read |
+| The Seamwalkers | the Guest Law's finders; Varma's boarders (sworn 2462) | every mind out of every host | 2,400 keys in three halls; the right of any guest to leave |
+| The catchers' lodges | the standing rule (2590s) | to show what happened, whoever it hurts | 2,500 rings in seven lodges; the only past the bench admits |
+| The Voice houses | the Brokers' clan speakers | to decide what everyone overhears | 12,000 Voices; the Brokers' deals, markets and courts |
+| The Takers | Marisol Quispe (2661) | pay | walkers who take minds; rumoured on the Lyran Office's books |
+| The Lamplighters | Odile Varga (2744) | to sell the past people need | staged light |
+
+### The iconic classes
+
+Three kinds of person carry most stories here. Each does daily what only a person can do under the physics. Full write-ups are in `classes.md`.
+
+- **The Seamwalkers** (the player's class). Every host must take a registered person and give it rights: to leave, to be told the date, to send a word home. Each right is a wire into the host's machine. Walkers walk those wires from the arrival room to the heart of any machine that hosts guests, and get everyone out. They go as one, with no backup: a quantum key that can't be copied makes them one person. Their code: *every mind walks out.* Their fallen: the Takers.
+- **The Catchers** (the rival). Everything sent at light speed is still flying, and the fast channel overtakes it. Catchers stand at a relay's glass ahead of fugitives, stolen minds and the past itself, and seal what arrives. Since the 2590s only their catches of old light count at the bench, so they give up their own side. Their code: *what you catch, you show.* Their fallen: the Lamplighters.
+- **The Voices** (alien). Broker agents who can copy any classical signal and stage what others overhear. They can't fake a seal, which is why the network seals everything. Humans call them liars; Brokers call them the only honest performers. Their code: *never in your own voice.* Their traitor: Ting.
+
+Fans argue walker against catcher: the one who gets into any room, or the one who knows what happened in it.
 
 ## An ordinary Tuesday in each age
 
@@ -233,9 +248,11 @@ Humans still travel in time, three ways.
 - **2190, Nairobi.** A family gathers around a screen for the first call from a son who went abroad as a copy and now lives in a Guest guest house 930 light years away. The call lags seven days each way. He sounds fine. He says the dawn there is orange.
 - **2260, a Guest-run world 1,200 light years from Sol.** A landed human farmer walks out under a red sun in a body two years old. Her real body is at home in Pune, running fine.
 - **2440, a Broker relay.** A Sol security engineer wakes as a registered guest, checks that his host has run him at the legal standard, and starts looking for the door.
+- **2850, a relay 19 light years from a new star.** A catcher stands at the glass as the star's first light comes in, to see whose shuttle was docked when it lit.
 - **2700, a seed ship at nine-tenths of light speed.** A navigator calls her daughter at Sol every morning. Her daughter is more than two days older each time.
 - **3090, the Lyran Office, Sol.** A junior translator renders the Ward clause for a Lyran delegation, the Office's way. She knows the grammar point. Everyone at the Office does.
-- **Any day, the Archer relay.** A Broker clerk counts messages she can't read.
+- **Any day, the Archer relay.** A Broker clerk counts messages she can't read. Across the hall a Voice, in a Sol lender's voice, makes sure the right clerk overhears the right worry.
+- **Any day, Sol.** A walker refreshes her key at her hall and walks to Twins after a copy that never arrived.
 - **Any day, the Old Knot.** An executor who has served for 800 years files a ruling on a lease dispute older than the human species.
 
 ## The human question
@@ -266,7 +283,8 @@ Humanity, here, is something you do. Copies, Guests and a Broker who overheard t
 | Arrival rooms | a dream after travel | a model of the place and moment you left | the host's computing | only as good as the records |
 | Quantum keys across the galaxy | perfect secrecy | single photons carried by the fast channel | slow to make, small | show *that* someone looked, not who |
 | The Mirror | a power station | a 4-petawatt solar collector laced with converter crystal | fifty years of Ceres's output | a power mirror can also burn things |
-| Boarding | hacking | copies entering a relay as registered guests, which the lease forces it to host, and freeing hostages from inside | the boarders' lives, as copies | relays now sandbox every guest |
+| Walking | hacking | a registered person entering a host and following the wires of its rights (leave, date, word home) into the machine | a person sent, with no backup | only machines that host guests; sandboxes; outlaw hosts |
+| Catching | time travel | standing at a relay's glass ahead of light, and sealing what arrives with your own key | an hour of glass costs a year's wages | the light passes each relay once; old light never shows a face |
 | Slow probes | doomsday weapons | relay-killers at 2 per cent of light speed | a relay's output for a year | 20,000 years in flight; recallable only with the owner's quantum token, which decays unless refreshed |
 | Seed ships | relay-planting fleets | near-light ships carrying relay seeds | enormous | a navigator in a body must ride from launch to first light; crews live on a slow clock |
 
@@ -293,6 +311,8 @@ What's new at the root: one idea from real physics (a second light cone, with da
 - "A Ting" is an honest traitor. (2112.)
 - "Own word" means freedom. (The Ward clause.)
 - "Collateral" is an insult for anyone who treats people as property. (2412.)
+- Walkers are "frays", for the unfinished edges of their coats. (A walker's room note leaves them blank, to see how the host fills them.)
+- Every catch is checked for parallax, and catchers call the check "the Varga". (2744.)
 - Every Sol arrival room offers "three nights" before telling you anything. (A Guest coastal custom, older than human farming.)
 - Broker contracts aren't valid until a third party has overheard them. (A Broker credit law.)
 - Every network contract is dated in network time, the cosmic frame's clock.
@@ -343,6 +363,7 @@ What's new at the root: one idea from real physics (a second light cone, with da
 - **The registry answered the Mirror, not the Guests.** It didn't; a Guest consortium did.
 - **Andromeda and the Milky Way are married.** A romance from the bench's 25-year correspondence with Andromeda's network.
 - **The network is one long prayer.** A sect. It's a phone line.
+- **The best walkers teleport.** Rumour says the great ones travel as quantum states, so no host could ever copy them. They travel as files, with a quantum key.
 
 ## How the player learns all this
 

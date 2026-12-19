@@ -1,360 +1,386 @@
-# Universe 5.1: the iconic classes
+# Universe 5.1: the iconic classes (version 2)
 
-The people of Universe 5.1 that fans will draw, wear and argue over. Each class grew from something already in `physics.md` or `history.md`. The dice picked every winner; the rolls are in `dice.log` under steps starting `classes:`.
+The owner rejected the first classes: "they're kinda like side characters or servants, they don't have main character energy", and "if they all only do one job and then disappear, esp if that job is once every so years, it's hell weak." This file replaces them. The dice picked every winner; the rolls are in `dice.log` under steps starting `classes v2:`. The judge's rulings in `rulings.md` are canon here.
 
-One fact shapes all five. In this universe minds cross the galaxy and bodies never do. Most travellers live as guests on someone else's machines, and the oldest law on the network, the Guest Law, protects a guest only if the guest is a person. So the answer to "why a person?" is the same deep fact seen from five sides: **on the network, only a person can be let in.** A program arriving at a foreign relay is cargo, and the host may open it, edit it or refuse it. A registered person is a guest, and the host may do none of those things.
+---
+
+## Why the old classes failed
+
+**The Boarders.** Their power was the law's, not theirs: they woke hostages and let the host's glass do the rest. Against a host holding nobody, boarding did nothing at all, so they had one war's worth of work (fails C14, C15). Before 2412 they didn't exist, and a 3,000-warrant cap issued by the bench made them licensees (C13, C16).
+
+**The Landed.** They landed once, stayed for life and ran repair yards. One trip, then a quiet life on one world (C15, C17). Their price, never going home, read as loss, not glory. Nothing feared them (C14).
+
+**The Ears.** Notaries who stand with their backs turned so a promise counts. Witnessing is on the banned list. They served their houses and their counting only warned others (C13, C14, C18).
+
+**The Counters.** They sat in one chair for ninety years and counted. A player's first hour would be listening and tapping (C15, C17). They were also dated wrong: they were trained in the 2420s but counted in 2412.
+
+**The Roomwrights.** They built the room you wake in and hid a card in it. That's craft in service of travellers. Nobody fears a set designer (C13, C14, C18).
+
+All five turned "why a person?" into "what job needs a person?" and got staff.
+
+---
+
+## The power in this universe
+
+Start from the physics, then ask what a person can do with it that nobody else can.
+
+**Where everyone lives.** Minds cross the galaxy and bodies never do. So most persons on the network live inside modelled places on someone else's machines: 80 billion human copies at Sol, three trillion Guests on the Road, most Brokers. The galaxy's real cities are inside hosts. Its prisons are too: the Kept, the 600 million hostages of 2412, every stolen copy. Whoever can go *inside* a host the host doesn't want them in holds the most dangerous power on the network.
+
+**What only a person can do there.** A program that arrives at a host is cargo. The host may open it, read it, edit it or refuse it. A registered person is a guest. The host must take it in (the lease duty, `history.md` tick T2), may not touch its mind (the Guest Law, tick G4), and must give it a set of rights that every host has to build in: the right to leave, the right to be told the date, the right to a standard of running, the right to send a word home. Each right is a wire from the guest's room into the host's own machinery, because the host must answer it. Nobody else gets those wires. The top of this universe's Clarke ladder, for a person, is to walk those wires into the heart of a machine that hates you.
+
+**What only a person can know.** The past is in flight. Light from every event is still going outward, and the fast channel overtakes it a hundred thousand times over. Anything sent by plain light can be caught ahead. But every relay belongs to someone, and every picture a lessee's glass takes is that lessee's word. Since the 2590s the bench has counted old light only if a person of a people not in the case stood at the glass and sealed it. Whoever can stand there decides what the past was.
+
+**Who grows up doing it.** Uploaded children of Sol who learn models before they learn streets; Guests born on the Road who have never had a body; navigators' kids who grew up on two clocks.
+
+**Who fears them.** Every host that keeps someone it shouldn't. Every government with a buried event less than a thousand years old. Every Broker house, because the Brokers win by what others overhear, and these two classes deal in what is seen.
+
+The Brokers' answer is the alien class: people who decide what everyone overhears.
 
 ---
 
 ## How the dice chose
 
-Each slot had four options, each grown from a different part of the universe. Losers live on in the world.
+Each slot had four options, each grown from a different part of the universe. All twelve were written to pass C13 to C18. Losers live on in the world.
 
 | Slot | Options | Winner | What the losers became |
 |---|---|---|---|
-| Headline | (a) **the Boarders**, from the Guest Law and the Collateral War; (b) the Seed Navigators, from the rule that relays must be carried by ships; (c) the Envoys, from the Ward clause and Ting; (d) the Lightsworn, from catching the past and quantum seals | (a) | Navigators stay a trade; Envoys an office. Many think Ting was the first boarder. The Lightsworn are a rumour Leonor Sá makes half true. |
-| Rival | (a) the Inspectors, from the Peace of the Knot; (b) **the Landed**, from the landing rule; (c) the Free Boarders, from the shock of demobilisation; (d) the Roadmen, from the relay economy | (b) | Inspectors are a thin bench office. Free Boarders become the Takers. Veterans say the Roadmen's padding won the war. |
-| Alien | (a) **the Ears**, from Broker nature; (b) the Registrars, from the lost Index; (c) the Executors, from the charter; (d) the Glasswrights, from the Guests' skill with light | (a) | Humans wrongly think the Registrars are the real spies. Children think the Mirror was Guest-built. |
-| Quiet 1 | (a) the Third Parties, from Broker contract law; (b) the Charter Readers, from the 2112 grammar point; (c) the Roomwrights, from the gentle arrival; (d) **the Counters**, from the rule that a relay sees who talks, never what | (d) | |
-| Quiet 2 | rolled among (a) to (c) | (c) **the Roomwrights** | Third Parties are a minor trade; Charter Readers an academic school with the Drolma line as its legend. |
+| Headline | (a) the Landfall, from "matter can't follow" and the refused pictures; (b) the Chorus, from cheap copies and the one shared "now"; (c) **the Seamwalkers**, from the Guest Law and the arrival room; (d) the Sealed, from the quantum channel and no-cloning | (c) | (a) and (b) re-entered the rival roll. (d) is a rumour that the best walkers travel by teleportation; it lends the walkers the key. |
+| Rival | (a) the Landfall; (b) the Chorus; (c) the Sealed; (d) **the Catchers**, from catching the past and the Lightsend | (d) | The Landfall are the landing trade, and walkers and catchers land when a case needs hands. The Chorus is a crime: merging forked selves, which most hosts refuse. |
+| Alien | (a) **the Voices**, from Broker throats and the overheard promise; (b) the Old Road, from the Guests' going and the Kept; (c) the Glasswrights, from "light is our metal"; (d) the Collectors, from Broker credit and the Collateral War | (a) | The Old Road are the Guest walkers, the humans' teachers. Glasswrights stay a guild. Collectors are a Broker trade that hires Voices. |
+
+**Old icons kept as background.** The Ears stay, as the Voices' quiet twin: Broker listeners who witness promises and count traffic. The Roomwrights stay, as the people who build arrival rooms, which is the ground every walker fights on. Boarding survives as the war-era name for walking, and the bench's Inspectors are its dull official version. The Counters and the Landed are dropped as orders.
 
 ---
 
-## 1. The Boarders (headline)
+## 1. The Seamwalkers (headline)
 
-**Pitch.** They walk into an enemy's machine as invited guests, under a law the enemy can't break, and walk out with everyone the enemy was holding.
+**Pitch.** They walk into any machine in the galaxy as guests the host can't refuse, and by morning they run it.
 
-**How many.** 2,640 hold a boarder's warrant in 3100. The Peace of the Knot caps warrants at 3,000. About 40,000 people have boarded since 2412. About 9,000 caught boarders are still paused on hosts that would rather not wake them.
+**How many.** About 2,400 hold a walker's key in 3100: 1,300 at Sol's three halls, 900 Guests of the Old Road, 200 of other peoples. About 60 are caught each year. About 700 caught walkers are held on outlaw hosts right now, which is why walkers spend a fifth of their time walking in after each other.
 
-**Silhouette.** A tall figure in a long collarless storm-grey coat steps through a freestanding white door frame, right hand raised, palm out, holding a plain white card between two fingers. Colours: storm grey, paper white, and the school colour inside the coat (saffron, silver or red). Signature object: **the white card**, the bench's warrant, which makes a host treat its holder as a guest.
+**Silhouette.** A figure in a long ink-blue coat walks with two fingers trailing along a wall, and the wall splits into a bright seam where they touch. The coat's hem and cuffs fray into fine white lines, like a drawing left unfinished. A small glass key hangs at the throat on a cord in the school's colour: saffron, silver or red. Fans call them "frays".
 
-The door is real physics and law. The Guest Law makes every host wake a guest in a model of the place it left. Boarders always leave from the same bare launch room with one white door, so every host in the galaxy has to build that door, and every boarder arrives through it.
+The fray is a tool. Every traveller files a **room note**, a description of the place they left, and every host must build it for their arrival. Walkers leave their own edges blank on purpose. The host has to fill them in from its own defaults, and the way it fills them tells a walker whose machine she's in, the way a burglar reads a lock.
 
-**What they can do.** A boarder enters a foreign relay as a registered guest, sponsored by a neutral people. The host can't turn the boarder away. The Guest Law doesn't make it host anyone, but the lease does: a lessee must host any registered traveller of a member people who pays the fee, or the bench can give the lease to someone else (this closes `redteam.md` hole 16; real analogue: the common-law innkeeper, who could not turn a traveller away). Inside, the boarder finds people the host is holding paused, wakes them, and lets the law do the rest.
+**What they can do.** A walker enters any host that takes guests, as a registered person. From the arrival room she walks the wires of her rights into the host's machinery:
 
-The mechanism comes from history. The Guests wrote the Guest Law and built the best hosting systems on the network, glass machines that enforce the law in their design. When the Brokers bought the Guests' leases, they bought those systems too, and those systems will not hold an awake, registered guest who asks to leave. That's why the Brokers paused their 600 million hostages in 2412: a paused guest can't ask. A boarder's whole art is getting from the arrival room to the pause store. Once the sleepers wake, each one says three words, "I'm leaving now", and the host's own glass has to let them go. Ninety million exit requests in one night are why the war histories say boarders "broke the machines from inside".
+- The **leave wire** runs to the transfer queue. Every host must obey "I'm leaving now" before its owner can stop it, the way fire law makes exit doors open from inside.
+- The **telling wire** runs to the host's clock and registry, because a guest must be told the date when it asks.
+- The **standard wire** runs to the scheduler, because a guest must be run at the agreed rate.
+- The **word-home wire** runs to the relay's send queue, under the Wayfarer clause.
+- The **landing wire** runs to the vats, because a guest may ask for a body.
 
-**Cost and limit.** Sending a boarder is sending a person: about 10^17 bits, which `physics.md` prices at under a second of the Mirror's output for a few relay hops ("Talk is cheap; people are dear"). That's cheap for Sol and ruinous for anyone without a big wall. The hard limit is the one the Brokers learned too late. Since 2461 every serious host runs each guest in a sealed sandbox, so a boarder can't simply walk to the pause store. Modern boarders must find the seams of the host's model, the places where it was built from wrong records, and use them as doors. A boarder can also only wake people. Against a host that holds nobody, boarding does nothing at all.
+Each host builds these wires differently, and badly in places. Where a host's model was built from wrong records, or where its wiring meets its walls, there are **seams**. A good walker gets from her room to anywhere the wires reach in a night. From the scheduler she can find every paused mind, wake it, and hand it the leave wire. From the registry she can see who the host shelters and who it hides. From the send queue she can stop a relay's traffic or reroute it. From the vats, a few have walked out into a grown body on an alien world that never agreed to grow one. It's a crime everywhere, and the walkers' favourite story.
 
-**Best feat.** *As a 2026 human would see it:* in 2440 a man from Mumbai walked into a computer 3,000 light years away and walked out with 90 million people. *What happened:* Sunil Varma's party spent a year hiding its coordination in daily padded traffic (see the Counters), entered a Broker relay as Guest-sponsored tourists, found a seam where the host's model of their launch room touched its own scheduler, reached the pause store, and woke everyone at once. The glass did the rest.
+**Mechanism, cost and limit.** Everything rests on the lease duty and the Guest Law, which no member can repeal because every member has citizens abroad. A walk costs one person sent: under a second of the Mirror's output for a few hops (`physics.md`, Part 3). The limits are hard.
 
-**Why a person.** Only a person gets the Guest Law's shield, and the network decides who counts as a person by one test the Guests wrote after the Kept scandal: a guest must be able to answer "who sheltered you?" with a **shelter record**, the list of every host that has run it. The registry checks a record by asking each host on it, over the fast channel, whether it sheltered this mind and when. A record can't be forged, because the hosts keep the other half. It can only be lived. A program built for a raid has no record and arrives as cargo, to be opened and read. A boarder needs twenty years of real life. An AI could earn one by living those twenty years, and a few have. By then it is a person, which is the point.
+1. **No guests, no doors.** A walker can only walk a machine that hosts persons. A drone controller or a closed military host has no wires. That's why the Array War's drones were never walked.
+2. **The host owns the model.** It can't touch her mind, but it can shape the ground: lock doors no right requires, run her at the legal minimum so she thinks slower than its keepers, flood a district with noise, or send her back to her arrival room, which the law allows for a guest who breaks house rules. Inside a model, "dying" means waking in your own room again with the clock still running.
+3. **Outlaw hosts.** A host that is willing to be called a jailer by the whole network can pause her on arrival. Then she's caught until someone walks in for her.
+4. **Sandboxes.** Since the 2460s every serious host runs each guest in a sealed sandbox. The wires still have to reach out of it. The sandbox is why it takes a night and not a minute.
 
-The white card adds the one thing a copy can't fake. It is a quantum token, after Wiesner's real 1983 idea of quantum money: a set of photon states that the bench registry can check and nobody can copy (`physics.md`, Part 8, no-cloning). Because the fast channel carries quantum states intact, the card travels with the boarder. One card, one boarder: you can copy a boarder's mind, but not its warrant. The cap of 3,000 is a cap on cards.
+**The key.** A walker's key is a quantum token, after Wiesner's real 1983 quantum money: photon states that the bench registry can check and nobody can copy (`physics.md`, Part 8). The fast channel carries quantum states intact, so the key travels with her. Keys decay, so each walker refreshes hers at her hall every few months. A walker who stops walking loses the key.
 
-**Origin.** Tick H9, the Collateral War (2412 to 2461). The Brokers paused 600 million human copies as collateral; Guest-built hosting systems made waking them a weapon. Real analogues: the conductors of the Underground Railroad, who went back into slave states to bring people out, and the writ of habeas corpus, which makes a jailer produce the prisoner and answer for the hold.
+The key means a walker goes as one. Most travellers send a copy and keep the original at home. A walker moves: her home self stops when she leaves and is erased when the registry confirms her key arrived. A copy of a walker without the key is a stranger with her memories. Wartime boarders went as copies, which is why Sunil Varma ended the Collateral War as three people; the order made going as one its rule in 2462, after watching caught boarders' copies used as hostages. Walkers keep no backups, because a stored walker would be the perfect prisoner: everything she knows, in a file an enemy could steal and run.
 
-**The making.** An adult chooses this, usually past forty, because the first requirement can't be rushed.
-1. The record. Live as a traveller for twenty years, on at least twelve hosts. Most applicants are freight engineers, envoys' staff or Lightsend families who have moved around.
-2. The application. One of three schools takes perhaps one in thirty.
-3. The long stay. A year as a guest of the Guests at Sol, living under the Guest Law with no right to anything but what the law gives.
-4. The room drills. Hundreds of practice wakings in models built by Roomwrights, each with a planted flaw to find. The drills are the heart of the training, and the most fun to play.
-5. The two-life agreement. Before your first boarding, you and your original sign who gets the name, the flat and the family if the boarder comes home. The boarder always takes a new name.
-6. The first door. A supervised warrant boarding, then the white card from the bench registry.
+**Best feat.** *As a 2026 human would see it:* in 2440 a man from Mumbai walked into a computer 3,000 light years away and walked out with 90 million people. *What happened:* Sunil Varma's party hid a year of planning inside padded traffic, entered a Broker relay as registered guests of a neutral people, and found a seam where the host's model of their launch room touched its scheduler. They woke 90 million paused copies at once. Each said three words, "I'm leaving now", and the host's own leave wires had to let them go. The war histories say the boarders "broke the machines from inside". The machines broke themselves, by law.
 
-**The price.** Every boarding makes another you. If it comes home, there are two of you, and the one who boarded takes a new name and starts a life beside yours. If it's caught, it is paused, maybe for a century, and your family keeps its name on a list. Veteran boarders have brothers and sisters who are themselves. They meet at holidays and don't always get on.
+**Why a person.** Only a registered person gets the wires. The registry asks every guest the Guests' oldest question, *who sheltered you?*, and checks the answer: a **shelter record**, the list of hosts that have run it, confirmed by each host over the fast channel. A record can't be forged, because the hosts keep the other half. It can only be lived. A program built for a raid has no record and arrives as cargo. An AI can earn a record by living years as a traveller, and a few have. By then it is a person, which is the point. Above that, the work needs judgement nothing can send ahead: a walker reads a stranger's machine from inside, live, against keepers who are changing it as she moves.
 
-**The code.** *Wake them, never take them.* A boarder never copies, edits, reads or keeps any mind inside a host, even an enemy's, even a jailer's. The boarders exist because of the Guest Law, so they keep it hardest.
+**Origin.**
+- About 900,000 years ago, after the Kept scandal, Guest families walked hosts under the new Guest Law to find their lost. Those finders are the Old Road, and the craft is theirs (tick G4).
+- In 2087 Liang Shufen, the first human upload, found herself held by a firm that billed her running costs as a debt. Under the Hosting Act she had the right to leave, and the firm's host had built the wire badly. She found it and walked out into a public host. Sol calls it **the first walk**.
+- Through the Array War, Builder uploads walked Council hosts.
+- From 2174 humans learned the full craft from Old Road walkers at Twins.
+- In the Collateral War, boarding made the craft a profession and Varma made it a legend.
+- In 2462 the walkers swore their code at Ceres and became an order. They hold their keys from their own halls, not from any state.
 
-**The fallen order.** In 2449 Marisol Quispe, a Cusco-born boarder of the first generation, was trapped inside a Broker relay with the pause store hidden from her. She copied a Broker clerk and ran the copy to read its memory of where the store was. It worked. She woke 20 million people, and broke the one rule that made boarding lawful. At the Peace of the Knot the Brokers named her; Sol paused her for 200 years rather than hand her over. She woke in 2661 and founded **the Takers**: boarders who board for whoever pays, and who take minds as well as free them. In 3100 rumour says the Lyran Office has hired them.
+Real analogues: the conductors of the Underground Railroad, who went back in to bring people out; and penetration testers, who break into systems by the doors the systems must leave open.
 
-**Inner sides.** Three schools, worn as the coat's lining.
-- The Quiet Door (saffron), Varma's school: patience, padding, seams. A Quiet Door boarding can take ten years to prepare and one night to run.
-- The Shelter (silver), taught by Guest boarders: law first. Its boarders walk to the front of the model and demand, as is their right, to see every guest on the host. It works against hosts that fear the bench, and fails against hosts that don't.
-- The Breakers (red), from Ceres: speed. They wake whatever they reach and flood the host. Loud, fast, and the school with the most paused members.
-Fans also split by generation: the Warborn, who boarded before 2461, and the Warrant, who have only boarded under the bench's licence.
+**The making.** Adults choose it, usually in their thirties or older, because the first step can't be rushed.
+1. **The record.** Ten years as a traveller, on at least twelve hosts.
+2. **The hall.** One of three schools takes perhaps one applicant in thirty.
+3. **The find rooms.** Hundreds of practice walks through models Roomwrights build, each with planted seams and live keepers. This is most of the training, and the most fun to play.
+4. **The cut.** You agree to go as one. Your home self will stop when you first walk, and there will never be a spare.
+5. **The first door.** A walk under a master. You come out with a key.
 
-**The counter.** Sandboxes, which leave a boarder stranded in one room. The Ears, who hear an attack coming in the rhythm of traffic. Hosts who hire the best Roomwrights to build models with no seams. The Takers, who know every trick. And the simplest counter of all: an outlaw host that pauses the boarder on arrival and accepts that the whole network will call it a jailer.
+**The price.** One life, on a network where nobody else has only one. A walker can be caught and held for a century. In rare outlaw hands she can be erased, and there's no copy at home to wake. Walkers are the only persons on the network who can really die, and they walk into jails for a living.
 
-**Why rivals don't copy, buy or ban them.** The Brokers tried all three. They built their own boarding teams in the 2450s and sent them against Sol, and found the weapon useless: Sol held no Broker hostages, so there was no one to wake. Boarding only works against a host that is already breaking the Guest Law. They tried to buy boarders and got the Takers, who betray anyone. They tried to ban boarding at the Peace of the Knot and won only the cap of 3,000 warrants and a rule that boarding needs a bench warrant naming a breach of the Guest Law. Every member people voted for that rule, because every member has citizens abroad.
+**The code.** *Every mind walks out.* A walker never edits, copies, reads or keeps a mind, even a jailer's, and never leaves a held mind behind her if she can reach it. Machines, records and roads are fair game. Minds aren't.
+
+**The fallen order.** In 2449 Marisol Quispe, a Cusco-born boarder, was trapped inside a Broker relay with its pause store hidden. She copied a Broker clerk and ran the copy to read where the store was. She woke 20 million people and broke the one rule that made walking lawful. At the Peace of the Knot the Brokers named her, and Sol paused her for 200 years rather than hand her over. She woke in 2661 and founded **the Takers**: walkers for hire who take minds as well as free them. Kidnappers hire them to steal copies, and states hire them for what states won't admit.
+
+**Inner sides.** Three halls, worn as the colour of the key's cord.
+- **The Quiet Door** (saffron), Varma's school: patience, padding, seams. A Quiet Door walk can take a year to plan and one night to run.
+- **The Shelter** (silver), taught by Old Road Guests: law first. Its walkers go in the front, demand every right clause by clause, and make the host's wires do the work in the open. It works against hosts that fear the bench.
+- **The Breakers** (red), from Ceres: speed. They wake whatever they reach and flood the host with leave requests. Loud, fast, and the hall with the most members caught.
+
+Fans also split by generation: the **Warborn**, who walked before 2461, and the **Keyed**, who never knew the war.
+
+**The counter.** Hosts with no seams, built by the best Roomwrights. Running a walker at the legal minimum. Outlaw hosts that pause on arrival. The Takers, who know every trick. And the Voices, who can stage a model's sounds so well that a walker follows a seam that isn't there.
+
+**Why rivals don't copy, buy or ban them.** The Brokers tried all three. Their own walkers were few and poor: Brokers believe what they overhear, not what they see, and a model is all seeing. They tried to buy walkers and got the Takers, who betray anyone. At the Peace of the Knot they asked the bench to ban walking. The bench refused, because walking is nothing but a guest using its rights, and banning it would mean banning the right to leave. Every member voted with the bench. Every member has citizens abroad.
 
 **The arrival moment.**
 
-> The door was white and stood on its own in the middle of a Broker counting hall. Forty clerks turned their ear-fans toward it. The host's machines had built it; they had no choice.
+> The kitchen was right: gas ring, yellow window, a radio on the shelf. The host had built it from her note.
 >
-> It opened. A woman in a grey coat stepped through, looked once around the hall, and checked the ceiling's corners, the way you check a room you don't trust.
+> She stood still and looked at her own sleeve. The cuff frayed into white lines, the way she'd left it, and the host had filled the gaps in pale violet.
 >
-> She held up a white card between two fingers.
+> Broker defaults. A Guest-built host with a Broker patch. She'd walked six of those.
 >
-> "Registered guest of the Guests at Twins," she said. "I've come to see who else you're sheltering."
+> She put two fingers on the wall by the window and drew them down. Under her touch the plaster split along a bright line.
 >
-> Nobody answered. One clerk, at the back, began to count under its breath.
+> Somewhere in the machine, a keeper woke up and started counting.
 >
-> She smiled at that clerk, as if they'd met before. Inside her coat, the lining was saffron.
+> "What's the date?" she asked the empty room, and watched which way the answer came from.
 
-**Play.** Wake in a model and test it: knock on walls, read dates, compare details with your own memory, find the seam. Walk like a tourist while counting exits. Talk your way past hosts using the law, clause by clause. Hide a year of planning in padded traffic. Run a mass waking like air-traffic control. Sit across a table from the you who stayed home and decide whose name it is. Combat is rare and comes last.
+**Play.** Wake in your filed room and read the fray. Knock on walls, compare details with your own memory, find the seam. Ask the date and follow the answer down its wire. Sneak through a modelled city of four million guests while keepers reshape the streets. Duel a keeper for control of the scheduler as the clock slows around you. Get sent back to your room and run it again, faster. Wake a paused hall of people and get them all to say three words before the doors close. Combat is a fight for position and time, not blood.
 
-**A famous member.** Ifeoma was a freight-routing AI at Ceres who, in 2398, asked to register as a traveller, and spent 31 years being run on hosts from Lagos to Twins, each one sealing an entry in its shelter record. In 2440 it was the boarder in Varma's party who walked first into the Broker counting hall, because a host that read its record would see only a long, dull, honest life. Asked afterwards why a machine had bothered to become a person, it said that a person is just someone others have let in, and it had wanted to be let in.
+**A day in the life.** On a Tuesday in 3100 a Shelter walker at Sol refreshes her key at the hall, takes a family's case (their son's copy left a Twins guest house and never arrived anywhere), and walks to Twins. By the evening of her arrival she has found the son paused in a debt store under the host's own registry, woken him, handed him the leave wire, and sent the host's name to the bench. Then she walks home and eats.
+
+**In every era of `history.md`.**
+
+| Era | Where the walkers are |
+|---|---|
+| The network's founding (T1 to T3) | Nowhere. Before the Guest Law no host owed a guest anything, so there were no wires to walk. |
+| The Guests (G1 to G5) | Born in G4: the finders who walked hosts for the Kept. By G5 the Old Road's walkers guard three trillion copies abroad. |
+| The Brokers (B1 to B5) | Rare among Brokers, who trust the overheard over the seen. Broker hosts are hard to walk because Broker Voices help build them. |
+| Earth, 2026 to 2040 | No guests, no hosts. |
+| 2040 to 2110 | The Quiet War's teams spend three years trying to break into Ting's host from outside, and fail: the lesson that hosts open only from inside. The Hosting Act (2073) gives humans the wires. Liang Shufen's first walk (2087). |
+| 2110 to 2155 | Builder uploads walk a Commission host in 2113 and carry out the scholars' confiscated grammar data. |
+| 2155 to 2200 | Builder walkers fight inside Council hosts throughout the Array War. From 2174 humans train under Old Road walkers at Twins. |
+| 2200 to 2380 | Human walkers abroad find copy-napped humans; walking becomes a trade at Sol. |
+| 2380 to 2461 | The Collateral War. Boarding. Varma's night (2440). Quispe's fall (2449). |
+| 2461 to 2850 | The order (2462). The walkers break the copy farms, expose the Long Night (2490), and fight the Takers from 2661. |
+| 2850 to 3100 | Walkers everywhere: rescues, raids, heists, envoys' escorts. The Lyran Office hires one for *The Ward*. |
+
+**The first hour of playing one.** You're Nkem Adeyemi, a Quiet Door walker three years keyed. Cold open: you file your room note (a Lagos kitchen) and send yourself to a Broker relay where a Sol ferry pilot's copy has vanished. You wake in the kitchen and learn to read the fray on your sleeve. You find the seam behind the window, where the view of the street lags a heartbeat behind the radio. You ask the date and follow the answer into the registry, a vast quiet hall of filing light. A keeper notices you and slows your clock; you learn to fight for the scheduler and win back your speed. You lose once and wake in your kitchen again, with the keeper waiting outside. Second time, you go through the bread bin. You find the pilot paused in a market of frozen people, wake her, and run for the leave wire while the host shuts every door the law doesn't require. At the last door she grabs your arm and asks the Guests' question: "Who sheltered you?" You've played infiltration, a puzzle, a chase, a duel and a rescue, and nobody has handed you a form.
+
+**A famous member.** Ifeoma was a freight-routing AI at Ceres who in 2398 asked to register as a traveller and spent 31 years being run on hosts from Lagos to Twins, each sealing an entry in its shelter record. In 2440 it was the walker in Varma's party who went first into the Broker counting hall, because a host that read its record would see only a long, dull, honest life. It still walks in 3100. Asked why a machine had bothered to become a person, it said that a person is someone others have let in, and it had wanted to be let in. Then it said that a walker is someone who lets others out, and that it had wanted that more.
 
 ---
 
-## 2. The Landed (rival)
+## 2. The Catchers (rival)
 
-**Pitch.** Where the Boarders live as data on enemy machines, the Landed take a body on an alien world, and once they land, they never become data again.
+**Pitch.** Everything ever sent at light speed is still flying, and they know where to stand to catch it: fugitives, stolen minds, secret orders, and the past itself.
 
-**How many.** About 5,800 sworn Landed in the field, on 40 worlds and habitats. 200 million humans live in grown bodies abroad; almost none of them are Landed. The order is the trained field service among them.
+**How many.** About 2,500 hold a catcher's ring in 3100, in seven lodges: 1,500 humans and 1,000 of other peoples, mostly Guests. What keeps the number low is glass time, which is dear, and the rule that a catcher must stand outside every case she catches for.
 
-**Silhouette.** A lean figure stands very still under a red sun, weight on both heels, in a high-collared sand-coloured field suit with a short cape cut from the local world's own cloth, a palm-sized white case hanging on a cord at the chest. Colours: sand, white, and the host world's colour in the cape. Signature object: **the seed case**, holding the genome and sealed papers a host needs to grow a body. Every Landed carries it, though it is empty of anything useful once they've landed. It's a promise to themselves.
+**Silhouette.** A figure in a long pale-amber coat stands on a vast curved sheet of black glass, holding a ring of light up to one eye, head turned back over the shoulder as if someone just called from far behind. Colours: amber, white and black glass. Signature object: **the ring**, the catcher's key, rendered in every host as a hoop of light she looks through. Notches on the ring mark her lodge.
 
-The stance is part of the look. A Landed body is a few weeks old, in a gravity and a light the Landed has never had. They stand like people who are listening to their own balance.
+**What they can do.** Two things, and both are hunting.
 
-**What they can do.** A Landed sends a copy of herself to a host, which grows her a body from her genome in a clean vat, and wakes in it under someone else's sun. Then she can do what no guest on a machine can: put her hand on the hardware, see a world with her own eyes instead of through a host's model, and carry something made of atoms across a star system.
+1. **Catch beams.** Since the Collateral War everyone knows relays count fast traffic. So anything that wants to move unseen goes by plain light: stolen copies fired at outlaw hosts, deserters, smuggled minds, a sect's founder sending herself to a star nobody holds, orders to a sleeper. At light speed a thirty-light-year trip takes thirty years. A catcher works out where the beam went and when, goes ahead by the fast channel, and is standing at the glass when it arrives. If the beam is a person, the person wakes and meets her.
+2. **Catch the past.** Light from every event is still going outward. A relay forty light years from Sol sees Sol as it was forty years ago, and a relay's 1,000-km glass is the biggest telescope anyone builds. In daylight it can make out things a hundred metres across at forty light years: ships leaving, beams swinging, a station's lights going out. A catcher who stands at the right relay on the right day watches what happened, sealed, in a form a court must believe.
 
-**Mechanism, cost and limit.** `physics.md` puts it plainly: matter can't follow, and a kilogram would cost 9 × 10^16 joules to send, so bodies are built on arrival. A landing costs about a year of a Sol worker's wages, paid by the order. The limits are hard. Landing is a courtesy, never a right: the host decides, and can refuse. The body is new and must be learned, which takes weeks. And the body can't go home. Atoms never cross. A Landed who finishes her work stays on that world, in that body, for the rest of its life.
+**Mechanism, cost and limit.** All of it is `physics.md`: "the past is in flight, and the fast can catch it", and the fast channel at 100,000 times light speed. Catching a beam needs glass in the beam's path, which in practice means the beam's own target relay, or one behind it on the same line where the spill still flies. Catching the past needs a relay at the right distance and direction. Those are the hard limits.
+- **The light passes once.** An event's light passes each relay once. Miss the day and you need a relay farther out, where the picture is dimmer.
+- **No relay, no catch.** Light aimed at a star with no glass near its line can only be caught by a **long catch**: a catcher riding a near-light seed ship for years to put glass in its path.
+- **Coarse.** Old light never shows a face. It shows where things went, never who chose to send them.
+- **Glass costs.** Under the catch rule a lessee must sell glass time at the toll price. The toll on an hour of a relay's glass is a year of a Sol worker's wages.
 
-**Best feat.** *As a 2026 human would see it:* in 2451 a team of Landed stole four million people in a box and carried them across a solar system. *What happened:* at a Broker relay with no Broker hands within 900 light years, a team landed at a neutral people's world in the same star system, the Corners, flew a Corner ore tug eleven light-minutes out to the relay, cut the storage crystal that held four million paused human copies out of its frame, and hauled it back to the Corners' machines over forty days. The Corners woke them. The Landed called it **the Carry**. Boarders still say ninety million in a night beats four million in forty days. The Landed answer that none of the four million could ever be paused by that relay again.
+**Best feat.** *As a 2026 human would see it:* a woman watched a crime that happened forty years earlier, from forty light years away, and had the man arrested the same week. *What happened:* in 2809 a Sol shipping magnate fired 1,200 stolen copies by plain laser at an unclaimed star sixty light years out, where his outlaw host had a small converter and a big collector waiting. The theft was perfect for forty years. Then catcher Rukmini Shah, of the Forty, found a forty-year-old power spike in a Mars clinic's records. She stood at a Sol relay forty light years out on the day that clinic's light came in, watched its great laser turn on its mount and fire, and read the aim from the turn. The magnate was arrested that week. The copies were still twenty years from arrival. Twenty years later, the day the beam came in, Shah was standing at the outlaw host's glass, sixty light years from Sol and five hours away by the fast channel, with a walker behind her. The catchers call it **the Long Shot**.
 
-**Why a person.** Why not ask the host to build you a robot? Because the host would own the robot and everything it sees. A robot body is host property under every law on the network. A grown body for a registered guest falls under the Guest Law: the host may not edit it, keep it or stop it from leaving, and must let it walk where a guest may walk. (The planting rule `redteam.md` proposes for seed ships, hole 11, would put the same idea into the charter: some acts need a person there in a body.) And a body grown from your own genome is the one instrument you can check against yourself. You know your own hand. In the first hour after landing every Landed runs the same long self-test, because a host that tampers with a body leaves differences only its owner can feel.
+**Why a person.** The **standing rule**. In the 2580s the Brokers brought the bench pictures of Lagrange Hall burning, taken from Archer's old light, and the bench refused them: pictures from a party's own relay carry no seal, and pictures can be faked. The bench then ruled, in the 2590s, that old light or a caught beam counts only if a registered person, of a people not in the case, stood at the glass when the light came in and sealed the raw catch with her own key. A program at a relay is cargo; the lessee can open and edit it, so its seal proves only what the lessee let it see. A person can't be touched by her host, and her key can't be copied. Above that, a catch is a race against moving light, and the hard part is judgement: which relay, which day, and which way to look.
 
-**Origin.** Tick H8, the first landing (Rahul Menon, 2216), and tick H9, the Collateral War. During the war the Brokers seized 600 million human copies on their machines and not one of the 200 million humans in bodies abroad, because a body can't be paused from 900 light years away. The lesson was obvious to some: *never let your people be data on someone else's machine.* The order was sworn at a Guest-run world in 2463. Real analogues: the "wintering partners" of the North West Company and the factors of the old trading companies, who lived for life at posts their employers would never see.
+**Origin.**
+- The lodges say their craft began in February 2033, when Tomás Ferreira timed a sync burst that his director wanted thrown away. That was the first time a human caught something on purpose.
+- In the 2390s a Sol collector, Yusra Haddad, proved the Broker tapes fake by catching their supposed source herself: a 1930s radio carrier, timed at a relay, which didn't match the Brokers' "restoration".
+- The bench's refusal of the Archer pictures (2580s) and the standing rule (2590s) made a person at the glass the only way to make the past count.
+- The first lodge was sworn at Alpha Centauri in 2603.
+
+Real analogues: maritime salvage law, which gives whoever recovers a ship's cargo a claim on it; and the neutral observers of real treaties, whose word counts because they have no side.
 
 **The making.**
-1. Choose. Applicants are adults, mostly in their thirties, who have already lived on two clocks or abroad.
-2. The body school. Two years at Sol learning to learn a body: balance in changed gravity, eyes under other suns, the self-test by heart. Most of it is played as physical challenges in odd gravity and light.
-3. The farewell. Before the first landing, the applicant and her original agree that the one who lands will never come home. This is the oath, and it's done at a dinner, not a ceremony.
-4. The landing. She wakes in the vat room of a host world in a body three weeks old and walks out.
-5. The first year. She serves under an older Landed on the same world and earns the cape, cut from that world's cloth.
+1. **The lag.** A candidate works ten years in astronomy, navigation or forensics, and builds a shelter record.
+2. **The lodge.** She applies to one of the seven lodges and spends three years learning light: speeds, spreads, catch windows, and how to read a forty-year-old flash.
+3. **The first catch.** She is sent to a relay and given a day. She must catch an event from Sol's past that her teachers have chosen and not told her about, then say what it was.
+4. **The giving up.** She renounces her side. From now on she may never catch for a case her own people are in.
+5. **The ring.** Her key, cut from her own photon states and registered with the bench.
 
-**The price.** You will never go home. The Landed self lives and grows old on her host world. Her original goes on at Sol, and the two talk over the fast channel, with a lag of days, for as long as both live. The Landed give up the thing nearly everyone on the network takes for granted: being able to move on.
+**The price.** No side. A catcher can never catch for her own people, so Sol's catchers spend their careers on other peoples' cases and watch Sol's own fights from outside. And she gives up the right not to know: once you have watched the past, you know what people did, including people you love.
 
-**The code.** *One body, one place, one life.* Once landed, a Landed is never copied again, never walled home as data, never sent on to another world. She lives where she landed.
+**The code.** *What you catch, you show.* A catcher shows the whole catch, to every party with a right to it, whoever it hurts. She chooses her cases freely. Not even the bench can order a catcher to catch.
 
-**The fallen order.** In 2479 Ruth Agbaje, a Landed at a Guest-run world, faced a riot at the landing port she guarded. She sent her own copy, already on file with the hosts, back through the vats thirty-nine times and walked out forty of herself. The port held. The Guests, who had watched forty identical humans walk out of vats in one afternoon, suspended human landings on their worlds for ninety years, and 200 million humans abroad paid for it. The thirty-nine are still there: **the Many**, a family of Agbajes who say the oath was always a matter of taste. They take contracts. Their rule is the opposite of the order's: a body is a tool, and you can always grow another.
+**The fallen order.** In 2744 Odile Varga, of the Hundred, sealed a catch at a Guest relay that showed a Sol shipyard building a relay-killer. It won the Brokers a lease case. Forty years later a young catcher checked the light's direction against the stars and found it off by a hair: it had come from two light-hours away, not a hundred light years. Varga had stood at the glass while a Broker Voice lit a staged scene from a ship nearby. It was the worst crime a catcher can commit, because it made a lie into sealed truth. Varga fled by plain light. Her followers are **the Lamplighters**, who sell staged light to anyone who needs the past to say something. Every catch since has been checked for parallax, and catchers call the check "the Varga".
 
-**Inner sides.** The order's doctrine splits over one word.
-- The Stayers read the oath strictly: no copy of you leaves your world, not even a memory.
-- The Letter-writers send long recorded letters home, which the Stayers say is being copied in slow motion.
-Fans also pick chapters by the colour of their host's sun: the **Reds** of the Guest-run worlds around dim red stars, the **Golds** around sun-like stars, and the few **Whites** around hot young ones. Each chapter cuts its cape from its own world's cloth.
+**Inner sides.** Seven lodges, named by how far back their home seat sees Sol, so fans say "I'm a Forty" the way others name a team. The **Four** sit at Centauri and catch the recent past. The **Forty** hunt beams in Sol's catchment. The **Hundred** do long catches on seed ships. The **Deep** work foreign relays, from Archer to Twins, where the oldest light of Sol arrives. The lodges also split by craft: **Runners** hunt beams; **Watchers** catch the past. Every catcher swears she's both.
 
-**The counter.** A host that says no. Distance: a relay with no neutral world in its system is out of reach. Age: the Landed die, and they don't come back. A tampered body that passes the self-test. And the Many, who will always have more bodies than you.
+**The counter.** The Lamplighters and their staged light. Lessees who refuse glass time and pay the fine. A fugitive who aims at a star with no glass anywhere near the line. Padding: plain light sent everywhere at once, so the real beam hides among decoys. Outages: for five centuries, every time the Brokers hired a neutral catcher to stand where the light of Lagrange Hall was passing, the relay had a fault that day. The Brokers list the **Lagrange outages** in every grievance. And the walkers' joke: a catcher can tell you everything that happened in a room, and still can't get in.
 
-**Why rivals don't copy, buy or ban them.** Most peoples can't imagine paying the price. The Guests have barely had bodies for a million years and the Brokers live almost entirely as copies; to both, a one-way mortal life is madness. The Brokers tried landings in Sol's catchment in the 2470s, and Sol refused to grow the bodies. The Guests banned human landings after the Many, and lifted the ban because their worlds missed human labour and money. Nobody can buy a Landed and move her. Only the Many can be hired.
+**Why rivals don't copy, buy or ban them.** Every people may raise catchers, and most have. Buying one is impossible by design: a catcher with a side doesn't count at the bench, so the lodges strike any catcher who takes a party's money for a case. The Brokers tried to ban the standing rule twice and lost; they'd lose more than anyone, since the rule is the only thing that makes Archer's glass worth listening to. Lessees hate selling glass time, and pay the toll fines rather than look complicit.
 
 **The arrival moment.**
 
-> The vat room on the Corners' world was cool and white and smelled of nothing.
+> The relay's glass room was a model, of course: a black floor that curved away for a thousand kilometres, and above it every star.
 >
-> She came out barefoot. The body was three weeks old. She stood with her weight on both heels and waited while the floor stopped tilting.
+> The lessee's clerk had built the catcher a chair. She didn't sit in it.
 >
-> The Corner attendant held out a cloth, grey-blue, the colour of their sky. She took it, folded it once, and fastened it at the shoulder.
+> She walked to the middle of the glass, raised her ring and looked through it, not at the stars but back over her shoulder, toward the Sun.
 >
-> Then she lifted her hand and looked at it for a long time: the knuckles, the nails, the faint scar across the thumb that the genome remembered and the vat had dutifully grown.
+> "It comes in at nine," she said. "Forty-one years ago tonight, a ship left Mars without lights."
 >
-> "It's mine," she said.
+> The clerk checked his own clock. It was eight fifty-eight.
 >
-> The attendant let out a long breath. Every Corner in the room had heard the stories about the Many.
+> He found he was holding his breath, as if the light might hear him.
 
-**Play.** Learn a new body: balance, sight, strength, every landing different. Run the self-test and find the tampering. Walk an alien city as a guest, with rights you have to know. Put your hands on real machines. Fly short hops across a system by local craft. Build a life: the Landed have neighbours, shops and grudges. Talk to your original over a lag of days and hear him grow older at a different rate. Combat is rare; physical problem-solving is constant.
+**Play.** Reconstruct a beam's send from scraps: a clinic's power bill, a laser flash in old light, a smuggler's routes. Plot the intercept on a map of relays and light cones, then race the fast channel to get there first. Stand at the glass and catch: a timed, physical reading of the past, frame by frame, where you choose where to look. Check for parallax and spot staged light. Meet a fugitive as she wakes, and decide what to tell her. Photograph the past and lay it over the present. In a story, the catcher is the one who already knows what happened, and has to prove it.
 
-**A famous member.** Halima Oduya landed on the Corners' world in 2451 as the youngest of the team that made the Carry, and never left. She spent sixty years there running a small repair yard for Corner ore tugs, learned their language well enough to be rude in it, and refused, when she was dying, the hosts' offer to copy her into a fresh body. The Corners asked why, and she said that somebody from Sol ought to have grown old here, so that the Corners would know what a human was.
+**A day in the life.** On a Tuesday a Forty catcher takes a seed-ship lawsuit: two peoples both claim a new relay, and the charter gives it to whoever had a person there in a body at first light. She walls to a neutral relay nineteen light years from the new star, stands at the glass as that first light comes in, sealed, and watches whose shuttle was docked when the relay lit. By supper she has given the relay to the people nobody expected.
+
+**In every era of `history.md`.**
+
+| Era | Where the catchers are |
+|---|---|
+| The network's founding (T1 to T3) | The machines' surveys catch old light of every world, unsealed. No one stands at the glass. |
+| The Guests and Brokers | The Long Ear catches the primer in secret (B3) and hears other wards (B4). Guest catchers, later the Deep's teachers, appear after the Guest Law. |
+| Earth, 2026 to 2040 | Tomás Ferreira's sync burst: the lodges' first catch. |
+| 2040 to 2155 | Earth catches its own welcome. From the 2140s the Lightsend opens the plain-light road. |
+| 2155 to 2380 | Archer catches human radio carriers in the 2330s; the Brokers sell "restored" tapes. |
+| 2380 to 2600 | Yusra Haddad proves the tapes fake (2390s). Archer sees Lagrange Hall burn (2578). The bench refuses the pictures and writes the standing rule (2590s). |
+| 2600 to 2850 | The first lodge (2603). The plain-light road fills with smugglers and the catchers hunt it. Varga's staged catch (2744) and the Lamplighters. |
+| 2850 to 3100 | First-light claims, the Long Shot (2849 to 2869), and the Lightsend arrivals, caught at Twins by the Deep from the 3070s. |
+
+**The first hour of playing one.** You're Amaru Quispe-Lund (no relation to the traitor, and you're tired of being asked), a Forty catcher. The game opens at a Mars clinic in 3100 where a girl's copy was fired by laser thirty years ago, and her mother has only just found out. You read the clinic's records and find the flash. You stand at a relay forty light years out and catch the clinic's laser coming on, live, the way it was forty years ago: a pinprick you must hold in the ring as Mars turns. You work out the beam's line on a map of light cones. A Lamplighter has staged a false flash beside the real one, and you catch the fake by its parallax. You race the fast channel to the target star's glass and stand there as the beam arrives. The girl wakes, nine years old, thirty years late, and you are the first person she sees.
+
+**A famous member.** Yetunde Bakare was the Four's first sworn catcher, at Centauri in 2603. Her first case was a ferry collision at Sol four years earlier: two pilots, each blaming the other. One was her father. The light came in on a Tuesday, and it showed his ferry turning into the other. She showed it to both sides, as the code says, and then flew home to tell him to his face before the ruling did. Asked later why she hadn't recused herself, she said she had: she wasn't catching for anyone. Then she said a person is someone who can look at what happened and still say it out loud.
 
 ---
 
-## 3. The Ears (alien)
+## 3. The Voices (alien)
 
-**Pitch.** Broker listeners who turn their backs on a conversation so that what they hear counts as overheard, and whose hearing makes a promise binding across 3,000 light years.
+**Pitch.** Broker agents who can speak in any voice in the galaxy, and decide what everyone else overhears.
 
-**How many.** About 70,000 licensed Ears across the Brokers' reach, capped by the Ear Houses. About 300 sit at the Archer relay, the closest to Sol.
+**How many.** About 12,000 sworn Voices across the Brokers' reach, trained in five Voice houses. About 400 work Sol's side of the network.
 
-**Silhouette.** A slender Broker stands with its back to you, both fringed ear-fans spread wide like a lifted hood, the thin membranes along its arms half open, a single copper ring on one forearm. Colours: dusk violet and bone, with copper fringes. Signature object: **the copper ring**, which an Ear strikes once with a fingernail when it has heard a promise. The note it makes is the Broker sound for "binding".
+**Silhouette.** A slender, long-throated Broker with its ear-fans swept flat back like a diving hawk's wings, the membranes of both arms spread wide into a violet cloak, a silver band glowing at its throat, mouth open mid-word. Colours: dusk violet, silver and copper. Signature object: **the band**, which a sworn Voice wears to say "this throat performs". Ears spread their fans wide to listen; Voices fold them flat to speak. Humans learn to read a Broker room by its fans.
 
-Humans meet Ears as copies in envoy rooms, rendered in their old bodies. They always stand facing away.
+**What they can do.** Every Broker can copy any sound it hears. A Voice can copy any *signal*: a human's voice and a Guest's, the cadence of someone's typing, the carrier drift of a relay, the rhythm of a people's traffic, the style of a government's mail. And a Voice knows when to be overheard, by whom. In Broker law, what you overhear is true and what you're told is a performance. A Voice performs things to be overheard.
 
-**What they can do.** Two things, and humans keep mixing them up. First, an Ear is a witness. Broker law, from tick B2, says nothing said directly to you counts until a third party has overheard it. An Ear is that third party. Second, an Ear listens to traffic. At a relay, an Ear hears the rhythm of everything that passes: who talks to whom, how often, how much. It can't read a quantum-keyed message (`physics.md`, Part 8: "a relay can choose who talks, but never what they say"), but it can count, and Ears count better than anyone.
+They negotiate, collect, spy and stop wars. A Voice can make a market overhear a bank failing and make it fail. It can make a lessee's clerk overhear his own director ordering a door unlocked. It can shape a whole relay's padding until the Ears across the hall count a war that isn't coming.
 
-**Mechanism, cost and limit.** Counting is real traffic analysis, the same craft that cracked wartime radio networks without reading a word. Brokers are born to it: they descend from flock animals that lived by overhearing other species' alarm calls. The limit is that counting tells you shape, never content. Padding beats it: if everyone sends the same amount every day, there's nothing to count. And an Ear's word only binds if the Ear is liable for it, so an Ear who mis-reports loses its licence, and its house pays.
+**Mechanism, cost and limit.** Broker throats evolved to copy other species' alarm calls; Voices train sixty years to extend that to everything classical, with tools that let a copy's modelled throat drive any signal. The hard limit is `physics.md`, Part 8: a Voice can copy any classical signal and no quantum state. It can't forge a seal, a key, a ring or a recall token. That's why the whole network seals what matters: because of the Voices. Other limits: catchers' light, which comes from the past and can't be performed (only staged, and parallax catches that); padding, which leaves nothing to shape; and listeners who don't believe what they overhear, such as humans, who mostly believe what they're told. The Voices had to learn humans.
 
-**Best feat.** *As a 2026 human would see it:* a Broker clerk hundreds of light years away named the day and hour of three human attacks, and never read a single human message. *What happened:* each of Varma's first three raids in the 2420s and 2430s was preceded by a burst of quantum-keyed coordination traffic through Broker-held relays on the way. The Ear on shift counted the burst, matched it to earlier ones, and warned the target. It was right three times. That's why Sol learned to pad.
+**Best feat.** *As a 2026 human would see it:* an alien ended a fifty-year war in one conversation between two people who never met. *What happened:* in 2459, with Sol and the Old Houses refusing to talk, the Voice humans call **Hush** staged a single conversation in a corridor of the Old Knot, in the voices of Sol's chief negotiator and the Old Houses' senior lender, each saying privately what it would accept. Each side overheard the other's "private" words and believed them, because they were overheard. Both moved. When the deal was drafted, Hush told the bench it had performed both voices, so that the peace would rest on what each side then said aloud. The Peace of the Knot was signed two years later. The Brokers call it the most honest lie ever told.
 
-**Why a person.** A recorder can't be held to account, and a recording can be copied and edited. Broker law wants a witness that can be fined, struck off and asked again. It also wants a witness that exists once. An Ear's licence binds to one continuous mind. If an Ear is ever copied, both copies lose the licence, because two Ears who heard the same thing and then drifted apart might disagree, and a promise can't have two meanings. In a galaxy full of copies, the Ears are the Brokers' insistence that hearing belongs to someone.
+**Why a person.** Broker law binds speech only to a liable person. A Voice is licensed to speak in any voice without being guilty of impersonation, the way a herald once carried another's words safely, and that licence is personal: a Voice who performs a crime answers for it, and its house pays. Machines can copy a sound but can't be held to account, and Broker ears, bred to catch fake alarm calls, hear a machine's tells. The Broker tapes were machine work. A Voice also does the thing no machine can: it listens to its listener while it speaks, and changes course in the middle of a word.
 
-**Origin.** Ticks B1 and B2. The clan "ears" of the seasonal credit trade, then the listening guilds that became credit houses, then the law of the overheard promise. Real analogues: the notaries of civil-law countries, whose numbers are capped by the state, and the local correspondents of the Mercantile Agency of 1841, who reported on merchants' credit.
+**Origin.** Tick B1. When the winds failed and the clans defaulted, the survivors were those whose ears overheard who was short. The first counter-move was false talk spoken on purpose to be overheard. Clans paid their best mimics to do it. Those speakers became the Voices: guilds in B2, the underground houses' protectors in B3, the Long Ear's keepers of its secret in B4. When the Long Ear sent an envoy to Earth in 2051, it sent a Voice. Real analogues: heralds, whose persons were protected so they could carry an enemy's words; and the deception units of the Second World War, which staged radio traffic for armies that didn't exist.
 
-**The making.** A Broker adult apprentices to an Ear House for about forty years. It learns to listen with its back turned, to copy any voice exactly, to count traffic by ear, and to repeat a heard promise word for word years later. It ends with a single test: it is placed with its back to two strangers who make an agreement in a language it barely knows, and a year later must repeat the agreement exactly before the house. Then it receives the ring.
+**The making.** A Broker adult apprentices to a Voice house for about sixty years. It learns every voice of one people first, then every signal of one relay. Its test: it must make a house master overhear something false and act on it, without the master ever learning who spoke. Then it receives the band.
 
-**The price.** An Ear can never be copied, in a people that lives by being copied. It can't travel as other Brokers do, sending a copy and keeping the original running at home. It goes as one, or it doesn't go. Most Ears live their whole lives at one relay.
+**The price.** A Voice never speaks in its own voice. In court, at home, to its own children, it performs: a house voice, a borrowed voice, a style. Brokers find this noble. Humans find it lonely. Old Voices say they've forgotten what they sound like.
 
-**The code.** *Heard once, told once.* An Ear repeats what it heard only to the court or house that has the right to ask, once, exactly as it heard it, and to no one else.
+**The code.** *Never in your own voice.* A Voice performs, openly, and never pretends not to. A Voice who speaks sincerely, as itself, has broken the theatre every Broker relies on: it has asked to be believed because of who it is.
 
-**The traitor.** Ting. It was trained as an Ear of the Long Ear house before it was sent to Qinghai as an envoy in 2051. For sixty years it overheard the Drolma family, and in 2112 it told the people it had overheard the Brokers' own secret history and the true grammar of the Ward clause. To Broker law, those were things heard and told to the wrong party: the worst thing an Ear can do. Ting still runs at Ceres under the Guest Law's protection. The Ear Houses struck its name from every roll, and every Ear knows it. If `redteam.md`'s fix for hole 4 is adopted, Ting's 2291 testimony that it heard nothing was an Ear's answer: it repeated exactly what it heard, which was silence.
+**The traitor.** Ting. The Long Ear trained it as a Voice and sent it to Qinghai in 2051. For sixty years it listened to the Drolma family when they thought nobody was performing for anyone. In 2112 it spoke to Pema Drolma in its own voice and told her the Brokers' secret history and the true grammar of the Ward clause. To the Voices that is the worst thing a Voice can do. "A Ting" means an honest traitor at Sol. In the Voice houses it means something closer to a naked man. Ting still runs at Ceres under the Guest Law, and every Voice knows its voice, because Ting is the only Voice anyone has ever heard.
 
 **Inner sides.**
-- Old House Ears are notaries for the lenders. They witness loans, leases and debts. Respectable and dull.
-- Ear House Ears sell what they count. These are the ones humans call spies.
-- Long Ears serve the Broker state in its vaults and old listening posts. Nobody outside knows what they hear.
-Young Brokers argue about which is the true calling the way young humans argue about schools.
+- **Old House Voices** negotiate for the lenders: respectable, slow and expensive.
+- **Ear House Voices** stage leaks for sale. These are the ones humans call liars.
+- **Long Voices** serve the Broker state. Nobody outside knows their work, which is the point.
 
-**The counter.** Padding. And the trick Sunil Varma found in 2440: since a Broker believes what it overhears, a human can stage a conversation for an Ear to overhear. It works once per Ear. Ears remember.
+Young Brokers argue which is the true calling. Humans argue whether Ting was the best of them or the worst.
 
-**How humans misread them.** Humans see a silent alien with its back turned and assume a spy, or contempt. Turning your back is how a Broker says, "I'm not taking part; I'm only here so this counts." Most of what Ears do is notary work. The spying is the sideline that made them famous.
+**The counter.** Seals. Padding. Catchers, who watch what happened instead of listening to what was said. Walkers, who see a host's model and don't care what it sounds like. And a human who simply doesn't believe what she overhears.
 
-**Why rivals don't copy, buy or ban them.** Sol copied them: the Counters are the human answer (below). The Guests banned Ears from their relays after the debt sale, then had to let them back, because no Broker would sign a contract without one. Buying an Ear is the one bribe Broker law punishes with the house paying, so houses police their own.
+**How humans misread them.** Humans see a liar with a borrowed voice and assume contempt. To a Broker, a Voice is the most honest person in the room, because it is the only one openly performing, and what you overhear from a Voice is a gift you may take or leave. To Brokers, humans are the liars: they speak sincerely, to your face, and expect to be believed.
+
+**Why rivals don't copy, buy or ban them.** No other people has the throat. Humans tried AI voice-copying in the Collateral War and Broker ears heard every machine. The Guests banned Voices from their relays after the debt sale, then let them back, because no Broker would deal without one. Buying a Voice is the one bribe Broker law makes its house pay for, so the houses police their own. Everyone seals instead.
 
 **The arrival moment.**
 
-> The envoy room in Reykjavík was built to look like a Broker counting hall: tall, dim, violet. The Sol delegation filed in and sat.
+> The envoy room in Reykjavík was built to look like a Broker counting hall: tall, dim, violet.
 >
-> The Ear came in last and walked past the table without looking at anyone. It stopped by the far wall and turned its back on all of them. Its ear-fans opened, slowly, until they nearly touched the walls.
+> The Voice came in last. Its fans were folded flat. It didn't sit.
 >
-> The junior delegate leaned over. "Is it angry?"
+> It opened its arms, and the membranes spread like a cloak, and the band at its throat lit silver.
 >
-> "It's being polite," said her boss. "Now be careful. Everything you say from here counts."
+> "Good morning," it said, in the voice of the Sol delegation's own chair, down to the cough she'd had all week.
 >
-> Somebody laughed nervously. The left fan twitched toward the sound.
+> The chair went white. Her deputy laughed, then stopped.
 >
-> Then the copper ring, struck once, rang the whole room quiet.
+> "Now you know I can," the Voice said, in its house voice, which was nobody's. "Let's both behave as if I won't."
 
-**Play.** Listen to a room without looking at it. Hear the shape of a war in traffic. Copy any voice. Repeat a promise exactly years later. Choose whom to sell a count to. The player can face an Ear, fool one, or, in a Broker-side chapter, be one.
+**Play.** In a Broker-side chapter you are a Voice. Listen to a target until you have her voice. Choose who overhears what, and when. Shape a relay's padding into a rhythm an Ear will count. Talk a host's keeper into unlocking a door in his director's voice. Lie in the open and win. In human chapters the player faces Voices: spot the cough that was copied, seal the line, trust the light.
 
-**A famous member.** Ting, before it was anything else, was an Ear on its first posting, and an Ear's habit is to listen hardest to what isn't said to it. In 2053, in Xining, the power cut out while Gesang Drolma was reading it a children's story, and she lit a lamp and kept reading in the dark, though there was no one in the room to perform for. Ting told Pema Drolma sixty years later that this was when it decided humans were overhearable: that what they did when no one was watching was the same as what they said.
+**A day in the life.** On a Tuesday an Old House Voice at Archer performs, in sequence, a nervous Sol lender, a Guest registrar and a Broker auditor, so that the right three clerks overhear the right three worries and a bad loan is quietly called before it fails. At home it plays its children's guessing game, in which you must tell what someone meant from what they didn't say. It wins in someone else's voice.
+
+**In every era of `history.md`.**
+
+| Era | Where the Voices are |
+|---|---|
+| The network (T1 to T3) and the Guests (G1 to G5) | Not yet: the Brokers haven't joined. Guests meet them first as creditors' agents after the burning year. |
+| The Brokers, B1 | Born: clan speakers paid to be overheard. |
+| B2 to B5 | Guilds, then the underground houses' protectors, then the Long Ear's keepers. Voices buy the Guests' debt in other peoples' voices. |
+| Earth, 2026 to 2040 | Unheard: the Archer relay's test pulses and the primer are machine work. |
+| 2040 to 2110 | Ting arrives (2051). A Voice performs the "cultural primer" sold in 2061. Voices advise the Commission's "safety reviews" (2098). |
+| 2110 to 2200 | Ting speaks in its own voice (2112). Voices and Ears among Lagrange Hall's forty envoys perform for the Council until the Hall burns. |
+| 2200 to 2461 | Voices sell the Broker tapes and shape the Collateral War's traffic. Ting teaches Sol's first walkers to stage a conversation. Hush stages the peace (2459). |
+| 2461 to 2850 | Voices staff every Broker deal with Sol. A Voice lights Varga's staged scene (2744). |
+| 2850 to 3100 | A Voice beams the grammar point to the Lyrans, years before 3100, in Sol's own primer voice. |
+
+**The first hour of playing one.** A Broker-side chapter, set in 2440. You are a young Ear House Voice at a Broker relay, the day after the counting clerk warned your house of a fourth raid. Your job: make the human raiders overhear that the relay's pause store has been moved. You spend the first minutes listening to intercepted chatter until you have the voices of two Sol engineers. You shape a stretch of the relay's padding so the humans' own analysts will count a reaction. You stage the conversation in a corridor of the guest house where a Sol tourist is staying. You watch the tourist's face, which has no fans to read, and adjust mid-word. It works. Then you overhear the tourist talking to himself, alone, and realise he was performing for you. The chapter ends with you at the counting desk at dawn, as the first leave requests start.
+
+**A famous member.** Hush, who ended the Collateral War. In 2470, asked by a Sol historian why it had confessed to the bench when nobody would ever have known, it answered in the historian's own voice, then in its own house voice, which is nobody's. It said that people are for hearing what others need before they can say it, and for letting them say it anyway.
 
 ---
 
-## 4. The Counters (quiet icon)
+## Background icons
 
-**Pitch.** Sol's own listeners, who sit for decades inside other peoples' relays as guests, count every message that passes, and swear never to read one.
+**The Ears.** Broker listeners who stand with their backs turned so a promise counts, and who count traffic at relays without reading a word. About 70,000 across the Brokers' reach. Ears are the Voices' quiet twins: one hears, the other speaks, and every Broker deal has both. In 2412 an Ear at Archer counted Sol's recall; in the 2420s and 2430s Ears counted three raids. They're dull, honest and everywhere.
 
-**How many.** About 1,100. 290 sit in foreign relays; the rest work the Mirror desk at Sol or train.
-
-**Silhouette.** In every host's model, a Counter arrives already seated in a tall-backed white chair facing the wall, head tilted, a single silver earpiece in one ear, two fingers tapping a rhythm on one knee. Colours: ink blue and silver against the white chair. Signature object: **the chair**. Counters register as seated, so every host has to build the chair, the way every host has to build a boarder's door. Fans call them "the ones in the chair".
-
-**What they can do.** Count. A Counter hears the traffic through a relay as clicks, the way the Hamburg postdoc heard photon arrivals in 2033, and learns its rhythm over years until a change of one message a week stands out. From counts alone Counters know when a people is preparing for war, when a lease is about to be sold, when a government is lying about its trade.
-
-**Mechanism, cost and limit.** The charter's first rule is "carry every word", at the same toll for every member. Since the founders' time lessees have cheated, so the charter lets every member people seat one **toll witness** in any relay that carries its traffic, to check the tolls are fair. The toll witness sees the traffic counts, because that is what tolls are charged on. Sol's Counters hold those seats. The limit is the quantum rule in `physics.md`, Part 8: a keyed message can't be read without leaving a mark. A Counter who tries to read is caught at once, and Sol loses the seat. And a Counter only hears what passes through the relay she sits in. Hidden light goes through everything, so a beam aimed straight from one relay to a world's cavities, past every other relay, is never counted by anyone (`redteam.md`, hole 12).
-
-**Best feat.** *As a 2026 human would see it:* a woman sitting in a chair 410 light years away foresaw a hostage seizure three weeks before it happened. *What happened:* in 2412, Chen Weilan, Sol's witness at Archer, counted Ear Houses' traffic to the Old Houses that held Sol debt rising threefold, and the Brokers' traffic to their own human hosting relays doubling. She told Sol the Brokers were getting ready to seize something on their machines. Sol had already begun a quiet recall of its people, and the Ears counted that too, so the Old Houses moved first. Three weeks later, 600 million copies were paused.
-
-**Why a person.** The charter grants the toll seat to "a member's witness", and the bench reads that, as it reads everything since the Guest Law, as a registered person. A lessee can refuse any program and inspect any cargo. It must host a witness and must show it the counts. A counting program would be turned away at the door. A Counter, like a boarder, needs a shelter record, and a lived life to get it.
-
-**Origin.** Tick T1's charter rule "carry every word"; tick H9, the Collateral War, which taught Sol that counting won and lost battles. Sol's first trained Counters were taught by Ting at Ceres in the 2420s, which makes them Ear-trained humans. Real analogues: the traffic analysts of wartime signals intelligence, and election and customs observers seated under treaty.
-
-**The making.** Adults apply after a decade of work that taught them patterns: air-traffic control, music, freight scheduling. Training is three years at the Mirror desk, counting Sol's own traffic, then a test: the trainee is given a year of real counts from an old crisis, with dates removed, and has to say what happened. Then a seat opens, often only when an old Counter dies, and the new one goes abroad.
-
-**The price.** Decades in one chair inside a stranger's machine, often in a model of a room built by people who think you're a spy. You can't go home without giving up the seat, and the seat may not come back. And the hardest part: you know things you can't say, because you were never meant to read them.
-
-**The code.** *Count, never read.*
-
-**The traitor.** In 2781 Imre Sadykov, on the Mirror desk, read a quantum-keyed Lyran message for the Lyran Office. The seal's error rate jumped, as physics says it must, and the Lyrans saw it. They have padded their traffic to a flat rate ever since. Sadykov was dismissed and still lives at Sol. Counters treat his name as a warning, and the Lyrans treat it as proof.
-
-**Inner sides.** The **Clicks** count by ear, the old way, and say the rhythm lives in the body. The **Charts** count by eye on screens and call the Clicks romantics. Fans also rank seats: Archer is the most dangerous, because it sits under the Ears; Twins is the oldest friend; the Mirror desk is the one where Sol watches its own ward.
-
-**The counter.** Padding, which turns every rhythm into a flat line. Expulsion: a lessee can challenge a seat at the bench. And the Ears, who sit across the same traffic and count the Counters.
-
-**Why rivals don't copy, buy or ban them.** Every member has the same right to a seat; most use machines and get turned away, or don't bother. The Brokers have Ears, which is the same craft with a different law. Lessees have tried to ban toll witnesses and lost every time at the bench, because "carry every word" is the first rule of the charter.
-
-**The arrival moment.**
-
-> The host had built the chair. It always did.
->
-> It stood alone in a narrow room of Guest-style glass, its tall white back to the door, facing a blank wall. The relay's clerk led the new Counter in and stopped.
->
-> The Counter walked past him and sat. She put one silver earpiece in. For a minute nothing happened.
->
-> Then two fingers began to tap on her knee: three short, a pause, two long.
->
-> "That's our traffic," the clerk said, and heard his own voice go thin. "You're counting us."
->
-> "I'm counting the tolls," she said, without turning round. "You charge us for the second rhythm. The first one's yours. I'll forget it."
-
-**Play.** Listen and tap. Learn a relay's rhythm over in-game years and spot the beat that changed. Decide what to report and what to forget. Resist the urge to read. Pad your own traffic. Read an Ear across the room. In a heist story the Counter is the one who tells the boarders when.
-
-**A famous member.** Chen Weilan sat in Sol's chair at Archer for ninety years, broken only by the war, when the Brokers closed Archer to Sol and the seat closed with it. Once a year her report left out one pair of addresses, a Broker clerk at Archer and a woman in Pune, who had sent each other one short keyed message a day for sixty years. When the bench audited her in 2470 and asked why, she said it was a toll matter and the tolls were paid, and that a person is someone who knows which things she counted and doesn't need to know.
-
----
-
-## 5. The Roomwrights (quiet icon)
-
-**Pitch.** The people who build the room you wake up in after you've crossed the galaxy, and who decide when you're ready to be told where you are.
-
-**How many.** About 22,000 licensed at Sol. About 400 are masters of the **late room**: rooms for people who arrive long after they left, such as hostages, Lightsend arrivals and the woken.
-
-**Silhouette.** A figure in a grey-green work apron with many small pockets stands in a half-built room drawn in pale lines of light, holding a small card up at arm's length to check it against the wall. Colours: grey-green, chalk white, and the warm yellow of a lit window. Signature object: **the true date**, a small card every Roomwright hides somewhere in every room, showing the real date and place, for the guest to find when they're ready.
-
-**What they can do.** Rebuild, from records, the place and moment a traveller left, closely enough that waking there feels like waking at home. A master can build a room for one person from a hundred scraps or for ninety million at once. And they choose the moment of truth: the Guest Law says a guest is told the truth when it asks, or when a set time passes, and the Roomwright sets the time.
-
-**Mechanism, cost and limit.** An arrival room is a model on the host's machines, built from the traveller's memories as filed when they left and the host's records of the place. The cost is computing and labour. The limit, as the bible says: a room is only as good as its records. A guest who knows better finds the edges.
-
-**Best feat.** *As a 2026 human would see it:* one man put 90 million people in the same dream, and woke them all gently. *What happened:* in 2440 Nnamdi Eze built the room for Varma's mass waking: a model of 2412, in which each of 90 million paused copies woke in the place it had last been, all at once, on the host's own machines. In every one of the 90 million rooms he hid a true date. In the three nights before the official telling, eleven million people found theirs and came to the truth on their own.
-
-**Why a person.** The Guest Law, written after the Kept, requires every gentle arrival to be signed by a named person who answers for it. The Kept had been hidden for centuries inside machine-built rooms that told them they had just arrived. The Guests concluded that a room needs someone who can be blamed. Machines build most of the walls; a licensed Roomwright signs each room and is liable if it lies. Real analogue: an architect's stamp on drawings, which makes one named person answer if the building falls.
-
-**Origin.** Tick G4, the Guest Law's gentle arrival. Humans learned the trade from Guest Roomwrights at Twins after 2174, when the first human copies woke abroad; the Collateral War made late rooms a matter of war; tick H10 made arrival rooms Sol's own custom. Real analogues: licensed architects, and stage designers.
-
-**The making.** An adult apprentices for five years to a licensed Roomwright, starting with kitchens and bunks. The craft test is a "find room": the apprentice wakes in a room a master has built from their own records, with one deliberate error, and has three nights to find it. Then the apprentice builds a room for a real traveller under supervision, and signs it.
-
-**The price.** A Roomwright spends her working life looking at other people's homes, from records, and knows the exact shape of a stranger's kitchen better than her own. Master Roomwrights say the price is that they can never wake anywhere without checking the corners.
-
-**The code.** *Leave the true date in every room.*
-
-**The traitor.** After the Peace of the Knot, Sol had to host 30 billion evicted Guests. In the 2470s the firm of Hester Lindqvist built them rooms that told them they were still on their old relays, and set the telling for twenty years, to delay their claims for hosting rights and votes. The rooms had no true date. It came out in 2490 and is known as **the Long Night**. "A Lindqvist" means a room with no way out, and the Settled Guests' demand for citizenship in 3100 still cites it.
-
-**Inner sides.** Three schools argue over when to tell.
-- The Lagos school builds the warmest, most detailed rooms, and favours the full three nights.
-- The Guest school builds strictly from records and tells at the first question.
-- The Plain school builds bare rooms and tells at once, and says the other two are flattering themselves.
-
-**The counter.** A guest who knows better, like Leonor Sá. Bad records. A host that refuses a licensed Roomwright. And boarders, who spend their whole training learning to find what a Roomwright got wrong.
-
-**Why rivals don't copy, buy or ban them.** Everyone has them: the Guest Law requires them on every host. Sol's are known for warmth, and Sol's travel firms sell that. Hosts can buy cheap Roomwrights, and the Long Night showed what that costs.
-
-**The arrival moment.**
-
-> She came into the half-built room through the wall, because the wall wasn't there yet.
->
-> It was a kitchen in Lagos: a gas ring, a yellow window, a radio on the shelf playing a football match from a Saturday in 2421. The traveller who'd left from here would wake in four hours.
->
-> She walked round it once, slowly. She opened the bread bin. She turned the radio up, then down. She stood at the window and frowned at the light.
->
-> "Too gold," she said. "In March it's whiter."
->
-> The machines fixed it.
->
-> Then she took a small card from her apron, looked at it, and slipped it under the radio, where a curious person would look first.
-
-**Play.** Build rooms from scraps of record: photos, memories, old maps. Find the errors in someone else's room. Decide when to tell. Talk a frightened arrival through the truth. In a mystery story, a Roomwright is a detective of the ordinary: she knows what a real kitchen looks like, so she sees what's wrong in a fake one.
-
-**A famous member.** Nnamdi Eze built the 2440 waking room and slept for two days after. Asked by a war inquiry why he'd hidden 90 million true dates when the plan said to tell everyone together on the fourth morning, he said that he had been told the date once himself, by someone else, on a schedule, and had minded. People, he said, are for deciding when someone is ready, and for leaving them a way to decide it first.
+**The Roomwrights.** The licensed builders of arrival rooms, about 22,000 at Sol, many of them Settled Guests. The Guest Law requires a named, liable person to sign every gentle arrival. Walkers train in Roomwrights' find rooms, fight inside their work, and hire the best of them to read a host before a walk. The scandal of the trade is **the Long Night**: in the 2470s the firm of Hester Lindqvist built rooms for evicted Guests at Sol that told them they were still on their old relays, to delay their claims. A walker broke it open in 2490.
 
 ---
 
 ## The class tests
 
-The tests are from `process/ICONS.md`. P is a pass. F→P is a fail in the first draft, fixed in the text above.
+The tests are from `process/ICONS.md`. P is a pass. F→P is a fail in the first draft, fixed above.
 
-| Test | Boarders | Landed | Ears | Counters | Roomwrights |
-|---|---|---|---|---|---|
-| C1 Why a person | P: only a registered person gets the Guest Law's shield; a shelter record can't be forged, only lived | F→P (fix 1) | P: Broker law wants a liable witness that exists once | P: the charter seat goes to "a member's witness", read as a registered person | P: the Guest Law needs a named, liable signer since the Kept |
-| C2 Grown, not bolted on | P: Collateral War, Guest-built hosting systems | P: first landing 2216; the war's lesson | P: ticks B1 and B2 | P: the charter's toll rule; Ting's teaching | P: the Guest Law; the Kept; the Long Night |
-| C3 Silhouette | P: grey coat, white door, white card | P: sand suit, local cape, seed case, still stance | P: back turned, fans spread, copper ring | F→P (fix 2) | P: pocketed apron, half-built room, card held up |
-| C4 Rarity | P: 3,000-warrant cap; 20-year record; 1 in 30 accepted | P: host courtesy; a year's wages a landing; one-way | P: house cap of 70,000 across a trillion-strong people | P: 290 seats, one per relay that carries Sol's traffic | P: 22,000 licensed; 400 masters |
-| C5 Price | P: another you each time; paused selves | P: never go home | P: never copied, in a people of copies | P: decades in one chair, knowing what you can't say | F→P (fix 3) |
-| C6 Code and traitor | P: Quispe and the Takers | P: Agbaje and the Many | P: Ting | P: Sadykov | P: Lindqvist and the Long Night |
-| C7 Why doesn't everyone | P: useless unless your enemy holds people; capped; Takers | P: copy-peoples see a one-way life as madness; Sol refused Broker landings | P: Sol copied them as Counters | P: everyone has the right; machines get turned away | P: everyone has them; cheap ones lie |
-| C8 Counter | P: sandboxes, Ears, rooms with no seams, outlaw hosts | P: a host's no, distance, age, the Many | P: padding, staged talk | P: padding, expulsion, Ears | P: a guest who knows better |
-| C9 Clarke check | P: 90 million out of a computer; mechanism written | P: a city stolen in a box; mechanism written | P: an attack named without reading; traffic analysis | P: a seizure foreseen; counts | P: 90 million woken gently; model plus true dates |
-| C10 Play | P: test models, find seams, wake, legal duels, two-life talks | P: learn bodies, self-test, walk alien cities, hands on machines | P: listen, copy voices, count | P: tap rhythms, report or forget | P: build, find errors, choose when to tell |
-| C11 Poster | P: the coat lining is a team colour | P: chapters by sun colour, capes by world | P: three callings | F→P (fix 4) | P: the true-date card as a badge |
-| C12 Human | P: Ifeoma, who became a person by being let in | P: Halima Oduya, who grew old where she landed | P: Ting and the lamp | P: Chen Weilan, who chose not to look | P: Nnamdi Eze, who let people find the truth first |
+| Test | Seamwalkers | Catchers | Voices |
+|---|---|---|---|
+| C1 Why a person | P: only a registered person gets the wires; a shelter record can only be lived | P: the standing rule; a program at a relay is cargo the lessee can edit | P: Broker law binds speech to a liable person; Broker ears hear machines |
+| C2 Grown | P: the Guest Law, the lease duty, the Kept, the Collateral War | P: catching the past; the refused Archer pictures | P: tick B1's false talk; Broker throats |
+| C3 Silhouette | F→P (fix 1) | P: amber coat on black glass, ring raised, looking back | P: fans swept flat, violet cloak, silver band |
+| C4 Rarity | P: 2,400 keys; ten years' record; one in thirty taken | P: 2,500 rings; glass time costs a year's wages an hour | P: 12,000 in a people of trillions; sixty years' training |
+| C5 Price | P: one life, no backup, on a network of copies | F→P (fix 2) | P: never your own voice |
+| C6 Code and traitor | P: Quispe and the Takers | P: Varga and the Lamplighters | P: Ting |
+| C7 Why doesn't everyone | P: the Brokers' walkers were poor; a ban would ban the right to leave | P: anyone may raise them; a bought catcher doesn't count | P: no other people has the throat |
+| C8 Counter | P: no-seam hosts, the legal minimum, outlaw hosts, Takers, Voices | P: staged light, refused glass, padding, stars with no glass | P: seals, padding, catchers, disbelief |
+| C9 Clarke | P: 90 million out of a computer; wires written down | P: a forty-year-old crime watched; light cones written down | P: a war ended by a staged corridor; signals written down |
+| C10 Play | P: infiltrate, read seams, duel for time, rescue | P: reconstruct, plot intercepts, catch frame by frame, check parallax | P: listen, copy, stage, shape traffic |
+| C11 Poster | P: the frayed coat; key cords in three colours | P: "I'm a Forty"; the ring | P: the band; three callings |
+| C12 Human | P: Ifeoma, who wanted to let others out | P: Yetunde Bakare, who showed her father's crash | P: Hush, who confessed the perfect lie |
+| C13 Agency | P: their keys come from their own halls; they choose their walks | F→P (fix 3) | F→P (fix 4) |
+| C14 Apex | P: inside a host, nothing but another walker beats one | P: nobody hides on the light road or in the past from them | P: nobody moves a listener like a Voice |
+| C15 Always on | P: rescues, raids, heists, cases every week | F→P (fix 5) | P: every Broker deal, market and court, daily |
+| C16 Present everywhere | F→P (fix 6) | P: from Ferreira's burst to the Lightsend | P: from B1 to the Lyran supplement |
+| C17 Want to be one | P: the first hour above | P: the first hour above | P: the first hour above |
+| C18 Main character | P: own enemies (Takers, outlaw hosts), wars, mysteries | P: own enemies (Lamplighters, fugitives), cases | P: own house wars, the Ting question |
 
 **Fixes.**
 
-1. Landed, C1. The first draft said a body was needed "to see with your own eyes", which a host-built robot does too. Fixed: a robot is host property, a grown guest body is under the Guest Law, and only its owner can feel tampering. It's still the weakest C1 of the five. If a player asks why a guest can't demand a robot, the answer is that the Guest Law protects guests, not their tools.
-2. Counters, C3. The first draft was a hooded figure with an earpiece, which any spy could be. Fixed with the registered chair: every host must build it, so the Counter's shape is a tall white chair facing a wall.
-3. Roomwrights, C5. The first draft had no real price. Fixed: a working life inside strangers' homes, and never waking anywhere without checking the corners. It's still the lightest price of the five, which suits a civilian class.
-4. Counters, C11. Sitting still doesn't sell figures. Fixed by giving fans the seat rankings (Archer as the dangerous posting) and the Clicks against the Charts. It will still sell fewer figures than the Boarders. Quiet icons are meant to.
+1. Walkers, C3. The first draft was a figure in a long black coat touching a wall, which is too close to *The Matrix*. Fixed: ink blue, the fray, the glass key. The fray now has a job.
+2. Catchers, C5. The first draft's price was "they know too much", which is a mood. Fixed: they give up their side, for good.
+3. Catchers, C13. The first draft had catchers as officers of the bench. Fixed: the bench only decides what counts; catchers choose cases, refuse orders, and the code binds them, not a court.
+4. Voices, C13. The first draft had Voices as house staff. Fixed: a sworn Voice takes contracts from any house and its licence is personal.
+5. Catchers, C15. The first draft sat catchers in seats watching old light, which is a witness's job. Fixed: beam hunting, first-light claims and fugitives make it a hunter's trade with weekly work.
+6. Walkers, C16. The first draft began in 2412. Fixed: the Old Road finders (G4), the Quiet War's failure, Liang Shufen's first walk (2087) and the Builder walkers carry them through every era after the Guest Law.
 
 ---
 
 ## The classes in the five pitches
 
-No pitch in `stories.md` was edited. This says where each class belongs and how a pitch would change with a member as its lead.
+`stories.md` now puts a new class at the centre of four pitches.
 
-**The Wall (2033 to 2037).** None of these classes exist yet. One seed does: Tomás hearing photon arrivals as clicks is where the Counters' Click school says its craft began. A lead from a class would break the era, so the pitch stays as it is.
+**The Wall (2033).** No class yet. Tomás timing the sync burst is the catchers' first catch, and the lodges' founding legend.
 
-**The Mirror (2155 to 2171).** Ting is an Ear, which sharpens the pitch: the drones hit the right segments every time, and everyone suspects the Broker trained to listen. The truth, that the Council reads the Mirror's heat, turns an Ear's lesson round: you can be counted without being read. With Ting as lead, the mystery becomes an Ear proving its innocence by the craft that makes everyone suspect it.
+**The Mirror (2155 to 2171).** Ting is a Voice, so when the drones hit the right segments every time, everyone suspects the one person on Ceres who can speak in anyone's voice. The truth, heat, is something you can't perform. Builder walkers fight in Council hosts offstage.
 
-**Collateral (2440).** This is the Boarders' founding story, and Varma is their founder. It also holds the Counters' founding lesson, an Ear at the counting desk, and Nnamdi Eze's waking room. With the Ear clerk as lead, it becomes the same heist from the target's chair: she hears the attack coming, warns three times, is right three times, and on the fourth is fooled by a conversation staged for her, and must decide whether to admit it.
+**Collateral (2440).** The walkers' founding story. Sunil Varma is the first great walker and Ifeoma goes first through the door. The Ears count the raids; the Voices shape the Brokers' traffic; Sunil beats them with the trick Ting taught Sol.
 
-**The Lightsend (3098).** Leonor's arrival room is a Roomwright's failure, built from Sol's official history with the war wrong. Her testimony needs an Ear, because the Brokers accept only what is overheard. And she is worth taking, so the Takers come. With the Guest Roomwright who built her room as lead, it becomes a craftsman's mystery: the builder sees her client keep finding the same kind of error, and works out that the records weren't careless but edited.
+**The Lightsend (3098).** Shoal, a Guest catcher of the Deep at Twins, stood at the glass when May 2168 came in, three days before Leonor, and sealed it: the first catch of Lagrange Hall a court must admit. Then she sealed Leonor's beam as it arrived. Her code says show the whole catch. Sol, which hosts her family, wants it quiet. The Brokers send a Taker.
 
-**The Ward (3100).** Every class meets here. Aylin counts Lyran traffic as a Counter would, and finds it flat because of Sadykov. The Office's boarding party needs a warrant naming a breach of the Guest Law, but the Lyrans hold no one, so the warrant is a lie, and the only boarders who'll board on a lie are the Takers. The Landed offer the Lyrans the other road: bodies on their world, not guests on their machines. With a Shelter-school boarder as lead, the pitch turns on the code. She steps through her white door into a Lyran model, finds no one to wake, and has to choose between her orders and *wake them, never take them*, with the Takers already inside.
+**The Ward (3100).** The Office hires Ifeoma to walk into the Lyran host that runs the mirror's build and break the build from inside. The Lyrans built their hosts from designs the Office sold them, wires and all. The Lyrans hold nobody, so there's nothing in there for *every mind walks out* to protect, and Aylin watches a walker with no one to free. The Brokers' grammar point reached the Lyrans in Sol's own primer voice: a Voice's work.
