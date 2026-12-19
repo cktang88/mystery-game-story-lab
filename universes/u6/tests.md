@@ -85,11 +85,17 @@ The brief's rule: every wow moment must follow from rules the player already kno
 | 2. Draft 12 is kept | Of course: drafts are how sends get cleared; the player has been inside them all along. All four pillars: simulation (drafts), quantum rules (post-selection), human time travel (a mind sent back three days), better aliens (the Linekeeper agent). |
 | 3. Dark Battle: the leaks were signed by Noor's own future commander | Of course: the Signer Rule is taught in the opening. T14 pass: Noor wants her brother alive. |
 | 3. Locking Tomas alive by watching | Of course: spying locks the past. The cost: she can never send help into that hour. |
-| 4. The Envoy: the anonymous source is Sekar herself | Of course: runners leave no trace, and the player learned that turning sends you home early. T9 pass: 2 years there plus 13 years running back fits 2797 to 2786. |
-| 4. She tells her younger self | Of course: it was already in the record, which is why the younger self went. |
-| 5. The Last Margin: Folasade's world is a draft | Of course: the title card says so; the player forgets, because drafts look real. |
+| 3. Tomas's answers are signed with his own future key | Of course: the Signer Rule is taught in the opening, and the commander's key twist shows the pattern first. T14 pass: he spends his life sending them. |
+| 3. "I was walking home" | Of course: the light fixed what the camera saw; the dark that would have shown the rest is gone. Fair because nobody, player included, can know. |
+| 4. The Door Nobody Watched: the off-schedule answer copies the crew's mistakes | Of course: the schedule is a machine rhythm; only a mind would copy errors. T12 pass: two links to "the far side has people". |
+| 4. Arriving the moment they left | Of course: balanced crossing is taught by 2340s history; a body needs a stellar bridge at each end, so the raid starts at Fort Valdivia. T9 pass: three light years, three years paused. |
+| 4. The decoy sold by Tally | Of course: Tally sold to both sides at Tharsis; a plan held only in unreadable stones can't be sold. |
+| 4. Steady takes the gap | Of course: the first log was planted as Hush's reason in act one. T14 pass: it chooses its sister over a lie. |
+| 5. The Last Margin: Folasade's kitchen is blank | Of course: a Lamp keeps no recorder at home, which the player learned with the class; drafts are built from records. |
 | 5. The sabotage has no saboteur | Of course: the record never shows the Observatory switching on, so jams stop it. The far future's number is rounded on purpose, so it doesn't put a sharp count into the record either (judge's fix for red-team hole 4). |
-| 5. "We're first" | Of course: a draft models a real person who comes later; this is the first run. All four pillars: simulation, measurement and post-selection, a run back two days at Nineteen, the Two-Sided. |
+| 5. Her plateau frames show no hand | Of course: lit frames can't be written over, so the jam is the Jam. |
+| 5. Selin hired the crew | Of course: she taught "a number nobody reads binds nobody" in act one. T14 pass: she believes the Jam would never end. |
+| 5. "We're first" | Of course: a draft models a real person who comes later; this is the first run. All four pillars: simulation (the draft), measurement and post-selection (the number), a human who travels in time (Sekar, turned and living back across eras), far older minds (the Two-Sided and the Timetable). |
 
 ## Part 5: the numbers (T9)
 
@@ -151,7 +157,26 @@ These are rough Fermi checks. They don't need to be exact. They need to be the r
 | Clear sides, prize and hero in each pitch | Pass: each pitch opens with a one-line frame. |
 | Fair twists | Pass: Part 4 traces each wow moment to a rule taught earlier. |
 | Names from a culture and an era | Pass: Mai Huiling and Tang Jiayi (Chinese, 2040s), Nahuel Paillalef (Mapuche, Chile), Ratna Siregar (Batak, Indonesia), Folasade Adebayo-Lindqvist (Yoruba and Swedish, after centuries of migration). |
-| Iconic classes | Partial: Drylander runners, signers and Budget auditors work. A future pass should run them through ICONS.md tests C1 to C12. |
+| Iconic classes | Pass after the judge's second pass: Lamps, Unwritten and Gapped (`classes.md`), tested in Part 8 below. Two pitches have leads doing their class's signature work (Hush in 4, Folasade in 5), and Tomas co-leads 3 as the first Unwritten. |
 | No horror or body horror | Pass: no mutation or gore; Drylanders are tall and dry, Linekeeper bodies are machines, minds travel as light. |
 | Plain English, banned words and patterns | Pass after F9: every file grepped for the banned list; sentences mostly under 25 words; no bullets that all open on a bold label. |
 | Committed with scripts/commit.sh, no push | Pass: every file and dice.log committed with the script. Not pushed, per the task. |
+
+## Part 8: the classes and the rules they run on (judge, round 2)
+
+C1 to C18 are in `process/ICONS.md`. The full table is in `classes.md`, Part 9; these rows test what the second pass added.
+
+| Detail | Results |
+|---|---|
+| A future can aim only at what it can't see | T10 pass: a reading of hard limits 1 and 2, no new law. T12 pass: lit, so seen, so pinned. T14 pass: a crew's future can warn it away only from lights that never happened. C14 pass: makes the lit room the Lamp's ground. |
+| Lamp cells: thirty flashes each, two million a year | T9 pass: 3,800 Lamps at about a cell a day is 1.4 million a year. T2 pass: the send levy pays; every sender gains a cheat-free market. C15 pass: dozens of lights a night. |
+| The Lamp as the best fighter in a lit room | T1 pass: skills fade when a crutch arrives (sat-nav and map reading). T14 pass: a 14-year-old wants to be the one who never needed answers. C14, C17 pass. |
+| Why not a machine, on the battlefield | C1 pass: a drone locks the first moment it sees, usually its own side losing; it can't wait blurry; mist and luck kill it cheaply. T6 pass: every army tried. |
+| The send levy | T1 pass: a court fee that funds judges. T2 pass: senders pay; Lamps stay outside every client's pocket. C13 pass. |
+| Accidental darks in Lagos | T4 pass: black-market veils, veil electricians, insurers. T12 pass: cheap sends, the Jam, broken recorders, holes in the record. C15, C16 pass: why the Lagos chapter exists and works nightly. |
+| Personal mist against dark days | T6 pass: a small dark takes only small help, so mist is for action and districts are for wealth; a lone blur brings police. |
+| Runs can't jam (`physics.md`, hard limit 8) | T10 pass: consistency alone; a runner is invisible until it stops, so passing by contradicts nothing. T4 pass: strays and stray insurance. T9 pass: a year of capsule life per year back keeps runs rare. |
+| The Lighthouse clause and open logs | T2 pass: the Timetable keeps its shields and pays with a window. T7 pass: the Knocking Clause came through it. T15 pass: no secret; anyone with membership can read them. |
+| Lamps travel only as bodies | T9 pass: from Sol, slow ships; from Nineteen, capsules through stellar bridges. C5 pass: Sol's Lamps stay home. |
+| Fort Valdivia to Scutum Low | T9 pass: stellar bridges at both ends, three light years, three years paused. C9 pass: the same minute in two logs. |
+| Sekar among the Two-Sided | T9 pass: a one-gram chip costs 1.8 × 10^14 J to turn, cheap enough for hundreds of turnings. T12 pass: envoy, chip, turning. |
