@@ -211,7 +211,7 @@ Word counts against the start of this round: `physics.md` 6,074 to about 7,050 (
 
 # Round 3: 19 December 2026
 
-The second cold reader said ANOTHER ROUND (8 out of 10): five points that block NATURAL, fifteen polish points, three names too close to famous works, and notes on three rulings. This pass deals with all of them. Four choices were rolled (`dice.log`, steps `judge round 3: ...`): the headline's new name (option b, **the Deep Riders**), its new look (option a, **the face shown**), the Grey Trunk's new name (option a, **the Slate Trunk**) and a third tenant people (option d, **the Singers**). No pitch was replaced.
+The second cold reader said ANOTHER ROUND (8 out of 10): five points that block NATURAL, fifteen polish points, three names too close to famous works, and notes on three rulings. This pass deals with all of them. Four choices were rolled (`dice.log`, steps `judge round 3: ...`): the headline's new name (option b, **the Deep Riders**), its new look (option a, **the face shown**), the Grey Trunk's new name (option a, **the Slate Trunk**) and a third tenant people (option d, **the Singers**, renamed the Reefholders in the closing patch). No pitch was replaced.
 
 ## Names and looks
 
@@ -222,7 +222,7 @@ The second cold reader said ANOTHER ROUND (8 out of 10): five points that block 
 | the Grey Trunk | **the Slate Trunk** | Too near *Dragon Age*'s Grey Wardens. |
 | the Heirs, Heir boards, heir-designate | **the Old Houses**, **house boards**, **far rider** | P5. The Inheritors keep their name. "Old Houses" keeps the story the party told about its descent. |
 
-Checked against well-known works: Deep Rider, the Slate Trunk, the Old Houses, the Singers and the far rider match no famous class, place or title I know. A clear helmet is common in older science fiction; this one fits close, isn't a bubble, and pairs with a single lit arm, which no famous suit has. The keel's slide borrows a real paper (Alcubierre, 1994), not a story.
+Checked against well-known works: Deep Rider, the Slate Trunk, the Old Houses, the Singers (now the Reefholders) and the far rider match no famous class, place or title I know. A clear helmet is common in older science fiction; this one fits close, isn't a bubble, and pairs with a single lit arm, which no famous suit has. The keel's slide borrows a real paper (Alcubierre, 1994), not a story.
 
 ## Step 1: one line per cold-read point
 
@@ -244,7 +244,7 @@ Checked against well-known works: Deep Rider, the Slate Trunk, the Old Houses, t
 | P9 The energy of travel | **Changed: a better fix than regenerative braking** | Braking recovery can't close the gap: even at 99 percent a pushed freighter loses 10^22 J a trip, and reaching 0.9*c* in a Rider's twenty-minute run needs tens of thousands of g, which the cold reader didn't raise. New `physics.md` §10: a keel thins a small pocket at the bow and lets it relax at the stern, so the pocket slides along the lane and the ship rides inside at rest, in free fall (Alcubierre 1994; a pump's thinning is the negative energy his bubble needs). No kinetic energy, no braking, no g. Limits: no faster than light crosses the lane, no deeper than the lane, and it grips only thinned space, so laying fleets still sail and "slow first" holds. The cost is silt: about 10 GJ of tending per tonne per light year, charged as toll. A berth to Varuna costs 3.4 × 10^12 J. A full keel store can slide a needle a few light-minutes in natural space, which is how a Rider reaches a put-out ship. "Riding fast" is gone as a kind of time travel, and the Riders' year-younger price with it. Numbers in `physics.md` Part 4 and four new rows in `history.md`'s numbers check. |
 | P10 First Inheritor met | **Accepted** | The 2153 runner is "an Inheritor in training"; the Tenth Head is the first *riding head* humans stood beside. |
 | P11 *Harvest*'s time pillar | **Accepted as a plant; the pillar ruling stands** | Beside the contract lies a Watch-sealed passage from another branch, two million years old, never collected because nobody may enter a slow station but its holder. Ayu leaves it shut; it pays off after 2931. The pillar itself is still carried by humans living slow, who come out thirteen years ahead. |
-| P12 Other tenants | **Accepted, rolled** | The Singers: a sea people toward the galactic centre, tenants for thirty million years, reef sims, crews that talk in sound. They strike in 2701 and sit on the Board. Bible and H12. |
+| P12 Other tenants | **Accepted, rolled** | The Singers (now the Reefholders): a sea people toward the galactic centre, tenants for thirty million years, reef sims, crews that talk in sound. They strike in 2701 and sit on the Board. Bible and H12. |
 | P13 The small flash before a cut | **Accepted** | The fed pump's own core tips a second before its stretch. `physics.md` §9 and `classes.md`. |
 | P14 *Dark Stretch*'s spur | **Accepted** | The dark spur's root sat on stretch 17 and died with it. |
 | P15 The vault | **Accepted** | Digger engineers built the strikers' vault and serviced it all war; planted in the key wow. |
@@ -264,7 +264,7 @@ Word counts against the start of this round: `physics.md` 7,055 to 7,810 (+11%),
 - **`physics.md`**: §7 slow let-downs, pile-ups and the quiet-ring backburn; §8 small pockets now every ship's; §9 the ring, the keel's store, the cut's small flash, cuts must be ridden; new §10 on keels; Part 4 the toll; Part 10 down to three kinds of time travel.
 - **`classes.md`**: the name, silhouette, arrival scene and shoulder bands; "Why not a machine" rebuilt on the ring; the backburn, keel, cut and Rosario; the Last Scan as an oath; price without time dilation; Copy bullet; first hours for Riders and Inheritors; Inheritor lift let-down, the Board's headless trunks, far rider, P6, the Tenth Head's 2096 and 2161 acts, era rows; tests C1, C3, C7, C11, C14, C16, C17; pitch list.
 - **`stories.md`**: the Sweep calendar; *The Line*'s count; *Harvest*'s race, welded intake, printed bodies, clue and unread passage; *Dark Stretch*'s spur root; *The Tilted Lane*'s vault and seal log; three join rows changed or added.
-- **`history.md`**: A5 the Old Houses' name; H4 sweep dates; H6 the count; H8 Cora's run toward the front, the trainee runner, the race to the Hare; H11 the spur root, the Hare on Sol's spur, Rosario; H12 the Singers, headless Board trunks; H13 the Board pays to lift, the seal log; five new numbers rows.
+- **`history.md`**: A5 the Old Houses' name; H4 sweep dates; H6 the count; H8 Cora's run toward the front, the trainee runner, the race to the Hare; H11 the spur root, the Hare on Sol's spur, Rosario; H12 the Singers (now the Reefholders), headless Board trunks; H13 the Board pays to lift, the seal log; five new numbers rows.
 - **`bible.md`**: surface paragraph; the Old Houses; the other tenants; three kinds of time travel; the Hare's song; keels in the technology table; Board powers row.
 - **`tests.md`**: rows 37, 38 and 44 rerun; fixes 17 to 19; three wow rows; coverage.
 
@@ -285,7 +285,7 @@ Word counts against the start of this round: `physics.md` 7,055 to 7,810 (+11%),
 
 ## Left open
 
-- The Singers have one paragraph. A later pass could give them a historian's summary.
+- The Reefholders (then the Singers) have one paragraph. A later pass could give them a historian's summary.
 - Frames between galaxies, and one master table of speeds and costs, remain as in round 1.
 - Rows 1 to 33 of `tests.md` were not rerun except where this round touched them.
 
@@ -293,4 +293,28 @@ Word counts against the start of this round: `physics.md` 7,055 to 7,810 (+11%),
 
 **Airtight: 9 out of 10.** The two biggest physics holes, the energy and the g-force of lane travel and "why a body", now close inside the root: thinning makes the pocket a ship rides in, and the ring a deep channel makes is what no clocked machine survives. What keeps it from a 10 is the long list of numbers that must stay in step.
 
-**Natural: 9 out of 10.** The names no longer point at other works, the mystery clue in *Harvest* is fair and planted a story earlier, and the Inheritors act in all four stories they appear in. The Singers are still a line rather than a people.
+**Natural: 9 out of 10.** The names no longer point at other works, the mystery clue in *Harvest* is fair and planted a story earlier, and the Inheritors act in all four stories they appear in. The Reefholders (then the Singers) are still a line rather than a people.
+
+---
+
+# Closing patch: 19 December 2026
+
+The final cold read (`coldread.md`) found three points that block NATURAL and twelve polish points. This patch fixes the three blocks, the polish points that touch originality or main character energy, and the one-sentence consistency points. Nothing was restructured.
+
+- **B1, the race to the Hare.** Boards must file a dated notice a week before they act. The Tenth Head reads the filing three days past the Hare, sends a lift order at once, finishes a trim she can't leave, then runs a needle down the lit channel and catches her order near the Hare's end: eighteen hours to spare. Nothing beats trunk speed; the lift only lets her leave late. *Harvest*, H8, the Tenth Head, the test row.
+- **B2, the clearing clue.** The light shows a cut's signature at pump 17, Mele's spark at pump 18, and a surge ring with no lance tuning: fed by the pump's own drive on an order, so no Rider. Nuka reads the missing tuning to the tribunal; his first catch already taught that every lance rings with its own tuning. *Dark Stretch*, H11, Nuka, a new test row.
+- **B3, why the Slate Trunk Head waits.** A cut must be fed through an open intake (`physics.md` §9). The striking crews weld every intake on the trunk except those on Leilani's channel, opened only minutes before she reaches each. So the only place and minute he can cut is hers. *The Tilted Lane*, H12, classes, the test row.
+- **The Singers renamed the Reefholders.** Too near Sanderson's singers. Four names grown from the reef sims, the sea and the sound-talk, checked against well-known works, rolled (`dice.log`, step `closing patch: Singers rename`, option a). Bible, H12, older rulings annotated.
+- **The Riders' look.** The colour-changing arm stripe is gone (Detroit status light, Mass Effect biotic). Clock fibre too fine to see runs through the clear helmet and lights the bare face, one wash per pump stroke, faster and brighter until it glows steady violet. Fans read the rhythm. The face is the poster; "violets" stays. Checked: Iron Man's lit face is a screen inside a closed helmet; this is a clear helmet and a rhythm readable from outside. Classes, bible.
+- **P11, Nuka acts.** He picks the last crossing against Mele's advice and makes the decisive read (B2). The Chasers hunt in their own climax.
+- **P1, crew consent.** Dropped "and agree": in peace a crew can't refuse a licensed runner, so a cut can drop a station with its crew aboard, which is why it's a crime and why crews weld in war.
+- **P2, Kadek's letters.** The Tenth Head seals the station's link, not the intake, until the stone is read; the first batch after is the one where Kadek is fourteen and angry.
+- **P3, the 2847 relay.** It ran on Near Lane house reaches, where a head can cap any sprint, so pre-lit runs couldn't do it. Classes, H13.
+- **P4, past thirty thousand.** "Except in a ridden lift, which is why lifts tip." Physics limit 4 and Part 11, bible quantum rule 1, tests fix 13.
+- **P5, the ring.** The violent part falls away in metres; a weak ripple travels on at light speed, like the Sweep. Physics §9.
+- **P6.** "Most people travel as copies." Bible.
+- **P7.** 2,400 heads in classes C4 and the numbers row (2,500 reaches less the Board's headless trunks).
+- **P8.** "The last Near Lane bill that ever carries her name" in the join table.
+- **P9, Leilani's legs.** She rides the tilted leg at plain trunk speed, eleven days, timed to reach its far end as the loop closes, then sprints the still Slate Trunk in the days it holds. *The Tilted Lane*, H12.
+- **P10, the Watch and arrivals.** An arrival makes no flash in the branch it reaches; her licence counted twice is the first sign.
+- **P12, false distress calls.** A call carries its caller's key; the Still Watch bills a false one the cost of every channel it lit. Physics §9.

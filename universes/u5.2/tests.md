@@ -95,8 +95,9 @@ Each wow moment must follow from a rule the player already knows (T12), and must
 | The flash, not the warning, ends the war | loops go to other branches; flashes are seen by all | P |
 | The dead needle's ring | a ring crosses ordinary space at light speed and names its lance; dead needles run blue, never violet | P |
 | The Heads' duel | orders travel no faster than the trunk; a loosened stretch caps a sprint | P |
-| The Slate Trunk cut, a second late | hold the other leg still; drop nothing you aren't standing on; violet beats a sane forecast | P |
-| The Tenth Head beats her board to the Hare | lifts outrun trunk-speed orders; a holder can weld an intake | P |
+| The untuned surge clears Mele | a cut shows a small flash first; a spark places the needle; every lance rings with its own tuning, so a surge with none was fed by a pump's own drive | P |
+| The Slate Trunk cut, a second late | hold the other leg still; a cut needs an open intake, and the strikers open only hers; violet beats a sane forecast | P |
+| The Tenth Head beats her board to the Hare | boards file a send date a week ahead; a lift order goes at trunk speed, but lets her leave late and catch it; a holder's key can seal a station's link | P |
 | Two bodies, one licence | the Watch counts bodies; a loop is the only way to have two | P |
 
 ## Fixes
@@ -114,7 +115,7 @@ Each wow moment must follow from a rule the player already knows (T12), and must
 10. **A Rider can't outrun her own lance.** The class draft let a needle beam power ahead and ride the deepened channel ten times faster than the beam could travel. Fixed in `physics.md` Part 3 §9: a lance pushes a lit channel deeper, never longer, and the length is lit ahead by a call, a request, a wake or a lift.
 11. **The keel is a moving pump.** By the margin, every needle's pocket tilts. Fixed: the pocket reaches back a ten-millionth of a second, can't pass anything, drops within a second, and the Watch ignores pockets under a kilometre.
 12. **Running drops broke "a drop is local".** Fixed: they happen only on stretches already near the line, and each tip takes seconds, so the front runs at a tenth of the lifted speed or less, and the flash ahead gives warning.
-13. **Nobody tends past 30,000, yet Riders do it daily.** Fixed: nobody holds a lane past 30,000; stations may light a needle channel to 300,000 on a call; only a Rider on it may push past.
+13. **Nobody tends past 30,000, yet Riders do it daily.** Fixed: nobody holds a lane past 30,000 except in a ridden lift; stations may light a needle channel to 300,000 on a call; only a Rider on it may push past.
 14. **Chaser numbers.** Diffraction allowed 5 m at a light year, but gram chips gather too little light. Fixed: kilometres at a light year and metres at light-days in practice; ships and docks, not crowds. Rider numbers too: the first hour's call came from 30 light years (nine hours of news), now ten; the price of hard riding is a year, not ten.
 15. **Inheritors on screen.** Their days were signing and holding. Fixed with trimming against stars, lifts they ride, and two pitch moments: the duel across the Sun's reach and the Slate Trunk cut.
 16. **The tilt's energy.** Moving 2.3 million pumps at 3,000 km/s needs about 2 × 10^23 J if a pump and station weigh twenty tonnes: nine months of the stretch's tending, which the strike had saved. Added to `history.md`'s numbers check.

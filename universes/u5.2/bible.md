@@ -42,7 +42,7 @@ How the deeper rule is revealed, in order:
 
 ### The surface (what every player sees)
 
-By 3000, humans live on about two hundred worlds along roads that reach 20,000 light years from the Sun. Every child knows the grey suit, the bare face behind clear glass and the one lit arm: a Deep Rider, who can run a trunk at ten times its speed or cut it. Riders are among the few people who choose to die for good, and the only pilots who fly past blue, because near the line the ring of a stretch crashes anything that thinks on a clock, and a brain keeps no clock. Most of them travel as copies; bodies rarely leave home. Sol is a branch town on its own spur, rerouted off the main road in 2431. The roads are run by the Water Board, on which humans hold about a fifth of the shares. Two alien peoples are part of everyday life. The Wardens are tall marsh-walkers who dug the roads and still hold the great trunks. The Tenders are four-winged flyers whose crews keep roads all over the galaxy.
+By 3000, humans live on about two hundred worlds along roads that reach 20,000 light years from the Sun. Every child knows the grey suit and the bare face behind clear glass, lit violet from every side: a Deep Rider, who can run a trunk at ten times its speed or cut it. Riders are among the few people who choose to die for good, and the only pilots who fly past blue, because near the line the ring of a stretch crashes anything that thinks on a clock, and a brain keeps no clock. Most people travel as copies; bodies rarely leave home. Sol is a branch town on its own spur, rerouted off the main road in 2431. The roads are run by the Water Board, on which humans hold about a fifth of the shares. Two alien peoples are part of everyday life. The Wardens are tall marsh-walkers who dug the roads and still hold the great trunks. The Tenders are four-winged flyers whose crews keep roads all over the galaxy.
 
 ### One layer down (what a curious player finds)
 
@@ -143,7 +143,7 @@ Wars here reach across the galaxy, but they're fought mostly by not tending. A r
 
 ### The other tenants
 
-The Wardens hold about ten billion tenancies, most of them peoples humans will never meet. One more matters here. The **Singers** are a sea people of an ocean world toward the galactic centre, tenants for thirty million years, whose station sims are reefs and whose crews talk in sound. They joined the Tenants' War in 2701 and hold a seat on the Board beside humans and Tenders.
+The Wardens hold about ten billion tenancies, most of them peoples humans will never meet. One more matters here. The **Reefholders** are a sea people of an ocean world toward the galactic centre, tenants for thirty million years, whose station sims are reefs and whose crews talk in sound. They joined the Tenants' War in 2701 and hold a seat on the Board beside humans and Tenders.
 
 ### The station villages (one layer down)
 
@@ -183,7 +183,7 @@ Simulations here grow from one fact: roads need minds to tend them, for longer t
 
 Real effects, used as rules. None sends anything faster than light by itself. Lanes do that.
 
-1. **Tunnelling.** A lane thinned too far tunnels to a deeper state and drops. The odds rise steeply near the line, so nobody holds a lane past thirty thousand times light speed. Deep Riders push a ten-metre channel ten or twenty times deeper, for minutes, and the law makes them ride what they push.
+1. **Tunnelling.** A lane thinned too far tunnels to a deeper state and drops. The odds rise steeply near the line, so nobody holds a lane past thirty thousand times light speed, except in a ridden lift, which is why lifts tip. Deep Riders push a ten-metre channel ten or twenty times deeper, for minutes, and the law makes them ride what they push.
 2. **A quantum key can't be copied.** Every toll seal, pump permit and tenancy contract rests on keys carried by hand. That's why the Tenders' contract was lost for good in a single flash: it couldn't be backed up.
 3. **Reading a sealed record leaves a mark.** It shows *that* someone looked, never who. The Hare's scripture, sealed jointly by Wardens and Tenders two million years ago, shows it was never opened before 2163.
 4. **Entanglement plus a thread.** Entanglement alone sends nothing. With a classical message along a thread, a quantum state can be teleported between stars at road speed.

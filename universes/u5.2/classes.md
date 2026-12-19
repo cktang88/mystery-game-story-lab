@@ -43,7 +43,7 @@ So the people who grow up doing the most dangerous thing in the galaxy are mostl
 An enemy at war ignores law. Four things hold anyway.
 
 0. **The ring breaks clocked machines.** Past blue, the ring of a deepened channel throws a computer's parts out of step with one another, and it crashes (`physics.md` Part 3 §9). A brain keeps no beat and rides through. So no machine pilot, no mind uploaded into a needle's computer and no dead needle has ever run violet. A machine slow enough to survive must learn the line by feel for years, like a person, and costs a pump station to build.
-1. **The pump's crew decides.** A lance only works through a pump's intake, and every pump is run by a village of minds who can open or weld it (`bible.md`, "Station villages"). A cut drops the pump's own station, so its crew must copy out first and agree. In every war for 90 million years, villages have opened for someone who'll be on the stretch with them and shut for anything that won't. No general can change the choice of millions of crews.
+1. **The pump's crew decides.** A lance only works through a pump's intake, and every pump is run by a village of minds who can open or weld it (`bible.md`, "Station villages"). A cut drops the pump's own station. In peace a crew can't refuse a licensed runner, so a cutter can drop a station with its crew still aboard, which is why a cut is a crime, and why crews weld their intakes in war. In every war for 90 million years, villages have opened for someone who'll be on the stretch with them and shut for anything that won't. No general can change the choice of millions of crews.
 2. **Capture one machine and you have them all.** Machine pilots and readers are copies of one design. Take one dead needle or drone swarm intact and every other one is predictable: forge the ring it trusts, feed it the light it checks for. Taking one Rider teaches you about one Rider.
 3. **Anything listening can be taken.** A lane carries signals ahead of any ship at the lane's speed. Whatever steers a needle by receiver can be reached and overwritten by an enemy beam riding the same lane. Riders run dark, with no receiver open, on hand grips. Their brains are on no channel.
 
@@ -73,10 +73,10 @@ Both sides in the Tenants' War built dead needles anyway. They ran blue, never v
 
 ### The silhouette
 
-A grey figure with a bare face behind clear glass, kneeling upright in the slot of a long dark needle, one arm lit from crown to fingertips.
+A grey figure kneeling upright in the slot of a long dark needle, its bare face lit violet behind clear glass.
 
-- **The face.** The helmet is clear and fits close, like a swimmer's cap. Run it, ride it wants one body, and a crew opening its intake wants to see whose. So Riders ride bare-faced, and a deep run lights their faces violet.
-- **The line.** One ribbon of optical clock fibre runs from the crown down the lance arm to the fingertips. It shows the ring of the stretch (see below): white when calm, then blue, then violet as the stretch nears breaking. Fans say "she ran it violet", and call the boldest Riders "violets". Children draw a grey figure with one bright arm held out.
+- **The face.** The helmet is clear and fits close, like a swimmer's cap. Run it, ride it wants one body, and a crew opening its intake wants to see whose. So Riders ride bare-faced.
+- **The light.** Threads of optical clock fibre, too fine to see, run through the helmet's glass. They show the ring of the stretch (see below) as light on the Rider's face, one faint wash per pump stroke. On a calm stretch the face stays dark but for a slow pulse. As the channel deepens, the washes come faster and brighter, a pale flicker that reads as blue on skin. Near the line they run together into a steady violet glow that lights the face from every side. Fans learn to read the rhythm. They say "she ran it violet", and call the boldest Riders "violets". Children draw a grey figure kneeling, with a bright violet face.
 - **The suit and the needle.** Plain ash-grey heat-cloth. The needle is forty metres long, three wide, dull dark metal. The Rider kneels upright in a slot near its nose under a clear canopy, like a jockey, both hands on the lance grips.
 
 ### What they can do
@@ -85,7 +85,7 @@ They run roads at ten times trunk speed, and they can cut any road they're on.
 
 **The mechanism.** A lane is only as thin as its pumps hold it (`physics.md` Part 3 §4 and §9). A needle rides a channel ten metres wide, lit inside a trunk to about ten times the trunk's speed. The channel has to be lit before she gets there, because the order to light it travels no faster than the road it's on. Three things light it. A distress call lights the road back toward wherever it's heard, so a Rider answering a call finds her road already lit. A Rider planning a run sends it ahead with the minute she'll reach each pump: a day's notice lights about ninety light years. And a needle's channel stays lit for an hour behind it, so another needle can ride its wake.
 
-On the lit channel, she fires her beam, the **lance**, into the pumps ahead to push the channel deeper, toward violet. Her keel slides the needle down it at nearly the local light speed, and she feels nothing but the grips (`physics.md` Part 3 §10). The pumps stay still, so nothing tilts. Nothing aboard keeps a fast clock: the lance is fed by hand through the grips, the keel's store fires on a pressure trigger, and the stripe is the only clock aboard, there to slip. A ten-metre thread costs a megawatt a light year to tend; lit three hundred times deeper for the minutes a needle needs, it costs a few gigawatts.
+On the lit channel, she fires her beam, the **lance**, into the pumps ahead to push the channel deeper, toward violet. Her keel slides the needle down it at nearly the local light speed, and she feels nothing but the grips (`physics.md` Part 3 §10). The pumps stay still, so nothing tilts. Nothing aboard keeps a fast clock: the lance is fed by hand through the grips, the keel's store fires on a pressure trigger, and the helmet's fibre is the only clock aboard, there to slip. A ten-metre thread costs a megawatt a light year to tend; lit three hundred times deeper for the minutes a needle needs, it costs a few gigawatts.
 
 The rule shapes every run. A Rider can't beat news; she beats everyone who has to hear the news first. Raids are forecasts, and every crew on the route can read them. A race is won by whoever cuts the other's lit road first.
 
@@ -134,7 +134,7 @@ Adults choose, from twenty.
 1. **Freight.** Five years flying body freight on the trunk, learning lanes and landings.
 2. **The Last Scan.** Before witnesses, the candidate's last brain scan is deleted, and she swears there is no other. Nobody can prove the oath; the Watch can only punish a lie. From now on there is one of her.
 3. **The Proving Stretch.** Two years at Sol's school, on a short stretch of trunk kept hot for training, learning to hear the ring.
-4. **First Violet.** Run the proving stretch until your line turns violet, hold it ten seconds, and back off clean.
+4. **First Violet.** Run the proving stretch until your face lights violet, hold it ten seconds, and back off clean.
 5. **The Put-Out.** Cut a test stretch yourself and ride it out on your keel. Your spark goes in the Watch catalogue with your name.
 6. **The licence.** The Still Watch counts your body and issues it. It never orders you anywhere.
 
@@ -157,7 +157,7 @@ The second line was written after the Lane War, when Sol's fleet ordered a Rider
 
 ### Inner sides
 
-Fans pick by the band at the shoulder, where the stripe starts.
+Fans pick by the band on the left shoulder.
 
 - **Answerers** (white band). Rescue and backburns only. They never take war contracts, and they run first when anything drops.
 - **Hunters** (red band). They chase people. A fugitive's lit road stays lit behind her for an hour, so a Hunter rides her wake, and the hunt ends where her lit road ends, unless she cuts it first.
@@ -180,7 +180,7 @@ The line itself. An Inheritor who loosens her reach. A crew that won't open. Cha
 
 > The landing bar at Shuilu is loud until the door opens. Then it isn't.
 >
-> She's still in the grey suit, helmet under her arm. The line down her sleeve is white, nearly, with a last blue tint fading out of it. Nobody looks at her face. They look at the arm.
+> She's still in the grey suit, helmet on. Inside the glass her face is nearly dark, one last slow pulse of blue crossing it and fading. Nobody looks at the suit. They look at her face.
 >
 > A freight pilot at the counter says, "You came up from the Kettle relay."
 >
@@ -188,11 +188,11 @@ The line itself. An Inheritor who loosens her reach. A crew that won't open. Cha
 >
 > "That's thirty hours."
 >
-> "It was three. I sent ahead last night." She sits and asks for water. Through the window, the needle's spine is still ticking as it cools.
+> "It was three. I sent ahead last night." She unseals the helmet, sits and asks for water. Through the window, the needle's spine is still ticking as it cools.
 
 ### Play
 
-Run: a rhythm of lance, ring and line, pushing toward violet and backing off before the tip. Read the ring by ear, as an audio puzzle. Talk a crew into opening its intake. Cut. Backburn. Be put out and survive in the dark. Hunt someone down a trunk. Dock at a hovering drum and board it. Argue a contract, and refuse one. Race other Riders. Read a flash's shape to tell an accident from a cut.
+Run: a rhythm of lance, ring and light, pushing toward violet and backing off before the tip. Read the ring by ear, as an audio puzzle. Talk a crew into opening its intake. Cut. Backburn. Be put out and survive in the dark. Hunt someone down a trunk. Dock at a hovering drum and board it. Argue a contract, and refuse one. Race other Riders. Read a flash's shape to tell an accident from a cut.
 
 ### Famous member: Cora Villanueva
 
@@ -209,14 +209,14 @@ Wake in a landing bunk at Shuilu to an answering call that has lit the road behi
 | The Tending (2124 to 2200) | Born in 2153. About forty human Riders by 2200, hired run by run by the Old Houses. |
 | The Banks (2200 to 2318) | About 300. The 2266 machine needle. The Lane War: Riders on both sides; the 2309 refusal writes the code's second line. |
 | The Tenancies (2318 to 2431) | About 800. The Old Houses' petition fails. Riders feed starving stretches in every flare. |
-| The Re-dig (2431 to 2600) | The 2431 drop is blamed on a Rider until the light clears her (*Dark Stretch*). Sol opens the Proving Stretch. The 2588 backburn. |
+| The Re-dig (2431 to 2600) | The 2431 drop is blamed on a Rider until a Chaser's reading of the light clears her (*Dark Stretch*). Sol opens the Proving Stretch. The 2588 backburn. |
 | The Strike (2600 to 2741) | About 2,500. Crews open for their own side's Riders and weld shut against the other's. Dead needles fail. The Long Reach cut. Leilani Kahale rides the tilted road. |
 | The Board (2741 to 2847) | The Charter of Shares puts open intakes on tenant threads too. Answerers become the Board's pride. |
 | The Mail (2847 to 3000) | Riders run the vaccines in the fast flu, and Hunters run down quarantine smugglers. The Fallow school forms. About 4,000 by 3000. |
 
 ### The first hour of playing one
 
-You're Ika Soberano, 24, two months licensed. The game opens with you kneeling in your needle at the Varuna landing, line white, when a call comes in: a drop ten light years down the trunk, three hours ago, and a Tender freighter put out with six hours of air. The call has lit the road back to it. You run. The first ten minutes teach the lance and the ring: feed, listen, push to blue, then violet, back off just before the stutter that means the tip. You cross the ten light years in twenty minutes, and find the freighter by its spark four light-minutes past the live road's end: its crew ran for the last pump and nearly made it. You slide out to it through natural space on your keel's store, which holds enough for the trip out and back and not a minute more, and get its crew aboard your needle's pod with two hours of air to spare.
+You're Ika Soberano, 24, two months licensed. The game opens with you kneeling in your needle at the Varuna landing, face dark, when a call comes in: a drop ten light years down the trunk, three hours ago, and a Tender freighter put out with six hours of air. The call has lit the road back to it. You run. The first ten minutes teach the lance and the ring: feed, listen, push to blue, then violet, back off just before the stutter that means the tip. You cross the ten light years in twenty minutes, and find the freighter by its spark four light-minutes past the live road's end: its crew ran for the last pump and nearly made it. You slide out to it through natural space on your keel's store, which holds enough for the trip out and back and not a minute more, and get its crew aboard your needle's pod with two hours of air to spare.
 
 Then the flash record, still on your clocks. The drop had a small flash *before* the big one. Somebody cut this stretch, with a Tender crew on it. Then a needle's wake, minutes old, lights up down the trunk ahead of you: the cutter came back to watch. You go after it. The hour ends with you riding the cutter's wake at 400,000 times light, and the stretch ahead starts to ring wrong, because they're cutting their own road to lose you.
 
@@ -321,7 +321,7 @@ Plan a chase on a 3D map of roads and fronts, racing a deadline. Sow the swarm. 
 
 ### Famous member: Nuka Lyberth
 
-The Chaser of *Dark Stretch* (2431). Nobody could beat the drop's own light, so he chased the light he could beat: the ring of a dead needle, crossing by crossing up 300 light years of reach, while two Inheritors fought over his route. He named the Eleventh Head, cleared the Rider everyone blamed, and lost the reroute anyway. For forty years after, every tenant who was rerouted hired him first. He told apprentices: "Sometimes the geometry says wait. Then find something else to chase."
+The Chaser of *Dark Stretch* (2431). Nobody could beat the drop's own light, so he chased the light he could beat: the ring of a dead needle, crossing by crossing up 300 light years of reach, while two Inheritors fought over his route. He picked the last crossing against his pilot's advice, named the Eleventh Head, and cleared the Rider everyone blamed by hearing what the surge's ring lacked: any lance's tuning. He lost the reroute anyway. For forty years after, every tenant who was rerouted hired him first. He told apprentices: "Sometimes the geometry says wait. Then find something else to chase."
 
 ### An ordinary Tuesday
 
@@ -380,7 +380,7 @@ They also misread the stillness. A Warden standing on one leg in a meeting, sile
 
 **As a 2026 human would see it.** In 2847, three bird-like giants stood on one leg for two days, and across nineteen hundred light years a road ran ten times faster than it ever had, carrying medicine to forty worlds.
 
-**What happened.** The fast flu (`history.md` tick H13). Vaccines were made in days, but the trunk would take three weeks to carry them to every landing. Three Inheritors of the Near Lane lifted a needle-wide channel down all three of their reaches at once, holding every pump on 1,900 light years to under a kilometre a second, while their crews, many of them strikers' grandchildren, trimmed drives by hand. Answerer Riders ran the vaccines through in a string of needles. They reached forty worlds in under three days. The Board's own trunks have no heads, so nobody could lift them; the Board paid the Near Lane house, and human histories credit the Board.
+**What happened.** The fast flu (`history.md` tick H13). Vaccines were made in days, but the trunk would take three weeks to carry them to every landing. Three Inheritors of the Near Lane lifted a needle-wide channel down all three of their reaches at once, holding every pump on 1,900 light years to under a kilometre a second, while their crews, many of them strikers' grandchildren, trimmed drives by hand. Answerer Riders ran the vaccines through in a string of needles. They reached forty worlds in under three days. Pre-lit runs couldn't do it, because the route ran on Near Lane house reaches, where a head can cap any sprint, so the Board paid the Near Lane house, and human histories credit the Board.
 
 ### Why a mind, and a body
 
@@ -438,7 +438,7 @@ In alien chapters, and as the rival to beat: balance a trunk against a drifting 
 
 ### Famous member: the Tenth Head of the Near Lane
 
-She took the Sun's reach in 2011 and rode it 422 years. She was the tenth head of that reach since the Near Lane house won it, about 4,600 years earlier. Her far rider was called the Eleventh before he'd earned it, a courtesy Warden gossip never forgave. In 2096, once humans had found the road, she beat a count onto every clock on Earth by hand on forty pumps near the Sun, then signed the offer of 2097: the last Near Lane bill that ever carried her name. In 2161 she rode a lift down her own reach, docked at the Hare two days ahead of her board's table update, and welded its intake shut (`stories.md`, *Harvest*). In 2431, when a Chaser brought her proof that the dead needle came from her own house's yards, she fought her own far rider, the Eleventh Head, across the reach by forecast, lifting channels round every stretch he loosened, while the house boards ordered her to stop. Then she staked her office on a dated prediction against his, and won. She died aboard the reach in 2433, a year after the last Sweep. Humans called her the Heron.
+She took the Sun's reach in 2011 and rode it 422 years. She was the tenth head of that reach since the Near Lane house won it, about 4,600 years earlier. Her far rider was called the Eleventh before he'd earned it, a courtesy Warden gossip never forgave. In 2096, once humans had found the road, she beat a count onto every clock on Earth by hand on forty pumps near the Sun, then signed the offer of 2097: the last Near Lane bill that ever carried her name. In 2161 she read her board's filed send date for a table update, lifted a channel down her own reach, ran it in a needle, docked at the Hare eighteen hours ahead of the update, and sealed the station's link with her key (`stories.md`, *Harvest*). In 2431, when a Chaser brought her proof that the dead needle came from her own house's yards, she fought her own far rider, the Eleventh Head, across the reach by forecast, lifting channels round every stretch he loosened, while the house boards ordered her to stop. Then she staked her office on a dated prediction against his, and won. She died aboard the reach in 2433, a year after the last Sweep. Humans called her the Heron.
 
 ### An ordinary Tuesday
 
@@ -455,7 +455,7 @@ At dawn on the marsh deck of the head ship, sign the month's silt prediction for
 | The Tending (2124 to 2200) | The Tenth Head races her own board to the Hare (2161). Old Houses hire the first human Riders. |
 | The Banks and Tenancies (2200 to 2431) | The Lane War: the Near Lane house lifts Sol's fleet to Varuna once, then refuses to lift it again. |
 | The Re-dig (2431 to 2600) | The Tenth Head and the Eleventh duel across the Sun's reach over Nuka Lyberth's route; the Eleventh is unbodied (*Dark Stretch*). The 2588 lift and Rosario's backburn. |
-| The Strike (2600 to 2741) | The Head of the Slate Trunk forecasts Leilani's run through the strikers' loop and cuts his own trunk under his head ship to stop her; she passes a second ahead of the drop (*The Tilted Lane*). |
+| The Strike (2600 to 2741) | The Head of the Slate Trunk forecasts Leilani's run through the strikers' loop and, at the one intake his striking crews open, hers, cuts his own trunk under his head ship to stop her; she passes a second ahead of the drop (*The Tilted Lane*). |
 | The Board and the Mail (2741 to 3000) | Inheritors keep their trunks under the Charter. The 2847 relay lift. The veto on the Long Dig. |
 
 ### The first hour of playing one
@@ -482,15 +482,15 @@ P is pass. F→P means it failed as first drafted and was fixed; the fix is in t
 |---|---|---|---|
 | C1 Why a person | F→P: first draft answered only by law; round 2's "a body can be counted" proves presence, not "no backup". Fixed (round 3): past blue the ring crashes anything on a clock; a printed copy must relearn its body; crews open only for bodies; one captured machine gives away all; Riders run dark | F→P: "machines can't choose where to look" was weak. Fixed: one chance, no orders; forgers fool drones; frames sealed with keys she carries | P: their law; twelve days of lag; a machine-held reach is one stolen key from a tilt |
 | C2 Grown | P: the line, open intakes, the 2153 drop | P: news outruns light; the Sweep; the Bow's chips | P: the Old Houses and their false origin |
-| C3 Silhouette | P: bare face in clear glass, one lit arm, kneeling in a needle | P: scale coat lifting off | P: heron on one leg, pole and weight |
-| C4 Rarity | P: about 4,000 | P: about 2,500 | P: about 2,500 heads |
+| C3 Silhouette | P: bare face lit violet in clear glass, kneeling in a needle | P: scale coat lifting off | P: heron on one leg, pole and weight |
+| C4 Rarity | P: about 4,000 | P: about 2,500 | P: about 2,400 heads |
 | C5 Price | P: one of you; everyone's suspect | P: every secret; the light's timetable | P: no world again; die with the trunk |
 | C6 Code and traitor | P: Baek Jun-seo; Leilani Kahale | P: the Quiet Market | P: the Eleventh Head |
 | C7 Why doesn't everyone | P: printed copies are beginners; 2266 needle; ban refused | P: drones fooled; ban refused | P: only a head may lift a trunk; Board trunks have none |
 | C8 Counter | P: the line, loosened reaches, shut intakes | P: roofs, geometry, forgers | P: cuts, strikes, their own code |
 | C9 Clarke | P: outran a wall of fire at 610,000c | P: a name from a 23-year-old spark | P: 1,900 light years in three days |
 | C10 Play | P: run, cut, backburn, hunt, race | F→P: first draft was all looking. Fixed: deadline chases, coat scenes, pursuit | P: alien chapters, rival duels |
-| C11 Poster | P: the lit arm; four shoulder bands | P: the coat; three edges | P: the heron; house stripes |
+| C11 Poster | P: the lit face; four shoulder bands | P: the coat; three edges | P: the heron; house stripes |
 | C12 Human | P: Cora refuses the copy | P: Nuka chases what he can while the light crawls | P: the Tenth Head lifts against her own heir |
 | C13 Agency | P: licensed, never ordered; a cut ends a siege | P: free hunters who topple boards | P: lords who outrank their boards |
 | C14 Apex | F→P: first draft let a Rider sprint anywhere. Fixed: "as deep as it's still" makes Riders and Inheritors each other's match; past blue, nothing on a clock can follow | P: nothing under the sky can hide | P: on a trunk nothing beats them |
@@ -507,6 +507,6 @@ P is pass. F→P means it failed as first drafted and was fixed; the fix is in t
 
 - *The Slant* (2041 to 2058). Meenakshi Iyer's curve fit is the Chasers' first rule. Her great-great-granddaughter founds them.
 - *The Line* (2092 to 2097). The Tenth Head of the Near Lane beats a count onto Earth's clocks by hand and signs the offer.
-- *Harvest* (2161 to 2174). **Centre.** The Tenth Head races her own board's table update down her reach, welds the Hare's intake shut, and offers the second key on a condition.
-- *Dark Stretch* (2431). **Stars a Chaser**, Nuka Lyberth, hired by the Riders to clear one of their own, who chases a dead needle's ring up 300 light years of reach. A Rider is the prime suspect and carries him. Two Inheritors duel by forecast over his route; one of them is the culprit.
-- *The Tilted Lane* (2738). **Stars a Rider**, Leilani Kahale, who runs strike raids, breaks "never tilt" and rides the loop, then hunts the traitor in the past and runs his courier down in her needle. A collared Rider made the cut she's avenging. The Head of the Slate Trunk forecasts her run and cuts his own trunk to stop her, a second too late.
+- *Harvest* (2161 to 2174). **Centre.** The Tenth Head races her own board's filed send date down her reach, seals the Hare's link, and offers the second key on a condition.
+- *Dark Stretch* (2431). **Stars a Chaser**, Nuka Lyberth, hired by the Riders to clear one of their own, who chases a dead needle's ring up 300 light years of reach and reads the missing lance tuning that clears the Rider. She is the prime suspect and carries him. Two Inheritors duel by forecast over his route; one of them is the culprit.
+- *The Tilted Lane* (2738). **Stars a Rider**, Leilani Kahale, who runs strike raids, breaks "never tilt" and rides the loop, then hunts the traitor in the past and runs his courier down in her needle. A collared Rider made the cut she's avenging. The Head of the Slate Trunk forecasts her run and cuts his own trunk at the only intake his crews leave open, hers, a second too late.
