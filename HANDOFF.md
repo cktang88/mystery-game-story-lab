@@ -14,7 +14,10 @@ A science-fiction mystery video game that is not point-and-click and not walls o
 | Rounds 1 to 4 | Archived. Each failed for a reason now built into the brief and the method | `archive/README.md` |
 | Seeding | Rebuilt. One random root, then dice among derived options (owner's request: "first gen one seed and then gen the other seeds based off that seed") | `process/SEEDING.md`, `scripts/seeds.py` |
 | Universe round | Done. Three universes grown by cascade (about 96,000 words). Fable judge: U1 "The Biggest Ear" 88/110, U3 "The One Who Answered" 86, U2 "The Tenth" 82. Every dice roll checked and honoured | `universes/`, verdict in `universes/VERDICT.md` |
-| Next | Owner picks a universe (judge recommends U1) and one to three pitches (judge: *Six Hours*, *The Empty Seat*, *The Bond*). Then a revision pass on the winner for the judge's five open problems, using the dice where options are needed. Then the story round in `process/PIPELINE.md` (stages 5 to 8) | |
+| Universe 1 revision | Paused by the owner after the dice were rolled; choices logged | `universes/u1/revision.md` |
+| Plausibility | Owner found U1 to U3 contrived. New framework: how real worlds form, 16 tests, a history engine | `process/PLAUSIBILITY.md` |
+| Universe 4 | Done. Grown from real 2026 with no departure from known physics: 20 ticks, 13 dice rolls, 46 details tested | `universes/u4/` |
+| Next | Owner reads Universe 4 (start with `bible.md`, then `stories.md`) and says whether it feels real enough to develop | |
 
 ## How to continue
 
