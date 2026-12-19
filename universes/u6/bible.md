@@ -80,8 +80,8 @@ Science speeds up visibly, and each leap is owed to the one before. The great ju
 | The Grid | 2062 to 2104 | the Antarctic Grid (2066 to 2079); specks confirmed as dark matter (2081); first speck tracked (2088) | the Antarctic Treaty review, the Two-Sided model |
 | The Winter | 2104 to 2158 | Rinjani's eruption (2104); Nineteen found (2117); failed feeding attempts (2110s on); Paillalef's copy (2158) | the Grid, a volcano, grief |
 | The Lending | 2158 to 2230 | open data (2160); the Linekeeper message (2192); the Lending (2196); the first bridge (2199); the Speck War; first message from the future (2214); loop computers (2224); compact fusion (2236) | open data, the schedule |
-| The Mirror Fuel | 2230 to 2318 | Mirror-matter harvest (2240); first runner (2251); Nineteen ship launched (2262) | windows, fusion, loop search |
-| The Witness | 2318 to 2458 | the Dark War; Nineteen opened (2326); Drylanders met; balanced travel (2340s); the Long Witness (2336 to 2371); Draft Rights (2384); the Witness War; dark days | Mirror fuel, the Accord |
+| The Mirror Fuel | 2230 to 2318 | Mirror-matter harvest (2240); first mind sent back as light (2251); Nineteen ship launched (2262) | windows, fusion, loop search |
+| The Witness | 2318 to 2458 | the Dark War; Nineteen opened (2326); Drylanders met; first capsule runner (2331); balanced travel (2340s); the Long Witness (2336 to 2371); Draft Rights (2384); the Witness War; dark days | Mirror fuel, the Accord |
 | The Debt | 2458 to 2679 | the dark-day market; the Refusal (2649); the Debt War; the far side answers (2663); the Clearing of 2679 | dark days, Drylander unions |
 | The Accounts | 2679 to 2790 | Timetable membership; the lithium taboo learned (2693); human ports across the Orion Arm | the Clearing |
 | The Glass | 2790 to 2929 | the turning glass (2799); first human turned (2797); the Quiet Rule exposed; the War of Shares; the Accord of Both Sides (2929) | the Answerers, phase-conjugate optics |
