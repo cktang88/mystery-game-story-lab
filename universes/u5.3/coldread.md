@@ -1,134 +1,135 @@
-# Universe 5.3: cold read
+# Universe 5.3: cold read 2
 
-I read `CLAUDE.md`, `BRIEF.md`, `process/PLAUSIBILITY.md` and the "Main character energy" section of `process/ICONS.md`, then `bible.md`, `stories.md`, `classes.md`, `history.md` and `physics.md`, in that order. I wrote sections 1 to 4 before opening `rulings.md` or `redteam.md`.
+This is the second cold read, after judge pass 2. I read `CLAUDE.md`, `BRIEF.md`, `process/PLAUSIBILITY.md` and "Main character energy" in `process/ICONS.md`, then `bible.md`, `stories.md`, `classes.md`, `history.md` and `physics.md`, in that order. I wrote my first impressions before opening the old `coldread.md`, `rulings.md` or `redteam.md`. Sections 1 to 4 are from that read; section 5 came after.
 
 ## 1. First impressions
 
-**What hooked me.** One idea runs the whole thing: space is made of entanglement, so a road between stars has to be carried there slowly first, and every trip spends it. From that one trade you get tolls, debt, skew, burns, pockets and the quiet sky, and you can feel each part paying for the next. It's the Dune trick done with physics.
+**What hooked me.** One rule pays for everything: a road between stars has to be carried there slowly, and every trip spends it. Tolls, debt, wars, skew, pockets and the quiet sky all fall out of that, and the history reads like real history. The Food Law that sold a moon for frozen fish, the Body Banks that failed for four centuries and then saved millions, and the Open Ledger that made rings safe and then made them weapons are the best things here.
 
 **What I'd tell a friend.**
-- The first wormhole was found in a fight over a grandmother's will, and a vault engineer had been using it to beat the bond market for six years.
-- An alien relay has been parked past Pluto for three million years. It logged the ice ages and our smog and didn't care. It woke because we caused our first wormhole crash.
-- The aliens knew our names 32 years before we knew theirs, because the road to them runs into their past.
-- A sniper in a café on Ceres snaps a glass vial and a fortress 400 light years away goes silent. She warned them an hour before so the room could clear.
-- A knight with daylight from another star shining out of a hole in her chest, and two hundred frozen drones falling out of it.
-- A teenager defuses a wormhole bomb with a cup of tea, because heat kills the threads. That's the first rule she ever learned.
+- The first wormhole turned up in a court fight over a grandmother's will. A vault engineer had been using it to beat the bond market for six years.
+- Something has been parked past Pluto for three million years. It logged our ice ages and our smog in the 1930s and didn't care. It woke when we caused our first wormhole crash.
+- A woman in a café on Ceres snaps a glass vial, and a fortress 400 light years away goes silent. She told them an hour before, so the room could clear.
+- A sixteen-year-old kills a time bomb with a cup of tea, because heat kills the threads, and that's the first rule she ever learned.
+- An alien twice your height steps out of the air, a month older than a minute ago, and says, "I've already argued this with you forty times. You lose in thirty-one."
 
-**Where it sits.** Deep, hard, and mostly natural. The history reads like history: the Food Law paid in frozen fish, the Body Banks that failed for four centuries and then saved millions, the Open Ledger that made rings safe and then made them weapons. The wrong history books are the best thing in the bible.
+**Where it sits.** The stories now read as one history. The physics is mostly tight. What's left is a cluster of "why can't they just" questions around the classes, and three names or images that a fan will tie to famous works within days.
 
-## 2. Contrived, convenient, inconsistent or weird
+## 2. Contrived, inconsistent or unanswered
 
-Ordered by how much a fan would notice.
+Sorted the way the task asked. "Blocks NATURAL" means a fan would notice in the first week, or a mystery's fairness breaks. "Polish" is everything else worth fixing.
 
-### Must fix
+### Blocks NATURAL
 
-**M1. The Out-sent maths is wrong by a factor of thirteen.** Pockets run at most a hundred times faster (`physics.md`). Four seconds at a hundred times is under seven minutes, not "an hour and a half". The "hour and a half in four seconds" line appears in `bible.md`, `history.md` (A6), `classes.md` (What they can do; best feat; first hour) and `stories.md` (*The Keeper*). "A month a night" is right (eight hours times a hundred is about a month). Fix: "a minute outside, an hour and a half inside", or "four seconds outside, seven minutes inside". The first is better: a minute is still a gasp in a fight, and it keeps the Left Eye beat.
+**B1. "Why a person?" still leaks in four places.** This is the floor all three classes stand on (`classes.md`, "Why not a machine, or a copy?"; `physics.md`, "Small rings" points 2 and 5).
+- *The numbers disagree.* Point 2 says a small spool drifts "nanoseconds a day", and the margin a few hundred metres from a mouth is about a microsecond. That gives a remote control link years, not the "minutes" point 5 claims. In open hills (a millisecond) it gives thousands of years, not "days". Fix: drop the natural-drift timings. Say what really threatens a control link is an enemy round, and the margin sets how well-cooked a round must be: near a mouth, any round off the rack will do; in the hills it needs a season in a clock well. That already matches how Ringers work.
+- *Why not radio?* A pilot in a truck two kilometres from the mouth can fly a drone by radio. No link, no ring, no mind on board, and the pilot's mind exists once. Fans will ask this on day one. Fix: one line, e.g. every mouth is ringed by jammers and cold filters that eat radio, and armies fight in that jammed ground; or a radio path plus the roads makes a loop too (the burn already counts radio paths). Pick one and put it in point 5.
+- *Why not kidnap a Whole and scan her?* "A day in a room-size scanner and the person's help" is the only lock on the Whole's best power, and nobody explains the "help". Fix: state the rule in `physics.md` or the tech table. For example, a scan reads a mind while it recalls, so a resisting mind scans as noise. Ingrid Mahale then matters more, because she helped.
+- *Why train one drone mind?* "A mind good enough to fight takes years to train, so armies train one and copy it." But a fast pocket turns years into days. A fan will say: train a thousand different minds in parallel. Fix: a mind trained in a pocket learns the pocket, not the world; or field-grade minds need years of real outside time. One sentence.
 
-**M2. "Why not drive a drone or a body from home?" is unanswered, and it hits the core of every class.** The case for a person at the mouth is that a captured copy or machine mind can be rehearsed. But links are instant and can't be tapped. A never-copied general can sit at home and fly a drone, or wear a grown body, through a pinhole, with no mind on board to capture. A Whole could do the same instead of spending thirty tonnes. The Named Hand rule answers it in law, but `classes.md` says "the physics is why it sticks", and right now it doesn't. There is a good answer already in the physics: a remote-driven drone carries the far half of a thread to its pilot's home. Capture it and you hold a line into that home, which is exactly a Ringer's round. Every remote pilot hands the enemy a bullet aimed at their own base. Say that in one paragraph in `classes.md` ("Why not a machine, or a copy?") and in the bible's "three kinds of person" section. It also explains why Whole hearts are guarded "above everything" and why halls guard their threads.
+**B2. Anyone can carry a heart.** A heart is two kilograms of spool paired with home. Carrying it through roads costs about two kilograms of each road's spool. So any smuggler, army or merchant could carry one and get an untolled, untappable, fist-wide door home. Armies could field thousands of uncopied commandos with hearts and swarms. That would undercut the toll economy, the gate as the galaxy's prize, and the Whole's claim to be unique (C7, C14). Fix: say in `classes.md` and `physics.md` why not. Good candidates: an unregistered heart is an unregistered ring, so any Ringer may burn it lawfully and halls guard their registered threads; a heart carried across a gate makes a ring with the gate and only the Thirty lets a Whole's heart through; state commandos exist and are called something else, and lose because they can be refused at every gate. The answer should be a cost or a law, not silence.
 
-**M3. *Hired* is set before the Whole have the right it leans on.** The pitch says "no harbour may refuse a Whole". In the harbour's 2254 that right doesn't exist: Two Tides (2512) first gives it, and the Partition (2871) makes it law in three trees. In 2254 a Whole is a respected private oath with a hall, and the courts hear them about copies. Fix in `stories.md`: Soraya walks in because the court has named her its only admissible witness on the case and ordered the houses to open their logs to her, or because the Range escorts her. That's also better drama: houses that could shoot her and might.
+**B3. *The Keeper*'s stakes don't hold.** Two questions with no answer.
+- "If Kavya tells, the Keeper sleeps forever." Why? The Keeper already knows who holds her hub; she's in on the lie. Telling Sol changes nothing she knows. Who would make her obey her order?
+- The Trust deletes Kavya's copy "because she knew its letters were a lie". But Kavya's original at Sol knows the same thing, and the harbour is in live contact with Sol's 2180. Deleting the copy hides nothing from Sol.
+- Fix both with one fact: the Trust controls every word between Sol and the Stream, so Sol's knowledge doesn't matter. The copy is the only witness on the harbour side who can reach the Range, or the Keepers of the Count, who would order the post shut. That makes the copy dangerous, and makes "telling" mean telling the Count. Put it in the pitch and in H8.
 
-**M4. *Last by Her Own Clock*: why didn't Meera go straight back?** She was kept out six hours in the harbour's 3182. She can cross any time, and nobody can refuse her. Crossing in the harbour's 3183 would land her in Seaward's 3171, a year after the death, with the trail warm. Instead she waits eight harbour years and crosses into Seaward's 3178. The story needs a reason: the court barred her as a party to the case until it ruled; or the Thirty Fund wouldn't pay a second crossing on a contested road; or she did go back and the governor's house was empty and the evidence gone, which is why she failed the first time. Pick one and say it.
+**B4. *Last*'s climax has fuzzy rules, and its hero stands still.**
+- *Fuzzy rules.* A Whole with a key "holds that mouth for a day by law". Weshet's plan rests on "a Whole's seizure can't be undone". So what happens when the day ends? Does the mouth pass to whoever Meera names, for good? The player's last choice (Range, Ilse or a woken Weshet) depends on this, and a fair final choice needs the rule stated before the player meets it. Fix: one line in `classes.md` ("Take a mouth") and one in the pitch: the day is the window in which the named holder must arrive and take the key from her hand; once that happens, it's final.
+- *Standing still.* The climax is a day in a room where "nobody may lay hands on her". That is guarding a door, a banned headline job, and it leans on law, not power. Fix: make the day a fight she wins by doing. The Trust tries to drift the gate's clock to make her stand on a burning mouth, and she has to read and move; Sol's agents try to close the road behind her; the Outside sends something through the gate; Dry Month gets the body scene the rulings left open. She ends it by acting, not enduring.
 
-**M5. The Whole's starring case begins with a Whole booked as a witness.** `ICONS.md` bans "witness" and "sign" as headline jobs. In *Last*, Weshet books Meera to watch her sign a will, and Meera's six years in court are as a witness. The action that follows is good, but the premise frames the hero as a notary who arrived late. Fix: Weshet booked a Whole to carry out the handover, not watch it. Under the Named Hand rule "a seizure counts only if a named body did it at the mouth", so Weshet needs a named body to walk the gate's mouth over to the Range in person. The governor's six hours then stop a seizure, not a signature, and Meera was the one person who could have changed who holds the gate that morning. Same plot, and the hero is a hand, not a witness.
+**B5. "The Burn" in 3190 is Star Trek: Discovery.** Discovery's later seasons are set in 3188 to 3191, after "the Burn", a galaxy-wide disaster that wrecked faster-than-light travel and broke the Federation into pieces. This universe's present is 3190, after the Burn War, which broke the galaxy's network into separate trees. Same word, same shape, same year. Every Trek fan will see it. Fix: rename the event (a "snap", a "tear", a "flash"; "tear" fits the physics best) and move the present year, say to the 3400s or the 2900s.
 
-**M6. *Fifty Times* has two information leaks and a convenient fuse.**
-- The threat "appears on the town board" inside Garden, and "neither side can say a word to the other". Then how does Tove, outside, read it? Fix: Tomas posts the threat outside too, to the Ceres port, timed so Garden's parents learn three days before lock day that they can't stop it. That's crueller and better.
-- The spool "welds if its store warms". Ada then pours hot tea on it and it dies. A fan will say that should have set it off. Fix one line: the trigger reads the store's air, and it has a delay so a door opening doesn't fire it; tea on the bare crystal kills the threads faster than the delay runs out. Or drop "if its store warms" from the triggers.
-- Tove's three-day hunt can't change whether Garden lives; only Ada can. The Ringer co-lead has no say in the climax. Give her one: Tomas holds the twin spool outside. If he welds the twin, the inside spool burns at once, whatever Ada does. Tove has to take the twin off him before lock-day morning, and both halves of the story must win for Garden to live.
+**B6. The post sits too close to two famous objects.** An ancient alien relay parked past Pluto that triggers first contact is Mass Effect's Charon relay, and Mass Effect's Citadel is run by quiet caretakers called "the Keepers". An object left three million years ago "while upright apes walked on the shores of an East African lake", that wakes when humans do something technological and calls home, is Clarke's *The Sentinel* and the dawn of *2001*. `tests.md` fix 15 already moved the trigger to a dull safety reflex, which is the right move. Finish it: never call the post a "relay" (*The Keeper*'s frame does), rename the Keeper (her old job title from the Count would do), and cut the apes-by-the-lake line or turn it so it points at something Clarke didn't.
 
-**M7. The Thirty Fund numbers don't add up (T9).** Fifteen thousand warm crossings a year at thirty tonnes is 450,000 tonnes of spool. If that is one thread in ten thousand of gate traffic, the gates carry 4.5 billion tonnes a year. The post's whole reserve, the biggest thing in Sol's early history, is a million tonnes. Fix: make the tithe about one in a hundred, cut the crossings, or have the three trees' treasuries pay. Also note that small colony roads may not hold thirty spare tonnes at all, which is a nice built-in limit on where a Whole can go.
+### Polish
 
-**M8. The Whole's "first hour" offers a choice the rules forbid.** "You can carry the six hundred workers out through your heart as minds." But `classes.md` says scanning a living brain takes a day in a room-size scanner. Ward Nine worked because the minds were already on file. Fix: the six hundred workers' latest copies sit in the station's backup store, and the choice is to carry those out (they live on as copies, the bodies die) or to stop the weld in person. That's sharper anyway.
+**P1. Ringers can't fire every day.** `classes.md` says a line takes years to get and a ring holds a few hundred. The ordinary Tuesday and C15 have a Ringer finding and burning a ring in one morning. Sixty rings firing daily would spend every line in the galaxy in a few months. Say most days are the hunt (reading heat maps, breaking into freight offices, stealing lines) and a shot is rare and big. That's how gunslinger stories work anyway.
 
-### Should fix
+**P2. *Fifty Times*: why didn't Tomas just walk out?** Tove calls her shot an hour ahead. Tomas has an hour to leave by the moonlet's road. And why can't the Ceres police walk in through it, since his round isn't ready? One line: the road's far end is a Ceres port the police already hold, so leaving means arrest; and he can heat his own mouth if police cross, which would cut it and save him. Tove's shot is then the only way to make his round useless without giving him the choice.
 
-**S1. The Out-sent's famous deeds are advice.** Left Eye tells the Keeper a number and the Keeper spins. Ninth Rain draws a map. Red Pair ghostwrites letters. Dry Month sits in on hearings. That's a consultant, the thing the owner rejected. Their best tools (sealing a child in a fold where nothing can reach, outrunning anything on two legs, stepping out "already running") never appear in a story. Fix: give Left Eye's day at Third Well its own hands (it spins the drums itself while the Keeper of the Count argues), and give Dry Month or Red Pair one physical scene in a pitch. In *Last*, Dry Month could pull Ilse into her fold when the governor's men come, sealed for an outside hour while Meera fights, and then demand a price for opening it. That makes her a player with her own aims.
+**P3. A folding Out-sent should glow, not smoke cold.** A fast pocket's heat leaves through its skin (`physics.md`), and "a fast town glows". A fold at a hundred times speed with an 800-kilogram body inside dumps about a hundred times that body's heat into the world. The drum should be hot and bright on any heat map. That also gives the Out-sent a natural tell and counter.
 
-**S2. The "called shot" needs one line on why the target can't just close the road for the hour.** The answer exists: once the Ringer's pinhole is welded, reopening the road closes the ring and burns it then. Closing only chooses the time. Add it to the Ringers' "What they can do".
+**P4. Arcadia's numbers.** Jezero and Arcadia are about 2,000 kilometres apart, so the ring's line is milliseconds, not "a few microseconds". And different Mars orbits give skews of milliseconds, not microseconds. Say "milliseconds" throughout, or keep microseconds and put the Earth interconnect's mouths a kilometre apart.
 
-**S3. *Last* has a "why didn't she just".** Weshet was alive in Seaward's 3170 with a plan to hand the gate home. Why not cross back herself? She'd arrive in the harbour's 3182, after her younger self had left, and could stand at the gate in person. Answer it: the Twice Law makes her one person whose acts at the harbour count by her own clock, and the court could rule her harbour self's will later; or she was too frail for a warm crossing at 146. One line.
+**P5. The Whole's chest disc is Iron Man.** A glowing disc in the breastplate is the arc reactor, and a child drawing one from memory will draw Tony Stark. The heart could sit at the collarbone, in a palm, or open as a ring of light at the sternum that unfolds outward. Keep the daylight, change the shape.
 
-**S4. Ada's exit.** The pitch ends with Ada, 16, walking out on lock day and Tove offering her a job. `classes.md` says she left Garden "at 18 by her own clock". If she walked out on lock day, she left at 16 (and a bit). Either she went back in for two more years (say so, and it's a good beat: she finishes school first), or change "18" to "16".
+**P6. Other names and ideas near famous works.**
+- "Fold" for the Out-sent's pocket echoes Dune's "folding space", and the owner loves Dune. "Step aside" is already in the text; the drum could just be "the pocket" or "the room".
+- A sealed room where a year passes in a day is Dragon Ball's Hyperbolic Time Chamber. Fast pockets are well grown from the physics, so keep them, but expect the comparison.
+- "Ringers" is what Lord of the Rings fans call themselves. Not fatal, but a search for the name finds them first.
+- Liu Shaoqing is one character from Liu Shaoqi, Mao's purged president. Chinese readers will notice.
+- The black-coat gunslinger is a familiar outline (Dark Tower, many westerns). The vials and the called shot keep it fresh.
 
-**S5. *Last*'s court has sat "six years"** (`history.md`, `bible.md`, `stories.md`), but the death news reached the harbour in 3182 and the present is 3190: eight years. Say the court opened in 3184, or say eight.
+**P7. The Whole are still mostly lawyers' powers.** Of their five powers, four are legal: must be passed, word is final, hold a mouth by law, stop a weld for a day. A dozen star crossings a year, a heart that can't open where wars are decided, and Meera's Tuesday spending a sixth of her yearly crossings in one day all cut against C15 and C14. The first hour of play is great; make more of their life look like it.
 
-**S6. Out-sent height.** "Twice a human's height" (about 3.5 metres) and "nine-foot" (2.7 metres) are both used. Pick one.
+**P8. The Out-sent still read as envoys.** "To be the Inside's hands without being its servants." Their ordinary Tuesday is bargaining thread quotas. Red Pair's run is the scene that sells them. Give Dry Month her body scene in *Last* (see B4), and lean on what they want for themselves (Salt Crossing, the Seekers), not what they do for their towns.
 
-**S7. A heart-carrier's day.** The Whole "make a dozen star crossings a year and work locally in between", but Meera's ordinary Tuesday has two star crossings in one day. Fine if she's in a busy week; say "a dozen a month" or make the Tuesday one crossing.
+**P9. Whole can "stop any weld or closing for one day on their own word".** Then why couldn't Meera stop the six-hour closure? Say "at the mouth where it happens": she was at the harbour end, and the closing was done at Seaward's.
 
-**S8. `classes.md` C16 overclaims for the Out-sent.** *The Keeper*'s lead is Kavya, a human engineer. Red Pair is the hidden author and last opponent, not the centre. Say "antagonist of *The Keeper*" and fix S1, or don't claim it.
+**P10. Why that morning?** Weshet held the key at Seaward for six years, then booked the handover on the morning she died. What changed? The sealed copy was read a week before, so maybe she noticed the mark and moved fast. Say so; it also makes the seal a clue twice.
 
-### Small
+**P11. Say the ticking clock in *Last*.** After the 3189 refill, Seaward's governor can at last send his own named body through the road with the key and take the gate for Sol. That's why 3190 is the year. The pitch implies it; make it explicit.
 
-- "Her own youngest, Tomas Byrne" in *Fifty Times* reads as "her son". Write "her ring's youngest".
-- The bible's powers table says Ringers hold "a few hundred lines each"; `classes.md` says a ring holds a few hundred. Use the per-ring figure.
-- Ringers cook rounds in a drum at a microsecond per seventeen hours. That needs a drum rim at about 1.7 km/s, which is past any real material. Either put the drums in deep gravity or don't give rim numbers. Nobody will check, so it's minor.
-- A gram of spool near absolute zero in a finger-length vial on a coat is a lot of cooling in a small space. The frost and mist sell it. Leave it, but somebody should know how it's done.
-- The tenth Rahimi's bill matching the sale scan "to the thread" sits oddly with carrier noise. "To within a thousandth" works and still clears the nine.
+**P12. "Where no swarm can follow."** In the Whole's first hour, drones already out of the heart can fly to the weld. Say why they can't: they're remote-driven and the control link would burn at the mouth, and an autonomous swarm is the kind the burners have rehearsed.
 
-### "Why can't they just..." and "why didn't anyone..." left open
+**P13. A sealed fast town can't signal out?** Its heat leaves as infrared, so people inside could blink their radiators. One line: the town's radiators are run by the outside machine, not from inside. Then "neither side can say a word" holds.
 
-1. Fly a drone or a body from home through a pinhole? (M2.)
-2. Close a called road for the hour? (S2.)
-3. Why didn't Meera go back the next year? (M4.)
-4. Why didn't Weshet go home herself? (S3.)
-5. Why doesn't Tove's hunt matter to Garden? (M6.)
-6. Why don't drone makers give each drone its own random mind, so one capture teaches nothing about the rest? A short answer would do: trained minds are expensive, so armies copy one good one; that's why a capture works. Add it beside M2.
-7. Why didn't the Trust, which heard Earth's radio in 2048, ever do what Sol later did with the swarm: fly a road at the post's speed and own Sol's second door? It's answered for Sol (it can't fly to Lupus) but not for the Trust, which could. Probably: the Trust already owned the only door, so a second one was money spent to compete with itself. One line in `history.md` H11.
+**P14. Small slips.**
+- `stories.md` says the Trust wrote to Earth "for six years"; `bible.md` says "seven".
+- *Last*'s mystery paragraph says "Sol's governor"; everywhere else it's Seaward's governor.
+- The post "logged Earth's light for three million years" while its spool slept. Say its instruments ran on the trickle.
+- "The Keeper is an Outside clerk" though she was copied before the split is still open, as the rulings said.
+
+### "Why can't they just..." still open
+
+1. Fly drones by radio from outside the mouth zone? (B1)
+2. Kidnap a Whole and scan her? (B1)
+3. Train many drone minds in a fast pocket? (B1)
+4. Carry a heart if you aren't a Whole? (B2)
+5. Why would telling put the Keeper to sleep? Why delete a copy when Earth knows? (B3)
+6. What happens after a Whole's day at a mouth? (B4)
+7. Why didn't Tomas leave, or the police walk in? (P2)
+8. Why couldn't Meera stop the closure herself? (P9)
 
 ## 3. One history, or pieces stuck together?
 
-One history. This is the strongest part. Each story is a crack in a tick of `history.md`, and the joins are causal, not winks: the Arcadia burn wakes the post; the post's road is the one the Rahimi copies cross; the Seventh Shelf frames them, then takes the chair, then dies out and starts the 3190 crisis; Tomas's bomb starts the lock-day sweeps and makes Ada found the Cup, whose Ringer clears Meera. The Zhou-Iyers turning up as inspector, clock officer and Ringer feels like a real family over a thousand years.
+One history, and that's the strongest part. The joins are causal. The Arcadia burn wakes the post. The post's road carries the Rahimi copies and Soraya. The Range that shelters Kavya's copy is the Range Liu climbs to. The Seventh Shelf frames the copies, buys the chair in the Harbour War and dies out into the 3190 crisis. Tomas's bomb starts the lock-day sweeps, which create the Whole's hour at the court. Ada's Cup clears Meera's name. The Zhou-Iyers turn up as inspector, clock officer and Ringer, and it feels like a real family over a thousand years. Objects travel too: the 1997 paper, Kavya's book, the chair's key, the cup of tea.
 
-The classes mostly feel grown, not bolted on. The Whole come from Liu's refusal and the Climbers' key law. The Ringers come from the Open Ledger backfiring. The Out-sent come from the Contraction. All three are tied to one hard lesson of the Burn War. The weak join is M2: the lesson rests on the "rehearse a captive" idea, and until telepresence is closed off a smart reader will feel the classes were justified after the fact.
+The classes feel grown, not bolted on. The Whole come from Liu's refusal and the Climbers' key law; the Ringers from the Open Ledger backfiring; the Out-sent from the Contraction. All three meet in the Burn War. The weak point is B1 and B2: the physics reason for "why a person" has gaps a smart reader will find, and until they're closed the classes feel justified after the fact.
+
+On names and ideas: B5 (the Burn in 3190) and B6 (a relay past Pluto with a Keeper) are the two a fan will raise in the first week. P5 and P6 are smaller.
+
+## 3b. Main character energy (C13 to C18)
+
+**The Ringers pass, and they're the best class here.** A called shot, an emptied room, a road gone a thousand light years away, your name on it. They have their own war split (Free and Count Rings), their own traitor, their own police (the Cup), and Tove's moonlet shot turns *Fifty Times*. A 14-year-old wants to be one. The only gap is P1: they can't fire daily, so show the hunt as the daily work.
+
+**The Whole nearly pass.** The image is great (bare face, cape, daylight out of the chest, a swarm falling out of it) and the first hour is the best class scene in the file. Soraya in *Hired* does Whole work every minute. But most of their power is legal privilege, they cross a dozen times a year, they can't open the heart where wars are decided, and *Last*'s climax has the headline class standing in a room under legal protection (B4, P7). Make the day at the gate's mouth a fight she wins by acting, and fix B2 so their power is theirs alone.
+
+**The Out-sent half pass.** Red Pair's sprint down the strand with Kavya sealed in its fold is a real main-character scene, and the player gets to play it. Left Eye spinning the drums itself is good. Elsewhere they bargain, rehearse and advise (P8). They are strongest as people who defy their towns; write more of that.
+
+**Do the pitches show signature work?** *Hired*: yes, fully. *Fifty Times*: yes, Tove's hunt and shot. *The Keeper*: yes, in the last act. *Last*: the hunt, the swarm fight and the vault break-in, yes; the climax, not yet. *Arcadia* has no class, which is right for 2168.
 
 ## 4. Verdict
 
 **ANOTHER ROUND.** Score: **7.5 out of 10.**
 
-The universe is close. The physics, history and story joins are the best I've seen at this depth, and none of the must-fix points need new ideas, only edits. They are:
+Pass 2 fixed most of the first cold read's points well, and the stories now join naturally. What's left needs edits, not new ideas, but six points would be noticed in the first week:
 
-1. M1, the Out-sent's four seconds (wrong in four files).
-2. M2, why not drive a drone or body from home; answer it with "a remote pilot hands you a line into their base".
-3. M3, *Hired* uses a Whole right that is 250 years in the future.
-4. M4, why Meera waited eight years to go back.
-5. M5, recast Meera's booking from witness to the hand that seizes the gate.
-6. M6, *Fifty Times*: how the outside learns of the threat, the warm trigger against the tea, and a Ringer half that changes the ending.
-7. M7, the Thirty Fund numbers.
-8. M8, the first-hour choice that needs a scan nobody has time for.
-
-After reading `rulings.md` I added a ninth, M9 (section 5): a Whole's heart can't enter the fast-pocket court where Meera testified.
-
-Plus S1, giving the Out-sent hands instead of advice, which is the main thing between this cast and the owner's "main character energy" bar.
-
-### The classes against "Main character energy"
-
-The Whole pass. They walk in where nobody can stop them, open a door in their chest and pour out a swarm, can't be predicted, and put their names on what they do. Soraya in *Hired* does Whole work every minute of the story: climbing a cliff city, breaking into a mind store, weighing nine fathers. The one slip is *Last*'s premise (M5), where a Whole is booked as a witness.
-
-The Ringers nearly pass. "Call your shot, watch the room empty, burn a road a thousand light years off" is a great signature, and their split and their traitor give them their own wars. But in the pitches they don't yet get to do it where it counts: Tove's hunt doesn't touch the climax of *Fifty Times* (M6), and the Ringer in *Last* reads a log, which is clock-officer work. Give a Ringer one called shot that turns a story.
-
-The Out-sent are still half side characters. Their power reads as a great tool for a diplomat, and every famous Out-sent deed is advice, a map or a letter (S1). They need a scene where one of them acts alone, against its town's wishes, with its body.
-
-### The five physics points in `classes.md`
-
-1. Weave thickness: needed and sound. Move it into `physics.md`.
-2. A heart's margin as light time to the nearest mouth: sound. It falls straight out of zoning. Move it in.
-3. A round's pinhole survives its own burn: sound, from "tears the thinnest weave". Move it in, with the S2 line about closing the road.
-4. A small pocket changes speed in seconds: a stretch, and it matters more than the others, because it carries the whole Out-sent class. `physics.md` says changing speed is "gentle work" and lock days are booked weeks ahead. Log it in `tests.md` next to the pocket rate stretch, and say why size sets the time (a small seam has less mismatch to ease). Fix M1 at the same time.
-5. Capture and rehearsal: sound as far as it goes, but it needs M2's answer before it carries three classes.
-
-### The age problem in *Fifty Times*
-
-Most of the clocks check out: 3 outside days is 150 inside; a lock a month is about four years for Ada; Tomas's thirty lived years in seven outside months is right at fifty times; Ada founding the Cup in 2689 makes her about 55. The real slip is Ada's exit (S4): she walks out at 16 on lock day in the pitch, but "left at 18" in `classes.md`. That one is cheap to fix and doesn't matter much. The other thing worth a line is Ada's "first time" noticing her mother ages a month while she ages four years: she's only had two or three visits since she was six, so "first time" is believable, but say so.
+1. B1: close the four "why a person" gaps (drift numbers, radio, forced scan, many minds).
+2. B2: say why only a Whole carries a heart.
+3. B3: give the Keeper's sleep and the copy's deletion a reason (the copy is the only witness who can reach the Count).
+4. B4: state what a Whole's day at a mouth does, and make Meera's day a fight, not a wait.
+5. B5: rename the Burn and move the present year away from Star Trek: Discovery.
+6. B6: stop calling the post a relay, rename the Keeper, and cut the 2001 echo.
 
 ## 5. Notes on `rulings.md`
 
-Added after reading it. Most rulings are right and I'd keep them. Four notes.
+Added after reading it, and the old `coldread.md`.
 
-- **Hole 3 (the tea).** The ruling has the answer to half of my M6: the store takes days to warm, the spool packs itself in a minute, and tea on the crystal kills it in seconds. That logic never reached `stories.md`, which still lists "if its store warms" as a trigger with no timing. Copy the ruling's sentence into the pitch. The other two parts of M6 (how the outside learns of the threat; Tove's hunt changing nothing) stand.
-- **Hole 25 is now stale.** The ruling says Weshet booked the road "to send a third will, with her sealed copy as witness". The class pass replaced that with a Whole as witness, and `stories.md` now also says the sealed copy holds her plan. The two versions should be reconciled, and I'd go further (M5): the Whole was booked to carry out the handover at the gate's mouth, not to watch a signature.
-- **Hole 15 and the Trust's own second road.** The ruling closes Sol's door to Lupus and Sol's second gate. Nobody asks why the Trust never flew a second road to Sol at the post's speed, which the rules allow. One line (it already owned the only door) would close it. This is my open question 7.
-- **Hole 1 creates a new problem for the Whole, which the class pass missed.** The ruling says no spool may enter a pocket that runs at another speed; it carries the skew out with it forever and can only weld into a burn. The gate-house court sits in a fast pocket, and `stories.md` says spools are swept at every lock there. A Whole's heart is a spool, and their code says "the heart never leaves your body". So Meera can't have testified inside the court for six years: either she broke her code, or her heart is now skewed and would burn the next time she opened it. This is a real hole, and a good one. Add it as **M9**: Whole testify at the court's lock, at the door, on the matched clock (a neat ritual: the court slows for one hour so a Whole can speak); or the code allows the heart to be handed to her hall's officer at a pocket door, and that hour is when she's most exposed. Either becomes a scene. The same goes for Ringers' rounds and any Out-sent drum that enters a fast town.
-
-The rulings' own score (airtight 7.5, natural 7) was fair for that pass. The class pass lifted the universe's pull but brought in M1, M3, M7, M8 and M9.
+- **Pass 2, M2 (remote hands).** The direction is right: a captured control link is a live line into the pilot's base, which is the best answer in the file. But the "minutes" and "days" it wrote clash with point 2's drift of nanoseconds a day (B1), and it doesn't cover radio from outside the zone or forced scans. I'd rule it "changed", not "accepted".
+- **Pass 2, M5 (Meera booked to seize, not witness).** Right call, and it fixed the notary problem. But it created a new one: the climax is now holding a room for a day by law (B4). The ruling's own "Left open" says Dry Month could get a scene "at the gate's mouth during Meera's day". Do that, and give Meera an active job in the same day.
+- **Pass 2, M6 (Fifty Times).** The ruling is right that the twin-spool idea fails: killing either half of a thread kills both. The power-road round is a better fix. It opened P2 (why Tomas didn't leave during the called hour), which is small.
+- **Pass 1, row 10 (the shared lie).** The shared lie is good, but nobody asked what makes the Keeper obey her order if the truth comes out, or why deleting the copy helps when Sol knows. That's B3. It was there in pass 1 and survived both passes.
+- **`tests.md` fix 15 (the Sentinel trope).** Right instinct, half finished: the trigger changed, but the "relay", the "Keeper" and the apes by the lake still point at *2001* and Mass Effect (B6).
+- **Pass 2 score.** The judge gave natural 8. I'd say 7.5: the stories are at 8, but the class foundations (B1, B2) and two famous-work collisions (B5, B6) hold it back.
