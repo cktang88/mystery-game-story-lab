@@ -140,7 +140,7 @@ Each peace plants the next war.
 
 **What they do.** They read scars: each one holds the pattern of a link torn in the first instant, and the Inside believe the patterns describe the universe before it expanded. They build pocket landscapes with weather and horizons. A school among them, the Seekers, searches for the edge of our own space, on the theory that it is a pocket too.
 
-**How they look from outside.** Slow neighbours who think fast. Ask the Inside a question and you get an answer by evening, worked out by a committee that argued for three months. To humans they look like oracles. They're committees.
+**How they look from outside.** Slow neighbours who think fast. Ask the Inside a question and you get an answer at the next day's lock, worked out by a committee that argued for three months. To humans they look like oracles. They're committees.
 
 **Quarrels.** With the Outside, over everything. Among themselves, between the Seekers and the Settled, who think looking for the edge is a waste of threads.
 
@@ -165,7 +165,7 @@ Simulations here come from two causes: minds copy, and space can be woven.
 | Pockets | the Inside, the rich of every people; humans from 2262 | land you can make, time you can buy | is a pocket person simulated? the courts say no: it's a place |
 | Fast pockets | Sol's rich, from the 2600s | decades of schooling or research in a year | children who grow up faster than their parents can visit |
 | Slow pockets | the Keeper; the old | waiting cheaply for the future | people who skip centuries and come out strangers |
-| Pocket courts | the Harbour Trust; Sol's high courts | judges go in at dawn, think for a month, come out at dusk | a court that still took six years |
+| Pocket courts | the Harbour Trust; Sol's high courts | judges go in at dawn, think for a month, and come out at the next dawn | a court that still took six years |
 | Our universe | unknown | unknown | the Seekers say it's a pocket. Nobody can prove it either way. |
 
 **"We live in a simulation."** For anyone in a pocket, this is literally true, and it isn't the twist. In this universe a pocket is a computer and a real place at once, so "simulated" and "real" stop being opposites. The bigger question the player meets late is about their own space: it's woven by the same code. That stays open.
@@ -229,7 +229,7 @@ Real effects, used as rules the player learns.
 
 ## An ordinary Tuesday in each age
 
-- **2105, Shenzhen.** Wen queues at the post office to send her mother on Mars a voice message through the public pinhole. It costs a day's pay and arrives instantly. Her mother answers while Wen's still at the counter, and they argue about money, live, for the first time in four years.
+- **2125, Shenzhen.** Wen queues at the post office to send her mother on Mars a voice message through the public pinhole. It costs a day's pay and arrives instantly. Her mother answers while Wen's still at the counter, and they argue about money, live, for the first time in four years.
 - **2160, Jezero, Mars.** A toll clerk counts bits for the Mars Authority. Her brother works for the bloc's link at Arcadia, 2,000 kilometres away. They don't talk about work. Drones fly overhead most nights.
 - **2179, the post.** An engineer on the first crew checks the cooling lines on a spool that's been cold for three million years, then eats dumplings from a pouch while the oldest person she'll ever meet asks, through a translator, what dumplings are.
 - **2290, the Climbers' harbour.** A Hired clerk, a copy of a man from Chennai, matches cargo manifests for an Outside house. He shares a dormitory with three other copies of the same man, hired by different houses. They have stopped going to the same bar.
