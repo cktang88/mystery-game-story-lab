@@ -75,3 +75,13 @@
 2026-12-19T14:42:20 step stories-slot-4-from-remaining: rolled 4 of 4 (option d)
 2026-12-19T14:42:23 note stories-slot-5: roll among the three remaining in order: (a) Singapore Lamp (b) Hired (c) Ring
 2026-12-19T14:42:23 step stories-slot-5-from-remaining: rolled 2 of 3 (option b)
+2026-12-19T14:55:33 note classes-headline-options: (a) physics, the price of crossing: the Whole, envoys who cross warm in the flesh and are never copied, because a copy's promise costs nothing and a 30-tonne crossing can't be faked (b) the iron law and the swarm: the Carriers, crews who ride spool ships at 0.9c to lay new roads and arrive decades after they left (c) the Burn War: the Ring Wardens, clock officers who hold rings at the gates by hand (d) skew and the Twice Law: the Early, agents who cross into a world's past to be there before the news
+2026-12-19T14:55:33 step classes: headline: rolled 2 of 4 (option b)
+2026-12-19T14:57:54 note classes-rival-options (rival to the Carriers): (a) physics, a mind costs nothing to send: the Riders, copies who ride road ships as data and wear grown bodies on arrival while the original stays home (b) the Partition and the gates: the Gate-Sworn, who never build roads but hold the few that join trees (c) pockets: the Weavers, who make new land inside machines instead of carrying roads outward, Sol repeating the Cluster's choice to move inside (d) the Burn War: the Short Road, Carriers who broke away to carry for whoever pays, outside the Count
+2026-12-19T14:57:54 step classes: rival: rolled 1 of 4 (option a)
+2026-12-19T14:57:54 note classes-alien-options: (a) the Contraction and the Count: the Keepers of the Count, Outside clock-keepers humans take for priests or a machine (b) the Run and the Wide Sowing: Outside long-runners who ride slow ships for thousands of years (c) the Climbers' two tides: tide-counters turned harbour pilots, who count two rhythms at once and seem to see burns coming (d) the Inside's fast towns: the Delegates, Inside citizens sent out to speak, whom humans take for oracles
+2026-12-19T14:57:54 step classes: alien: rolled 1 of 4 (option a)
+2026-12-19T14:57:54 note classes-quiet-options: (a) the spend log as fingerprint: the Weighers, who read a link's bill to tell what crossed (b) Tree Law: the clock officers, licensed to tune rings (c) the Body Banks: the Ward keepers, who wake stranded minds in spare bodies (d) pocket courts: the fast judges, who think a month for every day outside
+2026-12-19T14:57:54 step classes: quiet icon 1: rolled 4 of 4 (option d)
+2026-12-19T14:57:56 note classes-quiet-2: roll among the three remaining in order: (a) the Weighers (b) the clock officers (c) the Ward keepers
+2026-12-19T14:57:57 step classes: quiet icon 2: rolled 2 of 3 (option b)
