@@ -83,3 +83,77 @@ Totals: 18 accepted, 7 changed, 0 rejected. Every hole was real.
 ### Score
 
 **8 out of 10.** Airtight: the wardship's door now needs the 1,000-km Mirror for a reason the physics sets (a letter is cheap, a person is dear), nobody else may tell Earth, and Lagrange Hall has exactly one witness to the one question pictures can't answer. Natural: each fix is a law, a scandal or a refusal with a real analogue, and the five stories now hand each other causes, objects and families. It isn't a 9 because the classes are pending, `tests.md` lags the other files, and the galaxy's economics are still sketched.
+
+## Round 2 (December 19, 2026)
+
+The cold reader said ANOTHER ROUND (7 / 10). This round deals with every point in `coldread.md`, rules on the events the class redesign invented, and, now that the owner has approved the classes, edits `classes.md` and puts the classes at the head of the stories.
+
+### The must-fix points
+
+| # | Point | Ruling | What changed |
+|---|---|---|---|
+| 2.1 | The catchers' pictures break the diffraction limit | accepted, with a better mechanism | One glass blurs to 230 km at 40 light years, 2,400 km at Archer, 5,000 km at Twins. Catchers fly **petals**: small films in a ring up to an AU wide, linked to the glass by entangled pairs over the fast channel, so each caught photon is teleported and interfered at the glass. That's Gottesman, Jennewein and Croke's real 2012 proposal, and it grows from the dice's quantum choice (`u51-quantum` (b)). It sees about a metre at 40 light years and 30 m at 930, but only for bright things, after hours of light. Most of a catch is timing and colour. Every "watch the ferry turn" became a flash, a drive flare or a heat curve. The drones held 400 km off the Hall. `physics.md` Part 7 has a new section; the photo album and the old-light numbers row are corrected. |
+| 2.2 | The Lagrange outages make no sense | changed: cut | The outages are gone. The real reason nobody caught the Hall between the 2590s and 3098: the bench lets a ruled case reopen once, and the Brokers spent theirs on Archer's unsealed pictures in the 2580s. After that a sealed catch proved only history, and nobody pays a year's wages an hour for history. Leonor's registration at Twins makes her a new party, which is why the Twins catch matters. |
+| 2.3 | 90 million can't leave in one night | accepted | They woke and asked to leave in one night. Leaving took three years of the relay's own sends: 60 million a hop to neutral relays, 30 million home, about 10^23 J, at tolls Sol paid the Brokers. A woken guest who has asked to leave can never be paused again, which is the law the whole war turns on. |
+| 2.4 | Why keep hostages where walkers could reach them? | accepted | The Brokers' case is that the hostages are assets held in place. Moving them off the registry would make them the Kept and cost every lease. |
+| 2.13 | How did Sol boarders become neutral guests? | changed | A new neutral people, **the Flags**, sells registration the way Liberia and Panama flag ships. A Sol traveller is paused at the door as one more pledged asset; a Flags traveller must be let in. Copies already abroad couldn't re-flag in 2409, because moving pledged assets on the eve of default is fraud; a traveller flagged at Sol before going was never collateral. |
+| 2.5 | The Lyrans would have read how Sol got free | accepted | The Office's cultural primer tells 2112 to 2173 as "the bench found Sol able", rhyming with the Brokers' 2061 primer. |
+| 2.6 | The Office sold the pattern by accident | changed | The sale was deliberate. A ward building a great wall under its guardian's safety reviews is a ward in debt for a century, as Earth was under the Bond. The grammar point was the only real secret, and the Brokers' crime broke it. |
+| 2.7 | Ifeoma is a state contractor and finds nobody | changed | The Office hires a Taker, not a walker, to carry out the Lyran pattern engineers. The build host takes guests because those engineers are uploads with the Guest Law's rights, kept off the public registry. Ifeoma walks in behind the Taker on nobody's contract, and Aylin's choice decides whether she finds them. |
+| 2.8 | No class stars in a pitch | changed | *The Wall* was the weakest pitch by the class test (no class could exist in 2033) and was replaced by *The Long Shot*, rolled 4 of 4 among four cracks a class member could lead (step `judge: replacement pitch for The Wall`). *Collateral* now stars Sunil as the first Seamwalker, going in against his war office's orders. *The Lightsend* makes Shoal a co-lead. |
+| 2.10 | The walker's key buys nothing | accepted, with a better power | The key carries the **finder's right**: a keyed walker can have a hidden, unregistered mind registered on the spot, with every right of a guest. Any copy has her memories but not her key, and the registry demands the key because jailers can copy walkers to file false reports. |
+| 2.9 | Why do Brokers still believe what they overhear? | accepted | Overheard words are either *staked* (a banded Voice's, and its house answers for them) or a *leak* (anyone else's, true because nobody meant you to hear). In `classes.md` and `bible.md`. |
+
+### The smaller points
+
+| # | Point | Ruling |
+|---|---|---|
+| 2.11 | "By morning they run it" | accepted: the pitch is now "by morning everyone it was hiding has walked out"; the word-home wire is an append-only slot. |
+| 2.12 | The Long Shot ends at an outlaw's glass | changed: a converter planted with no body belongs to nobody (added to tick T2's planting rule), and the first person to board it in a body holds it for the bench, like a salvor. Shah flies a seed ship from a Sol relay seven light years away, boards in 2866, and registers it as a lawful host. |
+| 2.14 | Quiet War "hosts open only from inside" | accepted: Ting's host was a sealed Broker-designed machine with no outside line; walkers claim the story later. |
+| 2.15 | Bakare breaks her own rule | changed: catchers now renounce their member peoples and register as persons of the lodges. Bakare was outside the case by the letter, then asked for the family rule that bears her name. |
+| 2.16 | The walker's day ignores travel time | accepted: the case is at Centauri, 23 minutes away. |
+| 2.17 | "The only persons who can really die" | accepted: "the only travellers". |
+| 2.18 | Tenzin changes sex | accepted: he. |
+| 2.19 | The seed in a drawer | accepted: Leonor told Inês to keep it and read it aloud only if anyone asked for her. Kept unread, so the seed stays secret. |
+| 2.20 | The Voices still serve | accepted: Voices choose contracts, and in 2578 every Long Voice refused to fake Leonor's confession for the Long Ear. That also answers why the Brokers never forged one. |
+
+### The cold reader's notes on round 1's rulings
+
+- Hole 3 (the photo album): now physically honest; see 2.1.
+- The "catalogue nobody vetted": replaced by a motive; see 2.6.
+- Hole 16 (the lease forces hosting): the lease binds a lessee because it wants its other leases; the Flags explain the neutral guests. See 2.13.
+- The classes' invented events, ruled now: the 2603 lodge, kept, with the renunciation; the Long Shot, kept and rebuilt as a pitch; the Lagrange outages, cut; the Long Night (2490), Quispe and the Takers (2449, 2661) and Varga (2744), kept as history; Ifeoma's 31-year record, kept; Tomás's "first catch", kept only as the lodges' legend.
+
+### What changed in each file
+
+- **`physics.md`.** New "How sharp a catch is" section in Part 7 (the blur, petals, teleported photons, what a catch can and can't show). The photo album corrected. The old-light Clarke ladder row updated.
+- **`history.md`.** T2: the derelict rule. H3: Ting's sealed host. H7: the fleet 400 km off the Hall. H9: hostages held in place and why; the Flags; the fraud rule; the war office stopping raids; the queue and the three-year Homecoming; the code born from Ifeoma and the Guest debtors. H10: the Long Voices' refusal, the one reopening, the renunciation and the Bakare rule; outages cut. H11: Shoal's catch through petals, Leonor as a new party, the Long Shot rebuilt, the deliberate pattern sale and curated primer, the Office's Taker. Numbers check: four rows rewritten or added (blur, petals, the Hall from Twins, the Homecoming, the Long Shot's race).
+- **`stories.md`.** *The Wall* out; *The Long Shot* in. *Collateral* and *The Long Shot* marked class lead, *The Lightsend* co-lead. *Collateral*, *The Lightsend* and *The Ward* reworked as above. "How the stories join" rewritten.
+- **`classes.md`.** The walkers' pitch, wires, key, best feat, price, era table and day in the life. The catchers' ring, petals, limits, best feat, why a person, making, price, counter, arrival scene, day in the life, era table, first hour and Bakare. The Voices' staked and leaked words, the Long Voices' refusal, choosing contracts. Four new fixes in the test table. "The classes in the five pitches" rewritten.
+- **`bible.md`.** Who we follow; the Brokers' two kinds of overheard; the classes' summaries; the Flags in the powers table; the Lyrans' mirror and why the Office sold it; Ifeoma as a thread; the catching row of the technology table; three ordinary Tuesdays.
+- **`dice.log`.** One note and one roll for the replacement pitch.
+
+### How the stories join, now
+
+- *The Mirror* → *Collateral*: the Bond. *Collateral* → *The Long Shot*: relays count fast traffic, so crime moves by plain light. *The Mirror* → *The Long Shot*: Bassi fires from an old Lightsend laser with the Lightsend's seal. *The Mirror* → *The Lightsend*: the case. *The Lightsend* → *The Ward*: the testimony and the vote. *Collateral* → *The Ward*: padding, and the woken guest's right to leave.
+- Ifeoma walks in *Collateral*, *The Long Shot* and *The Ward*. Shah teaches Shoal. Ting runs from *The Mirror* to *The Lightsend*. The Drolmas, the Sás and the Demirs as before.
+
+### The loop
+
+**Round 1.** Petal photons can't survive the converters' 1-in-10,000 losses. Fixed: entangled pairs take the losses and the starlight is teleported. Salvage was used in the pitch but missing from the charter: added to tick T2. Why didn't Bassi's heirs order the collector to destroy the beam? Fixed: the bench took his command token, and he never used it before, a clue to his own copy in the beam. Catchers "take no party's money" while clients hire them: fees go to the lodge's purse. Real analogues added for the renunciation (international civil servants' oath) and the one reopening.
+
+**Round 2.** A seed read aloud at weddings wouldn't stay secret: now kept unread. "Dead in 2291, registered now" was unclear: reworded. Why does Ifeoma need Aylin to find the engineers if walkers can read a registry? Fixed: the Lyrans keep them off the public registry. Why didn't Sol re-flag its people abroad before 2412? Fixed: fraud against a creditor. The Amaru first hour put a catch twelve years after the light; now the beam lands tonight.
+
+**Round 3.** Nothing serious. Banned-word search clean. Word counts against round 1: `stories.md` +15 per cent, `classes.md` +9, `history.md` +7, `physics.md` +6, `bible.md` +2.
+
+### Left open
+
+- `tests.md` still lags (round 1's note stands), and doesn't test the classes.
+- *The Wall* survives in `history.md` and the bible's ordinary Tuesday, as an open crack. The opening reveal of the deeper rule now happens in the codex and in each era's starting knowledge, not in a pitch.
+- The Voices still lead no pitch; their best feat (Hush, 2459) is a candidate if the owner wants an alien-led story.
+- The galaxy's toll economy is still sketched.
+
+### Score
+
+**8.5 out of 10.** Airtight: the catch physics now obeys the diffraction limit with a real, published mechanism; the outages, the one-night exodus and the hostage vault are gone or answered by law; every class power has a cost a reader can check. Natural: two pitches are led by a walker and a catcher doing their own work under their own codes, a third gives a catcher a co-lead, and Ifeoma and Shah thread the classes through four stories. It isn't a 9 because the Voices still star in nothing, and `tests.md` lags.
