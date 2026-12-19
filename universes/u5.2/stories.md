@@ -108,11 +108,11 @@ The player always starts with two rules: nothing goes faster than light, and a m
 
 **All four pillars.**
 
-**Frame.** In the last year of the Tenants' War, a pilot rides the only time machine humans ever built, nine years back into a world that isn't quite hers, carrying the one proof anyone will believe: a key that can't exist twice.
+**Frame.** In the last years of the Tenants' War, a pilot rides the only time machine humans ever built, nine years back into a world that isn't quite hers, carrying the one proof anyone will believe: a key that can't exist twice.
 
 **Setup.** Leilani Kahale, 38, flies roads for the strikers out of Long Reach, a colony of four million on an Heir-held spur. In 2738 the Heirs drop the stretch that joins Long Reach to the network. Re-laying it will take forty years. Her son Makoa, 21, is inside. She's outside. The strike's leaders, desperate, do the forbidden thing. The strikers hold a 900-light-year stretch of trunk, kept by human and Tender stations linked by their own threads. Every station must fire its pump's drive at once and keep firing for months, until the whole stretch moves at a hundredth of light speed. Then the road's "now" tilts, and a loop through it reaches nine years into the past. One passage can go through before it burns. The oldest station on the stretch, a slow human village, refuses to move its valley, and nothing moves without it.
 
-**The mystery.** The strikers believe the warning will change their own past and save Long Reach. The Still Watch, which has seen this before, says it won't. Leilani goes anyway. She arrives in 2729 to find her younger self, a twelve-year-old Makoa, and a war that hasn't started. Then a second mystery: someone in this world will give the Heirs the map of the strikers' stored power that made the drop possible. She has nine years to find out who, in a world where nobody knows her.
+**The mystery.** The strikers believe the warning will change their own past and save Long Reach. The Still Watch, which has seen this before, says it won't. Leilani goes anyway. She arrives in 2729 to find her younger self, a twelve-year-old Makoa, and a war still nine years from Long Reach. Then a second mystery: someone in this world will give the Heirs the map of the strikers' stored power that made the drop possible. She has nine years to find out who, among people who don't know her.
 
 **The human anchor.** Makoa, twelve again, with a mother of 29 who is also her. Leilani can protect him. She can't be his mother.
 

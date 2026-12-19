@@ -452,7 +452,7 @@ What she leaves out: the Heirs kept their trunks and their veto, the Board has n
 
 **Shock.** In 2847 a respiratory virus jumps from animals to humans on a colony at 1,900 light years. Bodies ride the trunk to forty worlds in a month. It's the first pandemic to spread faster than light: it reaches Sol before the light of its first case has crossed a hundredth of the distance. About forty million die before vaccines, made in days, ride the same trunk out. Real analogue: the 1918 flu, carried by troopships and trains.
 
-**Moves.** Body travel collapses. The Board raises body tolls tenfold and requires a month's quarantine at landings. Copies keep travelling. By 2900, ninety-nine journeys in a hundred are made as copies. Human life on the network becomes mostly software, with bodies kept for home.
+**Moves.** Body travel collapses. The Board raises body tolls tenfold and requires a month's quarantine at landings. Copies keep travelling. By 2900, ninety-nine trips in a hundred are made as copies. Human life on the network becomes mostly software, with bodies kept for home.
 
 In the quiet that follows, the Board turns outward. The Digger boards share decoded Delta broadcasts for the first time, including part of the Delta's mailbag. One of the letters, translated in 2931, is from a Tender in a branch where the Tenants' War went differently. It describes the Long Reach drop, nine years before it happened in that world. Nobody can tell whether the Delta's copy came from the strikers' loop of 2738 or from some other world's loop entirely.
 

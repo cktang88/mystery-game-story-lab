@@ -193,7 +193,7 @@ Numbers 1 to 22 refer to Universe 5's list; 23 to 29 are Part 2 above.
 | 28 Superflares | No new physics. They matter because they cut power to pumps. | used, not explained |
 | 29 The Local Bubble and passing stars | Lanes run through bubbles of thin gas because gas silts. The Sun drifted into the Local Bubble about five million years ago, and toward a trunk that runs through it. | used, not explained |
 
-Of the 22 shared anomalies, nine are explained fully or strongly, six in part, and seven not at all. That's a smaller share than Universe 5's theory explains. It's the honest share for this theory: the Thin Vacuum speaks to the dark things and the quiet sky, not to antimatter or black holes.
+Of the 22 shared anomalies, seven are explained fully or strongly, five in part, and ten not at all. That's a smaller share than Universe 5's theory explains. It's the honest share for this theory: the Thin Vacuum speaks to the dark things and the quiet sky, not to antimatter or black holes.
 
 ---
 
