@@ -49,7 +49,7 @@ Rows 1 to 22 are the anomalies in `universes/u5/physics.md`, Part 1, with their 
 
 > **Space is woven from the same uncopyable quantum links as a key. Carry enough of them to a place, and the two places touch.**
 
-That's all a player ever needs. The rest of this part spells out what it means.
+That's all a player ever needs.
 
 ### The mechanism
 
@@ -68,27 +68,43 @@ That makes warm, messy things dear and cold, ordered things cheap.
 |---|---|---|
 | A text message | 10^4 | nothing worth counting |
 | A human mind, sent as data | 10^17 | a tenth of a milligram |
-| A tonne of steel near absolute zero | 10^25 | ten grams |
+| A tonne of steel near absolute zero | 10^25 | ten kilograms |
 | A human body frozen near absolute zero | 2 × 10^27 | two tonnes |
 | A tonne of steel at room temperature | 5 × 10^28 | fifty tonnes |
 | A living, warm human | 3 × 10^28 | thirty tonnes |
 
-The numbers come from real entropies: a warm human holds about 2.7 × 10^5 joules per kelvin of entropy; cooled near absolute zero, about fifteen times less. A mind as data is a few hundred trillion bits.
+The numbers come from real entropies: a warm human holds about 2.7 × 10^5 joules per kelvin of entropy; cooled near absolute zero, about fifteen times less. A mind as data is a few hundred trillion bits; with the error checking and the noise of the carrier signal, it spends about 10^17 threads.
 
 So a message costs nothing, a mind costs almost nothing, cold freight costs a little, and a warm body costs a fortune. That one table is the economics of the universe.
 
-**Holding a mouth open binds threads.** A mouth stays open while its spool holds enough threads for its size. Those threads aren't spent, only tied up, like money in a deposit. A mouth wide enough for a person ties up about 10^26 threads, a tenth of a tonne of mature spool. Held threads go stale unless they're kept near absolute zero and corrected all the time. Good spools lose about 1% a year; early human ones lost 1% a day.
+**Holding a mouth open binds threads.** A mouth stays open while its spool holds enough threads for its size. Those threads aren't spent, only tied up, like money in a deposit. A mouth wide enough for a person ties up about 10^26 threads, a tenth of a tonne of mature spool.
+
+**Threads go stale, at three speeds.** Every thread decays unless it's kept near absolute zero and corrected all the time. How fast depends on what the spool is doing.
+
+| State | Early human spools | Mature spools |
+|---|---|---|
+| Open, with traffic heating the mouth | 1% a week | 1% a year |
+| Closed, held cold and corrected | 1% a year | one in a million a year |
+| Asleep, folded into deep code | not known to humans until about 2210 | one in a billion a year |
+
+Sleep folds a spool's threads into the same error-correcting weave that makes pockets (below). A sleeping spool can't hold a mouth, and waking it takes weeks for a small one and years for a big one. Sleepers still need a trickle of power and cooling forever. That trickle is how a three-million-year-old post can still hold a link, and it's a bill somebody has to vote to pay.
 
 **Nothing refills a spool through its own link.** You can't make new shared threads by sending things through the link, because making a pair and sending half through spends one thread to make one (R13). Every thread a link will ever spend must first be carried there, half at a time, at less than the speed of light. That is the iron law of the network.
 
+**Refills carry their ship's clock.** A batch of threads keeps the skew of the ship that carried it (see skew, below). A spool's error correction averages all its threads into one clock, so a refill pulls a link's skew toward its own. A refill flown at the road's speed changes nothing. A refill flown faster or slower shifts the road's date. So refill schedules are law, and "flying off-speed" is a crime.
+
+**Hubs stitch roads.** Real entanglement swapping lets a hub turn one thread to A and one thread to C into a single thread joining A and C, spending both. So a hub can sell a direct road between two of its spokes without a ship flying between them. The stitched road's skew is the sum of the two it was made from. This is why hubs are rich, how burners close rings without flying anything, and why gate-houses inspect every stitch.
+
 ### The hard limits
 
-1. **Every road was walked first.** A link reaches only where someone carried a spool, slowly. Faster-than-light travel exists only along routes a slower-than-light ship already flew.
+1. **Every road was walked first.** A link reaches only where someone carried a spool, slowly. Faster-than-light travel exists only along routes a slower-than-light ship already flew, or that a hub stitched from such routes.
 2. **Links drain.** Every crossing spends threads that must be replaced by another slow ship. A link is a battery, not a road. Heavy traffic needs a steady stream of spool ships behind it.
 3. **One thread, two places.** A thread can only join two spools (R12). So a link joins exactly two places, nobody can tap it or share it, and a hub with forty routes needs forty separate links. Networks grow as hubs and spokes, like airlines.
-4. **Skew.** A link joins the two spools' own clocks, not the calendar. A spool carried at high speed ages less on the way, as relativity requires (R9). When it arrives, its link joins "now" at one end to an earlier date at the other. That difference is the link's skew. Step through and you arrive in the other end's past, or its future.
-5. **No loops: the burn.** If links ever form a ring that would let anything come back before it left, quantum noise circles the ring, grows, and destroys the weakest link in a flash (R10). Even a ring of small skews can do it, though no single link would (R11). So you can go into a far place's past only as far as news of your leaving couldn't yet have reached it. You can never meet yourself. You can never undo anything.
-6. **Heat kills threads.** Spools must be kept near absolute zero. A warm crossing heats the mouth; a hot flood (plasma, steam, a fire) can spend and stale a whole spool in seconds. Every mouth is a target.
+4. **Skew.** A link joins the two spools' own clocks, not the calendar. A spool carried at high speed ages less on the way, as relativity requires (R9). When it arrives, its link joins "now" at one end to an earlier date at the other. That difference is the link's skew. The carried end always lags. Step from the carried end and you arrive in the home end's past; step from home and you arrive in the carried end's future.
+5. **No loops: the burn.** If any closed path would let anything come back before it left, quantum noise circles the path, grows, and tears the thinnest weave on it in a flash (R10). Usually that's the weakest link. The path can be all links, or links plus a ship or a plain radio message. Even a ring of small skews can do it, though no single link would (R11). So the rule every network lives by is **skew zoning**: between any two places, the time you can gain by links must stay smaller than the time light takes between them. You can never undo anything, and no body can ever meet itself. (A copy can. A mind sent cheaply ahead can wait at the dock for its warm original.)
+6. **One road between two places.** Because of zoning, a second road between two places that are already joined makes a ring. It can join safely only if it was flown at the same speed, so its skew matches the first. In practice, once two places are joined, whoever flew the first road owns the route.
+7. **Heat kills threads.** Spools must be kept near absolute zero. A warm crossing heats the mouth; a hot flood (plasma, steam, a fire) can spend and stale a whole spool in seconds. Every mouth is a target.
+8. **A burn is felt, not seen.** A burn releases about 10^10 joules, a few tonnes of explosive. Deadly at a station, invisible from a light-day away. But the noise that tears the link also shakes the weave around it, and every spool within about a light year flickers. Burn detectors are spare spools that listen for it. Nuclear bombs, supernovae and lightning don't register at all.
 
 ### Scars: what dark matter is
 
@@ -98,28 +114,37 @@ In the first instant, before the universe expanded, everything shared threads wi
 
 Where a thread tore, space pinched off into a tiny, heavy knot: a **scar**. A scar is half of a broken link with nothing on the other side. It has mass, it pulls, and it does nothing else. It doesn't shine, block light or bump into anything.
 
-Scars are dark matter. They have about five times the mass of all ordinary matter, as dark matter does. Most weigh between 10^14 and 10^19 kilograms, a mountain or a small asteroid packed into something smaller than an atom. A few are as heavy as moons.
+Scars are dark matter. They have about five times the mass of all ordinary matter, as dark matter does. Most weigh between 10^14 and 10^19 kilograms, a mountain or a small asteroid packed into something about the size of an atom. A few are as heavy as moons, and those are the width of a hair.
+
+From outside, a scar is exactly a small primordial black hole, one of the asteroid-mass kind astronomers can't yet rule out (row 23). Only the inside is different: a black hole has nothing behind its horizon, and a scar has half a torn link.
 
 A scar is also the cheapest place in the universe to open a mouth, because space there is already pinched. Welding at a scar needs about a thousand times fewer threads. Most scars fly through the galaxy at a few hundred kilometres a second and can't be caught. The rare scar caught in orbit round a star is worth more than any planet.
+
+A caught scar is also a **clock well**. A spool in a tight orbit a kilometre from a moon-weight scar runs slow by a few thousandths of a second a day. Drums and towers can shift a link's clock by nanoseconds; a clock well can shift it by seconds over a season. Only a ship can shift it by years.
 
 ### Pockets: space inside a machine
 
 This is the deepest effect, and it follows straight from the rule.
 
-If space is made of threads, then threads woven in the right pattern make space. Weave threads among the parts of one large spool, in the pattern of an error-correcting code (R7), and a small region of real space forms inside it. You reach it through a link. People call it a pocket.
+If space is made of threads, then threads woven in the right pattern make space. Weave threads among the parts of one large spool, in the pattern of an error-correcting code (R7), and a small region of real space forms inside it. People call it a pocket.
 
 - **It is a place.** It has real air (brought in), real gravity and real atoms. People walk in it.
-- **It can be bigger inside than out.** Its size is set by its threads, not the spool's size. A spool of a few thousand tonnes holds a town.
-- **Its clock is the machine's clock.** A pocket's time runs as fast as its spool is driven. Run it slow, and a year inside is a century outside. Run it fast, and a century inside is a year outside, until the heat from driving it becomes too much. The practical limits are about a thousand times slower and a hundred times faster.
-- **It is fragile.** If the spool is starved of power or cooling, the pocket shrinks. Pockets are evacuated before that happens, through their links.
+- **You walk in through a seam.** A pocket's door is a seam where its woven space meets the room around the spool. Walking through a seam is walking, not crossing a link, so it spends nothing.
+- **It can be bigger inside than out.** Its size is set by its threads, not the spool's size. About a tonne of spool makes a room; a spool of tens of thousands of tonnes, a small hill, holds a town.
+- **Its clock is the machine's clock.** A pocket's time runs as fast as its code is updated. Run it slow, and a year inside is a century outside. Run it fast, and a century inside is a year outside. The practical limits are about a thousand times slower and a hundred times faster. This is the one stretch every pocket needs, and it's logged as one in `tests.md`.
+- **Its door opens only when the clocks match.** A seam between two clocks running at different speeds would act like a cliff in gravity: walking in or out would cost or release energy on the scale of a bomb. So a fast or slow pocket is sealed. It slows or speeds to the world's rate on a lock day, opens its door, takes in people and stores, then seals and changes speed again. Changing speed is gentle work, and lock days are booked weeks ahead.
+- **Its heat leaves through its skin.** The pocket's edge is the machine's skin. Heat leaves as infrared into the machine's radiators, paid for in power, not threads. A fast town glows, and it's the brightest thing on any heat map.
+- **No links inside, unless the clocks match.** A spool that sits in a pocket running at another speed ages at the pocket's rate, and carries that difference with it as skew, for good. Welded, it would join two dates, and the pocket's own glow is a light path out. That's a loop. It burns as it welds, and the thinnest weave on the loop is the pocket itself, whose threads are spread over a whole town's skin. A burn inside a sealed pocket is a bomb in a closed room. So pockets keep their links on the machine's hull, outside, and no spool may enter a pocket that runs at another speed.
+- **It is fragile.** If the spool is starved of power or cooling, the pocket shrinks. Pockets are slowed and emptied through their doors before that happens.
 
-So a pocket is a computer and a place at once. People who live in one live in a machine. They also live in real space. In this universe those are the same sentence.
+So a pocket is a computer and a place at once. In this universe those are the same sentence.
 
 ### Why 2026 science hasn't noticed
 
 - **Not enough threads in one place.** The weld threshold is 10^14 threads in a square micron's worth of mouth. In 2026 the largest quantum memories hold thousands of entangled pairs, for seconds or hours. Nobody is within a factor of ten billion.
 - **Scars sit in the blind spot.** Dark matter made of lumps between 10^14 and 10^19 kilograms is exactly the range no survey can test (row 23). Detectors look for particles, and there are none.
-- **Links are silent.** A link leaks nothing. Peoples who use them don't need radio. The only thing a network puts into the sky by accident is a burn, and a burn looks like one more fast radio burst.
+- **Links are silent.** A link leaks nothing. Peoples who use them don't need radio. The only thing a network puts into the sky by accident is a burn, and a burn is a few tonnes of explosive's worth of gamma rays, invisible from a light-day away.
+- **The waste heat is too spread out.** A few hundred swarms and some glowing pocket towns, among a hundred billion stars, sit below what real infrared surveys can see. Laser launches are narrow beams pointed away from us.
 - **The theory looks like a toy.** ER = EPR and the 2022 chip experiment are treated as maths and models. Almost nobody expects them to be engineering.
 
 ---
@@ -134,17 +159,17 @@ So a pocket is a computer and a place at once. People who live in one live in a 
 | 4 Dark energy weakening | The Inside's leading guess: expansion is space still adding threads, and the rate depends on how much is already woven. Argued, unproven, in-world too. | partial |
 | 5 Hubble tension | Not explained. | none |
 | 6 Fermi paradox | Every people that learns this talks through links, which leak nothing. Networks grow at the speed of slow ships and shrink when empires age. The galaxy is crossed by private tunnels, and none had a live end near Earth. | full |
-| 7 Fast radio bursts | Most are magnetars, as astronomers say. A few odd repeaters are burns in far networks. | partial |
+| 7 Fast radio bursts | Magnetars, as astronomers say. Burns are twenty-one orders of magnitude too weak to be any of them. | none |
 | 8 to 22, except 15 and 17 | Long-period transients, the Wow! signal, high-energy cosmic rays and the neutrino, the matter imbalance, the 511 keV glow, the Galactic Centre excess, the Ninth Planet, voids, lithium, 'Oumuamua, Tabby's star, the muon: not explained. A theory that explains everything is a conspiracy theory. | none |
 | 15 Little red dots | The few moon-weight scars sank into the first galaxies' centres and seeded black holes early, so the first black holes got a head start. | partial |
 | 17 Black-hole information | ER = EPR is true here. A black hole's inside stays threaded to everything it gave off. Nothing is lost. | full |
 | 24 Radial acceleration relation | Not explained by scars. It's the favourite open problem of the Outside's physicists. The losing theory, the elastic weave, claims it. | none (argued in-world) |
 | 25 Omega Centauri | Just a black hole and a stream, as astronomers say. But the eaten galaxy is where the oldest network in this part of the sky began. | context |
 | 26 The old planet in M4 | Planets in old clusters are rare but real. The Cluster People's world is one. | context |
-| 27 The 16-day beat | One reading in-world: a far network with a hub on an eccentric orbit, whose skew drifts over each 16-day orbit until a small ring burns. Disputed. | partial |
+| 27 The 16-day beat | Not explained. A popular in-world crank theory says it's a far network burning a ring every orbit of an eccentric hub. A burn is about 10^10 joules; each burst carries about 10^31. | none (a crank belief) |
 | R6 The chip "wormhole" | The first, accidental sketch of the real thing. In-world histories give it far more credit than it earned. | context |
 
-Five anomalies explained fully, four in part, and most of the rest not at all. That's a smaller haul than the Crumpled Sheet's. It's honest. Woven Space mostly explains why the sky is quiet and what dark matter is, and leaves the rest to ordinary astronomy.
+Five anomalies explained fully, two in part, and most of the rest not at all. That's a smaller haul than the Crumpled Sheet's. It's honest. Woven Space mostly explains why the sky is quiet and what dark matter is, and leaves the rest to ordinary astronomy.
 
 ---
 
@@ -163,12 +188,12 @@ Five anomalies explained fully, four in part, and most of the rest not at all. T
 
 1. **The map is history.** Links go only where slow ships went. A network's shape is a fossil of old voyages, like Roman roads under modern motorways. To know a people's reach, read where their grandparents flew.
 2. **Trees, not webs.** Because rings burn, a network must be a tree: one path between any two points. Redundancy is forbidden unless someone keeps the skews balanced by hand. Every tree has a root, so every network has a capital, whatever its laws say.
-3. **Clock-keepers.** Peoples who want rings must balance skew. They do it by spinning spools in centrifuges and holding them deeper or shallower in gravity, adding or shaving seconds. Real cousin: railway time zones, made law because trains crashed when towns kept their own clocks.
-4. **Most travellers are copies.** A mind crosses for a ten-billionth of what a body costs. So nearly everyone who "travels" sends a copy and stays home, or wears a body at the far end. The few who cross whole and warm are the rich, the powerful and the stubborn.
+3. **Clock-keepers.** Peoples who want rings must balance skew and keep every road zoned. They spin spools in drums and raise or lower them in gravity, shaving nanoseconds; for seconds they use clock wells at caught scars. Real cousin: railway time zones, made law because trains crashed when towns kept their own clocks.
+4. **Most travellers are copies.** A mind crosses for a few hundred-billionths of what a body costs. So nearly everyone who "travels" sends a copy and stays home, or wears a body at the far end. The few who cross whole and warm are the rich, the powerful and the stubborn.
 5. **Cold is wealth.** Cold freight is cheap. Peoples trade in metals, seeds, frozen food and ice near absolute zero. A cold world is a natural port; a warm one pays more for everything it imports.
 6. **Weapons of heat and time.** You cut a link by flooding it with something hot. You burn a link by completing a ring around it. Every navy learns both. Every port keeps a cold filter on its mouths and a clock officer on its staff.
 7. **Arbitrage across dates.** A link with skew delivers news from another place's future. Traders use it; regulators chase them; laws on "skew disclosure" follow. Real cousin: the telegraph and the stock exchange.
-8. **Scars as land.** Caught scars are the cheapest anchors. Wars, treaties and fortunes form around them, the way they form around river mouths and passes.
+8. **Scars as land.** Caught scars are the cheapest anchors and the only clock wells. Wars, treaties and fortunes form around them, the way they form around river mouths and passes.
 9. **Pockets as cities.** Rich peoples build homes inside spools, where land is made, not found, and time can be bought. The poor live outside, where it's slow and cheap.
 
 ### Third order: over millions to billions of years; this is where it looks like magic
@@ -177,10 +202,9 @@ Five anomalies explained fully, four in part, and most of the rest not at all. T
 2. **Peoples live at different dates.** Every skewed link joins two dates. An old network is full of worlds living years or decades apart from each other, held in agreement by clock-keepers. To a young people, an elder who answers before you finish asking looks like a prophet. They're answering from a date where your question has already been heard.
 3. **The quiet galaxy is full.** Thousands of networks have risen and shrunk across the galaxy. Their dead links leave nothing you can see. A galaxy busy for a billion years can look empty from a planet that has no link.
 4. **Old posts wait everywhere.** Expanding networks plant posts at promising stars, and shrinking ones put them to sleep instead of tearing them down. Many young worlds have one, asleep, in their outer system.
-5. **Peoples move inside.** Old peoples take their cities into pockets and run them fast. A million years outside becomes a hundred million inside. They end up with a hundred times more lived history than their species had outside. To the outside world they become slow neighbours who think fast.
-6. **Space is a code, and dark matter is its errors.** If space is an error-correcting code, a torn thread is an error the code couldn't fix. Scars are those errors. Five-sixths of the matter in the universe is the record of what went wrong in the first instant. The oldest minds read scars the way a programmer reads an error log.
+5. **Peoples move inside.** Old peoples take their cities into pockets and run them fast. A million years outside becomes a hundred million inside. They end up with a hundred times more lived history than their species had outside. Their towns open once a day, on a short lock, to trade minds and stores. To the outside world they become slow neighbours who think fast.
+6. **Space is a code, and dark matter is its errors.** If space is an error-correcting code, a torn thread is an error the code couldn't fix. Scars are those errors. Five-sixths of the matter in the universe is the record of what went wrong in the first instant.
 7. **Our universe may be someone's pocket.** A pocket is space woven inside a machine. Our space is woven too, by the same code. The oldest minds can't prove that someone made it. They can't prove nobody did. Some of them spend their lives looking for the edge.
-8. **Nearness is sharing.** In this universe, being close to someone is physics. Two places are near because they share. The oldest minds treat this as the deepest fact they know, and build their law and their morals on it.
 
 ---
 
@@ -196,7 +220,7 @@ Each column is one level of understanding, and each level thinks the one before 
 | The cost of crossing | none | warm crossing for kings, copies for everyone else | cold freight is trade, warm crossing is a ceremony | the price of keeping one continuous self |
 | Copies | science fiction | how almost everyone travels; legal persons | ordinary; a Climber may run in three harbours at once | a choice so old it's no longer a question |
 | Skew | relativity's twin paradox, a thought experiment | dates on tickets; skew trading; laws on it | arbitrage, kept honest by clock-keepers | the way a network is tuned, like the strings of an instrument |
-| Burns | not imagined | accidents, terrorism, and the Burn War | the first thing any harbour child learns to fear | the universe refusing to contradict itself |
+| Burns | not imagined | accidents, terrorism, the Burn War; felt in every spool for a light year round | the first thing any harbour child learns to fear | the universe refusing to contradict itself |
 | Pockets | "are we in a simulation?" | homes for the rich; legal places; is a pocket person simulated? | luxury suburbs, and the Inside's strange cities | home; and the question of whether our space is one too |
 | The quiet sky | the Fermi paradox | the galaxy talks in tunnels | nobody shouts across a harbour | every network ends; the sky is quiet because it remembers |
 | The universe's code | a 2015 model paper | a physics course | an engineering manual | scripture, or a signature |
@@ -209,12 +233,12 @@ Each column is one level of understanding, and each level thinks the one before 
 Four kinds, one firm ban.
 
 1. **Living forward.** Relativity, cold sleep and pausing a mind, as in Universe 4. Unchanged.
-2. **Skew crossing.** Step through a skewed link and arrive at the far end's past or future. The limit: you can go back only as far as news of your leaving couldn't yet have reached that place. Real basis: Morris, Thorne and Yurtsever (R9); wormholes whose time shift is less than the distance between their mouths make no loop.
+2. **Skew crossing.** Step through a skewed link from its carried end and arrive in the home end's past; step from home and arrive in the carried end's future. The limit is zoning: you can go back only as far as news of your leaving couldn't yet have reached that place by any route. Real basis: Morris, Thorne and Yurtsever (R9); wormholes whose time shift is less than the distance between their mouths make no loop.
 3. **Slow pockets.** Live in a pocket run at a thousandth speed. A year inside is a thousand outside. It's the cheapest one-way ticket to the far future.
-4. **Fast pockets.** Live a century in a pocket while a year passes outside. You come out older than your friends and wiser than your schools.
-5. **The ban.** No person, thing or message ever reaches its own past. Any ring of links that would allow it burns first (R10, R11).
+4. **Fast pockets.** Live a century in a pocket while a year passes outside. You come out older than your friends and wiser than your schools. Either way, you go in and out only on lock days.
+5. **The ban.** No person, thing or message ever reaches its own past. Any loop that would allow it burns first (R10, R11).
 
-A consequence players can learn and use: **a person can be alive twice.** Cross a skewed link into a colony's past and you live there, older, while your younger self is still at home, not yet gone. You can never meet. The links between you would burn first. When the dates catch up, the younger one leaves, and only one of you is left. Inheritance law hates this.
+A consequence players can learn and use: **a person can be alive twice.** Step from a road's carried end into its home end's past, and you live there, older, while your younger self is still where you left, not yet gone. Sol flew most of its colony roads, so most people alive twice are colonists who stepped home into Sol's past. You can never meet. The routes between you would burn first. When the dates catch up, the younger one leaves, and only one of you is left. Inheritance law hates this.
 
 ---
 
@@ -229,7 +253,8 @@ All real. The departure is only that, past a threshold, entanglement becomes a p
 5. **Decoherence.** Heat destroys threads. Spools live near absolute zero, and hot floods are weapons.
 6. **Measurement leaves a mark.** A sealed record shows that someone read it, never who.
 7. **Error correction.** Space is a code that corrects its own errors. Pockets copy the code. Scars are the errors it couldn't fix.
-8. **Chronology protection.** Rings that would let anything meet its own past burn. Real physics proposed this; Woven Space makes it law.
+8. **Chronology protection.** Loops that would let anything meet its own past burn, whether they run through links, ships or radio. Real physics proposed this; Woven Space makes it law.
+9. **Entanglement swapping.** A hub can join two of its threads into one thread between its two far ends. Stitched roads add their skews.
 
 ---
 
@@ -240,9 +265,8 @@ Every dice roll left losers. They survive as things people in this universe wron
 | Losing option | Who holds it in-world, and why it's wrong |
 |---|---|
 | The elastic weave (dark matter as strain in space) | A respected school of the Cluster Outside's physicists, and later many human ones. It explains the radial acceleration relation better than scars do, and it's wrong about the Bullet Cluster. The argument has run for two million years. |
-| Relic twins (dark matter as twinned black holes) | Human treasure hunters after 2300, who believe some scars still have a far side and could be opened. None has ever been found. |
+| Relic twins (dark matter as twinned black holes) | Human treasure hunters after 2300, who believe some scars still have a far side and could be opened. Every scar does look exactly like a small black hole from outside, which gives them their best argument. None has ever been opened. |
 | Borrowed mass (dark matter as matter fallen in elsewhere) | A human sect, the Ledger of Weight, which teaches that every gram that crosses is owed back. It makes a nice proverb and bad physics. |
 | Self-consistent loops (Novikov) | Popular among skew traders, who believe a loop would only ever show them a future they can't change. They're wrong: loops burn. |
-| Silent refusal (links that won't weld into a loop) | What most human schoolbooks said until the Burn War showed that rings burn loudly. |
+| Silent refusal (rings of links that simply won't weld into a loop) | What most human physicists assumed until Arcadia burned in 2168. They knew a single link could be a time machine and policed each one; they never pictured a ring of safe links looping. |
 | Branching loops (Deutsch) | A Climber heresy that every burn sends something into another branch of the many worlds. Unprovable and, the Inside say, unnecessary. |
-| The other first touches | "The traders found it first" (option b) is a story every Zurich schoolchild knows, and half true; see `history.md`. "A student found it" (c) is a film. "The wormhole chip" (d) gets the credit in most textbooks. |

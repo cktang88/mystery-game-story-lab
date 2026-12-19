@@ -49,8 +49,9 @@ Every big institution has a humbler origin than the schoolbooks give it.
 
 - Wormholes were found in a probate case about a grandmother's sealed papers, and a vault engineer had been using the first one to cheat the bond market for six years.
 - The Thread Office, humanity's network authority, exists because a peace treaty forced two rival networks to join, and the join killed nine people at Arcadia.
-- Tree Law, the rule that networks must never form rings, comes from a 1997 physics paper nobody read until 2168.
+- Tree Law, the rule that networks must never form rings, comes from a 1997 physics paper about rings of wormholes. Everyone had policed single links for seventy years; nobody applied the paper until a supply ship tipped a ring over the line in 2168.
 - The Harbour Trust, which humans think of as the Climbers' government, has been majority foreign since 3000 BCE, because of a law that let foreign houses pay their harbour fees in frozen fish.
+- Contact was a shared lie. For seven years the Trust wrote to Earth through the post's keeper, signing as "the hub", and she let it, because the truth would have put her back to sleep.
 - The Body Banks, Sol's grandest project, sat almost empty for four centuries, then became refugee stations for minds in the Burn War.
 - The Open Ledger, Sol's proudest reform, was the best weapon of the Burn War.
 - "Last by her own clock", the most argued phrase in human law, was written to settle small inheritance fights between traders.
@@ -58,11 +59,11 @@ Every big institution has a humbler origin than the schoolbooks give it.
 ### Bedrock (what changes how the player sees their own world)
 
 1. **The sky is quiet because everyone talks in tunnels.** Links leak nothing. A galaxy crossed by private roads for nine million years looks empty from a planet without one.
-2. **Something has been parked in our backyard for three million years.** A post sits in the inner Oort cloud, 2,300 times Earth's distance from the Sun. It arrived when our ancestors were first walking upright. It watched the ice ages come and go, and the industrial gases appear in our air in the 1930s. It didn't care. It woke only when we burned something.
-3. **Dark matter is torn space.** In the first instant, everything was next to everything. When the universe stretched, some of its links tore, and each tear left a tiny, heavy knot. Those knots are five-sixths of the matter in the universe.
+2. **Something has been parked in our backyard for three million years.** A post sits in the inner Oort cloud, 2,300 times Earth's distance from the Sun. It arrived when our ancestors were first walking upright. It logged the ice ages coming and going, and the industrial gases appearing in our air in the 1930s. It didn't care. It woke only when it felt us burn something.
+3. **Dark matter is torn space.** In the first instant, everything was next to everything. When the universe stretched, some of its links tore, and each tear left a tiny, heavy knot. From outside each one looks exactly like a small black hole. Those knots are five-sixths of the matter in the universe.
 4. **Nearness is a thing you share.** Two places are near because they share links, not because a ruler says so. The star next to yours may be a century away, and a world across the galaxy next door.
 5. **Peoples live at different dates.** Every skewed link joins two dates. The Climbers' harbour lives 32 years behind Sol. By the calendar, the aliens knew our names before we knew theirs.
-6. **Spaces can be built.** A town can be woven inside a machine the size of a hill, run fifty times faster than the world. Its people live in a computer and in real space, which in this universe is the same thing.
+6. **Spaces can be built.** A town can be woven inside a machine the size of a hill, run fifty times faster than the world, and opened once a month when its clock slows to match ours. Its people live in a computer and in real space, which in this universe is the same thing.
 7. **Our space may be one of those.** The universe is woven by the same error-correcting code as a pocket. The oldest minds have searched two hundred million lived years for its edge.
 
 The player in 2026 should leave with one thought: *the empty sky over my house is full of roads, and one of them has had an end parked past Pluto since before we were human.*
@@ -79,12 +80,12 @@ Science speeds up visibly. The big jumps come with the first weld in 2097, conta
 | The Keeper's Years | 2170 to 2230 | the post wakes (2171); contact (2173); first human at the harbour (2180); first warm crossing (2201); Climber spool crystal, a thousand times denser (2210) | the burn's flash |
 | The Hired Years | 2230 to 2300 | the Stream opens; 200 million human copies at work abroad; first human pocket, inside a Trust spool (2262); Hired Accords (2288) | Climber and Outside methods; human minds for hire |
 | The Banks | 2300 to 2400 | Body Banks at forty harbours; four million grown bodies | embodied peoples' respect for bodies |
-| The Swarm | 2400 to 2550 | Sun's swarm (2480); spool ships at 0.9c; Harbour War (2491 to 2512); first deep-skew crossing into a colony's past (2537) | Stream engineering paid for by Hired wages |
+| The Swarm | 2400 to 2550 | Sun's swarm (2480); spool ships at 0.9c; Harbour War (2491 to 2512); first person alive twice (2537) | Stream engineering paid for by Hired wages |
 | The Ledger | 2550 to 2750 | a thousand skewed links; Open Ledger (2581); human pocket towns; fast pockets at fifty times speed; Twice Law (2662) | cheap energy; fast ships |
 | The Burn War | 2750 to 2950 | burn cascade (2793); Burn War (2810 to 2871); the Partition into trees | the Count overwhelmed by growth |
 | The Gates | 2950 to 3190 | gate-houses; pocket courts run fast so judges can think; human spools near Climber density | the Partition |
 
-The speed-up shows in the gaps. Nineteen years from the first pinhole to a link with Mars. Fifty-four from *Pathik* launching at a tenth of light speed to ships at nine-tenths. Then contact compresses two centuries of physics into one decade, and the swarm turns star links from a 44-year project into a routine order.
+The speed-up shows in the gaps. Nineteen years from the first pinhole to a link with Mars. Forty from *Pathik* to spool crystal a thousand times denser. Then, once the swarm was built, ships went from a tenth of light speed to nine-tenths within a generation. Then contact compresses two centuries of physics into one decade, and the swarm turns star links from a 44-year project into a routine order.
 
 ## The chain of wars
 
@@ -94,7 +95,7 @@ Each peace plants the next war.
 |---|---|---|---|---|---|
 | The Ice War | 2061 to 2063 | Russia against the Nordic states, Canada and Greenland | an ice-free Arctic, tolls on the polar route | Treaty of Tromsø: the open Arctic Settlement | The Settlement grew into a neutral country. A century later, it was the only place both Mars blocs would sign a treaty. |
 | The Toll War | 2158 to 2163 | China against the US, Nordic and Indian bloc | rival Mars links and ground rights | Treaty of Nuuk (2166): the Thread Office; forced interconnection | Interconnection closed a ring. The 2168 burn woke the post, which brought contact and the debt to the Trust. |
-| The Harbour War | 2491 to 2512 | Sol and the Range against the Harbour Trust | the Trust's tolls and debt; Sol's swarm-built links bypassing the harbour | Treaty of Two Tides: Range takes half the Trust's seats; Sol builds freely; everyone registers skew with the Count | Free building made a thousand skewed links. The Count couldn't keep up; Sol's Open Ledger mapped every weak link; rings became weapons. |
+| The Harbour War | 2491 to 2512 | Sol, the colony of Sagar and the Range against the Harbour Trust | the Trust's tolls, the thread debt and the failed Bank bonds; Sol's swarm-built roads bypassing the harbour | Treaty of Two Tides: Range takes half the Trust's seats; the Seventh Shelf gets the chair for good; Sol builds where zoning allows; everyone registers skew with the Count | Free building made a thousand skewed links. The Count couldn't keep up; Sol's Open Ledger mapped every weak link; rings became weapons. |
 | The Burn War | 2810 to 2871 | the Outside, the Trust and Alpha Centauri against the Inside, the Range and most of Sol | the Count failing; the Inside keeping its own clock | the Partition of the Count: separate trees joined at a few gates | Gates became the most valuable property in the galaxy. The Hidden Moon gate's family died out mid-skew, and its succession is the crisis of 3190. |
 
 "Wars across the galaxy" here are literal. The Burn War was fought at harbours twenty thousand light years apart, on the same day, by people who never saw each other. Nobody's ship crossed the galaxy. Their threads did.
@@ -103,7 +104,7 @@ Each peace plants the next war.
 
 ### The Climbers (the surface)
 
-**World.** A planet of 0.9 Earth masses round an orange dwarf in Lupus, 118 light years from the Sun. Rocky coasts, deep seas, a 26-hour day, and two moons: one visible, and one that is a caught scar with half its mass, invisible, circling every nineteen days. Two tides run on two beats. When they "agree", low water uncovers deep shelves rich in food.
+**World.** A planet of 0.9 Earth masses round an orange dwarf in Lupus, 118 light years from the Sun. Rocky coasts, deep seas, a 26-hour day, and two moons: one visible, and one that is a caught scar with half its mass, the width of a hair, circling every nineteen days. Two tides run on two beats. When they "agree", low water uncovers deep shelves rich in food.
 
 **Bodies.** Lean cliff climbers about human height, with four gripping limbs and a pair of fine hands. Tough grey-green skin. They sleep in rock niches and feed on the shore at low tide. Each family holds a range of cliff and shelf, marked with carved signs.
 
@@ -127,9 +128,9 @@ Each peace plants the next war.
 
 **History in brief.** Herders who steered by stars and wrote their first maps as notches on bone. Keepers who hid that the stars move, and fell when a stone chart proved it. A slow industry on a metal-poor world, then a great migration to forty nearby stars by sail. Then the weld, which turned every star they had walked to into a neighbour. They chased the scattered stars of their eaten home galaxy across the Milky Way and built the Stream, a network of three hundred peoples. They sowed a hundred thousand posts, couldn't afford them, and put them to sleep. Most of them then moved Inside. The ones who stayed became the Outside: the keepers of the roads and the clock.
 
-**Quarrels.** With the Inside, over threads, votes and the clock. Within the Outside, between the Run faction, who want to sow again, and the Keepers, a few houses who have held the Count for two million years.
+**Quarrels.** With the Inside, over threads, votes and the clock. Within the Outside, between the Run faction, who want to sow again, and the Keepers, a few houses who say they have held the Count for two million years. Their names are old; the office has changed hands many times.
 
-**An ordinary day.** A keeper on a hub with four thousand links checks the skew logs and signs an order to spin a spool for nine minutes, to shave nine seconds off a ring that's drifting. She argues with an Inside delegate about thread quotas. The delegate's town has lived a year since breakfast.
+**An ordinary day.** A keeper on a hub with four thousand links checks the skew logs and signs an order to spin a spool for nine minutes, to shave nine nanoseconds off a ring that's drifting. She argues with an Inside delegate about thread quotas. The delegate's town has lived two months since breakfast.
 
 **What they want.** To keep the roads open and to be thanked for it, which they never are.
 
@@ -147,7 +148,7 @@ Each peace plants the next war.
 
 ### The Keeper (a person, not a people)
 
-A copy of a Cluster Outside clerk, left at Sol's post 3.1 million years ago in a slow pocket run at a thousandth speed. She has lived about three thousand years. She is the oldest person humans know by name, and the most out of date: her people moved Inside, her hub became a Climber harbour, and her orders were written for a galaxy that no longer exists. She works for the Thread Office now. She is polite, and lonely.
+A copy of a Cluster Outside clerk, left at Sol's post 3.1 million years ago in a slow pocket run at a thousandth speed. She has lived about three thousand years. She is the oldest person humans know by name, and the most out of date: her people moved Inside, her hub became a Climber harbour, and her orders were written for a galaxy that no longer exists. Humans often mistake her for one of the Keepers of the Count. She never was one. She works for the Thread Office now. She is polite, and lonely.
 
 ### How the aliens are "far better" and still hard SF
 
@@ -159,12 +160,12 @@ Simulations here come from two causes: minds copy, and space can be woven.
 
 | Kind | Who runs it | Why | The fight about it |
 |---|---|---|---|
-| Mind crossings | everyone, from 2119 | a mind crosses for a ten-billionth of a body's cost | which copy is you; is the original obliged to stop? |
+| Mind crossings | everyone, from 2119 | a mind crosses for a few hundred-billionths of a body's cost | which copy is you; is the original obliged to stop? |
 | The Hired | Sol's people, across the Stream, 2230s to 2500s | wages | do a host's laws or Sol's govern a copy abroad? |
 | Pockets | the Inside, the rich of every people; humans from 2262 | land you can make, time you can buy | is a pocket person simulated? the courts say no: it's a place |
 | Fast pockets | Sol's rich, from the 2600s | decades of schooling or research in a year | children who grow up faster than their parents can visit |
 | Slow pockets | the Keeper; the old | waiting cheaply for the future | people who skip centuries and come out strangers |
-| Pocket courts | the Harbour Trust; Sol's high courts | judges think for a month while a day passes outside | a court that still took six years |
+| Pocket courts | the Harbour Trust; Sol's high courts | judges go in at dawn, think for a month, come out at dusk | a court that still took six years |
 | Our universe | unknown | unknown | the Seekers say it's a pocket. Nobody can prove it either way. |
 
 **"We live in a simulation."** For anyone in a pocket, this is literally true, and it isn't the twist. In this universe a pocket is a computer and a real place at once, so "simulated" and "real" stop being opposites. The bigger question the player meets late is about their own space: it's woven by the same code. That stays open.
@@ -180,31 +181,33 @@ Real effects, used as rules the player learns.
 5. **Heat kills threads.** Decoherence. Spools live near absolute zero; hot floods are weapons.
 6. **Reading leaves a mark.** A sealed record shows that someone read it, never who.
 7. **Space is a code.** Real model results show space behaving like an error-correcting code. Pockets use the same code. Scars are its uncorrected errors.
-8. **Rings burn.** Chronology protection: any ring that would let something meet its own past destroys its weakest link.
+8. **Loops burn.** Chronology protection: any closed path, through links, ships or radio, that would let something meet its own past tears its thinnest weave.
+9. **Hubs can stitch.** Entanglement swapping: a hub joins two of its threads into one between their far ends, so it can sell roads it never flew.
 
 ## Time travel
 
 **How it works.** Four ways, all costly, one ban.
 
 1. **Living forward.** Cold sleep, near-light flight, pausing a mind.
-2. **Skew crossing.** A link built by a fast ship joins two different dates. Step through and arrive in the other end's past or future. Real basis: Morris, Thorne and Yurtsever, 1988.
+2. **Skew crossing.** A link built by a fast ship joins two different dates. The carried end lags: step from it into the home end's past, or from home into its future. Real basis: Morris, Thorne and Yurtsever, 1988.
 3. **Slow pockets.** A year inside, a thousand outside.
-4. **Fast pockets.** A century inside, a year outside.
+4. **Fast pockets.** A century inside, a year outside. In and out only on lock days, when the clocks match.
 5. **The ban.** No one reaches their own past. Rings that would allow it burn.
 
 **The limits a player learns.**
 
-- You can go into a far place's past only as far as news of your leaving couldn't yet have reached it.
+- You can go into a far place's past only as far as news of your leaving couldn't yet have reached it, by any route at all. Networks call this zoning.
+- Two places already joined can't get a second road unless it was flown at the same speed. Whoever flew the first road owns the route.
 - You can't come back to cause what you heard about: by the time the news reaches you, the way back lands after it.
-- You can be alive twice: older in a colony's past, younger at home, never able to meet.
+- You can be alive twice: older in the home end's past, younger at the carried end, never able to meet in the body. (A copy can meet you.)
 - A place that saw you arrive already knows something about your future. It can never tell you in time.
 
 **What it does to a society.**
 
 - **Dates on tickets.** Every crossing names two dates. Contracts name the end whose clock counts.
-- **Skew trading.** News from a colony's "future" is worth money at home, within the window. Disclosure laws follow.
+- **Skew trading.** Sol flew most colony roads, so at Sol you can step into a colony's future. News from there is worth money at home. Disclosure laws follow.
 - **The Twice Law.** One person alive at two dates is one legal person with one estate. Whose will counts is "last by her own clock", and nobody agrees what that means.
-- **Settlers into the past.** People cross into a young colony's past to claim land before it's surveyed. Colonies hate it.
+- **Settlers into the past.** A few colonies flew their own roads home for the trade. Through those, Sol settlers cross into the colony's past to claim land before it's surveyed. The colonies paid for the road and hate the result.
 - **No undoing.** Because nothing can loop, everything done stays done. The culture prizes finished acts.
 
 ## The powers of the present (3190)
@@ -214,14 +217,15 @@ Real effects, used as rules the player learns.
 | Sol | Earth, the Thread Office's member states and 140 colonies | the gate, or at least a friendly holder | the swarm, the biggest human tree, the Open Ledger |
 | The Thread Office | the Treaty of Nuuk (2166) | to keep Sol's tree a tree | every human link's register; the Keeper |
 | Alpha Centauri | the first star link and the 2245 colony | not to be Sol's backwater again | the oldest human star link; Outside friends from the Burn War |
-| Seaward | a Sol colony 40 light years from the Climbers | not to be a battlefield | a skewed link to the harbour, and the dead chair's ward |
+| Seaward | a Sol colony 40 light years from the Climbers | not to be a battlefield | its only road, which it flew itself, to the harbour; and the dead chair's ward |
+| Sagar | the colony whose ships gave the Range its own roads in the Harbour War | its old door to the galaxy back | the Range's gratitude, and no road of its own to the harbour |
 | The Range | the drowned coasts | the Hidden Moon, and the chair | half the Trust's seats; the Climbers' world |
-| The Harbour Trust | the Food Law, 3000 BCE | the chair to go to someone it can manage | the gate between Sol's tree and the Outside's |
+| The Harbour Trust | the Food Law, 3200 BCE | the chair to go to someone it can manage | the gate between Sol's tree and the Outside's, and the post's reserve |
 | The Outside | the Cluster People who stayed in ordinary space | its own tree kept whole; a gate-holder it can buy | the Outside tree; the old Count |
 | The Inside | the Cluster People who moved into pockets | threads, and quiet | its own tree; two hundred million years of thought |
 | The Wards | the Body Banks | funding | forty stations, a million spare bodies, a million stranded minds |
-| The clock officers | Tree Law | their licences | the right to tune rings |
-| Burners | the Open Ledger | money | the knowledge of where any ring would close |
+| The clock officers | Tree Law | their licences | the right to tune rings and pocket doors |
+| Burners | the Open Ledger | money | the knowledge of where any ring would close, and off-speed refills |
 
 ## An ordinary Tuesday in each age
 
@@ -230,12 +234,12 @@ Real effects, used as rules the player learns.
 - **2179, the post.** An engineer on the first crew checks the cooling lines on a spool that's been cold for three million years, then eats dumplings from a pouch while the oldest person she'll ever meet asks, through a translator, what dumplings are.
 - **2290, the Climbers' harbour.** A Hired clerk, a copy of a man from Chennai, matches cargo manifests for an Outside house. He shares a dormitory with three other copies of the same man, hired by different houses. They have stopped going to the same bar.
 - **2380, a Body Bank.** An attendant walks a hall of four thousand tanks, checks temperatures, and files a report nobody reads. No one has crossed into her bank this month.
-- **2540, Sol.** A skew trader buys prices from a colony eighteen years "ahead", files her disclosure form, and loses the trade anyway, because a rival crossed into the colony's past last week and bought the land first.
-- **2650, a fast pocket at Ceres.** A twelve-year-old does five hours of maths with a tutor. His mother visits once a month from outside. For him, that's every four years.
+- **2540, Sol.** A skew trader buys prices from a colony eighteen years "ahead", files her disclosure form, and loses the trade anyway: the news was about land, and a rival had already crossed into another colony's past, by a road that colony flew itself, and bought there first.
+- **2650, a fast pocket at Ceres.** A twelve-year-old does five hours of maths with a tutor. His mother visits on lock day, once a month from outside. For him, that's every four years.
 - **2850, a Ward.** A refugee mind wakes in a spare body after her harbour burned. The staff give her a cup of tea and a form. The form asks for her date. She doesn't know which one.
 - **3185, Seaward.** A fisher sells his catch at the harbour market and reads the news from the Climbers' world, twelve years "ahead". The court still hasn't decided.
 - **Any day, the drowned coasts.** A Range family goes down to a shelf four metres under water on agreement day, and comes back with nothing, as they always do.
-- **Any day, an Outside hub.** A keeper spins a spool for nine minutes to shave nine seconds off a ring.
+- **Any day, an Outside hub.** A keeper spins a spool for nine minutes to shave nine nanoseconds off a ring.
 - **Any day, the Inside.** A committee argues for three months about a question a human asked this morning.
 
 ## The human question
@@ -254,16 +258,16 @@ Humanity here is something you do: copies do it, aliens do it, a three-million-y
 
 | Technology | First | Mechanism | Cost | Limit |
 |---|---|---|---|---|
-| Spools | key vaults, 2040s; spools proper, 2097 | entangled pairs held in doped crystals near absolute zero | constant cooling and correction; rare-earth crystal | go stale without upkeep: 1% a day in 2100, 1% a year by 2300 |
+| Spools | key vaults, 2040s; spools proper, 2097 | entangled pairs held in doped crystals near absolute zero | constant cooling and correction; rare-earth crystal | go stale: an open human spool lost 1% a week in 2100; mature ones 1% a year open, far less closed; asleep in deep code (humans from 2210), a billionth a year |
 | Links (welding) | 2097 | pack 10^14 threads per square micron of mouth into two spools | the spools, and carrying one of them | only where a slow ship went; drain with every crossing |
 | Mind crossing | 2119 | send a mind as data through a link | 10^17 threads, a tenth of a milligram of spool | it's a copy; the original stays |
 | Cold freight | 2144 | send goods near absolute zero | a few percent of their mass in spool | warm or messy goods cost a thousand times more |
 | Warm crossing | 2201 | walk through a person-size mouth | 3 × 10^28 threads, 30 tonnes of spool | for the rich and for ceremony |
-| Clock-keeping | Cluster, 9 million years ago; humans 2168 | spin spools and move them in gravity to tune skew | trained officers, licences | can't keep up with fast growth, as the Burn War showed |
+| Clock-keeping | Cluster, 9 million years ago; humans 2168 | spin spools and move them in gravity for nanoseconds; clock wells at caught scars for seconds | trained officers, licences | can't keep up with fast growth, as the Burn War showed |
 | Cold filters | 2120 | refuse hot matter at a mouth | some throughput | a big enough flood still gets through |
-| Pockets | Cluster, 2 million years ago; humans 2262 | threads woven in a code pattern make real space inside a spool | about a tonne of spool per room; a hill of spool per town | shrink if starved; speed limited by heat |
+| Pockets | Cluster, 2 million years ago; humans 2262 | threads woven in a code pattern make real space inside a spool | about a tonne of spool per room; a hill of spool per town | shrink if starved; speed limited by heat; doors open only when the clocks match |
 | Fast pockets | 2600s | drive the spool fast | power and cooling | up to about a hundred times speed |
-| Body Banks | 2300s | grown bodies kept cold beside mouths | a third of Sol's income for ninety years | bodies nobody wanted, until the war |
+| Body Banks | 2300s | grown bodies kept cold beside mouths | a few percent of Sol's income for ninety years, raised by bonds | bodies nobody wanted, until the war |
 | Fast spool ships | 2500s | swarm-powered sails at 0.5 to 0.9c | about a second of swarm output per 1,000-tonne spool | skew grows with speed, which is a feature until it's a weapon |
 | The swarm | 2480 | mirrors and collectors from Mercury | two centuries of mining | Sol only, until colonies build their own |
 | The Open Ledger | 2581 | every skew published live | nothing; that was the problem | a map for burners |
@@ -276,7 +280,7 @@ Humanity here is something you do: copies do it, aliens do it, a three-million-y
 | *Hyperion* (Simmons), farcasters | an instant portal network that ties an empire together | every link must first be carried by slow ship and drains as it's used; the network is a battery, not a road |
 | *Stargate*, *The Expanse*'s ring gates | ancient gates found and used | the gates are recent and political; the ancient thing is a sleeping telephone, and the mystery is who it reports to now |
 | *Contact* (Sagan) | an alien machine bends space | the physics is a real 2013 idea (ER = EPR); nothing is handed to us; the first wormhole is found in a probate case |
-| *Doctor Who*'s TARDIS | bigger on the inside | pockets follow from the same one rule, cost a tonne of spool a room, and run at the machine's speed |
+| *Doctor Who*'s TARDIS | bigger on the inside | pockets follow from the same one rule, cost a tonne of spool a room, run at the machine's speed, and open only when their clock matches yours |
 | *Primer*, *Tenet* | time loops | loops are impossible; the drama is being alive twice and knowing someone's future you can't tell them |
 | *Permutation City*, *Diaspora* (Egan) | minds in machines, worlds in machines | here a world in a machine is also real space, and the courts treat it that way |
 | *The Three-Body Problem* | a cold logic for the silent sky | here the sky is quiet because links leak nothing, and the logic leads to trade and taxes, not fear |
@@ -289,6 +293,7 @@ What's new at the root: faster-than-light travel that costs exactly what quantum
 Small odd things in the present the player can trace back.
 
 - Sol's network officers are called "clock officers", though they never touch a clock. (The spinning drums of 2168.)
+- Refill ships fly with their road's speed painted on the hull, and "off-speed" means crooked. (The Arcadia refill, 2168.)
 - "Nuuked" means forced to share. (The Treaty of Nuuk.)
 - Every ticket shows two dates and a small arrow. (Skew rules, 2540s.)
 - The Climbers translate their tide calendar and the Cluster's clock with the same word, and diplomats still curse it. (B1 and A4.)
@@ -307,9 +312,9 @@ Like Game of Thrones, the universe has lines that run through many eras and meet
 
 **Kavya Raman.** Engineer on the post crew in 2179. Her copy crosses to the harbour, arrives 32 years early, lives there 49 years and writes the book every Sol schoolchild reads. Her original stays at Sol and marries. Two lives from one person, and two readings of contact.
 
-**The Zhou-Iyers.** Mira Zhou-Iyer, the Mars inspector who proved the 2168 burn was the treaty's fault, founds a family of clock officers. A Zhou-Iyer keeps the clock at a Ward in the Burn War. Another is Seaward's clock officer in 3170, the morning Weshet fell.
+**The Zhou-Iyers.** Mira Zhou-Iyer, the Mars inspector who proved the 2168 burn was the treaty's fault, founds a family of clock officers. A Zhou-Iyer trains Rosa Ferreira-Lund, who keeps Garden's door in 2652. A Zhou-Iyer keeps the clock at a Ward in the Burn War. Another is Seaward's clock officer in 3170, the morning Weshet fell.
 
-**The House of the Seventh Shelf.** A Climber range family that sided with the Trust in the Harbour War. The Seventh Shelf employs one of Yusuf Rahimi's copies and frames another in 2286. Weshet, its last member, crosses into Seaward's past in 3176.
+**The House of the Seventh Shelf.** A Climber range family on the Trust. It frames the Rahimi copies in its 2254 to set Sol against the Range, holds the foreign votes through the Harbour War, then switches sides to end it, for a hereditary chair. Weshet, its last member, crosses into Seaward's past in 3176.
 
 **Yusuf Rahimi, nine times.** A Mars-born welder who sold nine copies of himself to houses at the Climbers' harbour in 2271. One of them comes home in 2290 under the Hired Accords. One is still running in a Ward in 3190.
 
@@ -330,6 +335,8 @@ Like Game of Thrones, the universe has lines that run through many eras and meet
 | The Open Ledger (2581) | the reform that made rings safe | the map that made rings weapons | Sol's reformers |
 | The Burn War (2810) | the Inside started it | everyone grew too fast for the Count | the Outside |
 | The Food Law (3200 BCE) | a foreign plot | the coasts asked for it | the Range |
+| Weshet's death (3170) | a fall; Sol "wants neither" claimant | Seaward's governor held the road shut and had her killed | Sol |
+| The Count's two million years | one unbroken office | the same house names over many captures and refoundings | the Keepers |
 
 ## Rumours left by the dice
 
@@ -340,6 +347,7 @@ Each roll left losing options behind. In the world they live on as things some p
 - **The elastic weave.** An Outside school says dark matter is strain in space, not scars. It explains one real puzzle better than scars do, and fails the Bullet Cluster.
 - **Relic twins.** Treasure hunters believe some scars still have a far side.
 - **The alien ship with a link into the past.** How most films picture contact. In fact a post woke up.
+- **The sixteen-day beat.** A popular theory says a far network burns a ring every sixteen days. Burns are twenty-one orders of magnitude too weak.
 - **The stern patrol.** How most of Sol pictures the Trust: cops sent to stop our loops.
 - **The machine steward.** Many Climbers believe a machine runs the harbour's clock. Outside Keepers do.
 - **Shared trusts.** Range pamphlets say the Trust bought the harbour through a plot. It bought it with fish.
