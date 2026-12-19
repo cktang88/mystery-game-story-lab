@@ -264,7 +264,8 @@ You are a cold reader. You have never seen this universe. Read $REPO/CLAUDE.md, 
 Read as a smart player and fan would. Write $REPO/universes/$U/coldread.md with:
 1. First impressions: what hooked you, what you would tell a friend.
 2. Every place that feels contrived, convenient, bolted on, inconsistent or weird for its own sake, with the file and a suggested fix. Include "why can't they just..." and "why didn't anyone..." questions that still have no answer.
-3. Whether the stories and classes feel like one history or separate pieces stuck together.
+3. Whether the stories and classes feel like one history or separate pieces stuck together, and whether any name or idea sits too close to a well-known book, film or game.
+3b. Whether the classes have main character energy (ICONS.md, C13 to C18) and whether the pitches show them doing their signature work.
 4. A verdict: NATURAL (only minor points left) or ANOTHER ROUND (list the must-fix points), and a score from 1 to 10.
 
 Then read rulings.md and add a short note on any ruling you think is wrong.
