@@ -24,15 +24,17 @@ This file replaces the first set of classes. The owner rejected those as "side c
 
 ## Why not a machine, or a copy?
 
-This is the question under every class here. The answer comes from the physics, and it holds on a battlefield where nobody obeys a treaty.
+This is the question under every class here. The answer comes from the physics (`physics.md`, "Small rings"), and it holds on a battlefield where nobody obeys a treaty.
 
-**Anything that can be copied can be rehearsed.** A mind crosses a link for a tenth of a milligram of spool. A fast pocket runs a hundred times faster than the world (`physics.md`, Pockets). Put those together and you get the cruellest fact of war in 3190. Capture one drone, and you can send its mind home in a second, wake it in a fast pocket, and run it a thousand times against every trick you have. By the next morning you know what every drone of that model will do. Capture a copied person and you can do the same to them. The Inside have worked this way for two million years: it's why humans think they're oracles.
+**Anything that can be copied can be rehearsed.** A mind crosses a link for a tenth of a milligram of spool, and a fast pocket runs a hundred times faster than the world. Capture one drone, send its mind home in a second, wake it in a fast pocket and run it a thousand times against every trick you have. By morning you know what every drone of that model will do, because armies train one good mind and copy it. A copied person is no safer. The Inside have worked this way for two million years: it's why humans think they're oracles.
 
-So machine minds and copies leak. A drone army fights with its every move already known to anyone who caught one drone last week. Burners and armies still use machines for the work machines do well: flying, carrying, shooting, guarding. But the decision at the mouth, the one move the enemy must not see coming, goes to someone whose mind exists once, inside a skull, where no link can reach it. Scanning a living brain takes a day in a room-size scanner and the person's help. Nobody gets that in a fight.
+**Why not fly a drone, or wear a body, from home?** Away from mouths, armies do. But a control link closes a ring with the roads the drone came in by, and a ring is safe only while its drift stays under the light time to the nearest mouth. In open hills that lasts days. Within a few hundred metres of a mouth it lasts minutes, and any Ringer can burn it in the pilot's hands. A drone caught with its link whole is worse: its spool is a live thread into the pilot's base, a round waiting to be cooked.
 
-**And three peoples' law agrees, for their own reasons.** The Climbers never hand a key to a mind that can't climb. The Outside cross in the flesh to show they mean it. Sol's Signature Laws (2074) demand a human signer for every machine decision. After the Rahimi frame (2254) and the Burn War's 700,000 burns, most of them set off by drones and deleted copies no court could try, the Partition of 2871 wrote the **Named Hand rule** into every tree: a weld, a stitch, a seizure or a closing counts only if a named body did it at the mouth. Anything else is a burner's act, and any tree may hunt it.
+So at the mouth, where every road war is decided, there are two choices. Send a machine with its own mind aboard, which the enemy may already have rehearsed. Or send someone whose mind exists once, inside a skull. Scanning a living brain takes a day in a room-size scanner and the person's help. Nobody gets that in a fight.
 
-The law is the polite version. The physics is why it sticks.
+**And three peoples' law agrees, for their own reasons.** The Climbers never hand a key to a mind that can't climb. The Outside cross in the flesh to show they mean it. Sol's Signature Laws (2074) demand a human signer for every machine decision. After the Rahimi frame (2254) and the Burn War's 700,000 burns, most set off by drones and deleted copies no court could try, the Partition of 2871 wrote the **Named Hand rule** into every tree: a weld, a stitch, a seizure or a closing counts only if a named body did it at the mouth. Anything else is a burner's act, and any tree may hunt it.
+
+The law is the polite version. The margin is why it sticks.
 
 ## The dice
 
@@ -64,19 +66,22 @@ A bare-headed figure in a close, pale grey climbing suit and a short white cape,
 
 ### What they can do
 
-**Walk in.** Under the Partition, any gate or hub in three trees must pass a Whole warm, in the flesh, on demand, toll-free. The crossing spends thirty tonnes of the road's spool, repaid from the Thirty Fund, a tithe of one thread in ten thousand on every gate's traffic. Every crossing prints a thirty-tonne line in every spend log on the route. Nobody can forge that line, and every harbour knows when one is coming.
+**Walk in.** Under the Partition, any gate or hub in three trees must pass a Whole warm, in the flesh, on demand, toll-free. The crossing spends thirty tonnes of the road's spool, repaid from the Thirty Fund: a tithe of one thread in a hundred on gate and hub traffic, topped up by the three trees' treasuries. Every crossing prints a thirty-tonne line in every spend log on the route. Nobody can forge that line, and every harbour knows when one is coming.
 
 **Open the heart.** Anywhere, in seconds, a Whole opens a door the width of a fist straight to their hall. Through it they can:
 - pull out a cold drone swarm, frozen near absolute zero, which wakes in a few seconds (about 120 kilograms of gear per heart: two hundred fist-size drones, or tools, medicine and climbing rigs);
 - push out minds as data, about twelve million on a full heart, at a ten-millionth of a gram of spool each;
 - talk home instantly, untapped, past every toll and filter.
 
+**Take a mouth.** Under the Named Hand rule, a mouth changes hands only when a named body takes it in person. A Whole who walks into a mouth room with its holder's key, or a court's order, and stands there, holds that mouth for a day by law. Anyone who lays hands on them answers to three trees. Mouths are where wars are decided, and a Whole is the one person who can take one without an army.
+
 **Act with a name.** A Whole's key leaves a mark on anything it opens, and the mark names them. Their testimony is final in the courts of all three trees. They may stop any weld or closing for one day on their own word.
 
 **Never be rehearsed.** No scan of a Whole exists. Nobody can catch a copy, run it in a fast pocket and learn their next move. In a war of rehearsed machines and copies, they are the move nobody saw.
 
 **Cost and limit.**
-- Each warm crossing is thirty tonnes, per road crossed. The Fund pays for about 15,000 a year across three trees, so most Whole make a dozen star crossings a year and work locally in between.
+- Each warm crossing is thirty tonnes, per road crossed. The Fund pays for about 15,000 a year across three trees, so most Whole make a dozen star crossings a year and work locally in between. Thin colony roads may not hold thirty spare tonnes at all until their next refill docks.
+- The heart can't open near a mouth: the margin is too thin (see the counter). At a mouth, a Whole has a body, a key and a name, and nothing else.
 - The heart is spent by use and can only be refilled at the hall, so a Whole must go home to fill.
 - The heart is a ring, and it can burn (see the counter).
 - A fist is small: no person, no big machine, ever comes through.
@@ -115,7 +120,7 @@ No backup. In 3190 nearly everyone survives death as their last copy. A Whole wh
 
 ### The code, and the traitor
 
-The oath, plus two rules everyone knows: the heart never leaves your body, and your name goes on every act.
+The oath, plus two rules everyone knows: the heart never leaves your body, and your name goes on every act. Since no linked spool may enter a pocket running at another speed, a Whole never walks into a fast court. Pocket courts slow to the world's clock for one hour so a Whole can speak from the doorway. Lawyers call it the Whole's hour, and burners know it's when a Whole stands still longest.
 
 **Ingrid Mahale.** In 2838 a Whole of the Cliff Hall let the Outside side scan her in secret, for a fortune. Outside houses woke her copy in fast pockets and rehearsed it until they knew where the Whole would open their hearts in the next big rescue. Outside Ringers had lines waiting. Eleven Whole died when their hearts burned on the same day. The Cliff Hall cut the far half of her heart, which made her an ordinary woman with a dead disc in her chest. She lived another forty years. Her copies were never found, which is why every Whole still checks the registries for their own name.
 
@@ -129,7 +134,7 @@ The oath, plus two rules everyone knows: the heart never leaves your body, and y
 
 **Ringers.** The heart is a door to the hall, while the Whole reached this spot through other roads. So an open heart closes a ring. Carried along those roads, its skew matches them, and it stays safe while the drift stays inside the margin. The margin is the light time to the nearest other mouth: microseconds in a harbour, a millisecond out in the hills. With 10^24 threads behind about 10^10 square microns, the heart is the thinnest weave on any ring it joins. A Ringer holding a line to the Whole's hall can tip that ring while the heart is open, and the burn tears the heart, with the force of a few dozen kilograms of explosive. So Whole open far from mouths, briefly, and every hall guards its threads above everything.
 
-**Closure.** A governor who sees a thirty-tonne line coming can close a road "for tuning" before it arrives. Six hours was once enough.
+**Closure.** A governor who sees a thirty-tonne line coming can close a road "for tuning" before it arrives. Six hours was once enough. A road too thin to spare thirty tonnes keeps a Whole out for years, legally.
 
 **Money.** Gate-holders can starve the Thirty Fund by hiding traffic.
 
@@ -161,7 +166,7 @@ Liu Shaoqing climbed the Ninth Shelf at 51, slowly, with Range children watching
 
 ### An ordinary Tuesday (3190)
 
-Meera Solberg, Sagar-born, wakes at the Cliff Hall to a call from a Range port where a Trust house is suspected of editing its hired copies. She crosses warm before breakfast, walks into the house's mind store, and reads the edit logs with her key while the foreman watches his name appear beside her mark. By noon she has pulled a sniffer drone through her heart, found two edited copies in a dock crane, and arrested the foreman. She is home for dinner. Thirty tonnes there, thirty back, both in the Ledger by morning.
+Meera Solberg, Sagar-born, wakes at the Cliff Hall to a call from a Range port where a Trust house is suspected of editing its hired copies. She crosses warm before breakfast, walks into the house's mind store, and reads the edit logs with her key while the foreman watches his name appear beside her mark. By noon she has pulled a sniffer drone through her heart, found two edited copies in a dock crane, and arrested the foreman. She is home for dinner. Thirty tonnes there, thirty back, two of her dozen crossings for the year, both in the Ledger by morning.
 
 ### Where they are in every era
 
@@ -174,7 +179,7 @@ Meera Solberg, Sagar-born, wakes at the Cliff Hall to a call from a Range port w
 | The Swarm (2400 to 2550) | Sagar's Whole fly the three ships to the Range (2489 to 2500). Two Tides gives them the right to cross any harbour road warm. |
 | The Ledger (2550 to 2750) | They hunt burners alongside the first Ringers, and stop the worst skew frauds in person. |
 | The Burn War (2750 to 2950) | They carry minds out of burning harbours on both sides. Ward Nine (2843). Ingrid Mahale's betrayal and the Eleven (2838). The Partition makes the Thirty and the Named Hand law. |
-| The Gates (2950 to 3190) | At the front of every gate dispute. Meera Solberg at Seaward and the gate-house. |
+| The Gates (2950 to 3190) | At the front of every gate dispute. Meera Solberg, booked to take the Hidden Moon gate for the Range in 3170, takes it in 3190. |
 
 ### The first hour of playing one
 
@@ -186,7 +191,7 @@ Minutes five to fifteen are a climb. The station is a cliff city in low gravity,
 
 At the top you find the rig guarded by four drones you've studied, and one person you haven't. You move two hundred metres out along the wall, check the needle (three microseconds now, enough), and open your chest. Daylight from Sagar, cold air, and forty frozen drones tumbling out, waking as they fall. They swarm the guards. You go for the person.
 
-The last fifteen minutes are a choice. The burner is a copy in a grown body, ten minutes from welding the link that closes the ring. You can carry the six hundred workers out through your heart as minds, safe as copies, while their bodies stay. Or you can stop the weld in person, a metre from a mouth that may burn. You go in. You put your name on it.
+The last fifteen minutes are a choice. The burner is a copy in a grown body, ten minutes from welding the link that closes the ring. The station's backup store holds last week's copy of every worker. You can open your heart, pour the six hundred copies home, and let the bodies on the dock take their chances. Or you can close your heart and walk to the weld, a metre from a mouth, where no swarm can follow. You go in. You put your name on it.
 
 ---
 
@@ -202,11 +207,11 @@ A lean figure in a long black coat with a high collar, two crossed bandoliers of
 
 **Colours.** Black, frost white, and the lining of the coat in the ring's colour: noon gold for the Noon Ring, tea brown for the Cup, red for the Hadar Ring.
 
-**Signature object.** The rounds. Each vial holds about a gram of spool whose threads pair with one far hub, cooked in a drum until its clock is off by microseconds. A Ringer's rounds are their fortune, their weapon and their secret.
+**Signature object.** The rounds. Each vial holds about a gram of spool whose threads pair with one far hub, cooked in a drum until its clock is off by microseconds. The frost is the vial's own cooler dumping heat. Off its rack, a round stays good for about a day, so a Ringer wears the bandolier only on a day they mean to fire. A Ringer's rounds are their fortune, their weapon and their secret.
 
 ### What they can do
 
-**Burn a road from far away.** A ring burns its thinnest weave (`physics.md`, hard limit 5). A Ringer's round is a line to a far hub, X. Welded where the Ringer stands, it opens a pinhole that closes a ring through the network between here and X. The round has been cooked off the road's clock, so the ring is out of zone the instant it welds. A gram of spool behind one square micron is ten million times the weld threshold, far thicker than any road's weave. So the ring tears its thinnest road, somewhere out along the route, and the pinhole lives.
+**Burn a road from far away.** A ring burns its thinnest weave (`physics.md`, hard limit 5). A Ringer's round is a line to a far hub, X. Welded where the Ringer stands, it opens a pinhole that closes a ring through the network between here and X. The round has been cooked off the road's clock, so the ring is out of zone the instant it welds. A gram of spool behind one square micron is ten million times the weld threshold, far thicker than any road's weave. So the ring tears its thinnest road, somewhere out along the route, and the pinhole lives. The target can't dodge by shutting its road for the hour. Reopening it closes the ring again, and it burns then. Closing only picks the time.
 
 **Own the way through.** When the target burns, the ring is gone, and the network is a tree again. The Ringer's pinhole is now the only road between the two halves. A Ringer who burns your road holds the way past it, a micron wide.
 
@@ -216,7 +221,7 @@ A lean figure in a long black coat with a high collar, two crossed bandoliers of
 
 **Cost and limit.**
 - A round needs a line, and a line is a thread to the right hub. Since the Partition, hubs log every stitch they sell, so a ring buys its lines through fronts, steals them or flies them, slowly. A good ring holds a few hundred.
-- Cooking takes time. A drum shifts a round about a microsecond in seventeen hours. To beat a wide margin, say a Whole standing alone in the hills, a round must be aged for a season in the clock well at a caught scar.
+- Cooking takes time. A drum spun deep in a hub's gravity shifts a round about a microsecond in seventeen hours. To beat a wide margin, say a Whole standing alone in the hills, a round must be aged for a season in the clock well at a caught scar.
 - The target must be thinner than every other road on the ring. Fat roads, kept far above threshold, can't be burned.
 - Gates are the fattest roads in the galaxy. No Ringer has ever burned one.
 
@@ -258,7 +263,7 @@ Your name is on every burn. Every burner, every house whose hidden road you cut 
 
 Tove's three rules: "Call every shot. Burn roads, never rooms. Your name on it."
 
-**Tomas Byrne.** A Garden child, thirty lived years in a fifty-times town, seven months outside, then the Noon Ring's youngest member. In 2652 he hid a spool in Garden that could only weld into a burn tearing the town itself. He called nothing. He aimed at a room. Ada Ferreira-Lund killed the spool with a cup of tea, and Tove spent three outside days hunting him down road by road. "Byrne" is what Ringers call a shot aimed at people.
+**Tomas Byrne.** A Garden child, thirty lived years in a fifty-times town, seven months outside, then the Noon Ring's youngest member. In 2652 he hid a spool in Garden that could only weld into a burn tearing the town itself, and cooked a round to burn Garden's power road and force the town to slow onto it. He called nothing. He aimed at a room. Ada Ferreira-Lund killed the spool with a cup of tea. Tove hunted him for three outside days, then burned the only road off his moonlet with both of them on it. "Byrne" is what Ringers call a shot aimed at people.
 
 ### Inner sides
 
@@ -292,7 +297,7 @@ Read a tree, find the hidden ring, get the line (break in, bribe, fly it), cook 
 
 ### A famous member
 
-Ada Ferreira-Lund, the girl who killed Tomas Byrne's spool with tea, left Garden at 18 by her own clock and joined the Noon Ring. In 2689 she founded the Cup, the ring that hunts Ringers who go bad. Its rounds are stoppered with brown glass.
+Ada Ferreira-Lund, the girl who killed Tomas Byrne's spool with tea, turned down Tove's offer on lock day, went back in to finish school, and walked out at the next lock, four lived years later, to join the Noon Ring. In 2689 she founded the Cup, the ring that hunts Ringers who go bad. Its rounds are stoppered with brown glass.
 
 ### An ordinary Tuesday (3190)
 
@@ -303,7 +308,7 @@ A Ringer of the Cup spends the morning in a Ceres café, reading heat maps and r
 | Era | The Ringers |
 |---|---|
 | Before 2641 | Not yet. Mira Zhou-Iyer's Arcadia report (2169) is the first page every Ringer reads; clock officers (from 2168) and burners (from 2614) are their two parents. |
-| The Ledger (2550 to 2750) | Founded after Tau Ceti (2641). Tove's Noon Ring hunts burners. Tomas Byrne and Garden (2652). Ada founds the Cup (2689). |
+| The Ledger (2550 to 2750) | Founded after Tau Ceti (2641). Tove's Noon Ring hunts burners. Tomas Byrne and Garden (2652): Tove's moonlet shot. Ada founds the Cup (2689). |
 | The Burn War (2750 to 2950) | The war's front line: the 2793 cascade is a Ringer's nightmare and a Ringer's school. Free and Count Rings split. The Eleven (2838), the Hadar pinhole (2833). The Partition makes a called burn of an unregistered ring lawful. |
 | The Gates (2950 to 3190) | Sixty rings. They hunt smugglers' hidden rings round the gates, and any gate-holder who thinks it can hide one. |
 
@@ -315,7 +320,7 @@ You're in a noodle bar under a Ceres hub with a bandolier you're not yet allowed
 
 ## 3. The Out-sent (alien)
 
-**Pitch.** Nine-foot runners who step sideways out of the world, live a month in a second, and come back having already had this conversation with you a hundred times.
+**Pitch.** Runners twice a human's height who step sideways out of the world, live a month in a night, and come back having already had this conversation with you a hundred times.
 
 **How many.** About 30,000, most of them in the Inside's own tree. About 2,000 work in the Climber-human tree at any time.
 
@@ -329,7 +334,7 @@ A runner twice a human's height on four long legs, neck held high, with a broad 
 
 ### What they can do
 
-**Fold.** An Out-sent steps through the seam into its own pocket, seals it, and runs it a hundred times faster than the world. A small pocket changes speed in seconds, where a town takes weeks. Four seconds outside: an hour and a half inside to think, plan, read or rest, and out again.
+**Fold.** An Out-sent steps through the seam into its own pocket, seals it, and runs it a hundred times faster than the world. A small pocket changes speed in seconds, where a town takes weeks. One minute outside is a hundred minutes inside to think, plan, read or rest, and out again.
 
 **Rehearse.** At a lock with its home town, an Out-sent's town rebuilds the place it will walk into tomorrow inside a pocket landscape: the room, the people, the arguments. Its committee runs it a hundred times overnight. Abroad, it rehearses alone in its fold, a month each night. This is why they answer before you finish asking.
 
@@ -340,7 +345,7 @@ A runner twice a human's height on four long legs, neck held high, with a broad 
 **Cost and limit.**
 - Every second inside is a hundred seconds of their life. An Out-sent who folds each night ages a month a night: thirty years for every outside year.
 - The drum is outside the pocket. Heat it, and the fold slows and throws them out.
-- Sealed, they see nothing of the world. Four seconds is a long time in a fight.
+- Sealed, they see nothing of the world. A minute is a long time in a fight.
 - An Out-sent's body crosses warm for about three hundred tonnes, ten times a human's. Far from their tree, they are few.
 - Rehearsal works on what can be modelled. People who were never copied keep surprising them.
 
@@ -348,7 +353,7 @@ A runner twice a human's height on four long legs, neck held high, with a broad 
 
 **As a 2026 human would see it.** In 2793 explosions ran through six alien harbours in a week, each setting off the next. At the seventh, a giant creature kept vanishing and reappearing beside a priestess spinning a metal hoop. After a day, the explosions stopped.
 
-**What really happened.** Each burn in the cascade threw nearby hubs into a scramble, and other rings tipped. At the Third Well hub, the Keeper of the Count could spin a spool nine nanoseconds a day, but couldn't work out fast enough which ring would tip next, or which road to let die so the rest lived. Left Eye, an Out-sent of the Inside, folded every few minutes for a day: four seconds out, an hour and a half in, working the rings with its town's models. Each time it came out, it told her one number and one name. The Keeper spun. The cascade stopped at her hub. Fourteen years later, the Inside declared their own clock, and Left Eye was on the other side.
+**What really happened.** Each burn in the cascade threw nearby hubs into a scramble, and other rings tipped. At the Third Well hub, the Keeper of the Count could spin a spool nine nanoseconds a day, but couldn't work out fast enough which ring would tip next, or which road to let die so the rest lived. Left Eye, an Out-sent of the Inside, folded every few minutes for a day: a minute out of the world, a hundred minutes in, working the rings with its town's models. Each time it came out, it didn't wait to be heard. While the Keeper argued with her own office, Left Eye put its small hands on her drums and spun them itself, one ring after another. The cascade stopped at her hub. Fourteen years later, the Inside declared their own clock, and Left Eye was on the other side.
 
 ### Why a person
 
@@ -413,7 +418,9 @@ Fold, rehearse, step out, bargain, outrun, pull someone into your fold and seal 
 
 ### A famous member
 
-Red Pair, the Out-sent of the Inside's buying house at the Hidden Moon, met the first human at the harbour in its 2148. It had drafted every letter the Trust sent to Earth through the Keeper, and rehearsed the meeting for three hundred lived years. Kavya Raman's copy asked it one question it hadn't prepared for: whether it had been lonely. It folded for four seconds and came back and said yes.
+Red Pair, the Out-sent of the Inside's buying house at the Hidden Moon, met the first human at the harbour in its 2148. It had drafted every letter the Trust sent to Earth through the Keeper, and rehearsed the meeting for three hundred lived years. Kavya Raman's copy asked it one question it hadn't prepared for: whether it had been lonely. It folded for a minute and came back and said yes.
+
+A month later the Trust moved to delete her, because she knew its letters were a lie. Red Pair's house ordered it to stand aside. Instead it pulled her into its fold, ran the fold slow so the chase would last seconds for her, and sprinted the low-water strand at agreement tide, the only flat ground on that coast, with Trust guards and their heat guns behind it. It put her into the hands of Range families harvesting the shelf. Its house never let it back in. It lived out its years at the foot of cliffs it couldn't climb, the first Out-sent the Range ever trusted.
 
 ### An ordinary Tuesday (3190)
 
@@ -427,16 +434,16 @@ Dry Month steps out of her fold at sunrise at the gate-house, a month older than
 | A6, the long peace | The Inside's voice in every Stream council; the fold is woven. |
 | B4, the harbour (32,500 years ago) | The first being through the harbour's Stream road, when the Climbers woke it, is an Out-sent. It couldn't climb, and Climbers have half distrusted the Inside since. |
 | B5, the Food Law | The Inside keep a buying house at the harbour, a fast pocket, for Climber crystal. They stay off the Trust. |
-| Keeper's Years (2170 to 2230) | Red Pair drafts the shared lie and meets Kavya's copy (harbour 2148). |
+| Keeper's Years (2170 to 2230) | Red Pair drafts the shared lie, meets Kavya's copy (harbour 2148), and defies its house to run her to the Range. |
 | Hired Years (2230 to 2300) | Out-sent hire human copies, and humans reach the Cluster by mind in the 2240s and meet them at home. |
 | The Banks and the Swarm | They buy Bank bonds cheap and stay out of the Harbour War, selling advice to both sides. |
 | The Ledger (2550 to 2750) | Sol's first fast-pocket weaves are bought from the Inside through Out-sent, Garden's among them. |
-| The Burn War (2750 to 2950) | Left Eye at Third Well (2793), Salt Crossing (2809), the declaration (2810) carried out by Out-sent. Ninth Rain draws the Partition's map of trees and gates (2871). |
+| The Burn War (2750 to 2950) | Left Eye spins Third Well's drums (2793), Salt Crossing (2809), the declaration (2810) carried out by Out-sent. Ninth Rain draws the Partition's map of trees and gates (2871). |
 | The Gates (2950 to 3190) | Fewer outside the Inside tree, and more feared. Dry Month at the gate-house. |
 
 ### The first hour of playing one
 
-You step out of your fold at dawn a month older, at a harbour you rehearsed all night. Your first meeting goes exactly as you rehearsed it, which tells you something is wrong: nobody is that predictable unless they're a copy. You chase the thought through a market, running on four legs while humans flatten against the walls. You find the man you met is a rehearsed copy of a real one, sent to waste your morning, and the real one is at the mouth. You fold for four seconds, live an hour and a half, and step out already running.
+You step out of your fold at dawn a month older, at a harbour you rehearsed all night. Your first meeting goes exactly as you rehearsed it, which tells you something is wrong: nobody is that predictable unless they're a copy. You chase the thought through a market, running on four legs while humans flatten against the walls. You find the man you met is a rehearsed copy of a real one, sent to waste your morning, and the real one is at the mouth. You fold for a minute, live a hundred, and step out already running.
 
 ---
 
@@ -450,15 +457,9 @@ You step out of your fold at dawn a month older, at a harbour you rehearsed all 
 
 ## Physics this file leans on
 
-Nothing here adds a law. Five points are derived from `physics.md` and should be checked by the next judge.
+Nothing here adds a law. Weave thickness, the margin, rounds, rehearsal and remote hands are now written into `physics.md` ("Small rings: links on the move"). A fold changing speed in seconds is in `physics.md` under pockets, and logged as a stretch in `tests.md`.
 
-1. **Weave thickness** is the thread stock behind each square micron of mouth. A drained road is thin; a gram of spool behind a pinhole is thick. This is how a ring picks its "thinnest weave".
-2. **A heart's margin** is the light time to the nearest other mouth, from zoning: a ring is safe while its drift is smaller than the time anything takes to get round it.
-3. **A round's pinhole survives its own burn** and becomes the only road between the two halves of the tree. This follows from "trees, not webs".
-4. **A small pocket changes speed in seconds.** Town pockets take weeks; the time scales with size. Logged as a stretch alongside the pocket time rate.
-5. **Capture and rehearsal.** A mind crosses for a tenth of a milligram and a fast pocket runs a hundred times faster, so a captured machine or copy can be run against you overnight. No new physics.
-
-Numbers. A two-kilogram heart holds 2 × 10^24 threads; a fist-wide mouth binds about 10^24, leaving enough for 120 kilograms of frozen gear or twelve million minds. An 800-kilogram Out-sent crosses warm for about 300 tonnes. Fifteen thousand Whole crossings a year spend about 450,000 tonnes. A drum shifts a clock nine nanoseconds in nine minutes, so a microsecond takes seventeen hours.
+Numbers. A two-kilogram heart holds 2 × 10^24 threads; a fist-wide mouth binds about 10^24, leaving enough for 120 kilograms of frozen gear or twelve million minds. An 800-kilogram Out-sent crosses warm for about 300 tonnes. Fifteen thousand Whole crossings a year spend about 450,000 tonnes, a hundredth of the roughly 45 million tonnes a year that gates and hubs in three trees spend. A drum deep in a hub's gravity shifts a clock nine nanoseconds in nine minutes, so a microsecond takes seventeen hours.
 
 ## The class tests
 
@@ -466,25 +467,25 @@ Numbers. A two-kilogram heart holds 2 × 10^24 threads; a fist-wide mouth binds 
 |---|---|---|---|
 | C1 Why a person | Pass: can't be rehearsed; Named Hand rule. | Pass: a captured machine Ringer is a turned one; the call needs live judgement. | Pass: the Inside never send judgement as data; towns are deaf between locks. |
 | C2 Grown | Pass: Liu (H8), the Hired frame (H9), Two Tides, the Partition. | Pass: Arcadia, the Ledger, Tau Ceti, the Burn War. | Pass: the Contraction (A6), pockets, lock days. |
-| C3 Silhouette | Pass: bare face, white cape, daylight in the chest. | Pass: black coat, bandoliers of smoking vials. | Pass: nine-foot runner, smoking drum, a seam of light. |
+| C3 Silhouette | Pass: bare face, white cape, daylight in the chest. | Pass: black coat, bandoliers of smoking vials. | Pass: a runner twice a human's height, smoking drum, a seam of light. |
 | C4 Rarity | Pass: 1,400, capped by the Thirty Fund. | Pass: 700, capped by lines. | Pass: 30,000 among billions, capped by drums and years. |
 | C5 Price | Pass: no backup; a heart that can burn. | Pass: named, hunted, uncopied. | Pass: a month of life a night. |
 | C6 Code and traitor | Pass: Ingrid Mahale. | Pass: Tomas Byrne. | Pass: Salt Crossing. |
 | C7 Why doesn't everyone | Pass: state Whole and the Flesh Office failed. | Pass: state ring officers can't strike first. | Pass: human folds are slow; Inside weave isn't sold. |
 | C8 Counter | Pass: Ringers, closure, money, death. | Pass: fat roads, odd refills, the Whole, other Ringers. | Pass: heat on the drum, surprise, time. |
-| C9 Clarke | Pass: daylight from another star in a chest. | Pass: a vial snaps; a fortress 400 light years off goes silent. | Pass: out of the world and back older in four seconds. |
+| C9 Clarke | Pass: daylight from another star in a chest. | Pass: a vial snaps; a fortress 400 light years off goes silent. | Pass: out of the world for a minute, back older by a hundred. |
 | C10 Play | Pass: climb, swarm, rescue, arrest. | Pass: investigate, break in, time the shot, duel. | Pass: rehearse, chase, protect, bargain. |
 | C11 Poster | Pass: Openers or Walkers? | Pass: Free or Count Rings? "Whole or Ringer?" | Pass: Nightly or Long-out? |
-| C12 Human | Pass: "Tell my sister I'm well." | Pass: tea girl turned hunter of bad Ringers. | Pass: Red Pair, lonely. |
+| C12 Human | Pass: "Tell my sister I'm well." | Pass: tea girl turned hunter of bad Ringers. | Pass: Red Pair, lonely, and the run to the Range. |
 | C13 Agency | Pass: above every tree's tolls; Liu refused his own government. | Pass: outside the law; rings refuse states. | Pass: towns can't reach them; they decide alone. |
 | C14 Apex | Pass: can't be refused, rehearsed or forged; a swarm in the chest. | Pass: one Ringer cut off Hadar. | Pass: nothing out-prepares them or enters a sealed fold. |
 | C15 Always on | Pass: daily rescues, arrests, burner hunts. | Pass: daily hunts, calls, duels. | Pass: daily locks, bargains, chases. |
-| C16 Everywhere | Pass: every era from 2169 (harbour); lead in *Hired* and *Last*. | Pass: every era from 2641; co-lead in *Fifty Times*. | Pass: every era from the Contraction; centre of *The Keeper*. |
-| C17 Want to be one | Pass: climb a cliff city, open your chest, swarm a burner. | Pass: call it, watch the room empty, fire at noon. | Pass: live a month in a second. |
+| C16 Everywhere | Pass: every era from 2169 (harbour); lead in *Hired* and *Last*, taking a gate in *Last*. | Pass: every era from 2641; co-lead in *Fifty Times*, whose called shot saves Garden. | Pass: every era from the Contraction; Red Pair is the opponent and then the rescuer in *The Keeper*; Dry Month in *Last*. |
+| C17 Want to be one | Pass: climb a cliff city, open your chest, swarm a burner. | Pass: call it, watch the room empty, fire at noon. | Pass: live a month in a night; outrun anything with someone sealed in your fold. |
 | C18 Main character | Pass: own enemies, wars and mysteries. | Pass: own war split and traitor. | Pass: Inside politics, Salt Crossing's war. |
 
 No fails on the final pass. First drafts failed two. The Whole failed C14 as pure envoys with only legal power; fixed with the heart and swarm. The Out-sent failed C15 when they came out "to plan one act"; fixed so they come out every day and fold every night.
 
 ## Where the classes sit in the stories
 
-`stories.md` now puts a new class at the centre of four pitches. A Whole leads *Hired* and *Last by Her Own Clock*, doing a Whole's work for the whole story: crossing, walking in, hunting, opening the heart under fire. A Ringer co-leads *Fifty Times*, hunting the burner road by road, and the burner is a Ringer gone bad. An Out-sent is at the centre of *The Keeper*. *The Arcadia Burn* comes before all three human classes; Mira's report is the first thing every Ringer reads.
+`stories.md` puts a new class at work in four pitches. A Whole leads *Hired* and *Last by Her Own Clock*, doing a Whole's work from start to finish: crossing, walking in, breaking in, opening the heart under fire, and in *Last* taking the Hidden Moon gate's mouth in person. A Ringer co-leads *Fifty Times*, and Garden lives only because her called shot and Ada's tea both land. An Out-sent is the opponent of *The Keeper* and then, against its own house, the one who saves its lead. *The Arcadia Burn* comes before all three human classes; Mira's report is the first thing every Ringer reads.

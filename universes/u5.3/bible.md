@@ -145,7 +145,7 @@ Each peace plants the next war.
 
 **Quarrels.** With the Outside, over everything. Among themselves, between the Seekers and the Settled, who think looking for the edge is a waste of threads.
 
-**Who humans meet.** The Out-sent: citizens who step out of their towns in the flesh to act in the world, carrying folds that let them live an hour and a half in four seconds. Humans call them oracles. They have rehearsed you.
+**Who humans meet.** The Out-sent: citizens who step out of their towns in the flesh to act in the world, carrying folds that let them live a hundred minutes in one. Humans call them oracles. They have rehearsed you.
 
 **What they want.** Threads, and to be left alone.
 
