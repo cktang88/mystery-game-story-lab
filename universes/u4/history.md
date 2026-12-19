@@ -366,3 +366,136 @@ Space grows steadily. A gram-sized probe pushed by a laser sail (the real Breakt
 What he leaves out: the door was a loophole, the host states fought it in court for forty years, and the Settlement's cities were built by migrants who couldn't vote for their first two decades.
 
 ---
+# Part 4: the Solar System and the first stars, 2150 to 3000
+
+Ticks grow to decades and centuries.
+
+## Tick H7: 2150 to 2200 (shock: a trade route opens or closes)
+
+**Dice: which route?** Options written before the roll (step `H7-which-route`): (a) an information route to an alien world opens; (b) the Earth to Mars route becomes cheap; (c) low Earth orbit closes after a debris cascade; (d) a laser-sail route to Alpha Centauri opens. The dice chose (c). The losing option (a) still came, a few years later, by a different road.
+
+**Actors.**
+
+| Actor | Wants | Has |
+|---|---|---|
+| Earth's powers (the Northern Settlement, China, India, a weakened United States) | keep control of space | most people, most money, the launch sites |
+| The Lunar Compact (settlements on the Moon) | self-rule | ice, metal, factories, the far-side radio array |
+| Habitats in high orbit and at Mars and Ceres | trade on fair terms | mines, beamed solar power sold to Earth |
+| Satellite firms | keep their networks up | tens of thousands of satellites |
+| Insurers | not pay out | contracts |
+| Off-world workers born on Earth | a future | skills, family on Earth |
+
+**Shock.** In 2158 a solar storm swells the upper air, drags a cluster of old satellites off their paths, and two of them collide. The debris hits others. Real physics: this chain is the Kessler cascade, feared since 1978. Within three years, the band of low orbit where most satellites lived is a cloud of fragments. Rockets can still punch through it, but each launch is now a gamble, and insurance for one costs as much as the rocket.
+
+**Moves.** Earth loses most of its satellites and its cheap road to space. The off-world settlements, already beyond the debris, lose their supply line and have to make everything themselves. They manage. Within twenty years they are the more advanced side.
+
+Then, in 2171, the Lunar far-side array, built in the radio-quiet shadow of the Moon, picks up a laser signal from 310 light years away. It has a clear structure: a counting primer, then a mass of data. The Lunar Compact classifies it to decode first.
+
+**Dice: who holds the signal?** Options written before the roll (step `H7-who-holds-the-signal`): (a) the Lunar Compact keeps it secret for years; (b) the Compact announces it at once; (c) an Earth state learns first through a spy; (d) the private firm that runs the array claims it as property. The dice chose (c).
+
+In 2174, Rhea Vashisht, an Indian-born data engineer on the array, copies the raw data to a drive and sends it to New Delhi. India publishes all of it to the world. Her motive is plain: her family lives in a city on the Ganges plain that the Compact's power prices are bleeding dry, and she doesn't believe the Moon should own the sky.
+
+**Residue.** The Islander package, now everyone's. Since it's ordinary data, every lab can copy it. What nobody can copy is the ability to answer, which needs a giant laser and a clear sky. Those exist only off Earth. The Compact jails Vashisht. Earth makes her a hero. The losing options live on as things people believe: many still say the Compact had the signal for decades before the leak.
+
+**Tests.** T2: the off-world side gains independence and the transmitters; Earth pays with its orbit. T4: debris salvage firms, launch insurance, smuggled data drives, "over the junk" as slang for leaving Earth. T5: the package is everywhere within months; the power to run it is not. T6: the Compact moves its records to quantum-keyed links, so the next leak would show. T7: Earth schoolbooks say India detected the signal.
+
+## Tick H8: 2200 to 2350 (shock: a natural disaster)
+
+**Actors.** Earth's powers, now joined in an Earth Assembly. The off-world settlements, joined in the Ceres Compact (the Lunar Compact folded into it). The first Islander envoys, running on both sides' computers. Upload citizens. Colony planners.
+
+**Running the envoys.** By 2181 both sides have learned to run the Islander envoys from the primer. An Islander envoy turns out to be five copies of one person, run together, whose agreed answers count as the envoy's. The package also holds two copies of minds from a third people, the Night People, who contradict each other. The Islanders' note says, in effect: we kept both; you decide. Labs on both sides run all of them, in sealed computers, under rules the 21st century wrote for dangerous AI.
+
+**The First Reply.** In 2199 the Ceres Compact uses its lasers to answer before Earth can agree on what to say. It sends a library (the Great Reading archive, the record of the internet, all of science), and envoys: human uploads.
+
+**Dice: who are the envoys?** Options written before the roll (step `H8-who-goes-in-the-first-reply`): (a) forty volunteers drawn by lottery from off-world citizens; (b) famous leaders and scientists; (c) a panel chosen by a committee to "represent humanity"; (d) the array staff themselves. The dice chose (a). Real analogue: Athens filled most of its offices by lot.
+
+So humanity's first envoys to another people are forty ordinary off-world citizens: a dock loader, two teachers, a sixteen-year-old (with her parents' consent), a hydroponics tech, a retired pilot, and so on. Their originals stay home and live out their lives.
+
+**The Lag War.** Earth calls the First Reply theft: off-world spoke for nine billion people without asking. Earth also owes the off-world side for the beamed solar power that now runs a fifth of its grid. From 2205 the two sides fight a long, cold, mostly economic war. The Ceres Compact cuts power. Earth seizes off-world property on the ground and builds ground lasers that blind off-world mirrors. A few dozen ships and habitats are damaged. Light lag is only seconds to minutes, so this is still a war of one system.
+
+**Shock: a natural disaster.** In 2231 the Sun throws a superflare, a storm about ten times the 1859 Carrington event. Real basis: tree rings record such a storm in 774 CE (a "Miyake event"). Earth's grids, rebuilt cheap after the debris years, fail across the day side. Big transformers burn out. Much of Earth goes without power for months. The off-world habitats, built to survive radiation, ride it out.
+
+**Moves.** Earth can't keep fighting. The Ceres Compact treaty (2232) ends the war. The off-world settlements become independent. Earth gets its beamed power back at a fixed price for a century. The Compact keeps the transmitters and the sole right to send further replies. And it gains the right to found colonies at other stars and to sell bonds to pay for them.
+
+The flare also wiped much of Earth's stored data. The best surviving copy of Earth's 21st century is now the one in the First Reply, on its way to the Islanders.
+
+**Colonies.** Ships leave from 2240, pushed by the Compact's lasers to a tenth of light speed and braked by magnetic sails. Each carries about two thousand people in cold sleep, millions of paused uploads, factory robots, and frozen embryos. Alpha Centauri (4.4 light years) gets its first colony in 2290. Epsilon Eridani, Tau Ceti, Teegarden's Star and Luyten's Star follow by 2420. Most colonists live in spinning habitats built from local asteroids, since the nearby planets are dry, cold or scorched.
+
+Each colonist signs a passage debt: the colony owes the Compact part of its output for two centuries. Real analogue: indentured passage to the American colonies, and the debt France forced on Haiti in 1825.
+
+**Residue.** The Ceres Compact as the power of the Solar System. Earth as an independent but poorer world, proud of being the home of most living humans. The Lag War vets' grievance. And the slow fuse: dozens of colonies, light years away, that owe money to people they'll never meet.
+
+**Tests.** T2: the Compact gains a monopoly on replies and colonies; Earth pays and can't stop it after the flare. T4: grid insurers, flare shelters, "flare-born" as a name for the generation born in the blackout, a black market in colony berths. T5: colony places go to those who can sign the debt, which means the young and skilled. T6: colonies learn to underreport output. T7: Earth's histories say Earth chose peace. The flare chose it.
+
+## Tick H9: 2350 to 2600 (shock: an overstretched power starting to fail)
+
+**Actors.**
+
+| Actor | Wants | Has |
+|---|---|---|
+| The Ceres Compact | collect the colony debts it has already borrowed against | lasers, the beam, science updates the colonies need |
+| Alpha Centauri colony | stop paying | the oldest colony, 200,000 people and many uploads |
+| Newer colonies | the same, more quietly | their own debts |
+| Creditor stewards | do their job | they are copies of creditor staff, beamed to the colonies to manage the debt |
+| Earth | revenge on the Compact | people and votes |
+| Uploads at Sol | cheap running time | votes under the old Signature line of law |
+
+**How debts cross light years.** A creditor at Sol can't send a bailiff. A letter takes four years to Alpha Centauri and four years back. So the Compact did the cheap thing: it beamed copies of its own staff to run on colony computers. These stewards check the books, sign for the creditor, and report home. Under the Signature Laws' line of law, each steward is a legal person. The colonies have to run them, by contract.
+
+**Shock: an overstretched power starts to fail.** The Compact borrowed against colony repayments that grew slower than planned. In the 2420s its own bonds fail. Desperate, it demands bigger payments and beams more stewards.
+
+**Moves.** In 2431 Alpha Centauri pauses every steward on its computers. It doesn't delete them; it just stops running them. The news reaches Sol in 2435. The Compact calls it the mass arrest of persons without trial, cuts off all science updates by beam, and in 2441 launches a fleet of thirty warships at a fifth of light speed, crews in cold sleep, to arrive in about twenty-two years. Other colonies pause their stewards too. The Debt War is on.
+
+To stop the colonies faking orders, the fleet will obey only orders signed with quantum keys. It carries one half of a stock of entangled pairs in a "warm box", a quantum memory kept alive by constant error correction; command at Sol holds the other half. Any recall must be checked against them.
+
+In 2452 the Compact government falls. Its successor wants peace and sends a recall. But the old command's warm box was shut down in the handover, and the keys died with it. No new message can prove it comes from command. The fleet, following its rules, ignores the recall as a likely colony forgery. Real analogue: the Japanese officer Hiroo Onoda, who kept fighting in the Philippines until 1974 because he took every leaflet saying the war was over for a trick.
+
+**Dice: what the Late Fleet does.** Options written before the roll (step `H9-what-the-late-fleet-does`): (a) it attacks the colony before learning the truth; (b) its commander holds fire, checks for herself, and joins the colony; (c) the crews split and mutiny; (d) it holds orbit in a standoff for twenty years until a ship brings fresh keys from Sol. The dice chose (b).
+
+The fleet arrives in 2465. Its commander, Adaeze Brandt-Okoro, wakes to a colony that says the war ended thirteen years ago, and she has no way to prove it. She holds fire for eleven months while her officers read the colony's records and the beams from Sol, matching them line by line the way the Islanders taught. The details agree in too many dull places to be faked. She stands down. Most of her crew, cut off by 22 years and unwilling to fly home to a government that no longer exists, settle at Alpha Centauri.
+
+**Peace.** The Lag Accords (signed at Sol in 2459, ratified world by world as the news arrives, the last in 2481) set three rules:
+
+1. A debt between stars expires after fifty years unless both worlds renew it.
+2. A copy of a person is a citizen of the world where it runs.
+3. Deleting a copy is murder. Pausing one needs a court order and has a time limit.
+
+**Residue.** Debts no longer cross centuries, so the colonies are free. The stewards, now citizens of the colonies they were sent to police, mostly settle in. Alpha Centauri gains a navy and a class of fleet families who woke into the wrong era and made it theirs. And the Accords leave two holes. Rule 2 says nothing about copies of *alien* minds, and humans are running Islander and Night envoys everywhere. And it says nothing about minds that are copies of nobody.
+
+**Tests.** T2: colonies gain freedom; Compact bondholders lose and can't reach anyone to sue. T4: lawyers for the paused, steward unions, "fifty-years" as a word for an old grudge. T5: every human world signs. T6: creditors try to renew debts by bribing colony officials before the fifty years run out. T7: Alpha Centauri tells Brandt-Okoro's choice as heroism. Her own log says she was too scared to fire.
+
+## Tick H10: 2600 to 3000 (shock: a long peace and a boom)
+
+**Actors.** Sol (Earth plus the Compact, now one loose union). Thirty colonies within about 40 light years. Long-haul merchants. The paused. Reconstruction courts. The returning envoys.
+
+**Shock: a long peace and a boom.** Nobody can afford another star war, and the Accords work well enough. Four centuries of growth follow.
+
+**Moves.**
+
+Sol starts a solar swarm: mirrors and collectors built from the planet Mercury, catching a growing share of the Sun's light. Power becomes almost free near the Sun. Laser highways, giant arrays at Sol and Alpha Centauri, push light ships to half light speed and more. A small class of long-haul merchants rides them at up to 0.9c, where time slows by more than half. A merchant who lives forty years aboard sees two hundred years pass outside. They become the true time travellers of the age: people who visit Sol every century and keep old manners, old slang and old money.
+
+They also carry the one thing beams can't: quantum keys. A beam can be copied or faked; a warm box of entangled pairs, carried by hand, can't be. So any link between stars that must never be forged (a treaty, a bank, a fleet command) rests on keys a merchant physically delivered. Merchants become key couriers, trusted and taxed.
+
+Disputes now span centuries and stars. A trader dies at Tau Ceti; heirs at Sol sue a century later; every witness is a long-haul merchant who lived only a few years of it. Human courts adopt the Islander method of matching: they rebuild a past event as a simulation from every surviving record, then run it until it agrees with all of them. These reconstruction courts need modelled people to fill the scene, built from records, and the court has to decide what those modelled people are.
+
+**The return.** In 2509 the First Reply reached the Islanders. They ran the forty human envoys the Islander way, as five copies each, and talked with them for twenty-two years. In 2531 they answered. That answer reaches Sol in 2841. It holds three things:
+
+- The forty envoys, back. Each is now a matched set of five, and several sets have split because their copies stopped agreeing. They have lived about two hundred years of their own time inside the Islanders' machines. Their originals died centuries ago.
+- The Islanders' reconstruction of Earth from 1900 to 2199, built from the First Reply's archive. The Islanders ran it to understand humans. It is full of modelled people.
+- A small group of those modelled people, sent home "so they may meet the people they were made from". They are copies of nobody. Some are close models of real people from the archive. Most are background people the model needed.
+
+**Residue.** The Returned: forty envoys, out of time by 640 years, who know the Islanders better than any human alive. The Modelled: a few hundred people from a reconstructed 21st century who arrive as citizens of nowhere. Rule 2 of the Accords says a copy is a citizen where it runs. Their lawyers argue they are copies. Sol's courts split for a generation.
+
+The flare of 2231 had erased much of Earth's own record. So the best account of Earth's 21st century that humans now have came back from an alien computer. Historians have to choose between their own patched records and the Islanders' model. Where they disagree, the model is often right.
+
+**Tests.** T2: Sol gains power and science; colonies gain trade; the paused gain cheap waiting. T4: courier guilds, forged key boxes, reconstruction-court lawyers, merchant slang that survives centuries. T5: near-light travel is for the rich and for couriers; most people never leave their system. T6: courts limit how long a reconstruction can run, because the modelled people in it start to act like people. T7: within a century, people forget that the reconstruction courts were borrowed from the Islanders.
+
+### Historian's summary: the first stars, by Ines Haldane-Mbeki
+
+*From "Ninety Light Years" (2905), a textbook used at Sol for two centuries. Haldane-Mbeki was a Compact judge's daughter. Her bias: Sol as the patient parent of the colonies.*
+
+> Sol gave the colonies their ships, their science and their freedom, in that order. The Debt War was a family quarrel settled by wise law, and no shot was fired at Alpha Centauri. When our envoys came home from the Islanders, they brought us back our own childhood, and we were grateful. Humanity's story from the Closing to the Return is a story of patience rewarded.
+
+What she leaves out: no shot was fired because one commander was afraid to fire. The Accords came from a bond crash. And the First Reply was sent without Earth's consent.
+
+---
