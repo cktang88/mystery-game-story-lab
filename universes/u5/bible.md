@@ -186,7 +186,7 @@ Real effects, used as rules. None sends anything faster than light by itself. Do
 3. **Reading a sealed record leaves a mark.** It shows *that* someone looked, never who. The post's log showed its seals were broken around 1100 BCE.
 4. **Entanglement plus a door.** Entanglement alone sends nothing. With a classical message through a pinhole, a quantum state can be teleported between galaxies.
 5. **Chaos plus quantum noise.** Forecasts must be ensembles. There is no single future to predict.
-6. **Light keeps its quantum state through a door.** Telescopes in two places linked by doors can be joined into one sharper instrument, if both catch the same light at the same moment. That's how old peoples see far worlds sharply.
+6. **Light keeps its quantum state through a door.** Telescopes in two places linked by doors can be joined into one sharper instrument, if both catch the same light. The earlier catch waits in a quantum memory, as a key does, until the later one arrives. That's how old peoples see far worlds sharply.
 
 ## Time travel
 

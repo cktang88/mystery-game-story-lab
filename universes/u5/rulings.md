@@ -151,3 +151,66 @@ The cold reader said ANOTHER ROUND (7 out of 10). The owner has approved the cla
 
 - **Airtight: 8.5 out of 10.** Every cold-read must-fix is closed with a cause inside the world: a stolen build, a two-way Wall clause, a swinging pinch, a fleet's linked net, creases where mass crowds. What stops a 9 is the untested `tests.md` rows and the argued dark-matter case.
 - **Natural: 8.5 out of 10.** The classes now carry two whole stories and co-star two more, and each fix made someone's choice the cause (Landfall's purchase, a captain's ask, Iyer's flight). The risk is density: H10 now holds a lot.
+
+## Pass 3 (2026-12-19)
+
+The second cold reader said ANOTHER ROUND, a short one (7.5 out of 10), with eight must-fix points and six smaller ones. This pass fixes all of them and answers its notes on earlier rulings. Every fix went into the files; none lives only here.
+
+### Step 1: the cold-read points
+
+| # | Point | Ruling | What went in |
+|---|---|---|---|
+| 1 | Joined nets across a pinhole can't work | Accepted, changed | Two telescopes join only if both catch the same light; across a door they see different skies. Ama's partner now lays a second net at a white dwarf on our own fold, five light years away and nearly as far from the rim. The light passes it four months later; Ama's catch waits in a quantum memory (memories already last years, bible quantum rule 2), then pinhole routes bring both to one place. Real: quantum-repeater telescopes (Gottesman, Jennewein and Croke, 2012). The cold reader's "same hour" version needed two stars at the same distance to within an hour, which almost never happens; the memory makes it a race with two deadlines. In `physics.md` (new rule 6), bible rule 6, `history.md` H11, `classes.md` (power 3, best feat), *Burst Title*. |
+| 2 | Why can't a living engineer land a door? | Accepted | A failing door's gear shakes faster than hands can follow (the wobble that snapped Jingwei in 2176), and the ring kills whoever stands on it. Crews wind and land healthy doors daily; a failing one takes a mind at ten times speed in a body it can lose, and since the Rehearsal no machine may hold a door's gear. In `physics.md` Part 3, `classes.md` power 6 and the first hour. |
+| 3 | Where does an Answerer's mind live? | Accepted | Answerers are carried: each jumps as light into a body printed at the far end and lives in that body's processor. Kill the body and the mind ends, so every answer stakes an unbroken life. The counter and C8 now say "a body that can be killed". In `classes.md` and the bible's Long Archive section. |
+| 4 and 9 | The oath and the keys at Low Ice | Accepted | The oath gains "Touch no door but the asker's". It is planted three times before *The Quiet Margin*: in the Chain clause (A5: the Answerers bound themselves so no post could aim them at an enemy), at the Burst (First Answer leaves the Authority's other wound doors humming because nobody asked), and in *Burst Title*, where Ama asks why. The council hands Nilufar the port's door keys and the keeper's key to its post. She keys the port's ask in hour one, and Long Quiet comes and tells her on screen what it can't do. |
+| 5 | The Slow Colony's lie is too easy and has no motive | Changed | The promise is a sun-powered door at Alpha Centauri, real physics with correct figures. The cut is two lines of old trade law the Lanterns taught humans in 2193 as their own (it was the Tides'): a flat door reaches only the nearest fold, which at Alpha Centauri is empty dark, and it drifts. Holm finds the cut by checking her briefing against the published 2193 primer; Asha's astrometry proves any door here must be flat. The prize: a 2310 Sol vote on tolling the laser lanes, which Own Stars leads against, and the colony holds a seat at Own Stars' table. Humans can't read Tide crash records in 2306, so the cold reader's source became the Lantern primer, which repeats the Lanterns' habit of passing off others' rules. The sail rescue now opens the story. |
+| 6 and 11 | Forecast speed, and why trust a forecast's testimony | Accepted | The Lanterns run the Nearest Earth at real speed from the hour Anika goes in, and Sadia's demand is to keep it. Under the rule, Sadia's testimony alone was worthless; the powers trusted that Anika, who can't be re-run, watched her say it and signed. "If they rewind your world, I won't rewind with it." That is the thing only a Quick can do there. In `history.md` H8 and *The Nearest Earth*. |
+| 7 | Nilufar waits while the Answerer saves everyone | Changed | Long Quiet now waits; Nilufar acts. Cut off in the tank, she reads the post's door log, sees the fleet's net wound from one hub, and keys a note every Chain officer in reach can read: "Leave your hub open, and ask." She fights boarders who want the keys that can sign the port's surrender, strips her own shell to keep the scrubbers turning, and sings between fights. The Old Weight's charge now names her: the only ask it admits to is the port's, keyed by a human, so the investigation clears her own name as well as Long Quiet's. |
+| 8 | The Altered Carbon problem | Accepted, widened | The Envoy line is now the Rim line (founded at the rim; "the Marathe line" was taken by the family thread). "The stack" is gone: the files now say "the folds" or "a neighbourhood of folds". The bible's "What's new" table has an *Altered Carbon* and *Ghost in the Shell* row: there, a saved mind makes death cheap; here, no copy exists, which is the whole power. A name check against well-known works found one more close echo: the Tide "Wall", eight million years old, outliving its war, with Wardens and a joke that it guards nothing, sits next to *Game of Thrones*. Renamed **the Chain**, after Britain's Chain Home radar stations of 1940. Checked and kept: the Lanterns (a people named for their look, not a corps), the Silent (a faction, unlike *Doctor Who*'s Silence), shells (a common word; the Altered Carbon row names the echo). |
+| 5 (small) | "Before any call had left the Solar System" | Accepted | "Days before any radio call for help could reach Earth", in the bible and H10. |
+| 6 (small) | The Islanders' neutron star, which fold? | Accepted | The next fold, as pass 1 ruled. Its weight bends our fold's light across the gap, as dark matter does (the Bullet Cluster), so it is the nearest star lens humans can reach, 310 light years out: hence 2656. In the bible, H10 and *Burst Title*. |
+| 7 (small) | Nearest Earth dates | Accepted | Bible bedrock 6: by 2196, when the Lanterns told humans, the closest Earth was in 2260. |
+| 12 | Why do Chasers go in person? | Accepted | Geometry first: a lens focuses one direction onto one line, so every scene has its own line behind every dead star, and nobody can pre-place nets for them all. The skill is picking the star and route before the light passes. In "Why a person" and the first hour. |
+| 13 | The Marathes are everywhere | Accepted | A service family on purpose: since Leela, Marathes go into science and records offices the way other families go into a navy. Family saying: "Check it, then sign." In the bible's thread and *Side Four*. |
+| 15 | The Lanterns' bet; the stranded fleet | Accepted | No Tide column had come this far in a hundred thousand years (H10). Every anchor across from the stranded fleet is Far Column held, so no friendly door can be wound to it (numbers check). |
+
+**The cold reader's notes on earlier rulings.** Pass 2 ruling D: right; the asker's-door clause closes it, and the keys are now named. Pass 1 ruling 5: kept, with the lensing line, and H10 changed to match. Pass 1 ruling 14: reason added. Pass 1 ruling 15: Anika's witness added. Pass 2 ruling C: right that no one checked the nets; point 1 fixes them. Pass 2 score: agreed, it was a point generous.
+
+**A new hole found while fixing point 7.** Landing the fleet's doors closes them, so how did 200,000 people leave? Each gentle landing loses about a hundredth of its store as a ring (`physics.md` Part 3). Thirty-one at once ring the pinch like a small snap without the deaths, and in that swing Long Quiet opens a door onto its crease wide enough for a column. Nilufar knew that from Sato-Ncube's landing, which is why her note asks for the hub. No new physics.
+
+### Step 2: what changed in each file
+
+- **`physics.md`.** A failing door outruns human hands. Quantum rule 6 added, with the same-light condition and quantum memory. "Stack" wording replaced.
+- **`history.md`.** A5: the Chain (renamed), the Answerers' asker's-door clause, posts pass keyed notes. H8: real speed from Anika's arrival; her witness. H9: Holm carries the door promise. H10: call for help reaches Earth; First Answer leaves the other doors alone; the Lanterns' bet; the Islanders' lens. H11: the partner's white dwarf and the memory. H14: Low Ice rewritten (port ask, the note, the fleet's ask, the landing swing, the charge against a human ask). Numbers: the stranded fleet.
+- **`bible.md`.** Rule 6, bedrock 6, the Islanders' lens, carried Answerers, the Burst's call, the Marathe family, the Altered Carbon row, two wrong-history rows (Long Quiet, the Slow Colony). The Chain and the folds.
+- **`classes.md`.** Quick power 6 and first hour; the Rim line; Chaser power 3, best feat, Why a person and first hour; Answerers carried, oath, landing a fleet, counter, best feat; Nilufar's famous-member paragraph; the pitch list.
+- **`stories.md`.** *The Slow Colony* and *The Quiet Margin* rewritten; *The Nearest Earth*, *Burst Title* and *Side Four* patched; two join rows changed and one added.
+- **`tests.md`.** Row 44 rewritten, row 46 added (the captain's ask), fixes 17 to 21 logged.
+
+### Step 3: how the stories join (new links)
+
+- The asker's-door rule runs from the Chain's founding (A5) to First Answer at the Burst (*Burst Title*) to Nilufar's note at Low Ice (*The Quiet Margin*). The player learns it in one story and uses it in the next.
+- The flat-door caveat runs from Tide trade law through the Lanterns' 2193 primer to Holm's cut briefing (*The Slow Colony*) and Sol's Dark Door in the 2640s.
+- Anika's witness in 2198 is the Quick's first act and the reason Sadia's testimony could end the Standoff, which leads to the 2201 Treaty and the Brekke title.
+- The Marathe line is now an institution, not a run of luck.
+
+### Step 4: the loop
+
+**Round 1 (newcomer reread).** Five points. Why couldn't the Answerers who came at the first snap take everyone? Said: a swing door moves crews, not a city. Why can't the port wind its own door? Restored: the fleet snaps any door the port starts. Why do boarders want the keys? They can sign the port's surrender. The Slow Colony primer called its law "Tide" before humans knew the Tides: now the Lanterns teach it as their own. The first hour still let a machine hold door gear at a friendly port: the Rehearsal rule covers any door's gear, as H10 says.
+
+**Round 2 (tests on the changes).** T9: two stars at the same distance from the rim to within an hour is a near-zero chance; changed to months apart with a quantum memory, which bible rule 2 already allows. T9: thirty-one landings ring at about a hundredth of each store, so "like a small snap", not "like a snap". Burst Title's "two hours later" became four months. T10: no new physics; the memory, the landing ring and cross-fold lensing were already implied by the files. C5: the carried Answerer's price now makes it braver. C13 to C17: Nilufar chooses, fights and plans in every scene of the tank.
+
+**Round 3 (contrivance hunt).** Nothing serious. Long Quiet reached Low Ice as light into a printed body, so it couldn't carry the children out without a door; that follows from point 3. The Old Weight knows about Nilufar's note, which is why its charge targets her.
+
+### Left open
+
+- `stories.md` is about 13% longer than in pass 2; `classes.md`, `bible.md` and `history.md` are within 1%.
+- Earlier rulings, `redteam.md` and `coldread.md` still say "Wall", "the stack" and "Envoy line"; they are records of their time.
+- `tests.md` was patched for the changed twists, not rerun line by line.
+- Open cracks are unchanged: the Heartbeat (2131), the Twin Signature (2512), the Painter (2650s), the Burning Side (2730s).
+
+### Score
+
+- **Airtight: 8.5 out of 10.** Every rule a mystery asks the player to use is now planted before the mystery uses it: the asker's door three times, the failing-door limit in the physics and the first hour, the joined-net condition in the physics. What stops a 9 is the untested `tests.md` rows and the density of H10.
+- **Natural: 8.5 out of 10.** The fixes are people's choices and old law: a captain's ask, a trapped Quick's note, a cut line in a briefing, a family that checks first. The Quick now lead the story they star in.
