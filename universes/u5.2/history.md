@@ -1,0 +1,491 @@
+# Universe 5.2: the history engine run
+
+This file grows Universe 5.2 by running history forward, as `process/PLAUSIBILITY.md` asks. Each tick lists the actors, draws one shock with `scripts/seeds.py shock`, plays the moves, and records what is left behind. Where a tick needed a real choice, the options were written first and the dice picked. Every shock and roll is in `dice.log`. Losing options live on as things some people wrongly believe.
+
+The physics is in `physics.md`. In one line: space can be thinned so light and ships go faster, but only along lanes someone first laid at less than light speed, and only while someone keeps tending them.
+
+## The start
+
+**Physics.** One deeper theory, the Thin Vacuum. Everything else is known physics and engineering.
+
+**Earth.** Real Earth in late 2026, exactly as in Universe 4. Human history runs the same as Universe 4's until March 2041, when the hidden physics first touches it. From there it slowly diverges. For the first fifty years the divergence is small, because for fifty years nobody knows what they found.
+
+**Aliens.** Each alien people starts as evolution on a real kind of world and runs through the same engine. Two matter most. The Wardens are a young people of our own galaxy, about 200 million years into their history as diggers, who found a dead river by timing and dug it back out. The Tenders are an older-looking but poorer people who have tended Warden roads as tenants for 4.2 million years. Behind them sits the Delta, a network of the oldest minds, more than a billion light years away across fallow ground.
+
+**Distances.** Two kinds now matter: through ordinary space, which light crosses at *c*, and along lanes, which can be thousands of times faster.
+
+| Place | Through ordinary space | Along lanes | How humans reach it |
+|---|---|---|---|
+| The Hare: the pump on the Near Lane closest to the Sun | 0.41 light years, toward the constellation Lepus | it *is* the lane | chips from 2092; the Landing spur from 2131 |
+| The Landing, the end of the spur | 1,200 times Earth's distance from the Sun | three minutes from the trunk | a month from Earth by laser-pushed ship |
+| Alpha Centauri | 4.37 light years | no lane until humans lay one | a human thread from 2200 |
+| Varuna, the first human colony | 340 light years | four days by trunk | from 2151 |
+| The Tender home | 2,100 light years, toward Cygnus | 26 days by trunk | from 2268 |
+| The Wardens' home moon | 6,400 light years, in the Perseus Arm | 78 days by trunk | from 2180 |
+| The Long Dig's front | about 60 million light years, along the old river bed | the front moves at four-tenths of light speed | never, in person |
+| The Delta | about 1.3 billion light years | not connected; the roads meet in about a billion years | by old broadcasts only |
+
+Dates below use the Earth calendar even for alien events, so the ticks line up. Lanes follow one natural "now", the rest frame of the Big Bang's afterglow, so "at the same time" has a clear meaning everywhere on the network.
+
+---
+
+# Part 1: the Wardens
+
+## The world
+
+**Options and roll.** For the Wardens' world (step `alienA-world`): (a) a cold, dry world whose water runs as seasonal melt down long channels; (b) a giant moon of a gas giant, whose sky is crowded with clocks: moons, eclipses, the planet's own radio pulses; (c) a world of island chains under a clear sky, with navigators who timed stars; (d) a world inside a dense star cluster. The dice chose (b). For their bodies (step `alienA-body`), the dice chose (d): tall stilt-walkers of the marshes, with long reaching necks.
+
+The losing options live on. (a) is what human artists drew for a century after 2097, because a people who dig canals "must" come from a desert. (c) and (d) are human guesses about the Tenders, both wrong.
+
+**The world.** A moon a little bigger than Earth, with 0.8 of Earth's gravity, circling a gas giant every 3.1 days. The giant circles an orange star 6,400 light years from the Sun, in the Perseus Arm. Tides from the giant heat the moon's interior, so it is warm and wet, with shallow seas and endless marshes and deltas.
+
+**The clocks in the sky.** Every orbit, the giant eclipses the sun for two and a half hours. Four other big moons cross the sky on fixed schedules. The giant itself crackles with radio bursts set off by an inner moon, the way Jupiter's radio is set off by Io (real). No sky in the galaxy offers a people more clocks.
+
+**Bodies and mind.** Tall walkers, about two and a half metres, on long thin legs made for wading. A long neck carries a small head with wide-set eyes and a fine bill-like mouth. Two slim grasping arms fold under the neck. They look like something between a heron and a crane, unhurried and exact. Their marshes flood and drain with the giant's tides, so their animals, and then they, learned to be where the water would be before it got there. Their word for "true" means "on time". Their deepest question about any promise is "by when?"
+
+## Tick A1: the paddies (shock: a succession or leadership crisis)
+
+**Actors.** Marsh bands that grow a floating grain in tidal pools. Sluice-keepers who open and close dikes on the tide. Counters who keep the eclipse calendar. Inland herders.
+
+**The farming.** Flooded fields need dikes, and dikes need someone to say when to open them. The counters, who track the tides, become the first powerful people. The largest delta grows into a state run by one great Sluice House.
+
+**Shock.** The High Counter of the great delta dies with two heirs. Each declares a different leap rule for the calendar. For three years the delta runs on two calendars. Half the sluices open a day early. Fields drown; others dry.
+
+**Moves.** The delta's farmers refuse both heirs. They give the calendar to a council of counters whose rules are public, and the post to whoever predicts the next eclipse to the minute. Real analogue: China's court astronomers, whose standing rose and fell on eclipse predictions. Separately, the delta's lords, broke from the floods, can't repair the dikes, so they let anyone who rebuilds a dike keep the water it controls.
+
+**Residue.** Two rules that last 200 million years. "Rule by the right prediction": office goes to whoever forecasts correctly. And "first dug, first owed": whoever digs and keeps a channel owns its water. A vestige: Warden officials still prove themselves by publishing predictions with dates.
+
+**Tests.** T2: diggers and counters gain; the old lords pay and can't stop it, because nobody else will fix the dikes. T4: false eclipse tables, dike-squatting, a word for "dug but not kept". T5: the delta first, spread by imitation. T6: counters pad their error margins; the council fines vague forecasts. T7: later Wardens say the council was founded by a wise queen. There was no queen.
+
+## Tick A2: pumps (shock: an expensive technology becoming cheap)
+
+**Actors.** Delta landholders. Upland herders. Water councils. Engine makers.
+
+**Shock.** Steam pumps, then electric ones, make drainage cheap. Anyone can drain a marsh.
+
+**Moves.** A land rush. Drained fields spring up everywhere, and badly kept ones flood their neighbours when they fail. The councils, which had been local, join into regional water boards with the power to fine and to seize land whose dikes go untended. Real analogue: the Dutch water boards, some founded in the 1200s, among the oldest elected bodies in the world.
+
+**Residue.** "Untended is unowned": land or water nobody keeps reverts to the board. Water boards become the Wardens' basic form of government, and stay so. The losing idea, private ownership with no duty to keep, becomes a byword for chaos. Wardens later call it "the Drained Age".
+
+**Tests.** T2: boards and diligent keepers gain; speculators pay. T4: board inspectors, dike insurance, keeper bribes. T5: universal within two centuries. T6: owners fake their upkeep records; boards send their own counters. T7: the boards claim to be as old as the paddies. They're younger.
+
+## Tick A3: the slow stars (shock: an overstretched power starting to fail)
+
+**Actors.** The Grand Board, which governs the whole moon. Colony boards on worlds around nearby stars. Ship crews in cold sleep.
+
+**Moves before the shock.** About 210 million years ago, the Wardens reach space. Their gas giant's moons make launch easy and their sky makes navigation easy. Over 200,000 years, ships at a tenth of light speed found colonies at thirty stars within sixty light years.
+
+**Shock.** The Grand Board tries to govern colonies whose letters take decades each way. Its rules arrive late and wrong. Colonies starve waiting for permission to dig. The Board's taxes pay for nothing the colonies can use.
+
+**Moves.** The colonies stop asking. Each becomes its own board, linked to the others by radio, bound only by a shared law: first dug, first owed; untended is unowned. The Grand Board shrinks to a calendar office that keeps one shared clock.
+
+**Residue.** A loose league of boards, a shared clock, and a habit of patience. The Wardens believe, for the next few million years, that light speed is the end of every story. A vestige: every Warden board still sends its yearly accounts to the calendar office, which no longer has any power to read them.
+
+**Tests.** T2: colonies gain freedom; the home moon loses taxes and can't send fleets in time. T4: radio clerks, "lag lawyers", forged dated letters. T5: thirty worlds. T6: the boards agree on time-stamped records nobody can backdate. T7: the home moon's histories call it a gift of freedom. It was a collapse.
+
+## Tick A4: the river bed (shock: a pandemic)
+
+**Actors.** The home moon's counters. A colony 41 light years away. Physicists. Ship builders.
+
+**Shock.** About 205 million years ago, a new disease reaches the colony on a supply ship. Its radio goes quiet except for an automatic time signal. Nobody can help in time. The home counters do the one thing they can: they time the signal, to the billionth of a second, for any sign the colony's machines are being tended.
+
+**Moves.** The signal's pulses arrive two and a half hours early. Not by a fluke: every pulse, for years. The colony lies along a line where space is a little faster than it should be, by about one part in 150,000. The counters map the line using other stars that sit along it. It runs for thousands of light years, straight and slightly fast. Their physicists work out what it must be: a dead river, a streak of thinned space that has almost closed. Within twenty thousand years they learn to thin it again with pumps, because the old bed is already part-thin and cheap to deepen. The colony survives the disease. Its people are the first Wardens to ride a lane.
+
+**Residue.** The river bed. The theory of thickness. The pump. And a new job that takes over their civilisation: digging. Real analogue: the first Mesopotamian canals followed old river channels. A vestige: Wardens still call any new discovery "a signal timed", for the sick colony whose silence found the bed.
+
+**Tests.** T2: home counters and the colony gain; nobody yet pays. T4: pump guilds, the first tolls, early drops and their victims. T5: one league, one bed. T6: rival boards dig their own branches; the league sets a rule that every branch must join the shared clock. T7: the disease is forgotten. The timing is remembered as a deliberate experiment.
+
+## Tick A5: the long dig (shock: a scandal that exposes a lie)
+
+**Actors.** The Heir boards, who run the trunks. The Digger boards, who push the frontier. Tenant peoples. The Still Watch, the police of the roads.
+
+**Moves before the shock.** Over 160 million years, the Wardens dig the bed out across our galaxy and branch from it. They learn that roads must avoid stars and run cheapest through bubbles of thin gas. They learn, about 150 million years ago, what a tilted road does. A breakaway board, losing a war, tilts a stretch to send a warning into its own past. The loop flashes. The warning never comes back. The war ends, and the league writes its strictest law: every road stays still. The Still Watch inspects every pump's motion forever after.
+
+As their roads pass inhabited stars, they meet young peoples whose stars silt the roads. They offer the same deal every time: tend the stretch your star silts, and you may use the roads. Most peoples sign.
+
+About 150 million years ago, a Digger board begins the Long Dig: following the old river bed out of the galaxy, toward the rest of the universe. Its front moves at four-tenths of light speed and has never stopped.
+
+The Heir boards hold the trunks by a story. Their ancestors, they say, were colonists of the great network beyond the dead river, stranded when it closed. So the whole bed is theirs by first digging, everywhere, dug or not. The ruins of old pumps along the bed are their proof.
+
+**Shock.** About 38 million years ago, a tenant people's scholars, paid by a Digger board, date the ruins. They are 1.1 billion years old, made of materials no Warden ever used, by a people whose bodies didn't fit Warden tools. The Wardens are a young people who found the bed by timing a sick colony. The Heirs' claim was invented by an early calendar office to keep rivals off the bed.
+
+**Moves.** Under their own law, the Heirs now own only what they themselves dug. The undug bed is open to anyone who can dig it. In practice, nobody else can match the Wardens' head start, so little changes on the ground. In politics, everything does. The Heirs rebuild their claim as "first to restore". The Diggers become the larger party. The tenants learn that the law can be used against the landlord.
+
+**Residue.** Two Warden parties that last to the present. The Still Watch. The tenancy system. And a vestige: the oldest Warden roads are still officially called "inheritances", though everyone knows they aren't.
+
+**Tests.** T2: the Heirs gain trunk tolls; tenants pay; the scandal gives Diggers and tenants a lever but not a win. T4: title lawyers, dating labs, fake ruins. T5: Warden roads run through roughly a fortieth of the galaxy's disc. T6: rival peoples dig short branches; the Wardens buy them out. T7: the Heirs still teach the old claim to their young as "the poetic truth".
+
+### Historian's summary: the Wardens, by the Ninth Counter of the Low Delta
+
+*From "The Kept Hours", a chronicle the Heir boards publish every million years. The writer is an Heir official. Her bias: the trunks as a sacred trust.*
+
+> We did not invent the roads. We found them dead and made them live. Every board that tends a stretch today keeps a promise made before there were boards: that the water will be where it is needed, on time. The young peoples on our banks call us landlords. They forget that before us there was no road at all, only a straight line of silence that one patient counter heard.
+
+What she leaves out: the "promise" was invented by her own party's founders, the tenants pay for most of the tending, and the patient counter was timing a dying colony's signal because nobody could reach it in time.
+
+---
+
+# Part 2: the Tenders
+
+## The world
+
+**Options and roll.** For the Tenders' world (step `alienB-world`): (a) a dense-air world of five bars around a red dwarf, tidally locked, with a wind that never stops; (b) a world of deep caves; (c) an ice moon's ocean; (d) a hot desert world of nomads. The dice chose (a).
+
+**The world.** A planet of 1.3 Earth gravities around a small red star, one side always facing it. Its air is five times as thick as Earth's. Hot air rises on the day side and spills toward the night side high up; cold air pours back along the ground. At the surface, the wind blows from night toward day, always, and life crowds into the twilight ring between them.
+
+**Bodies and mind.** In air that thick, flying is cheap. The Tenders are long, light flyers with four broad wings, built to ride a wind that never stops. Going with the wind is easy; going against it is the hardest thing in their world. Their word for "true" means "steady", like a wind you can lean on. Their deepest question about anything: which way does it blow? Wardens call them easygoing. Tenders call themselves patient.
+
+The Wardens named them for their work, and humans took the Warden word. Their own name for themselves translates as "those who ride over".
+
+## Tick B1: the wind roads (shock: a great work built that outlives its purpose)
+
+**Actors.** Twilight clans. Flyer-traders. Builders of stone.
+
+**The work.** Flying downwind is free. Flying back upwind wrecks you. So, over about four thousand years, the clans build the wind roads: lines of stone towers and curved walls across the twilight ring, set so the wind behind each tower curls back on itself. A flyer can hop from eddy to eddy against the wind. Keeper families live in the towers, repair them and take a toll.
+
+**Shock.** Engines arrive. Powered flyers cross upwind easily. The wind roads lose their purpose within a century.
+
+**Moves.** The keeper families keep the towers anyway, now as monuments, and keep the tolls as rents on the towns that grew around them. Their status outlives their job by a hundred thousand years.
+
+**Residue.** A deep habit: a road is something you keep forever, and keepers are honoured. It makes them good tenants, their critics say, and good tenders. Real analogue: the Grand Canal of China, kept long after rail made it slow.
+
+**Tests.** T2: keeper families gain status and rents; towns pay; the honour protects them. T4: tower tourism, keeper weddings, forged keeper descent. T5: the whole twilight ring. T6: towns buy out tolls. T7: Tender schoolbooks say the towers were temples.
+
+## Tick B2: the boom (shock: a long peace and a boom)
+
+**Actors.** A united twilight government. Engine and power firms. Mountain launch builders.
+
+**Shock.** Ten thousand years of peace. Trade along the ring makes everyone richer.
+
+**Moves.** Their thick air and heavy gravity make rockets nearly useless, so they reach space late, by magnetic launch rails up the slope of their tallest mountain range. Once up, they spread through their own system and build habitats. Their population passes thirty billion. Slow ships reach two nearby stars.
+
+Then, about 4.3 million years ago, their clocks begin to jump every few years, in a sweep from one side of their sky. It takes them three centuries to trace the jumps to a source half a light year away, and to send a probe. Their star has drifted toward a Warden trunk. The jumps are a pump dredging the stretch their star now silts.
+
+**Residue.** Wealth, a habit of consensus, and the knowledge that they weren't alone, gained the same way humans would gain it.
+
+**Tests.** T2: everyone gains from peace; the cost lands later. T4: a probe race, sweep cults. T5: one system. T6: n/a. T7: Tender histories forget the three centuries of arguing and remember the probe.
+
+## Tick B3: the bargain (shock: a reform that backfires)
+
+**Actors.** The Tender assembly. A Warden envoy board. Tender originals in bodies. The first copies.
+
+**Moves before the shock.** The Wardens offer the standard deal. Tend the stretch your star silts, about half a light year of trunk. In return, use the roads: messages free, bodies by the tonne, paid in hours of tending. The assembly signs. The roads open to them two thousand stars.
+
+**Shock.** Tending needs minds in every pump station, for centuries at a stretch. To spare its citizens, the assembly passes the Copies Reform: the duty is served by copies of volunteers, run in station sims, not by originals. The sims are built on what Tenders know best: wide twilight valleys of wind-fields, where steering the wind over the crops is how you tend the pumps.
+
+**Moves.** It backfires. The originals don't pay the duty, so they vote freely for more passage, which means more tonnage, more silting and more tending. The copies serve it. Within fifty thousand years, copies in stations outnumber originals a hundred to one, and have no vote. About 3.1 million years ago the stations stop tending in a body. The trunk silts. The Wardens threaten to bill the whole Tender system. The assembly gives the stations a vote.
+
+Meanwhile the Wardens notice that Tender crews tend well. They hire Tender copies to crew stations on other stretches, all along the network. Tenders spread through the galaxy as the Wardens' preferred tenders, the way some real empires recruited workers or soldiers from one people for posts everywhere.
+
+**Residue.** Station-born Tenders, a majority with a vote. A diaspora of Tender crews on Warden roads. The habit, across the whole network, of running pumps through sims in which tending looks like farming.
+
+**Tests.** T2: originals gained passage; copies paid; the strike forced a share. T4: copy-rights lawyers, duty substitutes, a word for "serving someone else's hours". T5: everywhere Tenders crew. T6: originals tried to pause copies between shifts; courts stopped it. T7: originals call the Reform an act of mercy.
+
+## Tick B4: the stations (shock: an archive or record lost)
+
+**Actors.** The Tender assembly. Tender stations across the network. The Heir boards, who bill tenants.
+
+**Shock.** About 600,000 years ago, a superflare from the Tenders' red star cuts power to the pumps of their home stretch. Under emergency rules the crews push too hard. A stretch drops. The flash wipes the home system's sealed archive, including the original contract with the Wardens. It was quantum-sealed so nobody could forge it, which meant nobody could back it up.
+
+**Moves.** From then on, the Wardens' copy of the contract is the only one. The Heirs bill the Tenders from the Wardens' silting tables. Over the next 600,000 years the tables creep upward. The Tenders suspect it and can't prove it: their own records of the old formula are gone.
+
+Far away, some Tender stations are older than the loss. One sits on the Near Lane, 6,400 light years from the Warden home and 2,100 from the Tender home, beside a quiet stretch with little traffic. It was crewed about two million years ago with the original tending manual. To save power, its sim runs at a tenth of real time. Its village has lived about 200,000 years of its own time since. Its manual became songs, then a scripture. Its people no longer know they live in a pump. They know only that the wind-fields must be kept, and that a heavy star has been rising in their sky for as long as anyone remembers.
+
+**Residue.** Rising rents. A grievance without proof. And dozens of slow, forgotten station villages around the network, each keeping old rules as ritual. Real analogue: the water temples of Bali, whose ritual calendar coordinated irrigation so well that when planners swept it aside in the 1970s, harvests crashed (Lansing, *Priests and Programmers*, 1991).
+
+**Tests.** T2: the Heirs gain; Tenders pay and can't prove it. T4: rent auditors, contract forgers, Tender folk songs about "the heavy table". T5: every tenant of the Heirs. T6: Tenders keep their own silting logs from now on; the Heirs call them unofficial. T7: Tender stations in the far network keep forms of the contract nobody alive can read.
+
+### Historian's summary: the Tenders, by Over-the-Long-Ridge
+
+*From "Hours Served" (about 900 years before humans heard the pumps). The writer was a station-born Tender, a copy who had served eleven thousand years on three stretches. Her bias: the stations as the true Tender people.*
+
+> The originals tell our story as a bargain. We tell it as a harvest. They signed; we tended. They flew the roads; we kept them open. Every Tender who has crossed the galaxy crossed on wind we steered. When the landlords say we owe them, we answer: count the hours. They can't. Their tables float.
+
+What she leaves out: the stations' own strike nearly drowned the home stretch, the originals did vote them their seats in the end, and many station villages, slow and cut off, no longer think of themselves as Tenders at all.
+
+---
+
+# Part 3: the Delta, and the dead river
+
+**The river.** About 1.1 billion years ago, a natural river ran through the region that now holds the Milky Way, Andromeda and the Local Group. Peoples lived along it and dug canals off it. Then it narrowed into pools and closed. Its canals were cut off from the rest of the universe, because a new road across a billion light years takes billions of years to lay. Their peoples left by the last open stretches or stayed and faded. The ground went fallow. The thickness overshot and is still ringing back, which is why the local universe swells a little faster than the whole (see `physics.md`, Part 5).
+
+**The Delta.** About 1.3 billion light years away, past the edge of the fallow ground, three living rivers meet. Around their meeting sits the oldest network anyone knows of. Its institutions are made of the copies and heirs of many peoples, some of whom began digging nine billion years ago. Humans call it the Delta, after a Warden word for a place where channels join.
+
+The Delta is not an empire. It is more like an old water board, older than most stars, which decides which fallow fields to re-open and when. Its own frontier digs inward toward the Wardens' Long Dig. The two fronts will meet in about a billion years.
+
+**What reaches us.** Nothing from the Delta can cross fallow ground faster than light. Its broadcasts, sent over hundreds of millions of years, reach the Long Dig's front slowly, and the Wardens relay them home along the bed. The oldest are maps of rivers, living and dead. The strangest are what the Delta calls its mailbag: copies of passages that arrived through tilted loops over billions of years, from futures that never happened in the receivers' worlds. The Delta keeps them all and broadcasts a few as warnings.
+
+The Delta never lies and never hurries. Its own open question, the one at the top of the ladder: is the thickness itself a leftover from something that happened before the first second, and is there anything below it?
+
+---
+
+# Part 4: Earth, 2026 to 2041, and the first touch
+
+## Ticks H1 to H3: shared with Universe 4
+
+From 2026 to early 2041, Universe 5.2's Earth runs exactly as Universe 4's (see `universes/u4/history.md`, ticks H1 to H3). The AI boom fills data centres and empties the junior office job. The "paper green" scandal of 2034 makes "measured, not declared" a norm. The Great Reading begins: AI reads every unread archive, and around 2044 a quantum computer will break the old public-key codes.
+
+One thread from those years matters here. "Measured, not declared" turns metrology, the science of measuring, into a growth industry. Optical atomic clocks improve a hundredfold through the 2030s. In 2030 the world's metrology bodies agree to redefine the second using optical clocks, and by 2040 national labs in Europe, China, India, Japan and North America link their clocks by fibre and satellite into one network, partly for timekeeping and partly to hunt for dark matter.
+
+Nothing in that era touches the hidden physics until the clocks get good enough.
+
+## The first touch: the Sweep (2041)
+
+**Options and roll.** How the hidden physics first touches humanity (step `u5.2-first-touch`): (a) the world's atomic clocks jump one after another, in a sweep that crosses Earth faster than light; (b) a supernova is seen twice, the first image years early; (c) the highest-energy cosmic rays line up along one line from the Local Void; (d) a probe beyond Pluto finds its radio link runs slightly fast on one stretch. The dice chose (a).
+
+The losers live on. (b) becomes a stock plot in 2050s fiction. (c) is half true: in the 2240s, human astronomers trace the cosmic-ray hotspot to a surviving pool of the old river. (d) becomes a famous hoax in 2066, when a student fakes exactly that result.
+
+**What happened.** On 14 March 2041, at 06:12 UTC, every optical clock in the network ticks fast by three parts in a billion billion for about forty seconds, then settles. The jump doesn't hit them all at once. It starts at a lab in Boulder, crosses Europe, then Delhi and Beijing, and finishes in Tokyo eleven thousandths of a second later. That's Earth's width in 11 milliseconds: 3.7 times the speed of light.
+
+The headlines say "faster than light". Physicists know better within a day. A flat front moving at light speed, arriving at a slant, sweeps across Earth's surface faster than light, the way the spot where a wave hits a beach can run along the shore faster than the wave. This is exactly what a 2014 paper predicted a passing wall of dark matter would do to a clock network (Derevianko and Pospelov). The physics world celebrates the first detection of dark matter's nature.
+
+---
+
+# Part 5: Earth and the Hare, 2041 to 2175
+
+Ticks run in decades while the record is good and the changes come fast.
+
+## Tick H4: 2041 to 2060 (shock: a discovery that overturns a common belief)
+
+**Actors.**
+
+| Actor | Wants | Has |
+|---|---|---|
+| National metrology labs | credit, funding | the clock network |
+| Dark-matter physicists | a Nobel | the wall theory |
+| China's lunar programme | prestige, a lunar time standard | a base near the Moon's south pole |
+| India's space agency | a Mars mission that counts | a Mars orbiter with a good clock |
+| The United States | to stay in the science race | shrinking budgets, the GPS system |
+| The press | a story | "faster than light" |
+
+**Shock.** The wall comes back. A second sweep hits in May 2045, then in mid-2049, 2053 and 2057, every four years and a month, always from the same direction, toward the constellation Lepus, the Hare. Passing walls of dark matter shouldn't repeat on a schedule.
+
+**Moves.** The wall theory survives for a decade, patched: a "wall train", a lattice of walls drifting past. A Nobel goes to the wall's discoverers in 2047. Meanwhile the clock network spreads off Earth. China puts optical clocks at its lunar base for a lunar time standard. India's 2054 Mars orbiter carries one, to test relativity. A clock rides at the Sun-Earth L1 point on a space-weather satellite.
+
+In September 2057 the fifth sweep reaches all of them. A small team at India's National Physical Laboratory in Delhi, led by a clock technician named Meenakshi Iyer, fits one shape to every arrival time across 230 million kilometres. The front isn't flat. It's curved, by a few thousandths of a second across the inner Solar System. A curved front has a centre. The source sits 0.41 light years from the Sun, toward the Hare, and pulses every four years.
+
+She publishes in March 2058. Infrared surveys point at the spot and see nothing larger than a small asteroid.
+
+**Residue.** "The Hare": a nameless thing, 26,000 times Earth's distance from the Sun, making waves in empty space. A Nobel for a wall that wasn't. And the new belief that something out there isn't natural, or isn't anything physics knows. A vestige: physics students still call any confident wrong theory "a wall train".
+
+**Tests.** T2: Iyer's lab and the lunar and Mars teams gain; the wall theorists pay in pride and can't stop the data. T4: clock-network security (a network that hears dark-matter waves can also be spoofed), conspiracy channels, "Hare" as slang for anything nobody can explain. T5: anyone with three good clocks in space can check it; by 2060, five states can. T6: the wall theorists claim a "lensed wall". The curvature kills it. T7: later histories say the source was "immediately recognised as artificial". It took twenty years and a split.
+
+## Tick H5: 2060 to 2088 (shock: a split in a faith or an ideology)
+
+**Actors.** The Reach movement, who want to send probes. The Still movement, who want to wait and listen. China and the Lunar Compact. India and the Northern Settlement. Physicists. Faiths.
+
+**The surface wars.** Universe 4's Ice War happens on schedule (2061 to 2063), with the same cause and the same peace: the Treaty of Tromsø and the open Arctic Settlement. The Signature Laws pass in 2074, after the ferry sinking: every machine decision that can kill or ruin needs a named human signer. Both events matter later. The Settlement's open door builds a rich North. The signer becomes the template for tending law.
+
+**Shock.** The Hare splits people, and the split hardens into an ideology. The Reach movement says: it's a made thing, so go and look, before someone else does. The Still movement says: whoever made it is older and stronger than us, so wait, listen, and don't knock. Real analogue: the long argument over whether to beam messages at the stars, made sharper because now there's a target. Each side has scientists, faiths and parties. Neither can prove it's right.
+
+**Moves.** In 2071 a physicist in Hyderabad, Farhan Qureshi, working with a lab AI, publishes the thickness theory: the pulses make sense if light's speed depends on a field, and something at the Hare is shaking it. It predicts that the space near the source might be "thinned", fast. Most physicists call it elegant and untestable.
+
+The Reach side wins where the money is. China and the Lunar Compact, the settlements on the Moon that by now run their own affairs, build the Bow: a laser array on the Moon's far side, able to push gram-sized chips on light sails to a fifth of light speed. Real basis: the Breakthrough Starshot plan of 2016. The Still side wins at the United Nations: a 2079 resolution bans beamed messages toward the Hare. Probes that only listen are allowed.
+
+**Residue.** The Reach and Still parties, which outlive the question that made them. The Bow, which gives the Lunar Compact the strongest transmitter in human space. The thickness theory, waiting for a test. First human upload in 2089 (as in Universe 4), which nobody yet connects to any of this.
+
+**Tests.** T2: Lunar Compact gains a monopoly on the Bow; Earth's taxpayers fund part of it and can't stop a Moon they don't govern. T4: Bow contractors, a market in Hare futures, sermons, Still protests at launch sites. T5: one Bow; China and the Compact control it. T6: the Still side bans messages; the Reach side builds chips that record but don't transmit toward the Hare, then transmit to Earth "only". T7: later Reach histories call Qureshi a prophet. He was one of four people who wrote down the same idea that decade.
+
+## Tick H6: 2088 to 2105 (shock: a new trade route, or an old one closing)
+
+**Actors.** The Lunar Compact and its Bow. China. India, which designed the chips. The Wardens' local board, and the Still Watch. The Tender village at the Hare, which knows nothing.
+
+**Moves.** In 2090 the Bow launches 1,200 chips toward the Hare. They fly for two years. In January 2093 their data reaches Earth.
+
+Most chips flew past nothing. Forty crossed a line in space 0.41 light years out. As each crossed, it pinged its neighbours with its ranging laser. Chips on either side of the line measured each other normally. Two chips that happened to be inside the line together, 1.3 million kilometres apart along it, got their pings back in about four thousandths of a second instead of four and a half. Light along the line moved a thousand times faster than *c*.
+
+One chip, crossing near the source, took four pictures of a machine sixty metres across: a squat drum ringed with fins, glowing faintly in infrared. The Hare is a pump.
+
+**Shock.** A route opens. The line is a road. It runs past the Sun and on, both ways, farther than the chips could follow. Qureshi's theory was right. Faster-than-light travel exists, and someone has been running it past us since before there were people.
+
+**The other side.** The pump station logged the chips. Its own machinery reported up the trunk. Seventy-eight days later the report reached the Wardens' bank office, the board that handles peoples on the banks of their roads. The Still Watch confirmed the chips were not tilting anything. The bank office pulled the file it keeps for every silting star, and found the Sun's: a star drifting toward the Near Lane for 300,000 years, adding a little more to the stretch's tending every century. The radio from its third planet had been logged since 1930. A Warden envoy copy went down the trunk to the station.
+
+In August 2096 the station beamed a message to Earth. It arrived in January 2097. It opened with a counting primer, then a lesson on the thickness, then a map of the trunk, then an offer in the same form the Wardens have used for 150 million years: *Your star silts our road. Tend what it silts, and you may use the road.*
+
+**Moves after.** The Still side loses the argument overnight. Earth's powers can't agree who answers, so each sends its own. In 2101 five envoy copies go by laser to the station: from China, India, the Northern Settlement, the United States and the Lunar Compact. They run inside the station's computers, in a meeting room the Warden envoy built for them, with a lag of ten months for any question home. By 2105 the terms are clear: the Sun's added silt costs about one and a half terawatts and forty minds on duty, rising slowly. In return: messages along the roads free; bodies by toll, paid in hours of tending; and a spur from the trunk to a landing 1,200 times Earth's distance from the Sun.
+
+**Residue.** The Near Lane. The envoys. A new unit, the tending-hour, which will be humanity's first interstellar money. And the Reach and Still parties turning into Sign and Wait.
+
+**Tests.** T2: whoever signs gains the road; whoever tends pays. T4: envoy staffs, chip-photo forgeries, the first "lane" cults, futures on passage. T5: one road, one landing, five envoys. T6: each envoy tries to get exclusive terms; the Warden envoy offers everyone the same text. T7: later histories say the chips "found the aliens". They found a pump.
+
+## Tick H7: 2105 to 2135 (shock: a natural disaster)
+
+**Actors.** China. India. The Northern Settlement. The United States. The Lunar Compact. The five envoys. The Warden bank office.
+
+**Moves before the shock.** In 2109 Earth's powers sign the Accord of Delhi: no envoy signs the Wardens' offer without all five. Negotiations drag. Every question takes ten months to answer, and the envoy copies, running for years in a borrowed room, begin to disagree with their own originals.
+
+**Shock.** In May 2118 the worst solar storm in recorded history hits Earth, about three times the Carrington event of 1859. Grids across the northern half of the world fail for months. Two thirds of satellites die. Earth's big transmitters fall silent toward the Hare for seven months. The Lunar Compact, whose towns are buried under metres of rock, comes through almost untouched, with the Bow still working.
+
+**Moves.** The Compact's chair, Halima Bakr, an engineer born in Khartoum, sees the moment. Earth can't speak. The Compact can. In February 2119 she orders the Compact's envoy to sign. The Warden envoy accepts, because Warden law has never cared who speaks for a silting star, only that someone signs and answers. The Charter of the Hare binds "the people of the silting star" to tend, and gives passage rights to the signer.
+
+Earth erupts. **The Signing War** (2121 to 2124) is short and mostly fought in cislunar space. Earth's coalition, led by China and India, seizes the Lagrange points and blockades the Moon's imports. The Compact threatens to stop tending, which under the Charter would put the whole Sun in default. One ice convoy is destroyed with all aboard. Nobody else dies, but the threat to stop tending frightens both sides more than the guns.
+
+**Peace.** The Treaty of Colombo (2124) moves the Charter's rights and duties to a new body, the Tending Office, seated in Colombo. Every human gets passage, paid in tending-hours. Each state owes a quota of hours by population. Seats on the Office go by hours actually served, so a poor state that sends many minds to the stations gets many votes. The Compact keeps the Office's operations: the Bow, the links, the landing.
+
+**Residue.** The Tending Office. Tending-hours as a currency. A Compact that runs humanity's only door. And a rule nobody planned: in this one body, votes come from work, not money.
+
+**Tests.** T2: the Compact gains operations; Earth states gain passage; poor states gain votes by sending minds; the minds pay. T4: hour brokers, quota fraud, a black market in hours, "signed for" as slang for being stuck with someone else's promise. T5: every human has passage on paper; few can afford a body ticket. T6: rich states buy hours from poor states; the Office caps resale. T7: Compact histories call Bakr the mother of the Charter. Earth histories call her a thief. Both forget the envoys had argued for signing for nine years.
+
+### Historian's summary: from the Sweep to the Charter, by Omar Siddiqui
+
+*From "Signed For" (2160). Siddiqui was a Compact-born archivist who worked for the Tending Office. His bias: the Office as humanity's first real government.*
+
+> Every nation on Earth had a century's warning and spent it arguing. The Moon spent it building. When the Sun itself struck Earth dumb, we spoke, and in the war that followed, the world learned that the thing it feared most was not a Lunar gun but an untended road. Colombo was the first treaty in history signed out of fear of a bill. It made the first government where the vote follows the work.
+
+What he leaves out: Bakr signed in her own interest, the votes follow work because the rich states wanted to dodge the quotas by buying hours, and the forty minds the Office sends to the stations every decade are mostly copies of the poor.
+
+## Tick H8: 2135 to 2175 (shock: a climate shift or a run of bad harvests)
+
+**Actors.** The Tending Office. Human station crews: copies of volunteers. The Warden bank office and its Heir officials. Earth's hot countries. The first colonists.
+
+**Moves before the shock.** The Wardens build the spur in 2131, and the Landing opens: a dock 1,200 times Earth's distance from the Sun, a month from Earth by ship. Humans crew forty pump stations along the Sun's stretch of the Near Lane. Their sims are built by an Indonesian-led team, who reject the Tender wind-fields and design terraced rice valleys, because water moving down terraces maps neatly onto silt moving along a lane. In 2136 the first human ship rides the trunk, 340 light years in four days, to a landing at an orange dwarf with a living world. The colony of Varuna is founded in 2151.
+
+**Shock.** The stations' "harvests" fail. Through the 2140s and 2150s the human crews fall short of their quotas, year after year. The Warden tables say the Sun's silt is rising faster than anyone expected. The Office's debt in tending-hours doubles, then doubles again. Earth's own climate is no help: the hot countries are losing summers to heat, and many of their poor take station duty as copies for the hours their families earn.
+
+**Moves.** The Office raises quotas, which falls hardest on poor states. A million copies serve. Then the crews' own logs begin to disagree with the tables. The silt they measure is lower than the silt they're billed for. Heir officials answer that human logs are unofficial, as Tender logs have been for 600,000 years.
+
+In 2161 an Office crew goes into the Hare itself: the old Tender station nearest the Sun, whose village has run slow for two million years on the original manual. Its leader is the copy of Ni Luh Ayu Wirawan, a Balinese water engineer. The crew spends sixteen months inside the village's time, and the world outside spends thirteen years. The village's ritual calendar is a tending manual, and its scripture is the original silting formula under a joint Warden and Tender seal. Its dredge festivals line up, one for one, with every clock sweep since 2041. The Sweep was the sound of an alien harvest festival.
+
+The Harvest Proof (2174) shows the Heir tables run 31 percent above the original formula. The Diggers, glad to weaken the Heirs, back a review. Quotas fall. The Tender assembly, two thousand light years away, reads the proof and asks for a meeting.
+
+**Residue.** Debt cut by a third. A human-Tender bond. The Hare village, now known, and a fight over what it is owed. And a new kind of hero: the crew who went in slow and came out late. See `stories.md`, *Harvest*.
+
+**Tests.** T2: the Heirs lose padding; tenants gain; the Diggers gain a lever against them. T4: silt auditors, slow-station tourism (banned), "heavy table" as human slang for a rigged bill. T5: the proof covers every tenant of the Heirs, in principle. T6: the Heirs reclassify some fees as "traffic", not silt. T7: human histories credit the Office. The Tenders had kept the logs for 600,000 years.
+
+---
+
+# Part 6: the banks, the strike and the Board, 2175 to 3000
+
+Ticks grow to decades and centuries.
+
+## Tick H9: 2175 to 2260 (shock: a migration wave)
+
+**Actors.** The Tending Office. Varuna and newer colonies at landings along the trunk. The Northern Settlement and India, who want a road the Office doesn't control. Hot-country families. The Wardens, who need crews.
+
+**Shock.** People move, by the hundred million, mostly as copies. A copy travels by thread for almost nothing. A body pays the tonne toll. So the rich send bodies to the colonies, and the poor send copies to the stations.
+
+**Moves.** Three streams.
+
+First, colonies. Landings along the trunk within 3,000 light years fill with human towns: Varuna, then Shuilu (Chinese for "waterway") at 720 light years, then a dozen more. Each pays tolls through the Office.
+
+Second, the Shift. The Wardens hire human crews for stretches far from Sol, as they once hired Tenders. Millions of human copies serve in station sims across the galaxy, earning hours for families at home. Real analogue: the indentured labourers who left India for plantations across the British Empire from 1834 to 1920.
+
+Third, the Free Thread. Warden law says what you dig, you own. In 2178 the Northern Settlement and India launch thread-laying probes toward Alpha Centauri at a fifth of light speed, dropping pumps every few light-hours. The thread opens in 2200. A message to Alpha Centauri now takes a day and a half. It's the first lane humans own. Settlers follow at sublight, and the Alpha Centauri colony, founded in 2224, is linked to Sol by a thread the Office doesn't control.
+
+In the 2230s, human cosmologists with Warden data work out why the sky looked silent: we live on fallow ground, the bed of a river that died 1.1 billion years ago. The Hubble tension becomes, for some, a mark of where we live.
+
+**Residue.** A human diaspora, half of it software. A Shift class serving on far stretches. The first free thread. And a lasting split between humans who travel by Office passage and humans who travel on lanes they dug.
+
+**Tests.** T2: colonists gain land; the Shift's families gain hours; the Office gains tolls; the copies serve and can't easily return, because a body costs more than they earn. T4: hour remittances, Shift recruiters, fake colony deeds, "thread-born" as a boast. T5: a body ticket costs years of wages; most travel as copies. T6: colonies start digging spurs; the Office claims them; courts side with the diggers. T7: colonies tell their founding as a choice. Many were sent by quota.
+
+## Tick H10: 2260 to 2400 (shock: contact with strangers)
+
+**Actors.** The Tender assembly and its free colonies. Human colonies. The Tending Office. The Heir and Digger boards.
+
+**Shock.** In 2268 the first human ship lands at the Tender home system. Until now, humans knew Tenders only as station villages and Warden reports. The Tenders in their own system are thirty billion flyers, copies and originals, with an assembly that remembers the bargain of 4.2 million years ago. They tell humans their history plainly: *you are where we were.* Their station-born speak of strikes; their originals speak of mercy. Human visitors come home with both versions.
+
+**Moves.** Human politics changes shape. Colonies, which pay tolls through the Office without votes in proportion to what they send, read the Tender story as theirs. Sol reads it as a warning about stations. In 2306 the colonies along the trunk stop paying the Office and start tending their own stretches directly. **The Lane War** (2306 to 2318) follows: the Office cuts colony passage; colonies seize spurs; Sol's fleet rides the trunk to retake Varuna's landing and finds its pumps manned by colonists who threaten to let the stretch silt. No drop happens. Both sides learn that a road can be held hostage by its tenders.
+
+**Peace.** The Accord of Varuna (2318). Each colony becomes a direct tenant of the Wardens for its own stretch, with its own contract. The Office keeps only Sol's.
+
+**Residue.** Humanity split into many tenancies. A Tender alliance, cultural first, political later. And a Warden habit, encouraged by the Heirs, of setting each human tenant's terms separately, so they can be played against one another.
+
+**Tests.** T2: colonies gain self-rule; Sol loses tolls; the Wardens gain bargaining power. T4: tenancy lawyers, Tender-language schools, human crews in Tender stations. T5: thirty colonies hold contracts by 2400. T6: Sol tries to buy colony debts; colonies pool them. T7: Varuna's histories call the Lane War a revolution. It ended in more landlords, not fewer.
+
+### Historian's summary: the banks, by Priyanka Natarajan
+
+*From "Every Colony a Tenant" (2390). Natarajan was a Varuna-born lawyer. Her bias: colonial self-rule as progress.*
+
+> Sol thought the road was its gift to us. The road was never Sol's. It belonged to those who tended it, and when we tended our own stretches we owned our own futures. Varuna taught humanity what the Tenders had known for four million years: a road is held by the hands that keep it.
+
+What she leaves out: the Accord made every colony a tenant of the Wardens separately, which was weaker than the Office had been, and the Heirs had pushed for exactly that.
+
+## Tick H11: 2400 to 2600 (shock: a natural disaster)
+
+**Options and roll.** Which disaster (step `H11-which-disaster`): (a) Betelgeuse's core collapsed in the 1880s, and its light and ripple reach the Near Lane together in 2431; (b) a superflare from the Sun cripples the stations nearest Sol; (c) a natural pool in the Local Void drops; (d) a rogue star silts a key stretch. The dice chose (b).
+
+The losers live on. (a) becomes the most stubborn rumour of the age: that the Wardens know Betelgeuse has already exploded and won't say. They don't, because it hasn't. (d) is real, but a million years off: Gliese 710 will cross close to the Near Lane in 1.3 million years, and every Office budget since 2200 has a line for it.
+
+**Actors.** The Tending Office. The Sol stations and their crews. The Heir boards, who run the Near Lane trunk. The Diggers. Colonies.
+
+**Shock.** In 2431 the Sun throws a superflare, roughly a thousand times the worst flare in the record, the kind Sun-like stars throw about once a century (Vasilyev and others, 2024). Earth's grids are hardened by now and survive. The solar collectors that beam power out to the Sol stations do not. For nineteen days the stretch nearest the Sun runs on stored power. On day twelve, a stretch near the Hare drops. The flash is seen at Varuna four days later along the trunk, and at Earth five months later through ordinary space. Three crews are lost: about two thousand copies.
+
+**Moves.** The Heirs propose to re-lay the stretch, at a fee of sixty years of Sol's tending, along a new route two light years farther from the Sun. On the new route, Sol's silt barely matters, so the Heirs' trunk gets cheaper to keep. Sol gets a spur of two light years, which it must tend alone. Sol is demoted from the main road to a side branch.
+
+The Office investigates the drop and finds that the crews had followed a Warden emergency rule to the letter. It also finds that one pump had been pushed past its limit by an order nobody aboard gave. See `stories.md`, *Dark Stretch*. The proof is enough to cut the fee, not to stop the reroute. By 2470 Sol sits on its own spur.
+
+The Hare village, on the abandoned stretch, is shut down by Warden rule. The Office buys its computers and runs the village on Sol's spur at Sol's expense. It is still running.
+
+**Residue.** Sol as a branch town. Sixty years of debt cut to twenty. A humanity forced, by the cost of its own spur, to become expert diggers. By 2550 human pumps are a hundred times cheaper than in 2200. And a grievance shared by every tenant who had ever been rerouted.
+
+**Tests.** T2: the Heirs gain a cheaper trunk; Sol pays its spur; the Diggers quietly back Sol, because cheap human pumps help their frontier. T4: flare insurance, hardened collectors, crew memorials, "rerouted" as slang for being dumped. T5: the reroute touches only Sol, but every tenant reads it. T6: tenants start storing a year of power at every station. T7: Sol histories call the flare an act of nature. The order was not.
+
+## Tick H12: 2600 to 2800 (shock: a leap in communication)
+
+**Actors.** Tenants: human colonies, Sol, Tender stations and the Tender assembly. The Heir boards. The Digger boards. The Still Watch.
+
+**Shock.** Human pumps are now so cheap that a thread costs less to lay than a road costs to tend for a year. From about 2610, tenants lay threads of their own between stations, outside the Warden trunks. By 2680 a tenant-owned web of threads joins every human and Tender station within 5,000 light years. For the first time in 4 million years, crews on different stretches can talk without a Warden relay.
+
+**Moves.** They talk about rent. In 2694 the stations strike: they hold every stretch at exactly the tables' own minimum, no more, and refuse new traffic. **The Tenants' War** (2694 to 2741) is fought mostly by not tending. The Heirs answer by letting tenant spurs silt, cutting colonies off. Tenants answer by seizing trunk pumps. Some stretches drop in the fighting.
+
+In 2738, after the Heirs drop the stretch at Long Reach and cut off a colony of four million, a group of human and Tender strikers does the one forbidden thing. They tilt a stretch of road and send one passage back nine years, before the war. The loop burns on use. The flash is seen across a third of the galaxy. Nothing changes for anyone who saw it. See `stories.md`, *The Tilted Lane*.
+
+The flash ends the war. Every board on the network, Heir and Digger alike, sees that the tenants are desperate enough to break the oldest law. The Still Watch, which answers to no party, threatens to close every road on which a tilt happens again.
+
+**Peace.** The Charter of Shares (2741) creates the Water Board. Tenancy ends. Every stretch is held by whoever tends it, and tending earns shares in the network. The Heirs keep the trunks they themselves tend, and a veto on the Long Dig. The Still Watch gets power to inspect any pump, anywhere, including tenant threads.
+
+**Residue.** The Water Board. Shares instead of rents. A Warden veto that nobody likes. The Still Watch everywhere. And, for the first time, humans and Tenders with seats on the body that runs the roads.
+
+**Tests.** T2: tenants gain shares; the Heirs lose rents but keep the trunks and the veto. T4: share markets, strike funds, Still Watch inspectors at every pump, "a tilt" as slang for a desperate move. T5: all stretches within 5,000 light years; farther tenants join over the next century. T6: Heirs try to buy shares; the Board caps holdings. T7: the Board's histories credit negotiation. The flash ended it.
+
+### Historian's summary: the strike, by Tan Wei Ling
+
+*From "The Water Board" (2805). Tan was a Board clerk from Shuilu. Her bias: the Board as the end of history.*
+
+> For four million years the roads had owners and the owners had tenants. In fifty years of not tending, the tenants proved that a road is only as real as the hands that keep it. The Charter of Shares turned every hour served into a share held. There will be other quarrels. There will never again be landlords.
+
+What she leaves out: the Heirs kept their trunks and their veto, the Board has no power over the Long Dig, and the strike was won by a crime the Board now spends a tenth of its budget preventing.
+
+## Tick H13: 2800 to 3000 (shock: a pandemic)
+
+**Actors.** The Water Board. Human worlds along the trunk. The Still Watch. Digger boards at the Long Dig. The Delta, by broadcast.
+
+**Shock.** In 2847 a respiratory virus jumps from animals to humans on a colony at 1,900 light years. Bodies ride the trunk to forty worlds in a month. It's the first pandemic to spread faster than light: it reaches Sol before the light of its first case has crossed a hundredth of the distance. About forty million die before vaccines, made in days, ride the same trunk out. Real analogue: the 1918 flu, carried by troopships and trains.
+
+**Moves.** Body travel collapses. The Board raises body tolls tenfold and requires a month's quarantine at landings. Copies keep travelling. By 2900, ninety-nine journeys in a hundred are made as copies. Human life on the network becomes mostly software, with bodies kept for home.
+
+In the quiet that follows, the Board turns outward. The Digger boards share decoded Delta broadcasts for the first time, including part of the Delta's mailbag. One of the letters, translated in 2931, is from a Tender in a branch where the Tenants' War went differently. It describes the Long Reach drop, nine years before it happened in that world. Nobody can tell whether the Delta's copy came from the strikers' loop of 2738 or from some other world's loop entirely.
+
+**The present.** In 3000 the Water Board governs every stretch within 20,000 light years of Sol, and Warden trunks reach much farther. Humans hold about a fifth of the Board's shares. The Heirs' veto blocks the Reopening, a human-led plan to lay a deep trunk along the dead river at a hundred thousand times light speed, close enough to the line to risk drops, which would meet the Delta's frontier in tens of millions of years instead of a billion. The Diggers are split. The Tenders are against it. The Still Watch says nothing, which worries everyone.
+
+**Residue.** Software as the normal way to travel. Quarantine law. The mailbag as a new kind of history, argued over in every faith. And the next war's cause: who decides how fast the fallow ground gets farmed again, and at what risk.
+
+**Tests.** T2: copy carriers gain; body travel and landing towns lose; the Board gains quarantine powers. T4: quarantine smugglers, body-ticket black markets, "a fast flu" as slang for bad news that arrives too soon. T5: every human world on the trunk. T6: smugglers ride threads as copies and print bodies at landings; the Board licenses printers. T7: later histories blame the colony where it began. It began in a market every world traded with.
+
+### Historian's summary: the long view, by Seo-yeon Park
+
+*From "Fallow" (2990). Park is a Board cosmologist. Her bias: impatience with the Heirs.*
+
+> We were born on an abandoned farm and spent two thousand years learning to dig. Now we can see the Delta's lights in the old broadcasts, a billion years off, and the Heirs tell us to wait for the roads to meet in their own time. Every people that ever waited for a landlord's permission was told the same. The Delta's own mailbag is full of warnings from worlds that hurried. It's also full of warnings from worlds that waited too long.
+
+What she leaves out: the Reopening's deep trunk would run near the line for millions of light years, and the Delta's mailbag holds more letters about drops than about delay.
+
+---
+
+# Numbers check (T9)
+
+| Claim | Rough check |
+|---|---|
+| A clock jump sweeping Earth at 3.7 times light speed | A front at light speed meeting Earth at about 74 degrees from face-on sweeps the surface at 1/cos(74°) ≈ 3.6 times light speed. Earth's 12,700 km width in 11 ms fits. |
+| The front's curvature locates a source 0.41 light years away | A chord of 1.5 AU (2.2 × 10^11 m) on a sphere of radius 3.9 × 10^15 m bows by about 1.6 × 10^6 m, about five thousandths of a light-second. Clocks good to a billionth of a second can see it. |
+| Gram chips at a fifth of light speed reach 0.41 light years in two years | 0.41 / 0.2 = 2.05 years, plus 0.41 years for the data to return. |
+| Light along the line 1,000 times faster | 1.3 million km takes 4.3 s at *c*, 4.3 ms at 1,000*c*. Chips' lasers can time that. |
+| The Sun's added silt: about 1.5 terawatts in 2105 | A trunk needs about 10 TW per light year (`physics.md`). The Sun's stretch is about 0.8 light years: 8 TW. The Sun adding a fifth is plausible at 0.4 light years. Humanity's 2105 power use is about 30 TW, so the bill is about 5 percent, like a tithe. |
+| Forty minds on duty | Forty stations along 0.8 light years: one every seven light-days. |
+| The Wardens' trunks | Fifty trunks of 50,000 light years at 10 TW each is 2.5 × 10^19 W, under a ten-millionth of the Sun's output. A 200-million-year-old people can afford it. |
+| Long Dig front at 60 million light years | Started about 150 million years ago at 0.4*c*. |
+| Fronts meet in about a billion years | About a billion light years of fallow ground left, closed from both sides at 0.4*c* each: 1.25 billion years. "About a billion" is fair. |
+| Varuna at 340 light years is four days by trunk | 340 / 30,000 = 0.0113 years, about 99 hours, plus a month from Earth to the Landing. |
+| Hare village: sixteen months inside, thirteen years outside | At a tenth of real time, 16 months inside is 160 months, about 13 years. |
+| The 2847 pandemic reaches Sol before light crosses a hundredth of the distance | 1,900 light years in a month along the trunk is about 23,000 times light speed; light would cover 0.08 light years, well under a hundredth. |
+| Forty million dead | Human population across the network around 2850 is roughly 60 billion bodies and copies, of whom perhaps 15 billion live in bodies. Forty million is about 0.3 percent of those in bodies, close to the 1918 flu's share. |
