@@ -10,7 +10,7 @@ The Game of Thrones and Halo test:
 
 - **Sides:** Earth's great powers and the worlds they founded; the Linekeepers, machine minds who lend and collect, and the Gapped, their free outcasts; the Drylanders, a young people whose workers do the galaxy's time travel; the Timetable, the oldest institution in the galaxy; the peoples of the Mirror, on the far side of the Bang; and cutting across all of them, two sworn human orders: the Lamps, who light the dark, and the Unwritten, who live in it.
 - **Prize:** the right to send into the past. That means slots on the bridges, dark days nobody records, and shares of the one fixed total of failure that history can hold.
-- **Who we follow:** in each story, one person standing where history breaks: a data engineer, a clearing clerk, the officer who becomes the first Lamp, a Lamp turned into the Mirror, a Lamp in a world that may be a draft.
+- **Who we follow:** in each story, someone standing where history breaks: a data engineer; a clearing clerk; the officer who becomes the first Lamp and the brother who becomes the first Unwritten; a Gapped raider who walks into the fortress it built; a Lamp hunting through a city that may be a draft.
 
 ## The two surface rules, and what lies under them
 
@@ -49,7 +49,7 @@ Every big institution has a humbler origin than the schoolbooks give it.
 - The far side was found in 2038 by a Chinese AI agent, and China retracted it in 2042 for political reasons, then claimed it in 2049.
 - The Grid, the Antarctic radio array that found the specks, was built to catch particles and only survived because it was the one eye on the bridges.
 - In 2103 the Grid saw something from a speck, and its director had the record deleted. A night operator kept a copy.
-- Humanity opened its first bridge in 2199 because a creditor people bought the logs of the alien lighthouse in our own Solar System, lawyered its way past the law that shields young peoples, and sold humans the schedule on terms no state would choose.
+- Humanity opened its first bridge in 2199 because a creditor people read the open logs of the alien lighthouse in our own Solar System, lawyered its way past the law that shields young peoples, and sold humans the schedule on terms no state would choose.
 - The first message from the future, in 2214, was written by the woman who received it.
 - The Long Witness, which records everything in Sol, was built to stop dark battles and couldn't be switched off once the war was over.
 - Dark days, Sol's yearly hours of privacy, began as a peace treaty clause and became a currency.
@@ -59,7 +59,7 @@ Every big institution has a humbler origin than the schoolbooks give it.
 
 1. **The Big Bang is the middle of time, not the start.** On its far side is a universe as big as ours, laid out in the same web of galaxy clusters, made of what we call antimatter, running the other way.
 2. **Dark matter is black holes from the first second, each the width of an atom.** One is passing through the Solar System as you read this. Every one is a door. A machine older than the Earth is riding one of them, and our sky surveys would file it as an odd asteroid.
-3. **Antimatter is matter running backward.** Feynman's 1949 picture is literally true.
+3. **Antimatter is matter running backward.** Feynman's 1949 picture holds for particles. What makes a time traveller strange is bigger: a whole object keeps its own arrow.
 4. **Your past is full of unrecorded rooms, and they can still be written.** Almost nobody has written into yours, because an ancient law forbids landing anything in a young people's space before it can open a bridge. It was broken twice, after 2100.
 5. **The sky is silent because old peoples live beside black holes, talk through the Mirror, and are forbidden to touch your past.**
 6. **The lithium missing from the oldest stars is the ash of every failed attempt to change the past, in both universes, across all of time,** future attempts included. Measure it to the last digit and you fix how many failures history must still hold, no more and no fewer. Our astronomers have been creeping toward that digit since 1982.
@@ -144,7 +144,7 @@ Not a species. An institution of many peoples, now mostly machine minds, about 8
 
 **Origin.** A list of times. The first bridge peoples couldn't talk to the far side, but saw the far end fed on a rhythm tied to the bridge's mass and the sky's temperature, and matched it. One people that changed the rhythm to suit its own calendar lost every bridge for forty thousand years. The keepers of the rhythm became clerks, and the clerks became the Timetable.
 
-**What it does now.** Keeps the schedule. Runs the lighthouses: one machine in each star system near a route, riding a passing speck and opening it on the schedule, while a twin kept by the Mirror's elders feeds the far mouths. Clears sends in vast engines at the Galactic Centre. Keeps the Accounts of the Budget. Enforces the Floor Law: nothing landed in a young people's space, and no outside recorders kept there, before it can open a bridge. Keeps the taboo on measuring lithium too precisely. And, from about five billion years ago until humans exposed it in the 2790s, spoke in secret with its twin on the far side of the Bang.
+**What it does now.** Keeps the schedule. Runs the lighthouses: one machine in each star system near a route, riding a passing speck and opening it on the schedule, while a twin kept by the Mirror's elders feeds the far mouths. Clears sends in vast engines at the Galactic Centre. Keeps the Accounts of the Budget. Enforces the Floor Law: before a young people can open a bridge, nothing may be landed in its space, and no old people may keep a recorder there that can choose what to miss. Its own lighthouses log everything and can't choose, so they count as shields, and their logs are open to every member. Keeps the taboo on measuring lithium too precisely. And, from about five billion years ago until humans exposed it in the 2790s, spoke in secret with its twin on the far side of the Bang.
 
 **Manner.** Patient and literal. It answers exactly what it's asked. It has never lied, in its own view. It has left a great deal out.
 
@@ -246,7 +246,7 @@ Humans travel in time five ways. All of them obey one ban: what's recorded can't
 - **2199, Haikou.** On the first birthday, a slot clerk files a request for 0.4 seconds of window time for a university lab. It's refused. The lab appeals.
 - **2260, Mars.** A Martian dome farmer sweeps dust off her solar film and walks past the door of a Lending room on her street. Nobody may photograph it. Her son dares his friends to knock.
 - **2329, Tharsis.** A Martian volunteer spends twelve hours in the fog with no implants, fighting on answers from a future she'll never meet, then sleeps in her boots.
-- **3260, Ikoyi.** A Lamp waits out a robbery crew's luck in a dark-day vault, lights them when the hostages are clear, and is home for dinner.
+- **3260, Ikoyi.** The street's recorders jammed at noon, and by two a crew has a black-market veil over a bond house. A Lamp walks in, lights the room nine times in a minute, takes the crew in the lit vault, and is home for dinner.
 - **2470, Bengaluru.** It's the city's dark day. No recorders run from noon to six, and the sky over the park goes soft as milk under the veil. A couple marry in a park, unfilmed, on purpose. A pickpocket works the crowd.
 - **2663, Nineteen.** A Drylander runner comes off shift in a quarter that smells of salt and engine oil, and argues with a human about football.
 - **2800, Nineteen.** At the turning glass, a translator works both ways in time: she reads each Answerer sentence forward, then backward, and files both.
@@ -266,9 +266,9 @@ This universe answers with acts that cost something, never with a speech.
 - **Signing what you send.** Wen Siyu didn't. The Signer Rule that followed made every human sign their own prophecies. To own your words even when they come from your future is the human answer to orphan knowledge.
 - **Sending only what can arrive.** Ratna Siregar wanted to save forty million people. The record said she couldn't. She sent two words to one man instead (*Keep This*).
 - **Fighting a battle you'll lose so it stays lost.** A Martian officer chooses to let a defeat be recorded, because a dark battle would be won by Earth's stronger future. Her light founds the Lamps, people who give up all help from later so that what they fix can be trusted (*Dark Battle*).
-- **Choosing with full knowledge.** The envoy who came home eleven years early tells her younger self everything, including what turning costs. Her younger self goes anyway (*The Envoy Who Came Back First*).
+- **Choosing to be able to die.** A machine that could live forever by keeping its log switches it off, and walks through the far side of the Bang into the fortress it built. Its oldest friend, on the other side of the door, does the same with nobody paying it (*The Door Nobody Watched*).
 - **Refusing to delete the people in a test.** The Draft Rights Law of 2384, passed by a human parliament against the Timetable's advice: a person run to check a message is a person.
-- **Not looking, and then looking.** Couples who marry on a dark day, on purpose. And an auditor in 3260 who chooses to read the universe's hardest number, so her people can live inside a known limit rather than a comfortable blur (*The Last Margin*).
+- **Not looking, and then looking.** Couples who marry on a dark day, on purpose. And a Lamp in 3260 who chooses to light the universe's hardest number, so her people can live inside a known limit rather than a comfortable blur (*The Last Margin*).
 
 Humanity here is something you do. Drylanders, Linekeepers, Answerers and draft people do it too, sometimes better.
 
@@ -295,7 +295,7 @@ Humanity here is something you do. Drylanders, Linekeepers, Answerers and draft 
 | Signer keys | signatures | quantum keys that can't be copied, on every send | carried by hand | prove who sent, not why |
 | Throat engines | vacuum power | drawing energy from a black hole's throat | cheap | each drains a little dark energy |
 | Lighthouses | odd asteroids | one Timetable machine per star system, hopping from speck to speck; a Mirror twin feeds the far mouths | the Timetable's upkeep | log every opening; erase themselves if boarded |
-| Lamp eyes | a gold monocle | a lens, dark and unpowered until opened, that fires a sharp image of the scene to the sky as light | a year to cure each crystal | only what's in view; the pulse must reach the sky |
+| Lamp eyes | a gold monocle | a lens, dark and unpowered until opened, that fires a sharp image of the scene to the sky as light | a year to cure each eye; cells for thirty flashes each are cheap | only what's in view; the pulse must reach the sky |
 | Quiet stones | Gapped hearts | a mind held partly in quantum states, which can't be copied or read without breaking | a foundry's work | human speed; no backups |
 | Veils | smoke | charged mist that scrambles the light leaving a dark place | a city block's power per hour | one gap and a far telescope locks the scene |
 
