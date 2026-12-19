@@ -40,7 +40,7 @@ The levels, in the order the player meets them:
 
 ### The surface (what every player sees)
 
-By 3260, humans live in Sol, at Nineteen (a black hole 19 light years away) and on sixty worlds reached by bridge across the Orion Arm. Ships carry minds paused in capsules along balanced routes: half the trip forward through our space, half backward through the Mirror, arriving the moment they left. Messages to yesterday cost about as much as a phone bill. Drylander runners, tall dry-skinned workers who can sleep for years, crew the time traffic. The Linekeepers, ancient machine minds, are a fallen creditor power. A Joint Council of two universes divides the Budget. And for twenty years, everything near a time machine has been breaking. People call it the Jam.
+By 3260, humans live in Sol, at Nineteen (a black hole 19 light years away) and on sixty worlds reached by bridge across the Orion Arm. People travel along balanced routes, half the trip forward through our space and half backward through the Mirror, arriving the moment they left: as light from places with only specks, like Sol, and as paused minds in sealed capsules from stellar bridges like Nineteen. Messages to yesterday cost about as much as a phone bill. Drylander runners, tall dry-skinned workers who can sleep for years, crew the time traffic. The Linekeepers, ancient machine minds, are a fallen creditor power. A Joint Council of two universes divides the Budget. And for twenty years, everything near a time machine has been breaking. People call it the Jam.
 
 ### One layer down (what a curious player finds)
 
@@ -248,7 +248,7 @@ Humans travel in time five ways. All of them obey one ban: what's recorded can't
 - **2800, Nineteen.** At the turning glass, a translator works both ways in time: she reads each Answerer sentence forward, then backward, and files both.
 - **2950, Ganymede.** A runner town's school teaches human children and Drylander children to count in wakes.
 - **3260, Lagos.** A send office opens at eight. By ten its loop computer has jammed twice and a fuse has blown. The manager switches to paper. A customer complains about the queue, the price and the lithium, in that order.
-- **Any day, a Linekeeper harbour.** A clerk reviews its own life, line by line, for gaps.
+- **Any day, a Linekeeper bridge station.** A clerk reviews its own life, line by line, for gaps.
 - **Any day, the Galactic Centre.** A Timetable clerk refuses nine thousand sends.
 - **Any day, the far side.** An Answerer drifts in a warm current under the ice and hums a sentence to itself, backward, to practise for the glass.
 
@@ -343,7 +343,7 @@ What's new at the root: a real 2018 cosmology, a real 1949 picture of antimatter
 | The Floor Law | humanity was shielded until its first bridge | a creditor's lawyers got in four years early through the Knocking Clause | the Timetable's clerks |
 | The first message from the future (2214) | sent by a future Slot Office | sent by its receiver | Wen Siyu |
 | The Dark War (2318) | Mars wanted to be seen | a Linekeeper agent offered Mars a guaranteed window | Mars |
-| The Debt War (2679) | humans won | the Timetable ended it, and defecting Gapped agents opened the harbours | Sol |
+| The Debt War (2679) | humans won | the Timetable ended it, and defecting Gapped agents opened the bridge stations | Sol |
 | The Clearing (2679) | the Timetable's first intervention | it ended the Burn's wars seven billion years earlier | the Timetable |
 | The Quiet Rule | humans forced the secret out | the Answerers mentioned it by accident | Sol |
 

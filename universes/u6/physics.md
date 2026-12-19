@@ -220,7 +220,7 @@ Fourteen explained fully or strongly, seven in part, six not at all.
 
 ### Second order: what any people learns within a few thousand years of its first bridge
 
-1. **Geography is black holes.** Harbours sit at galaxy centres. Stellar bridges are scattered islands. Specks are ferries that drift through every system and leave again within a few years. Every port has a timetable.
+1. **Geography is black holes.** Harbours sit at galaxy centres. Stellar bridges are scattered islands. Specks are ferries that drift through every system and leave again within a year or so. Every port has a timetable.
 2. **You need a stranger to open a door.** Every bridge needs feeding at the far end, by people you can't talk to. So both universes feed bridges at moments both can work out alone from shared facts. The temperature of the Big Bang's afterglow, which reads the same on both sides at the same age, gives the era. The throat's own ringing, set by its mass and shared by both mouths, gives the instant. Real analogue: Schelling's 1960 experiment, where strangers told to meet in New York without talking mostly chose Grand Central Station at noon. A whole galaxy meets under the clock.
 3. **The past becomes a market.** Messages to the past are the most valuable cargo there is. Stock prices, battle plans, cures. But only messages that won't stop themselves being sent can arrive.
 4. **Checking becomes a profession.** Before you spend a fortune on a send, you want to know it will arrive. So you build a simulation of the destination, drop the message in, and see whether the history that follows contradicts any record you hold. Peoples call it clearing. The simulations are called drafts. Drafts are full of people.
