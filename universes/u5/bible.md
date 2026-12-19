@@ -86,7 +86,7 @@ Science speeds up visibly, and each leap is owed to the one before. The big jump
 | The Burning Side | 2702 to 2761 | human fleets in three galaxies; the three-key seal | Free Lakes debt, Wall law |
 | The Quiet Margin | 2761 to 3100 | the Archive's offer (2810); 1.4 billion copies sent; Tide towns under Europa's ice; human-held ports in three galaxies | neutrality, the Archive, the Tide war |
 
-The gaps show the speed-up. Fifty-five years from the Gap to finding the Ninth. Twenty-eight from the theory to the first pinhole. Twelve from the first pinhole to a settlement in another galaxy. Then the far shores, the Galactic Centre and the Islanders, all inside one human lifetime.
+The gaps show the speed-up. Fifty-five years from the Gap to finding the Ninth. Twenty-eight from the theory to the first pinhole. Twenty-five from the first pinhole to a settlement in another galaxy. Then the far shores, the Galactic Centre and the Islanders, all inside one human lifetime.
 
 ## The chain of wars
 

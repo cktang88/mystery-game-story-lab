@@ -212,7 +212,7 @@ When the Tide core weakens (tick A6), the Lanterns rise. They take hundreds of W
 
 *From "What the Glass Remembered", recorded in light around 300 CE in Earth's calendar and read by humans in 2230. Its bias: the Seen as the conscience of the Lanterns.*
 
-> We lost the Glass, and we put our record into light, and the light kept it. Every other people trusts something else: weight, number, the word of the powerful. We trust what was seen. The Forecasters guess, and their guesses are useful, and sometimes they are right. But only the light was there.
+> We lost the Glass, and we put our record into light, and the light kept it. Every other people trusts something else: weight, number, the word of the strong. We trust what was seen. The Forecasters guess, and their guesses are useful, and sometimes they are right. But only the light was there.
 
 What it leaves out: the Seen opposed crossing, and only crossing let them read the record back. And the Lantern Wall posts were taken from the Tides, which the Seen's own logs recorded and then sealed away.
 
@@ -389,6 +389,8 @@ Kuafu launches in 2171, the same year, and arrives at the Ninth in 2187.
 **The Ninth Standoff (2193 to 2201).** The North, India and the United States demand a share of the only crossing. China holds it. For eight years, armed ships from four powers circle a grapefruit-sized black hole 480 times Earth's distance from the Sun, nearly three light days from home. Two ships are disabled in 2197. Nobody is killed, partly by luck and partly because the Lanterns tell everyone, plainly, what a snapped door near the rim would do.
 
 **The forecasts.** In 2196 the Lanterns share what they think is a courtesy. They have run models of Earth's future since about 1100 BCE, seeded from old light, as they do for every young world within reach. Under their law that nothing rooted may be pulled up, models that grow people are never switched off. There are about ten thousand Earths, seeded at different times, each run forward on its own. The newest batch was seeded from light that left Earth around 100 CE. The closest member to the real Earth, which humans soon call the Nearest Earth, is already living in its year 2260.
+
+Humans soon ask the obvious question. The Lanterns had held a post three light days from Earth since 1100 BCE; why guess at Earth from 1,900-year-old light? The answer is a dull one. The post is a Wall machine on Side Two that logs doors and nothing else, run by the Lanterns' posts office. The forecasts belong to the Forecasters. The two offices never spoke. Real analogue: the US agencies that each held part of the warning before 11 September 2001.
 
 The news lands worse than contact did. Humans learn that ten thousand versions of their history are running in an alien archive, most of them sure they're real. Within a year, both sides of the Standoff are reading the Nearest Earth's forecast of the 2190s and 2200s. The forecast has no Ninth, since the Lanterns' models carry only ordinary physics, but it has the same four powers. In its 2200s they fight over the right to answer the Islanders, and the war ruins all four. Real analogue: the Cold War's war games, which made both sides more careful.
 
