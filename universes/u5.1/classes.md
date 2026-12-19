@@ -192,7 +192,7 @@ Fans also split by generation: the **Warborn**, who walked before 2461, and the 
 - The bench's refusal of the Archer pictures (2580s) and the standing rule (2590s) made a person at the glass the only way to make the past count.
 - The first lodge was sworn at Alpha Centauri in 2603. Its catchers renounced their peoples and registered at the bench as persons of the lodges.
 
-Real analogues: maritime salvage law, which gives whoever recovers a ship's cargo a claim on it; and the neutral observers of real treaties, whose word counts because they have no side.
+Real analogues: maritime salvage law, which gives whoever recovers a ship's cargo a claim on it; the neutral observers of real treaties, whose word counts because they have no side; and the oath of international civil servants, who swear to take orders from no government.
 
 **The making.**
 1. **The lag.** A candidate works ten years in astronomy, navigation or forensics, and builds a shelter record.
@@ -211,7 +211,7 @@ Real analogues: maritime salvage law, which gives whoever recovers a ship's carg
 
 **The counter.** The Lamplighters and their staged light. Lessees who refuse glass time and pay the fine. A fugitive who aims at a star with no glass anywhere near the line. Padding: plain light sent everywhere at once, so the real beam hides among decoys. The courts themselves: the bench lets a ruled case reopen only once, so a catch that comes after a party has spent its reopening proves only history. The Brokers spent theirs on Archer's unsealed pictures, and every catcher knows the story. And the walkers' joke: a catcher can tell you everything that happened in a room, and still can't get in.
 
-**Why rivals don't copy, buy or ban them.** Every people may raise catchers, and most have. Buying one is impossible by design: a catcher with a side doesn't count at the bench, so the lodges strike any catcher who takes a party's money for a case. The Brokers tried to ban the standing rule twice and lost; they'd lose more than anyone, since the rule is the only thing that makes Archer's glass worth listening to. Lessees hate selling glass time, and pay the toll fines rather than look complicit.
+**Why rivals don't copy, buy or ban them.** Every people may train catchers, and most have, but a trained catcher who takes the ring stops being theirs. Buying one is impossible by design: a catcher with a side doesn't count at the bench, so the lodges strike any catcher who takes a party's money herself. Clients pay the lodge's common purse, the purse pays the glass, and the catcher chooses her cases. The Brokers tried to ban the standing rule twice and lost; they'd lose more than anyone, since the rule is the only thing that makes Archer's glass worth listening to. Lessees hate selling glass time, and pay the toll fines rather than look complicit.
 
 **The arrival moment.**
 
