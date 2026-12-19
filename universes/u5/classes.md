@@ -54,13 +54,13 @@ About 2,400 serve in 3100. There were 9 in 2210, about 60 in 2300, 300 in 2461 a
 
 ### Silhouette
 
-*A tall, smooth figure in white ceramic, with a clear glass disc set in its chest and a thread of light running from the disc up into the head, a hand-painted mark across one shoulder.*
+*A tall, smooth figure in white ceramic, an open white ring round its throat like an Iron Age warrior's torc, a hand-painted mark across one shoulder.*
 
-The body changes. The disc and the mark never do. Every shell built for a Quick, whether a vacuum shell, a four-armed Tide water shell or a war shell, is white by custom and carries **the glass**: a window onto the link light that shows the mind behind it. Clear glass means nobody has ever read that mind, or the pairs it travelled through. Amber means someone has. The painted mark is personal, like a pilot's nose art, so you know a Quick across bodies. Fans collect figures in sets: one Quick, five shells.
+The body changes. The torc and the mark never do. Every shell built for a Quick, whether a vacuum shell, a four-armed Tide water shell or a war shell, is white by custom and wears **the torc**. Strike it with a knuckle and it sings one note, set at her capture. The note comes from a sealed record in her processor, and a sealed record shows when it has been read (`physics.md`, Part 8, rule 3). If nobody has ever read her mind, or the pairs it travelled through, the note rings clean. If someone has, it beats: two tones that won't settle, like a badly tuned string. Tides hear it through water from across a hall, so a Quick can't hide a beat in a Tide port. The painted mark is personal, like a pilot's nose art, so you know a Quick across bodies. Fans collect figures in sets: one Quick, five shells. Children strike their own throats and hum.
 
 ### What they can do, and how
 
-1. **Exist once.** A volunteer's brain is scanned in a sealed capture rig, a design the Lanterns lent humans in 2198. The scan streams straight into a cold quantum processor and is never stored. The rig's seals show if anyone read the stream (`physics.md`, Part 8, rule 3). They can't show whether someone stored a copy of the scan before it reached the rig. That part rests on witnesses: since 2512, all three peoples watch every capture. From then on the mind runs only as a quantum state. It can't be copied (rule 2) and it can't be re-run from a save, because no save exists.
+1. **Exist once.** A volunteer's brain is scanned in a sealed capture rig, a design the Lanterns lent humans in 2198. The scan streams straight into a cold quantum processor and is never stored. The rig's seals show if anyone read the stream (`physics.md`, Part 8, rule 3). They can't show whether someone stored a copy of the scan before it reached the rig. That part rests on witnesses: the Lanterns have watched every capture since Anika's, and the Tides since 2448. From then on the mind runs only as a quantum state. It can't be copied (rule 2) and it can't be re-run from a save, because no save exists.
 2. **Travel as light.** A Quick jumps by quantum teleportation. Entangled pairs are shared ahead of time through pinholes, since light keeps its quantum state through a door (`bible.md`, quantum rule 6). The jump sends two ordinary messages through each pinhole and rebuilds the mind in the far processor. The state at the start is destroyed by the act, so only one ever exists. Light needs no stillness, which is a germ quarantine. A Quick crosses Rimside to Second Harbour in under an hour and seven relays in three. A body takes days to weeks.
 3. **Wear bodies.** At the far end she drives a shell from the station's processor, by radio within a few thousand kilometres. Kill the shell and she drops back into the processor, unhurt, and takes another. From the 2620s a processor small enough to fit in a war shell's chest let some Quick carry themselves: free to go beyond a station's reach, and dead if the shell dies.
 4. **Think fast.** A processor can run a mind at up to ten times real speed for a few minutes before its cooling fails. To a Quick in a fight, the world slows. The price is subjective time: Quick who run fast often are older inside than their calendar age.
@@ -85,7 +85,7 @@ The same root makes them free. An order given to a Quick is worthless to the eld
 
 ### Origin
 
-Tick H8, 2198. The Standoff powers needed an envoy inside the Nearest Earth, and under their own rule the Lanterns would only accept a mind that ran once. Nobody human had ever been one. The Lanterns lent a capture rig, made to a design older than they are. Anika Marathe, Kuafu's science officer, who had logged the objection before the Side Four flash, volunteered. Two Anikas woke at the rim. One stayed in her body at the Ninth. The other went in as light, came back with the testimony that ended the Standoff, and in 2203 founded the Quick with eight others, under their own charter, recognised by the Lanterns before any human state.
+Tick H8, 2198. The Standoff powers needed an envoy inside the Nearest Earth, and under their own rule the Lanterns would only accept a mind that ran once. Nobody human had ever been one. The Lanterns lent a capture rig, made to a design older than they are. Anika Marathe, Kuafu's science officer, who had logged the objection before the Side Four flash, volunteered. Two Anikas woke at the rim. One stayed in her body at the Ninth. The other went in as light, caught the Lanterns rewinding a day of the forecast and made them stop, came back with the testimony that ended the Standoff, and in 2203 founded the Quick with eight others, under their own charter, recognised by the Lanterns before any human state.
 
 Real-world analogue: the envoys of the age of sail, sent with full powers because no message could come back in time; and test pilots, who chose the risk.
 
@@ -98,7 +98,7 @@ Real-world analogue: the envoys of the age of sail, sent with full powers becaus
 5. **Shell school.** A year learning bodies: vacuum, water, four arms, the heavy war shell. You learn "the drop": your shell is destroyed on purpose, and you wake in the processor.
 6. **The fast hour.** Running at ten times speed without losing yourself.
 7. **The first jump,** to a relay you can see from your window.
-8. **The glass oath,** sworn before an elder witness, who checks that your glass is clear.
+8. **The torc oath,** sworn before an elder witness, who strikes your torc and listens.
 
 ### The price
 
@@ -108,7 +108,7 @@ No body of her own, ever. Her original keeps the house, the family and the name,
 
 The oath: *"I run once. I choose for myself. What I sign, I did."*
 
-**The Twin Signature (2512).** Edvard Lim-Achebe was captured in a rig a Sol faction had rigged: it stored the scan, then captured him twice. Two Edvards, each running once since capture, sharing one past. Each signed treaties in a different galaxy. The shared cosmic clock caught them: two signatures carrying the same twelve-digit date, in two galaxies, by one man. The Lanterns voided every human Quick signature for eleven years while every capture seal was re-checked. The two Edvards met once, at their trial. Neither would agree which was the copy. Every capture since is witnessed by all three peoples.
+**The Relay Sale (2512).** Edvard Lim-Achebe, a Rim line Quick, sold the jump timetables of eleven other Quick to a Sol faction that wanted a Free Lakes trade treaty dead. On the eve of the signing, the faction's people at three relays read a sliver of each one's pair stock before they jumped. They learned nothing about the eleven. They didn't need to. All eleven woke at Second Harbour with torcs that beat, and the treaty they came to sign floated. Edvard's own torc rang clean, the only clean one on that route. The eleven hunted the readers relay by relay, and the last of them named him. The Lanterns voided every human Quick signature for eleven years, because a Quick who sells Quick could be any Quick. At his trial the eleven sat in the front row and struck their torcs, one after another, until the court asked them to stop. Since then no timetable exists: a Quick chooses her route in the hour she jumps, and tells nobody.
 
 ### Inner sides
 
@@ -120,7 +120,7 @@ Fans argue Quick against Sun-Chasers the way older fans argued ships against pla
 
 ### The counter
 
-Snap a pinhole mid-jump, and she's gone. Cut a station's pair stock, and she's stranded. Find a Tethered Quick's processor and you hold her hostage; kill a Carried Quick's shell and she ends. Jam the shell link. Read the pair stock at a relay before she uses it, and her glass turns amber. Raise doubt about her glass, as the Twin Signature did. And she can't follow anyone off the network: a Sun-Chaser can.
+Snap a pinhole mid-jump, and she's gone. Cut a station's pair stock, and she's stranded. Find a Tethered Quick's processor and you hold her hostage; kill a Carried Quick's shell and she ends. Jam the shell link. Read the pair stock at a relay before she uses it, and her torc beats. Sell her route to someone who will, as the Relay Sale did. And she can't follow anyone off the network: a Sun-Chaser can.
 
 ### Why rivals don't copy, buy or ban them
 
@@ -132,11 +132,11 @@ Snap a pinhole mid-jump, and she's gone. Cut a station's pair stock, and she's s
 
 The stillness hall at Second Harbour has been waiting an hour. On a rack at the front stands an empty white shell, its head bowed like someone asleep on a train.
 
-The light in its chest comes on.
+Its throat ring hums once, low, and the head lifts.
 
-Nobody saw the jump. Nobody can. Forty minutes ago this woman was at the rim, in another galaxy. The shell lifts its head, takes two careful steps and turns the glass to the room. Clear.
+Nobody saw the jump. Nobody can. Forty minutes ago this woman was at the rim, in another galaxy. The shell takes two careful steps and turns to the room.
 
-A Tide clerk in the side tank reaches out a long arm and lays a hand flat on the glass. Holds it. Takes it away.
+A Tide clerk in the side tank reaches out a long arm and taps the ring at its throat with one finger. It sings. One note, clean. The clerk listens until it fades.
 
 "Heavy," the Tide says.
 
@@ -144,15 +144,15 @@ The Quick walks past the whole queue and out of the hall. Nobody complains. A bo
 
 ### Play
 
-Jump, and manage the pair stock like fuel. Wake in a strange body and learn it fast. Swim, climb, fight. Slow the world down. Land a door by hand. Drop out of a dying shell and jump back in. Hold a key and decide. Bargain face to face with aliens nobody else can reach in time. Check your glass. Hunt whoever read you.
+Jump, and manage the pair stock like fuel. Wake in a strange body and learn it fast. Swim, climb, fight. Slow the world down. Land a door by hand. Drop out of a dying shell and jump back in. Hold a key and decide. Bargain face to face with aliens nobody else can reach in time. Strike your torc. Hunt whoever read you.
 
 ### One famous member
 
-In 2963 Nilufar Haugen was the only Quick in a snapped Tide port, in one shell, in a dark tank with four hundred Tide children and thirty hours of air. She fought off the boarders who came for the port's keys. She kept the scrubbers turning with parts stripped from her own shell. She worked out that only the blockading fleet could free the port, and keyed one note through the port's post to its officers: leave your hub open, and ask. Between fights she sang to the children in bad Tide, at real speed, though her processor could have made the wait feel like three hours. They couldn't skip the time, so she wouldn't. When Long Quiet came through the last door, the children were asleep, and she was still singing.
+In 2963 Nilufar Haugen was the only Quick in a snapped Tide port, in one shell, in a dark tank with four hundred Tide children and thirty hours of air. She fought off the boarders who came for the port's keys. She kept the scrubbers turning with parts stripped from her own shell. She worked out that only the blockading fleet could free the port, and keyed one note through the port's post to its officers: leave your hub open, and ask. Between fights she sang to the children in bad Tide, at real speed, though her processor could have made the wait feel like three hours. They couldn't skip the time, so she wouldn't. When the fleet's doors came down, she swam the children to the door Long Quiet had opened, and as the swing died under it she climbed into its shaking gear at ten times speed and held it until the last child was through. She landed it behind them and stayed on the wrong side, alone in an empty port, still humming the song.
 
 ### An ordinary Tuesday (C15)
 
-*Leilani Sato-Ncube, 2738, during the war.* 06:00, she wakes in a Rimside processor and checks her glass. 07:10, she jumps to a Free Lakes port on Side Two, takes a water shell and settles a winding crew's quarrel about a stuck door by climbing into the gear herself. 11:00, a raid: an Old Weight cutter tries to wind a clashing door beside the port; she rides a war shell out on a tug and lands the clash before it can snap anything. 14:30, she jumps to Landfall to sign a grain truce in person with a Tide captain who won't deal with anyone who floats. 19:00, home to Rimside, where she phones her original's grandson about his exams, at real speed.
+*Leilani Sato-Ncube, 2738, during the war.* 06:00, she wakes in a Rimside processor and strikes her torc. 07:10, she jumps to a Free Lakes port on Side Two, takes a water shell and settles a winding crew's quarrel about a stuck door by climbing into the gear herself. 11:00, a raid: an Old Weight cutter tries to wind a clashing door beside the port; she rides a war shell out on a tug and lands the clash before it can snap anything. 14:30, she jumps to Landfall to sign a grain truce in person with a Tide captain who won't deal with anyone who floats. 19:00, home to Rimside, where she phones her original's grandson about his exams, at real speed.
 
 ### Where they are in every era (C16)
 
@@ -162,7 +162,7 @@ In 2963 Nilufar Haugen was the only Quick in a snapped Tide port, in one shell, 
 | The Crossing (2161 to 2201) | Anika Marathe's capture, 2198; the first jump into a forecast |
 | The Far Shores (2201 to 2334) | Founded 2203. A Quick leads the first human party to meet the Islanders, 2225. Human-built capture rigs, 2240s. A Quick crosses to Alpha Centauri as light, arriving 2306 |
 | The Burst (2334 to 2461) | After the Rehearsal of 2336, both sides of the Far Shore War hire them, and both sides' talkers at the 2346 talks are Quick. Several die in the Burst, Anika's own processor among them. They meet the Free Lakes, 2448 |
-| The Free Lakes Years (2461 to 2702) | Four-armed Harbour shells; the Twin Signature, 2512; Carried shells, 2620s |
+| The Free Lakes Years (2461 to 2702) | Four-armed Harbour shells; the Relay Sale, 2512; Carried shells, 2620s |
 | The Burning Side (2702 to 2761) | The front of every junction fight. Sato-Ncube lands the troop door, 2741 |
 | The Quiet Margin (2761 to 3100) | The troubleshooters of every linked port. They work the Tide war's snapped ports beside the Answerers; Nilufar Haugen at Low Ice, 2963 |
 
@@ -176,9 +176,9 @@ Twenty minutes into the game, an alarm. At Second Harbour's neutron-star port, 1
 
 You wake in a vacuum shell on a dock you've never seen, under a sky full of strange stars. You slow time to ten times. The world crawls. You read the gear's wobble by the shiver in the dock plates, climb the door ring hand over hand while the neutron star's tides drag at your legs, and choose: snap it now and kill the dock crew, or land it by hand with ninety seconds to spare. You land it. A cable whips loose and tears the shell's arm off. You drop.
 
-You wake in the processor, take another shell, and walk into the stillness hall to report. A Tide clerk lays her hand on your glass and says, "Heavy."
+You wake in the processor, take another shell, and walk into the stillness hall to report. A Tide clerk taps the ring at your throat, listens, and says, "Heavy."
 
-Then the hook. The station's technician pulls you aside and shows you the reading. At the last relay, someone read a sliver of the pair stock before you used it. Reading a stored pair breaks it, so a sliver of you came through wrong. The processor's error checks caught and mended it, but your glass is faintly amber. They learned nothing about you. They didn't need to: an amber Quick's acts float. You've existed for one hour, and someone at that relay already wants you doubted.
+Then the hook. The station's technician pulls you aside and shows you the reading. At the last relay, someone read a sliver of the pair stock before you used it. Reading a stored pair breaks it, so a sliver of you came through wrong. The processor's error checks caught and mended it, but when you strike your torc, the note beats, faintly. They learned nothing about you. They didn't need to: a beating Quick's acts float. You've existed for one hour, and someone at that relay already wants you doubted.
 
 ---
 
@@ -335,7 +335,7 @@ The rings are **the count**: one line for every ten million years the mind insid
 
 **What a 2026 human would see.** In 2963, every hole in the sky around a besieged port closes at once, quietly, and a fleet of a hundred ships finds itself alone in a galaxy with no way home.
 
-**What happened.** In the Tide war, an Old Weight fleet held the last doors out of Low Ice, a snapped Far Column port, and refused to let its people leave. Two hundred thousand Tides were cut off. Under the Answerers' code, that was a door closed on someone. The port asked, and an Answerer humans call Long Quiet came by a crease nobody else knew. But the doors out were the fleet's, and it touches no door but the asker's. A day later a second ask came, from inside the fleet. Long Quiet found the fleet's thirty-one doors linked in one net with the hub open, and landed them all without one snap. Their stores burned out every reactor and winding rig in the fleet. Nobody died, but the fleet waited thirty years for new gear to come the slow way. Long Quiet led the Tides out through the crease to the Ninth, and Sol took them in. Many of the Tides under Europa's ice came that way.
+**What happened.** In the Tide war, an Old Weight fleet held the last doors out of Low Ice, a snapped Far Column port, and refused to let its people leave. Two hundred thousand Tides were cut off. Under the Answerers' code, that was a door closed on someone. The port asked, and an Answerer humans call Long Quiet came within the hour, as light through the port's relay pinhole just before the fleet snapped it, into a water body the port's yard printed. It had no door of its own. The doors out were the fleet's, and it touches no door but the asker's. The port's own doors were the asker's, but a door wide enough for a city takes weeks to wind, and an Answerer that winds a door through a blockade breaks the blockade, which is taking a side. The Chain swore never to bar an Answerer from a port, not to spare a door one winds. A day later a second ask came, from inside the fleet. Long Quiet found the fleet's thirty-one doors linked in one net with the hub open, and landed them all without one snap. Their stores burned out every reactor and winding rig in the fleet. Nobody died, but the fleet waited thirty years for new gear to come the slow way. Long Quiet opened a door in the swing onto a crease nobody else knew and led the Tides out through it to the Ninth, while the Quick Nilufar Haugen held its near end until the last of them were through. Sol took them in. Many of the Tides under Europa's ice came that way.
 
 Did it take a side? The Old Weight calls it an act of war: the only ask it admits to is the port's, keyed by a human Quick. In 2963 the Answerers' Silent opened a case against Long Quiet, citing Wide Hand. Long Quiet says only that it took those who asked. Who asked from the fleet, and how a human in a dark tank got them to, is the mystery of *The Quiet Margin*.
 
@@ -441,10 +441,10 @@ C1 to C18 from `process/ICONS.md`. P is a pass. F is a fail, and every fail has 
 |---|---|---|---|---|
 | C1 Why a person | P: no file of her exists, so no enemy can rehearse against her (the Rehearsal, 2336); elders accept only once-run minds; bodies can't arrive in time | P: they work alone where nothing can check on them, and lethal choices there need a once-run mind | P: they wrote the rule | |
 | C2 Grown | P: H8, the 2198 envoy | P: H9, the Long Ear, Lantern lookouts, Asha Brekke's paper | P: the Archive, A5, A6, B5 | |
-| C3 Silhouette | **F** at first: a shell that changes every scene has no outline | P: hood, quiver-case, eyepiece, snow of mirrors | P: seven metres, three arms, the tree-ring count | Quick: every shell is white by custom and carries the glass and the painted mark. The constant is the disc of light, not the body. Unlike a Spartan, you never see the same body twice |
+| C3 Silhouette | **F** at first: a shell that changes every scene has no outline | P: hood, quiver-case, eyepiece, snow of mirrors | P: seven metres, three arms, the tree-ring count | Quick: every shell is white by custom and wears the torc and the painted mark. The constant is the ring at the throat, not the body. Unlike a Spartan, you never see the same body twice |
 | C4 Rarity | P: 2,400; processor cost, capture failures, pair stocks | P: 1,300; nets, entry, years off-network | P: 900 in the Milky Way's folds; a million-year entry rule | |
 | C5 Price | P: no body, no backup, a stranger with her name | P: can't unsee, can't protect her own | P: never copied; knows who'll go dark | |
-| C6 Code and traitor | P: the Twin Signature | P: the Painter | P: Wide Hand | |
+| C6 Code and traitor | P: the Relay Sale | P: the Painter | P: Wide Hand | |
 | C7 Why doesn't everyone | P: sealed minds refused; owned Quick float; bans lost | P: Lanterns record, Free Lakes sell, Roof bans backfired | P: nobody else is old enough | |
 | C8 Counter | P: snap the pinhole, find the processor, cut pairs | P: roofs, no anchor, a clash in the net | P: their code; no route; a body that can be killed | |
 | C9 Clarke check | P: a box wakes up in another galaxy and a hole in the sky closes | P: glitter thrown at a dead star shows a battle 110 years old | P: every door round a port closes at once | |
@@ -458,7 +458,7 @@ C1 to C18 from `process/ICONS.md`. P is a pass. F is a fail, and every fail has 
 | C17 Want to be one | P: wake in a strange body and land a bomb by hand | P: throw a net at a dead star and see a crime | P: walk between two firing fleets | |
 | C18 Main character | P: a whole series; own enemies (the faction that read her), own wars | P: a detective series across galaxies | P: a series about the closing of the Milky Way | |
 
-**Plausibility checks on the new detail.** T1: envoys with full powers; detectives and eclipse-timers; lifeboat crews. T2: the Quick gain freedom and fees, the states that hire them pay; the Chase gains fees and fear, the Roof pays. T4: shell-rental firms, pair-stock smuggling, fake glass, net thieves, "counting the lines" as slang for being out of your depth. T9: a Quick through three relays in under an hour (pinholes are instant; the light-time between relays inside each galaxy is minutes); a white dwarf's focus starts about a tenth of an AU out and a neutron star's about 12 kilometres; one mirror per image point means a net of 100,000 for a sharp frame; in a creased bulge, dead stars light days apart make most Near catches days to years old; Long Quiet's stranded fleet waited thirty years for gear sent three light years at a tenth of light speed. T10, rerun in pass 2: no new physics. Star lensing, teleportation and the sheet's doors were already in `physics.md`. Creases crowding where mass crowds, and a snapped pinch swinging for a day, are consequences of the one theory, now written there. Answerers hear snaps through the Chain's alarms, not across the galaxy. T15: why Answerers' authorship of the rule stayed hidden: the Lanterns told it as theirs, and the Answerers take no credit, because claiming it would be taking a side.
+**Plausibility checks on the new detail.** T1: envoys with full powers; detectives and eclipse-timers; lifeboat crews. T2: the Quick gain freedom and fees, the states that hire them pay; the Chase gains fees and fear, the Roof pays. T4: shell-rental firms, pair-stock smuggling, fake torcs, net thieves, "counting the lines" as slang for being out of your depth. T9: a Quick through three relays in under an hour (pinholes are instant; the light-time between relays inside each galaxy is minutes); a white dwarf's focus starts about a tenth of an AU out and a neutron star's about 12 kilometres; one mirror per image point means a net of 100,000 for a sharp frame; in a creased bulge, dead stars light days apart make most Near catches days to years old; Long Quiet's stranded fleet waited thirty years for gear sent three light years at a tenth of light speed. T10, rerun in pass 2: no new physics. Star lensing, teleportation and the sheet's doors were already in `physics.md`. Creases crowding where mass crowds, and a snapped pinch swinging for a day, are consequences of the one theory, now written there. Answerers hear snaps through the Chain's alarms, not across the galaxy. T15: why Answerers' authorship of the rule stayed hidden: the Lanterns told it as theirs, and the Answerers take no credit, because claiming it would be taking a side.
 
 ---
 
@@ -466,10 +466,10 @@ C1 to C18 from `process/ICONS.md`. P is a pass. F is a fail, and every fail has 
 
 `stories.md` puts a class at the centre of four of its five pitches, and two of them are about the class's own work.
 
-- **The Quiet Margin (2963)** stars a Quick, Nilufar Haugen, from first hour to last: she jumps into a besieged Tide port, lands a door by hand, sends the port's ask, holds four hundred children through thirty dark hours against boarders and failing air, and sets up the fleet's ask that frees them. Then she has to prove that ask was real, in Tide shells, with Sol's neutrality and her own name riding on it. Long Quiet is the other lead, and the miracle is one she arranged.
+- **The Quiet Margin (2963)** stars a Quick, Nilufar Haugen, from first hour to last: she jumps into a besieged Tide port, lands a door by hand, sends the port's ask, holds four hundred children through thirty dark hours against boarders and failing air, sets up the fleet's ask that frees them, and holds the last door open with her hands while they go. Then she has to prove that ask was real, in Tide shells, with Sol's neutrality and her own name riding on it. Long Quiet is the other lead, and the miracle is one she arranged.
 - **Burst Title (2456 to 2461)** stars a Sun-Chaser, Ama Owusu: the greatest net in the Chase's history, then a hunt for the man the light shows running. First Answer is in it too.
-- **The Nearest Earth (2198)** co-stars the first Quick, Anika Marathe's captured mind: the one thing in the forecast its model can't contain, the first person there who comes back after being shot, and the witness whose signature makes a forecast's testimony count.
+- **The Nearest Earth (2198)** co-stars the first Quick, Anika Marathe's captured mind: the one thing in the forecast its model can't contain, the first person there who comes back after being shot, the only one who notices when the Lanterns rewind a day, and the witness whose signature makes a forecast's testimony count.
 - **The Slow Colony (2306)** co-stars a Quick, Wanjiru Holm, who saves the fleet's sail through three shells and then turns on the government that lied through her.
 - **Side Four** is the Quick's prologue: Anika's logged objection is why the powers trust her in 2198.
 
-The open cracks belong to the classes too. The Burning Side (2730s) is the Quick's war. The Twin Signature (2512) is the Quick's great betrayal. The Painter (2650s) is the Chase's.
+The open cracks belong to the classes too. The Burning Side (2730s) is the Quick's war. The Relay Sale (2512) is the Quick's great betrayal. The Painter (2650s) is the Chase's.
