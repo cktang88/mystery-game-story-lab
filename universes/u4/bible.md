@@ -258,3 +258,55 @@ Small odd things in the present that the player can trace back.
 - Every alien message is published to every world within the hour, by law. (Rhea Vashisht, 2174)
 - "Flare-born" for anyone from a generation that lost its records. (2231)
 - The Waking Month opens with a reading of the Sleepers' Rule, translated from the Night People. Most people think a human wrote it.
+
+## Threads that cross the ages
+
+Like Game of Thrones, the universe has lines that run through many eras and meet. Each one is a family, a copy or a record, so a player who meets it twice recognises it.
+
+**The forty.** Forty off-world citizens, drawn by lot in 2199, were copied and beamed to the Islanders. The originals lived ordinary lives and died. The copies lived two centuries inside Islander machines, run as matched sets of five, and several sets split when their copies stopped agreeing. They came home in 2841. Some went back to the Islanders by the next beam. One set, the sixteen-year-old Mirela Sandoval, is still running in 6400 as two people who were once one. Each meets the player in a different era and tells a different version of 2509.
+
+**The Late Fleet families.** Brandt-Okoro's crew settled at Alpha Centauri in 2466. Their descendants run its navy, keep their ancestors' 25th-century Sol slang as a badge, and still name their warships after the thirty ships that didn't fire. In the Library War, a Brandt-Okoro commands the colony fleet at the focal line.
+
+**The Far Watch copy.** It reached the Islanders around 1800 BCE and humanity in 2174 inside the Islander package. Humans ran it for twelve centuries as "the Night People", then learned it was the loser's copy. Alpha Centauri kept it running. In the Library War it advises the colonies and pursues a goal of its own: getting a copy of itself sent home, so its side of a 7,000-year-old quarrel is heard once more.
+
+**The modelled.** The Islanders' model of Earth holds millions of modelled people. A few hundred came to Sol in 2841. One of them, Ifeoma Adeyemi, a code reader from a modelled 2044 Rotterdam, appears in two stories: first inside the model, then at Sol, eight centuries after her own era and arguing for her right to exist.
+
+**The record itself.** Earth's 21st century exists in four versions: what Earth kept (patchy, after the flare), the First Reply's archive, the Islanders' running model, and the Night People's model built from two sources. Every story touches one of them. Where they disagree is where the mysteries live.
+
+## The wrong history books
+
+Each age has an official story. Each one is wrong in a specific way that helps someone.
+
+| Event | Official story | What happened | Who the lie helps |
+|---|---|---|---|
+| The Boom (2020s) | a plan for the future | a stampede for market share | the firms, who look wise |
+| Paper green (2034) | activists exposed the firms | a satellite start-up did | activist groups, who built their brand on it |
+| The Great Reading (2040s) | one event that brought truth | a decade of leaks that made people stop writing things down | the readers' profession |
+| The Ice War (2061) | a war of defence (Nordic) or of theft (Russian) | a toll war that America let happen | both sides' governments |
+| Upload rights (2093) | a civil rights struggle | a side effect of a blame law | uploads, who prefer a heroic origin |
+| The signal (2171) | India detected it | the Moon did and hid it; one engineer leaked it | Earth's pride |
+| The First Reply (2199) | humanity's chosen heroes spoke for all | the Moon's settlers sent forty random people without Earth's consent | the Compact, and later Sol |
+| The Lag War's end (2231) | Earth chose peace | the Sun's flare ended it | Earth |
+| The Late Fleet (2465) | heroism | fear, and eleven months of careful checking | Alpha Centauri's founding myth |
+| The Lag Accords (2459) | wise law from a patient parent | panic after a bond crash | Sol |
+| The Dawn Rule (3412) | a human idea | borrowed from the Night People's labour law | Sol's pride |
+| The Night People (to 3390) | a friendly, cooperative people | a defeated faction's copy | whoever ran the Far Watch's advice |
+| The Night answer (4791) | an invitation to "join" them | a trade: their library for human minds | the Goers |
+
+## Rumours left by the dice
+
+Each dice roll left losing options behind. In the world they live on as things some people wrongly believe.
+
+- **Simulated citizens.** People still say 2030s governments set policy using simulated populations instead of real polls. A small version of this did happen.
+- **The hidden find.** Through the 2040s, people believed life or a signal had been found and hidden. Neither had.
+- **The other wars.** In alternate-history fiction at Sol, the big 21st-century war is over Taiwan, or over water between India and Pakistan, or in orbit. Each has a fan following.
+- **The Moon's long secret.** Many believe the Lunar Compact held the signal for decades before Vashisht leaked it. It held it for three years.
+- **The chosen forty.** Most people at Sol believe the First Reply's envoys were leaders or the best minds of their age. They were a dock loader, two teachers, a teenager and thirty-six others drawn by lot.
+- **The fleet that fired.** A popular belief at Sol says the Late Fleet did attack Alpha Centauri and the colony hid the damage. Alpha Centauri's own records say otherwise, matched in a thousand dull places.
+- **The Islanders sided with one Watch.** Human sects argue the Islanders secretly backed the Far Watch. The Islanders backed neither and kept both.
+- **Antimatter ships.** Many think the Holes age began with antimatter. It began with black holes; antimatter stayed too dear.
+- **The Night People's demand.** A Stayer belief holds that the Night People demanded the Far Watch copy be handed over. Their answer never mentions it.
+
+## How the player learns all this
+
+The two rules come in the first hour of any story, through action, not text: a sealed record that shows it was opened, a message that arrives years late. The rest comes the way history comes to anyone: through objects, places, arguments and sources that disagree. A codex of in-world histories (Okafor-Lind, Ivalo, Haldane-Mbeki, Lindqvist-Arun, the Far Watch, the Islander keepers) is optional. Each source is biased, and the player can match them against each other the way the Islanders do. Where two sources match, the player can trust it. Where they don't, there is a story.
