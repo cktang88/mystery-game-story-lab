@@ -56,6 +56,7 @@ Every big institution has a humbler origin than the schoolbooks give it.
 - The Ninth's neutrality was won by Free Lakes columns fighting in galaxies most humans can't see.
 - The stillness, the wait every traveller endures after a crossing, comes from a Tide pandemic 42 million years ago.
 - The living-signer rule, which the Lanterns presented as theirs in 2193 and which makes the Quick possible, belongs to the Answerers. Every elder people learned it from them.
+- Navies learned it again in 2336, the hard way. Landfall bought a leaked build of the Authority's combat minds, ran each ten thousand times, and beat them all. Since the Rehearsal, anything sent into enemy reach must run once, which is why the Quick are at the front of every war.
 
 ### Bedrock (what changes how the player sees their own world)
 
@@ -152,7 +153,7 @@ Not one people but an institution: the copies and descendants of many peoples, s
 
 They don't rule and don't trade for profit. They exchange records for records and copies for copies. Their lookouts have recorded every open-sky past they can reach, Earth's included, for millions of years. Their rule is to record, not to meddle. They know the doors are closing and want something to remain of everyone. Their manner is patient and plain, and they never lie, which humans find harder to deal with than lies.
 
-One part of the Archive still walks. **The Answerers** are single minds that have run unbroken for tens to hundreds of millions of years, moved only as light into bodies made for each place. They come wherever a door closes on someone: a snapped port, a broken route, a stack going dark. Humans named them at the Rim Burst in 2346, when one walked into the wreck before any call for help had left the Solar System. Humans think they're the Archive's collectors. They built it.
+One part of the Archive still walks. **The Answerers** are single minds that have run unbroken for tens to hundreds of millions of years, moved only as light into bodies made for each place. They come wherever a door closes on someone: a snapped port, a broken route, a stack going dark. Humans named them at the Rim Burst in 2346, when one walked into the wreck before any radio call for help had left the Solar System. The post at the Ninth had rung the Wall's alarm, which has gone to the Answerers since the Burn. Humans think they're the Archive's collectors. They built it.
 
 Their own open question is the one at the top of the ladder: what lies in the bulk, and where the things that fall into black holes go. Even they don't know.
 
@@ -224,7 +225,7 @@ Humans still travel in time, three ways.
 | The Old Weight | the Tide core's heir | its posts back; its deserters returned | one key, a fleet, Wall law |
 | Tide refugees | the Tide war (2960 onward) | to stay | Europa and Enceladus, six billion copies on Sol's computers |
 | The Long Archive | four billion years of crossers | copies and records, before the closing | the Galactic Centre's harbours |
-| The Answerers | the Archive's walking part, older than the Tides | to answer every door that closes on someone, and take no side | about 900 in the Milky Way's stack; every road, every crease |
+| The Answerers | the Archive's walking part, older than the Tides | to answer every door that closes on someone, and take no side | about 900 in the Milky Way's stack; routes through creases only they know; every Wall post's alarm |
 
 ## An ordinary Tuesday in each age
 
@@ -236,8 +237,8 @@ Humans still travel in time, three ways.
 - **2360, the rim.** Rhea Marathe, once the rim's records officer, now a burst-title clerk, spends the day telling families their land claims can't be proved. A man offers her a bribe. She has nothing to sell him.
 - **2470, Second Harbour.** A Free Lakes trader weighs a human permit in her hand from habit, and finds it light.
 - **2616, Lagos.** Grain from another galaxy arrives in sacks marked in Landfall English. A market seller complains about the price, the sacks and Landfall, in that order.
-- **2738, Rimside.** A Quick wakes in a processor, jumps to Side Two to unjam a door, lands an enemy's clashing door before lunch, signs a grain truce in person at Landfall, and is home in time to phone her original's grandson about his exams.
 - **2735, a junction in a galaxy with no Earth name.** A human gunner on a door-ship waits eleven hours for a door that might not open, and plays cards with a Tide navigator who keeps winning because she can feel the deck's weight.
+- **2738, Rimside.** A Quick wakes in a processor, jumps to Side Two to unjam a door, lands an enemy's clashing door before lunch, signs a grain truce in person at Landfall, and is home in time to phone her original's grandson about his exams.
 - **2900, Shenzhen.** A sending clinic opens at nine. A woman sends a copy of herself to the Galactic Centre and then goes to work, still herself, a little lighter in the wallet.
 - **3090, under Europa's ice.** A Tide child learns human slang from a miner's kid and teaches him that "heavy" means true.
 - **Any day, the Lantern world.** A rooted elder turns her leaves a degree toward a dimming sun.
@@ -266,7 +267,7 @@ Humanity, here, is something you do. Lanterns, Tides, copies and forecast people
 | Doors | wormholes, or "thinned space" (both wrong) | pushing the sheet across the last part of the gap | at the Ninth's rim, about 10^17 J stored in the sheet per metre of width, mostly returned on closing; crossers pay or gain the height difference | only where it's heavy; destination fixed; snaps if the winding gear fails |
 | Pinholes | faster-than-light radio | a door a micron wide that passes light | a million times less than a door | only between linked places |
 | The stillness | a Tide insult, later a human custom | quarantine law from a 42-million-year-old pandemic | days lost per crossing | bribes, forged papers |
-| Watch posts | alien lighthouses | Tide Wall machines that log every door and hold the sheet flat toward the burning side | maintenance, the Wall tax | the damper drifts if untended; the log answers to whoever broke its seals last, the lock only to its own key |
+| Watch posts | alien lighthouses | Tide Wall machines that log every door, hold the sheet flat toward the burning side, and ring an alarm to the Answerers when a door snaps | maintenance, the Wall tax | the damper drifts if untended; the log answers to whoever broke its seals last, the lock only to its own key |
 | Light archaeology | time viewing | crossing to a lookout far along the sheet and looking back | lookout rights, big telescopes | distance sets the year; coarse detail; you only watch |
 | The forecasts | prophecy, or a cruel game | ensembles of Earth modelled forward from old light | a modest share of Lantern computing | guesses; never switched off |
 | Quantum seals and keys | unbreakable locks | no-cloning and measurement disturbance | keys must be carried by hand and refreshed | can't be backed up; show *that*, not *who* |
@@ -275,7 +276,7 @@ Humanity, here, is something you do. Lanterns, Tides, copies and forecast people
 | Cargo doors | Tide trucks | wide doors held open at ports for freight | Tide credit | dependence on Tide credit |
 | Uploads and copies | digital immortality | running a scanned brain as software | a kilowatt a mind by 2500 | copies diverge once run |
 | Capture and jumps (the Quick) | teleporting people | a scan streamed into a cold quantum processor, never stored; quantum teleportation through pinholes | a processor costs a small warship; one capture in three fails; pairs per jump | linked places only; no backup |
-| Nets (the Sun-Chasers) | time viewing | thousands of mirrors spread across a dead star's focus, catching old light | a net costs a house | open sky only; never faces; needs an anchor on the line |
+| Nets (the Sun-Chasers) | time viewing | thousands of mirrors spread across a dead star's focus, catching old light | a net costs a house | open sky only; never faces; needs an anchor on the line and a crease to reach it first |
 | The Archive's keeping | eternal life | copies sent to the Galactic Centre, kept past the closing | consent, a clinic fee | it's a copy; you stay here |
 | The three-key seal | a peace treaty you can hold | three uncopyable keys, held by three peoples | carriers chosen by lot | any one side can block everything |
 
@@ -312,7 +313,7 @@ What's new at the root: one real 1999 physics idea, followed into money, law, wa
 
 **The Nearest Earth.** Seeded around 1980 CE from light of 100 CE. Fed the human record in 2193 to 2195. Corrected in 2198, then run day for day. Its first emigrant reaches Sol in 2231. Its people meet the real humans they were guessed from.
 
-**The Marathe line.** Leela Marathe's great-granddaughter is Kuafu's science officer, who logs the objection in 2191. Her captured self is the envoy into the Nearest Earth in 2198, the first Quick, who ends in the Rim Burst in 2346. Her descendant Rhea is the rim's records officer who refuses to sign the 2340 troop-door order, and the burst-title clerk of 2360. Each one is the person in the room who said "check it first".
+**The Marathe line.** Leela Marathe's great-granddaughter is Kuafu's science officer, who logs the objection in 2191. Her captured self is the envoy into the Nearest Earth in 2198, the first Quick, who ends in the Rim Burst in 2346. Her descendant Rhea is the rim's records officer who refuses to sign the 2340 troop-door order, and the burst-title clerk of 2360. The deputy who signed in her place is the man Ama Owusu hunts down in 2461. Each one is the person in the room who said "check it first".
 
 **The Brekke farm.** Signe Brekke farms at Landfall from the 2240s. Her daughter Asha flies to Alpha Centauri the slow way. The farm's sealed title dies in the Burst. Five generations on, her descendant Ama Owusu, a Sun-Chaser, catches the light to prove it.
 
@@ -335,6 +336,7 @@ What's new at the root: one real 1999 physics idea, followed into money, law, wa
 | The Burning Side (2761) | won by humans | won mostly by Free Lakes columns | Sol |
 | The Archive's offer (2810) | an invitation to live forever | a request for copies | the Senders' clinics |
 | The living-signer rule (2193) | Lantern law | the Answerers' rule, far older than the Lanterns | the Lanterns |
+| Long Quiet at Low Ice (2963) | an Answerer took a side (Old Weight); a rescue that broke no rule (Sol) | the blockading fleet's own captain asked | each side, until 2964 |
 | Tide refugees (3000s) | Sol's hospitality | Europa's ocean was empty, and the Tides pay rent | Sol |
 
 ## Rumours left by the dice
