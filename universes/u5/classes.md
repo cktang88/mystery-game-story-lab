@@ -65,7 +65,7 @@ The body changes. The disc and the mark never do. Every shell built for a Quick,
 3. **Wear bodies.** At the far end she drives a shell from the station's processor, by radio within a few thousand kilometres. Kill the shell and she drops back into the processor, unhurt, and takes another. From the 2620s a processor small enough to fit in a war shell's chest let some Quick carry themselves: free to go beyond a station's reach, and dead if the shell dies.
 4. **Think fast.** A processor can run a mind at up to ten times real speed for a few minutes before its cooling fails. To a Quick in a fight, the world slows. The price is subjective time: Quick who run fast often are older inside than their calendar age.
 5. **Act with full trust.** Under the living-signer rule, a Quick may hold a door key, order a door opened, landed or snapped at a guarded junction, and bind a truce, anywhere linked, within hours. No machine may. No body can get there in time. A machine mind can arrive as fast, but since the Rehearsal nobody sends one where an enemy can study it.
-6. **Land a door.** A Quick in a winding hall can take a door's gear and let its stored energy back into the reactors slowly, the way a lock is drained. A snap would release it all at once. Landing someone else's door under fire is the signature move, and the thing navies fear most.
+6. **Land a door.** A Quick in a winding hall can take a door's gear and let its stored energy back into the reactors slowly, the way a lock is drained. A snap would release it all at once. Landing someone else's door under fire is the signature move, and the thing navies fear most. Living crews wind and land healthy doors every day. A failing door is different: its gear shakes faster than human hands can follow (the pinch wobble that snapped China's robot rig Jingwei in 2176), and the ring kills whoever stands on it. Landing one takes a mind running at ten times speed, in a body it can afford to lose. Since the Rehearsal no machine may hold door gear in enemy reach. That leaves the Quick.
 
 **Cost and limit.** Only linked places: a Quick can go nowhere without a processor and stocked pairs at the far end. No uncharted folds, no lookouts in the dark between, no Alpha Centauri except as light at light speed. A jump fails about once in fifty thousand and leaves nothing. No backups. Destroy the processor, and the person ends. And the slowest trip a Quick ever makes is home to Earth: 2.8 days, by light, from the Ninth.
 
@@ -148,7 +148,7 @@ Jump, and manage the pair stock like fuel. Wake in a strange body and learn it f
 
 ### One famous member
 
-In 2963 Nilufar Haugen was the only Quick in a snapped Tide port, in one shell, in a dark tank with four hundred Tide children and thirty hours of air before anyone could come. Her processor could have run her at a tenth of real speed, so the wait would feel like three hours. She ran at one to one and sang to them in bad Tide for thirty hours, because they couldn't skip the time and she wouldn't. When the Answerer came through the last door, the children were asleep, and she was still singing.
+In 2963 Nilufar Haugen was the only Quick in a snapped Tide port, in one shell, in a dark tank with four hundred Tide children and thirty hours of air. She fought off the boarders who came for the port's keys. She kept the scrubbers turning with parts stripped from her own shell. She worked out that only the blockading fleet could free the port, and keyed one note through the port's post to its officers: leave your hub open, and ask. Between fights she sang to the children in bad Tide, at real speed, though her processor could have made the wait feel like three hours. They couldn't skip the time, so she wouldn't. When Long Quiet came through the last door, the children were asleep, and she was still singing.
 
 ### An ordinary Tuesday (C15)
 
@@ -172,7 +172,7 @@ You lie down in a white room at Rimside, the ring of the Ninth turning outside t
 
 You wake in a body that isn't yours: long, white, light. Through the wall you hear a woman laughing with relief. It's your voice. That's her, the original, going home. A form appears: serve or retire. You tap serve before you can think about it.
 
-Twenty minutes into the game, an alarm. At Second Harbour's neutron-star port, 1.6 billion light years away, a cargo door's winding gear has failed half-wound. In eleven minutes it will snap and take the dock with it. You are the only once-run mind within reach who can hold its key. You jump: three relays, a pair-stock meter draining, light through holes a micron wide.
+Twenty minutes into the game, an alarm. At Second Harbour's neutron-star port, 1.6 billion light years away, a cargo door's winding gear has failed half-wound. In eleven minutes it will snap and take the dock with it. The dock crew can wind a door, but nobody in a body can land a failing one: its shake outruns human hands, and the ring will kill whoever is on it. You can run at ten times speed, and you can lose a body. You jump: three relays, a pair-stock meter draining, light through holes a micron wide.
 
 You wake in a vacuum shell on a dock you've never seen, under a sky full of strange stars. You slow time to ten times. The world crawls. You read the gear's wobble by the shiver in the dock plates, climb the door ring hand over hand while the neutron star's tides drag at your legs, and choose: snap it now and kill the dock crew, or land it by hand with ninety seconds to spare. You land it. A cable whips loose and tears the shell's arm off. You drop.
 
@@ -202,7 +202,7 @@ Colours: slate grey and silver, with a red stripe down the case. The signature o
 
 1. **Find the line.** Everything done under an open sky sends light outward forever. A heavy star bends light passing it and focuses it on a line on its far side: a real effect, gravitational lensing. For the Sun, the focus starts 550 times Earth's distance out, where humans built the Long Ear. For a white dwarf it starts about a tenth of Earth's distance from the Sun, and for a neutron star or a black hole, a few kilometres from it. So the anchors where doors are found are also the best lenses in the universe, with their focus right next door. A Chaser picks an anchor that lies on the line from a crime scene, farther away than the light has yet travelled, and gets to its far side first. If the crime was nine light days from the anchor, she sees it nine days late. If it was 110 light years away, she sees it 110 years late. Getting there first means crossings, and crossings never shorten a trip inside one galaxy except through creases. Creases crowd where mass crowds, in galaxy centres and dense bulges such as Second Harbour's, where dead stars sit light days to light years apart and a few crossings from each other. That's where the Near Chase lives.
 2. **Throw the net.** A star lens makes an image the size of a city, smeared across its focus. One mirror catches one point of it. To catch a sudden event, a flash or a ship leaving dock, you need thousands of mirrors spread across the image at the moment the light passes. That's the net. Laying it in the right place before the light arrives is the whole art.
-3. **Sharpen it.** Telescopes on two sides of a door can be joined into one instrument (quantum rule 6), so a Chaser with a partner across a pinhole gets an image as sharp as a telescope the width of the gap between them. It still shows ships, crowds and lights going on, never faces.
+3. **Sharpen it.** Two nets at two dead stars on the same fold, the same distance from the scene, catch the same light in the same hour. Pinhole routes carry both catches to one place, and they join into one sharper instrument (quantum rule 6; real: quantum-repeater telescopes). So the best catches are races for two: two Chasers, two stars, two crease routes, one hour. The lens smear still hides faces; the joined image shows ships, crowds and lights going on.
 4. **Hear the rings.** Every door that opens or shuts rings the sheet. Chasers carry a bead gauge, a descendant of Leela Marathe's floating glass beads, that hears a ring within a few thousand kilometres and its shape. Each door rings differently. A Chaser who has heard a smuggler's door once knows it again.
 5. **Hunt.** Then the ordinary part, done extraordinarily well: board the ship, follow the route, find the person, bring her in. Chasers fly their own fast cutters and fight in their own bodies. The cutters are sealed one-person craft that breathe nothing from outside, so the Tide quarantine law lets them skip the stillness, a privilege other travellers resent.
 
@@ -212,11 +212,11 @@ Colours: slate grey and silver, with a red stripe down the case. The signature o
 
 **What a 2026 human would see.** In 2456, a woman in a grey coat floats beside a dead star 110 light years from Earth and throws a handful of glitter into the dark. Two hours later she can tell a courtroom in another galaxy which of two doors opened first in a battle 110 years ago.
 
-**What happened.** This is *Burst Title*, in `stories.md`. Ama Owusu laid her net beside the Free Lakes' ancient lookout array as the light of the Rim Burst passed in 2456, and joined both into one instrument. The Free Lakes array alone showed the flash. Ama's net, paired across a pinhole with her partner's at Second Harbour, showed the drive flares, the Authority's troop door winding during the peace talks, and a boat fleeing the winding hall ninety seconds before the snap. Then she hunted the boat's pilot, listed dead for 110 years, to Landfall's ice belt, and boarded him alone.
+**What happened.** This is *Burst Title*, in `stories.md`. Ama Owusu laid her net beside the Free Lakes' ancient lookout array as the light of the Rim Burst passed in 2456, and joined both into one instrument. The Free Lakes array alone showed the flash. Ama's net, joined by pinhole routes with her partner's at a white dwarf three light years away and just as far from the rim, showed the drive flares, the Authority's troop door winding during the peace talks, and a boat fleeing the winding hall ninety seconds before the snap. Then she hunted the boat's pilot, listed dead for 110 years, to Landfall's ice belt, and boarded him alone.
 
 ### Why a person
 
-Chasers work where nothing can check on them. Their anchors have no station, no relay and no processor: dead stars in the dark, crossings nobody has charted, months with no message home and no help coming. A machine sent there would run unwatched, so nobody could tell what it did, and its maker could re-run it until it reported what he wanted. Out there every choice is the Chaser's alone, including where to lay the net, when to give up on a line, and when to shoot, and under the living-signer rule a lethal choice needs a mind that runs once. The courts follow from that. Light shows only coarse shapes, and models that fill the gaps can be re-run until they show what someone paid for, so courts hear light only with a living Chaser's sealed record of it arriving, mirror by mirror, at the hour it came. That doesn't stop a Chaser lying, as the Painter showed. The light can still be caught again, farther down the line.
+Start with geometry. A star lens focuses light from one direction only, onto one line on its far side. Every crime scene has its own line behind every dead star, so nobody can pre-place nets for every direction around millions of stars, and a net costs a house. The skill is guessing which star, which line and which crease route before the light passes, and then going. Then trust. Chasers work where nothing can check on them. Their anchors have no station, no relay and no processor: dead stars in the dark, crossings nobody has charted, months with no message home and no help coming. A machine sent there would run unwatched, so nobody could tell what it did, and its maker could re-run it until it reported what he wanted. Out there every choice is the Chaser's alone, including where to lay the net, when to give up on a line, and when to shoot, and under the living-signer rule a lethal choice needs a mind that runs once. The courts follow from that. Light shows only coarse shapes, and models that fill the gaps can be re-run until they show what someone paid for, so courts hear light only with a living Chaser's sealed record of it arriving, mirror by mirror, at the hour it came. That doesn't stop a Chaser lying, as the Painter showed. The light can still be caught again, farther down the line.
 
 ### Origin
 
@@ -294,7 +294,7 @@ Halima Bjørnstad spent thirty years chasing the light of the 2742 fight at Kett
 
 ### The first hour of playing one (C17)
 
-You're at the Chase house at Rimside, on your first posting, scrubbing a mirror by hand, when the call comes: a cargo door snapped at Second Harbour six hours ago and the Authority says the crew did it. The only anchor on the line you can reach is a neutron star fifteen light hours from the port. You have nine hours before the light passes it.
+You're at the Chase house at Rimside, on your first posting, scrubbing a mirror by hand, when the call comes: a cargo door snapped at Second Harbour six hours ago and the Authority says the crew did it. Nobody had a net waiting: every scene has its own line behind every dead star. You find the one that counts, a neutron star fifteen light hours from the port that sits exactly behind it. You have nine hours before the light passes.
 
 You plan the route on a star map: the Ninth, Side Two, two creases through the bulge. You cross in your new sealed cutter, skipping every stillness hall on the way, the Chase's oldest privilege. At the neutron star you throw the net, and flying a hundred thousand mirrors into shape against a clock is the first real game: a swarm you steer like a flock of birds.
 
@@ -308,7 +308,7 @@ Then the hunt. You know the boat's hull from the light. Back in the bulge you fi
 
 ### Name, pitch, numbers
 
-**The Answerers.** *Single minds hundreds of millions of years old, who cross the folds as light into bodies made for each place, and come wherever a door closes on someone: a snapped port, a broken route, a whole neighbourhood of folds going dark.*
+**The Answerers.** *Single minds hundreds of millions of years old, who cross the folds as light into bodies made for each place and carry their minds inside them, and come wherever a door closes on someone: a snapped port, a broken route, a whole neighbourhood of folds going dark.*
 
 Humans named them at the Rim Burst, 2346, because one answered before anyone had called. Their own name translates as "those who did not split".
 
@@ -322,22 +322,22 @@ The rings are **the count**: one line for every ten million years the mind insid
 
 ### What they can do, and how
 
-1. **Run once, for ages.** Each Answerer is a single quantum mind, never saved, moved only by teleportation, like a Quick. The oldest have run without a break for six hundred million years.
+1. **Run once, for ages.** Each Answerer is a single quantum mind, never saved, moved only by teleportation, like a Carried Quick: it jumps into a body printed at the far end and lives in that body's own processor, behind the count. The oldest have run without a break for six hundred million years.
 2. **Hear every closing.** Rings crawl along the sheet at light speed, so nobody hears a far snap in time. The Chain does it for them. Every Chain post rings the alarm through its pinholes when a door snaps in its reach, and since the Burn that alarm goes to the Answerers too (`history.md`, A5). There are millions of posts. So Answerers hear most snaps at junctions within minutes, and almost nothing far from a post.
 3. **Answer before the call.** A distress call goes out by radio, at light speed. The post's alarm goes by pinhole, and an Answerer comes by doors, at once. So she is often standing beside you while your call is still crawling toward the nearest star (`physics.md`, Part 5, third order, point 5).
 4. **Know every road.** They have watched the folds for longer than Earth has had oceans. They know creases young peoples have never found, so they have routes nobody else has, and they know every burning side and whose folds are parting.
 5. **Open in the swing.** A snap leaves the sheet around it swinging for a day or so, like a struck bell (`physics.md`, Part 3). At the top of each swing the sheet sits nearer the next fold, so a small door opened in time with it costs a sliver of the usual store. Only a mind that has listened for millions of years catches the swing. That's how an Answerer opens a way out beside a wreck, and why it must come within the day.
-6. **Land a fleet.** A fleet links its doors into one winding net, so a column can wind and hold together. An Answerer reads the net and lands it from its hub, so every door drains back into the fleet's own reactors at once, gently enough not to snap. The surge burns the reactors and winding rigs out. A Quick lands one door by hand from its own gear. An Answerer lands a fleet's.
+6. **Land a fleet.** A fleet links its doors into one winding net, so a column can wind and hold together. An Answerer reads the net and lands it from its hub, so every door drains back into the fleet's own reactors at once, gently enough not to snap. The surge burns the reactors and winding rigs out. A Quick lands one door by hand from its own gear. An Answerer lands a fleet's, but only if someone in that fleet asks: it touches no door but the asker's. Each landing rings a little; thirty-one at once ring the pinch like a snap without the deaths, and in that swing an Answerer can open a way out wide enough for a column.
 
-**Cost and limit.** They can go only where routes go: no Answerer has ever reached Alpha Centauri. They hear only what a post hears; a snap far from the Chain goes unanswered unless someone calls by pinhole. Their bodies can be destroyed; their minds sit in processors at Archive harbours, and if one of those dies, a mind that has run since before Earth had animals ends. Above all, their code binds them: they take no side.
+**Cost and limit.** They can go only where routes go: no Answerer has ever reached Alpha Centauri. They hear only what a post hears; a snap far from the Chain goes unanswered unless someone calls by pinhole. Each carries its mind in its body. Kill the body and a mind that has run since before Earth had animals ends, so every answer stakes an unbroken life, sometimes six hundred million years long, on one walk into a wreck. Above all, their code binds them: they take no side.
 
 ### Best feat
 
 **What a 2026 human would see.** In 2963, every hole in the sky around a besieged port closes at once, quietly, and a fleet of a hundred ships finds itself alone in a galaxy with no way home.
 
-**What happened.** In the Tide war, an Old Weight fleet held the last doors out of Low Ice, a snapped Far Column port, and refused to let its people leave. Two hundred thousand Tides were cut off. Under the Answerers' code, that was a door closed on someone. An Answerer humans call Long Quiet came through a crease nobody else knew, found the fleet's thirty-one doors linked in one net with the hub open, and landed them all without one snap. Their stores burned out every reactor and winding rig in the fleet. Nobody died, but the fleet waited thirty years for new gear to come the slow way. Long Quiet led the Tides out through the crease to the Ninth, and Sol took them in. Many of the Tides under Europa's ice came that way.
+**What happened.** In the Tide war, an Old Weight fleet held the last doors out of Low Ice, a snapped Far Column port, and refused to let its people leave. Two hundred thousand Tides were cut off. Under the Answerers' code, that was a door closed on someone. The port asked, and an Answerer humans call Long Quiet came by a crease nobody else knew. But the doors out were the fleet's, and it touches no door but the asker's. A day later a second ask came, from inside the fleet. Long Quiet found the fleet's thirty-one doors linked in one net with the hub open, and landed them all without one snap. Their stores burned out every reactor and winding rig in the fleet. Nobody died, but the fleet waited thirty years for new gear to come the slow way. Long Quiet led the Tides out through the crease to the Ninth, and Sol took them in. Many of the Tides under Europa's ice came that way.
 
-Did it take a side? The Old Weight calls it an act of war, and in 2963 the Answerers' Silent opened a case against Long Quiet, citing Wide Hand. Long Quiet says only that it took those who asked. Who asked, and why that answers the charge, is the mystery of *The Quiet Margin*.
+Did it take a side? The Old Weight calls it an act of war: the only ask it admits to is the port's, keyed by a human Quick. In 2963 the Answerers' Silent opened a case against Long Quiet, citing Wide Hand. Long Quiet says only that it took those who asked. Who asked from the fleet, and how a human in a dark tank got them to, is the mystery of *The Quiet Margin*.
 
 ### Why a person (why a once-run mind)
 
@@ -364,7 +364,9 @@ They can never be copied into the Archive they built. They have watched every pe
 
 ### The code, and who broke it
 
-The oath, as humans translate it: *"Where a door closes on someone, answer. Take no side. Take only those who ask. Leave no copy of yourself."*
+The oath, as humans translate it: *"Where a door closes on someone, answer. Take no side. Take only those who ask. Touch no door but the asker's. Leave no copy of yourself."*
+
+The fourth line is the one young peoples learn first, usually the hard way: an Answerer will carry a port's crews out under a blockade and leave the blockade's doors alone, because landing a fleet that never asked is taking a side.
 
 **Wide Hand.** About ninety million years ago an Answerer pulled a whole people out of folds that were parting, against their will, sure they'd thank him later. Many didn't. Their copies have argued with the Archive ever since. Humans who fear the Archive ("it wants our minds the way others want gold") are repeating Wide Hand's victims, whether they know it or not. Wide Hand walked into the last door out of folds that were parting, and the door closed behind him.
 
@@ -380,7 +382,7 @@ Humans meet the Archive as a polite library at the galaxy's centre that asks for
 
 ### The counter
 
-Their code: anyone who doesn't ask can't be taken, and anyone who isn't cut off can't be helped. A burning side they won't open. A route that doesn't exist. A Quick who is already there. And a processor that can be found.
+Their code: anyone who doesn't ask can't be taken, and anyone who isn't cut off can't be helped. A burning side they won't open. A route that doesn't exist. A Quick who is already there. And a body that can be killed, with the mind inside it.
 
 ### Why rivals don't copy, buy or ban them
 
@@ -444,7 +446,7 @@ C1 to C18 from `process/ICONS.md`. P is a pass. F is a fail, and every fail has 
 | C5 Price | P: no body, no backup, a stranger with her name | P: can't unsee, can't protect her own | P: never copied; knows who'll go dark | |
 | C6 Code and traitor | P: the Twin Signature | P: the Painter | P: Wide Hand | |
 | C7 Why doesn't everyone | P: sealed minds refused; owned Quick float; bans lost | P: Lanterns record, Free Lakes sell, Roof bans backfired | P: nobody else is old enough | |
-| C8 Counter | P: snap the pinhole, find the processor, cut pairs | P: roofs, no anchor, a clash in the net | P: their code; no route; a findable processor | |
+| C8 Counter | P: snap the pinhole, find the processor, cut pairs | P: roofs, no anchor, a clash in the net | P: their code; no route; a body that can be killed | |
 | C9 Clarke check | P: a box wakes up in another galaxy and a hole in the sky closes | P: glitter thrown at a dead star shows a battle 110 years old | P: every door round a port closes at once | |
 | C10 Play | P: jump, wear bodies, slow time, land doors | P: route against a clock, fly a net, read rings, board | **F** at first: "rescue" alone reads as a support role | Answerers: give them chapters with a choice at the centre: which closing to answer, which road, and refusing both sides under fire. In human stories they are the ally you can't command |
 | C11 Poster | P: one Quick, five shells | P: the net in flight | P: the count | |
@@ -464,9 +466,9 @@ C1 to C18 from `process/ICONS.md`. P is a pass. F is a fail, and every fail has 
 
 `stories.md` puts a class at the centre of four of its five pitches, and two of them are about the class's own work.
 
-- **The Quiet Margin (2963)** stars a Quick, Nilufar Haugen, from first hour to last: she jumps into a besieged Tide port, lands a door by hand, holds four hundred children through thirty dark hours, then hunts the truth about Long Quiet in Tide shells. Long Quiet is the other lead.
+- **The Quiet Margin (2963)** stars a Quick, Nilufar Haugen, from first hour to last: she jumps into a besieged Tide port, lands a door by hand, sends the port's ask, holds four hundred children through thirty dark hours against boarders and failing air, and sets up the fleet's ask that frees them. Then she has to prove that ask was real, in Tide shells, with Sol's neutrality and her own name riding on it. Long Quiet is the other lead, and the miracle is one she arranged.
 - **Burst Title (2456 to 2461)** stars a Sun-Chaser, Ama Owusu: the greatest net in the Chase's history, then a hunt for the man the light shows running. First Answer is in it too.
-- **The Nearest Earth (2198)** co-stars the first Quick, Anika Marathe's captured mind: the one thing in the forecast its model can't contain, and the first person there who comes back after being shot.
+- **The Nearest Earth (2198)** co-stars the first Quick, Anika Marathe's captured mind: the one thing in the forecast its model can't contain, the first person there who comes back after being shot, and the witness whose signature makes a forecast's testimony count.
 - **The Slow Colony (2306)** co-stars a Quick, Wanjiru Holm, who saves the fleet's sail through three shells and then turns on the government that lied through her.
 - **Side Four** is the Quick's prologue: Anika's logged objection is why the powers trust her in 2198.
 

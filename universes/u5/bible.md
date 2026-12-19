@@ -65,7 +65,7 @@ Every big institution has a humbler origin than the schoolbooks give it.
 3. **The neighbours are in our photos.** The galaxy across Side One sits in a 2030s survey photo of Earth's sky as a faint smudge, 920 million light years away along the sheet. Across the gap it is ten microns from the Sun's neighbourhood. Through a telescope you see it as it was before anyone there existed.
 4. **The sky was never silent.** It's a busy road, one step to the side. The Solar System is a quiet margin because it has no heavy star of its own.
 5. **Our galaxy grew in someone else's gravity.** Matter on other folds pulled the gas together that became the Milky Way. No neighbours, no Sun, no Earth.
-6. **Ten thousand Earths.** An alien people has been running models of Earth's future since 1100 BCE, from old light, and never switches a model off. In 2193, ten thousand Earths were running. Then the Forecasters quietly fed them everything humans had sent. In the closest, people were already living in 2260.
+6. **Ten thousand Earths.** An alien people has been running models of Earth's future since 1100 BCE, from old light, and never switches a model off. In 2193, ten thousand Earths were running. Then the Forecasters quietly fed them everything humans had sent. By 2196, when the Lanterns told humans, the closest was already living in 2260.
 7. **The past is still out there.** Everything done under an open sky is still travelling outward as light. Old peoples own lookouts at every distance. The Long Archive has watched Earth's open-sky past for millions of years and never called. It knows our history better than we do.
 8. **The doors are closing.** The sheet is smoothing out, in patches. Whole neighbourhoods have gone dark within recorded history, and the folds around the Milky Way are due to part in a few million years. The oldest minds in the universe spend their time saving copies of everyone before it does.
 
@@ -109,7 +109,7 @@ Wars here do reach across galaxies. The War of the Burning Side was fought at ju
 
 ### The Islanders (the surface)
 
-Carried over from Universe 4. Short, broad, six-limbed swimmers on a heavy ocean world 310 light years away, trapped by their gravity, who became senders of laser packages because they couldn't fly. Their word for "true" means "matched". Their sun circles an old, cold neutron star on a nearby fold. They saw the wobble, blamed a dim companion they never found, and never learned to cross.
+Carried over from Universe 4. Short, broad, six-limbed swimmers on a heavy ocean world 310 light years away, trapped by their gravity, who became senders of laser packages because they couldn't fly. Their word for "true" means "matched". Their sun circles an old, cold neutron star on the next fold. Its weight still bends our fold's light across the gap, the way dark matter bends light in real photos of the Bullet Cluster, so humans can use it as a star lens. They saw the wobble, blamed a dim companion they never found, and never learned to cross.
 
 Their 2171 laser package was, until contact in 2193, the biggest news in human history. Humans met them in person in 2225, by a Lantern route, which the Islanders found harder to accept than humans did. They are the other naive people in the neighbourhood. For players, meeting them is a mirror: they believe exactly what 2026 humans believed.
 
@@ -153,7 +153,7 @@ Not one people but an institution: the copies and descendants of many peoples, s
 
 They don't rule and don't trade for profit. They exchange records for records and copies for copies. Their lookouts have recorded every open-sky past they can reach, Earth's included, for millions of years. Their rule is to record, not to meddle. They know the doors are closing and want something to remain of everyone. Their manner is patient and plain, and they never lie, which humans find harder to deal with than lies.
 
-One part of the Archive still walks. **The Answerers** are single minds that have run unbroken for tens to hundreds of millions of years, moved only as light into bodies made for each place. They come wherever a door closes on someone: a snapped port, a broken route, a whole neighbourhood of folds going dark. Humans named them at the Rim Burst in 2346, when one walked into the wreck before any radio call for help had left the Solar System. The post at the Ninth had rung the Chain's alarm, which has gone to the Answerers since the Burn. Humans think they're the Archive's collectors. They built it.
+One part of the Archive still walks. **The Answerers** are single minds that have run unbroken for tens to hundreds of millions of years, moved only as light into bodies made for each place, and carried in those bodies: if the body dies, so does the mind. They come wherever a door closes on someone: a snapped port, a broken route, a whole neighbourhood of folds going dark. Humans named them at the Rim Burst in 2346, when one walked into the wreck days before any radio call for help could reach Earth. The post at the Ninth had rung the Chain's alarm, which has gone to the Answerers since the Burn. Humans think they're the Archive's collectors. They built it.
 
 Their own open question is the one at the top of the ladder: what lies in the bulk, and where the things that fall into black holes go. Even they don't know.
 
@@ -186,7 +186,7 @@ Real effects, used as rules. None sends anything faster than light by itself. Do
 3. **Reading a sealed record leaves a mark.** It shows *that* someone looked, never who. The post's log showed its seals were broken around 1100 BCE.
 4. **Entanglement plus a door.** Entanglement alone sends nothing. With a classical message through a pinhole, a quantum state can be teleported between galaxies.
 5. **Chaos plus quantum noise.** Forecasts must be ensembles. There is no single future to predict.
-6. **Light keeps its quantum state through a door.** Telescopes on two sides of a door can be combined into one instrument, which is how old peoples see far worlds sharply.
+6. **Light keeps its quantum state through a door.** Telescopes in two places linked by doors can be joined into one sharper instrument, if both catch the same light at the same moment. That's how old peoples see far worlds sharply.
 
 ## Time travel
 
@@ -290,6 +290,7 @@ Humanity, here, is something you do. Lanterns, Tides, copies and forecast people
 | *The Light of Other Days* (Clarke and Baxter) | wormhole cameras watch any moment in the past | here the past is seen only by ordinary light from far away: coarse, bought from aliens, and limited by distance |
 | *The Three-Body Problem* (dark forest) | silence because everyone hides | silence because everyone is next door, in a direction we can't point |
 | *Interstellar* | a wormhole near Saturn | the door is in our real Solar System, at the place real astronomers search for Planet Nine, and comes with tolls, a treaty and a war |
+| *Altered Carbon* (Envoys, stacks, sleeves); *Ghost in the Shell* | minds saved on a device and moved between bodies; elite Envoys beam their minds across light years | the Quick refuse every copy. There, a saved mind makes death cheap. Here the power is that no copy exists: a Quick who dies is gone, so her word counts, no enemy can rehearse against her and no state can own her |
 | Universe 4 | nothing faster than light; history from real Earth | the same history is the surface; Universe 4 is, in effect, what the Nearest Earth believes |
 
 What's new at the root: one real 1999 physics idea, followed into money, law, war and family for 3,000 years.
@@ -313,7 +314,7 @@ What's new at the root: one real 1999 physics idea, followed into money, law, wa
 
 **The Nearest Earth.** Seeded around 1980 CE from light of 100 CE. Fed the human record in 2193 to 2195. Corrected in 2198, then run day for day. Its first emigrant reaches Sol in 2231. Its people meet the real humans they were guessed from.
 
-**The Marathe line.** Leela Marathe's great-granddaughter is Kuafu's science officer, who logs the objection in 2191. Her captured self is the envoy into the Nearest Earth in 2198, the first Quick, who ends in the Rim Burst in 2346. Her descendant Rhea is the rim's records officer who refuses to sign the 2340 troop-door order, and the burst-title clerk of 2360. The deputy who signed in her place is the man Ama Owusu hunts down in 2461. Each one is the person in the room who said "check it first".
+**The Marathe line.** Leela Marathe's great-granddaughter is Kuafu's science officer, who logs the objection in 2191. Her captured self is the envoy into the Nearest Earth in 2198, the first Quick, who ends in the Rim Burst in 2346. Her descendant Rhea is the rim's records officer who refuses to sign the 2340 troop-door order, and the burst-title clerk of 2360. The deputy who signed in her place is the man Ama Owusu hunts down in 2461. Each one is the person in the room who said "check it first". That's no coincidence: since Leela, Marathes have gone into science and records offices the way other families go into a navy, and the family saying is "Check it, then sign."
 
 **The Brekke farm.** Signe Brekke farms at Landfall from the 2240s. Her daughter Asha flies to Alpha Centauri the slow way. The farm's sealed title dies in the Burst. Five generations on, her descendant Ama Owusu, a Sun-Chaser, catches the light to prove it.
 
@@ -336,7 +337,8 @@ What's new at the root: one real 1999 physics idea, followed into money, law, wa
 | The Burning Side (2761) | won by humans | won mostly by Free Lakes columns | Sol |
 | The Archive's offer (2810) | an invitation to live forever | a request for copies | the Senders' clinics |
 | The living-signer rule (2193) | Lantern law | the Answerers' rule, far older than the Lanterns | the Lanterns |
-| Long Quiet at Low Ice (2963) | an Answerer took a side (Old Weight); a rescue that broke no rule (Sol) | the blockading fleet's own captain asked | each side, until 2964 |
+| Long Quiet at Low Ice (2963) | an Answerer took a side (Old Weight); a rescue that broke no rule (Sol) | the blockading fleet's own captain asked, at a trapped Quick's urging | each side, until 2964 |
+| The Slow Colony (2306) | Sol abandoned it (the colony); it refused routes (Sol) | the Authority promised a sun-powered door it knew would lead nowhere, to win a vote | the Authority |
 | Tide refugees (3000s) | Sol's hospitality | Europa's ocean was empty, and the Tides pay rent | Sol |
 
 ## Rumours left by the dice

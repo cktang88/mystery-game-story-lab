@@ -80,8 +80,9 @@ For T10, "sheet" means the detail is a consequence of the one hidden theory, the
 | 41 | The Gap's saboteur | P: real data fraud cases | P: rival lab | P | n/a | n/a | n/a | P | P: one postdoc, paid | n/a | P | n/a | P | n/a | P: stop an embarrassment | P: noise looks like noise | n/a | n/a | n/a | n/a |
 | 42 | Side Four was antimatter, and a skipped test | P: Challenger launch pressure | P: Gao gains priority | P | n/a | n/a | n/a | P | P: a race, three rivals | P: 511 keV line | P: sheet | n/a | P | P: the codex's glow was a clue | P: win the race | P: a log, one officer | n/a | P: row 13 | n/a | P |
 | 43 | The Nearest Earth's physics changed overnight | P: software patches | P: Seen gain; forecast pays | P | n/a | n/a | n/a | P | P: two schools | P: 40×, 5 Earth masses | P: sheet | n/a | P: request, patch, marks | P: a world finds out it's a model by its physics | P: protect her son | P: inside, they can't see out | n/a | n/a | n/a | P |
-| 44 | No route to Alpha Centauri, ever | P: political promises vs technical annexes | P: Authority keeps votes | P | n/a | n/a | n/a | P | P: an office | P: geometry | P: sheet | n/a | P | P: nearest is farthest | P: freedom | P: annex nobody reads | n/a | n/a | n/a | P |
+| 44 | No route to Alpha Centauri, ever; the promised flat door | P: political promises that drop the engineers' caveat | P: Authority keeps votes | P | n/a | n/a | n/a | P | P: an office | P: geometry | P: sheet | n/a | P | P: nearest is farthest | P: freedom, a 2310 vote | P: a 2193 Lantern primer nobody at Sol reads; one cut line | n/a | n/a | n/a | P |
 | 45 | Grandmother's cutter; the post was stolen | P: confessions by correction | P | P | n/a | n/a | n/a | P | P | P: dates | P | n/a | P: light, model, log | P: guarantors were thieves | P: land, family | P: sealed, unopened | n/a | n/a | n/a | P |
+| 46 | The fleet's captain asked, at a trapped Quick's urging | P: officers who quietly let a blockade fail | P: the Tides gain; the captain pays with his freedom | P | n/a | n/a | n/a | P | P: a captain, a Quick, an Answerer | P: thirty-one landings, thirty years | P: sheet | n/a | P: note, ask, landing | P: the rescuer could only answer the enemy | P: won't starve children, won't be jailed for it | P: the log shows the fleet, not the officer | n/a | n/a | n/a | P |
 
 ## Failures and fixes
 
@@ -101,6 +102,11 @@ For T10, "sheet" means the detail is a consequence of the one hidden theory, the
 14. **"Wars across the galaxy" (brief wording).** Universe 4 couldn't meet it. Universe 5 can and does: the War of the Burning Side was fought at junctions in three galaxies. It's still a war over points, which keeps it believable.
 15. **Anomalies the theory can't explain (T17, honesty).** The lithium problem, 'Oumuamua, 3I/ATLAS and Tabby's star stay unexplained, and the muon anomaly stays faded. Listed openly in `physics.md`. In-world cranks claim them, which is itself realistic.
 16. **No alien germs (row 13, T1).** A draft of the Tide port pandemic had a far-side germ. Biology from different origins is unlikely to infect. Fixed: their own fever, spread by crowding at a chokepoint.
+17. **Joined nets (pass 3, T10).** *Burst Title* joined a net at a dead star with a partner's in another galaxy. Two telescopes can only be joined if both catch the same light; across a door they see different skies. Fixed: the partner's net sits at a second dead star on our fold, the same distance from the rim, and pinhole routes carry both catches to one place (real: quantum-repeater telescopes, 2012).
+18. **The Islanders' neutron star (pass 3, T12).** One file put it on the next fold, another on ours. Fixed: the next fold, and its weight lenses our light across the gap, as dark matter does.
+19. **Forecast speed (pass 3, T9).** A Quick's processor holds a fast pace for minutes, but the Nearest Earth ran at two and a half times real speed for her whole visit. Fixed: real speed from the hour she goes in, which Sadia demands they keep.
+20. **The Slow Colony's lie (pass 3, T15).** The lie sat in the Authority's own public annex, so anyone could catch it. Fixed: the promise is a real kind of door, and the catch is two lines of Tide law cut from Holm's briefing.
+21. **Names (pass 3, originality).** "The Wall" and its eight-million-year watch echoed *Game of Thrones*; "the stack" and "the Envoy line" echoed *Altered Carbon*. Renamed the Chain (after Britain's Chain Home radars), the folds, and the Rim line.
 
 ## Self-check against BRIEF.md
 
