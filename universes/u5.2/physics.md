@@ -40,7 +40,7 @@ Rows 26 and 27 are the hardest limits. Whatever this theory does, it must leave 
 
 Empty space isn't nothing. Quantum physics says it seethes with fields that never fully go quiet. Real physics already says this "vacuum" can be changed. Squeeze it between two metal plates a hair apart and fewer kinds of fluctuation fit. In 1990 Klaus Scharnhorst worked out that light between such plates should move a tiny bit faster than *c*, by about one part in 10^36 (Scharnhorst, Physics Letters B 236, 354, 1990). In 1995 Latorre, Pascual and Tarrach found a general rule: wherever the vacuum holds less energy, light moves faster ([Nuclear Physics B 437, 60 (1995)](https://arxiv.org/abs/hep-th/9408016)).
 
-The hidden theory takes that rule seriously. There is one more field, everywhere, that sets how much energy the vacuum holds. Call it the **thickness** of space. Light's top speed is set by the thickness. The number we call *c* is just the speed of light through space at its natural thickness.
+The hidden theory takes that rule seriously. There is one more field, everywhere, that sets how much energy the vacuum holds. Call it the **thickness** of space. Thin it along a line and the line gets shorter, the way folding a map brings two towns together. Light and ships still move at *c* locally. They just have less road to cover. From outside, that looks like light going faster. The number we call *c* is the speed of light through space at its natural thickness.
 
 ### 2. In the empty plains the thickness lies still; in galaxies it's churned
 
@@ -55,11 +55,13 @@ So the field explains both dark things at once:
 
 Machines can push the thickness down along a line in space. Real seed: in 1995 Sergei Krasnikov described a tube in spacetime along which a ship can go faster than light, built by a first ship that flies the route below light speed ([Krasnikov, Physical Review D 57, 4760 (1998)](https://arxiv.org/abs/gr-qc/9511068)). Everett and Roman studied it and called it a "superluminal subway" ([Physical Review D 56, 2100 (1997)](https://arxiv.org/abs/gr-qc/9702049)).
 
-Inside a thinned line, a **lane**, light and everything else may go up to many times *c*. Nothing feels odd inside. Atoms, chemistry and clocks work exactly as before, because the whole local speed limit rises together. Only from outside does a ship in a lane look as if it moves faster than light.
+Inside a thinned line, a **lane**, the distance along the line can shrink a thousandfold or more. Nothing feels odd inside. Atoms, chemistry and clocks work exactly as before, because local physics doesn't change; only the length of the route does. From outside, a ship in a lane seems to cross space many times faster than light. That's how "a thousand times light speed" is meant everywhere in these files.
+
+What a pump does make is a ripple. Each stroke sends a small wobble through the geometry around it, and a passing wobble nudges clocks the way gravity does. Real clocks already tick at different rates at different heights. That ripple is how humans first hear a pump (`history.md`, 2041).
 
 ### 4. You can only thin where you've already been
 
-The thinning is done by **pumps**: machines placed along the lane, every few light-hours, that hold the thickness down around them. A pump has to be physically carried to its spot. In unthinned space nothing can go faster than light. So a new lane grows at the speed of the ship that lays it, below *c*, and only afterwards does it become fast.
+The thinning is done by **pumps**: machines placed along the lane, every few light-hours, that hold the thickness down around them. A lane has a sharp core, where the thinning is full, and a fringe tens of thousands of kilometres wide where it fades back to nothing. A pump has to be physically carried to its spot. In unthinned space nothing can go faster than light. So a new lane grows at the speed of the ship that lays it, below *c*, and only afterwards does it become fast.
 
 This is the first hard rule: **you can never outrun light into new country. You can only go fast where someone already went slow.**
 
@@ -85,15 +87,21 @@ The dice decided how bad a drop is (step `u5.2-the-line`). **A drop is local and
 
 ### 8. One "now", unless you tilt the road
 
-The thickness has a natural rest frame: the frame in which the Big Bang's afterglow looks the same in every direction. A lane held still in that frame speeds things up equally both ways. Any loop of still lanes always returns later than it left, so there's no time travel. Relativity's rule that faster than light means time travel holds only when there is no favoured frame. Here there is one. Humans couldn't see it, because in ordinary space every frame looks alike.
+The thickness has a natural rest frame. Between galaxies, it's the frame in which the Big Bang's afterglow looks the same in every direction. Inside a galaxy, the churned thickness *is* the galaxy's halo of dark matter (§2), and its rest frame is the halo's. The halo doesn't spin, so every galaxy has one clear "now", joined smoothly to the plains'. Humans couldn't see this frame, because in ordinary space every frame looks alike.
 
-There is one exception, and it matters more than anything else in this file. A lane's pumps can all be moving together. Then the lane carries the pumps' own "now", tilted against the natural one. A loop that runs out along a still lane and back along a tilted lane can return before it left. How far back depends on the tilt and the loop's length: a loop a thousand light years long, with pumps moving at a hundredth of light speed, reaches back about ten years.
+Roads are kept still in that frame. The galaxy's stars don't stand still in it: the disc turns through its halo at about 250 kilometres a second. So pumps hover. Each fires a small drive forever to hold its place against the galaxy's weak pull, while stars stream past. Trunks inside a disc are laid along the spin, so stars slide along them rather than across them.
 
-Such a loop never lasts. As it closes, quantum fluctuations of the vacuum pile up along it, the way Stephen Hawking guessed they must in any time machine (Hawking, Physical Review D 46, 603, 1992). The loop drops. One passage gets through before it does: a message, or a small ship.
+A lane held still speeds things up equally both ways. Any loop of still lanes returns later than it left, so there's no time travel. Relativity's rule that faster than light means time travel holds only when there is no favoured frame. Here there is one.
 
-That passage doesn't change its own past. It arrives in a past that then runs differently. Real physics: David Deutsch showed in 1991 that quantum mechanics stays consistent near a time loop if the traveller's arrival puts the receiver on another branch of a many-worlds universe (Deutsch, Physical Review D 44, 3197, 1991).
+There is one exception, and it matters more than anything else in this file. A lane's pumps can all be moving together, along the lane. Then the lane carries the pumps' own "now", tilted against the natural one. A loop that runs out along a still lane and back along a tilted one can return before it left. How far back is roughly the pumps' speed times the tilted length, divided by *c*²: 900 light years of pumps moving at a hundredth of light speed reach back about nine years.
 
-So: **you can send one warning to the past, once, and it goes to someone else's world.** The sender never sees it arrive. The road burns as it's used.
+**The margin.** A slow drift does nothing. A loop only goes back in time if the tilted leg's pumps move faster than about twice light speed divided by the lane's speed-up. A trunk at 30,000 times light must be still to about 20 kilometres a second. A road or thread at 1,000 times light can drift up to about 600 kilometres a second and stay safe. The faster the road, the stiller its pumps must be. Turning up an old road can turn a harmless drift into a tilt.
+
+Such a loop never lasts. As it closes, quantum fluctuations of the vacuum pile up along it, the way Stephen Hawking guessed they must in any time machine (Hawking, Physical Review D 46, 603, 1992). The pile-up drops the whole loop, both legs, and the still leg is almost always someone else's road. If the loop reaches back less than about a year, the pile-up wins and nothing gets through: just a flash. Longer loops let one passage through before they drop: a message, or a small ship.
+
+That passage doesn't change its own past. It arrives in a past that then runs differently. Real physics: David Deutsch showed in 1991 that quantum mechanics stays consistent near a time loop if the traveller's arrival puts the receiver on another branch of a many-worlds universe (Deutsch, Physical Review D 44, 3197, 1991). The same rule runs the other way. Branches close to ours hold people much like us, and some of them tilt too. Their passages land in *our* past, near where their loops ran.
+
+So: **you can send one warning to the past, once, and it goes to someone else's world.** The sender never sees it arrive. The road burns as it's used, and so does a neighbour's.
 
 ---
 
@@ -122,7 +130,7 @@ Three more costs:
 
 1. **Traffic silts.** Every tonne that moves along a lane stirs the thickness and adds to tending. A message adds almost nothing. A ship adds a lot. So tolls are charged per tonne per light year. Minds travel as copies over threads; bodies travel rarely.
 2. **Stars silt.** A star drifting toward a lane raises the tending load on the nearest stretch. A star within half a light year of a trunk can raise its stretch's load by a tenth or more.
-3. **Laying is slow and dear.** A new road is laid by a fleet moving at about a fifth to a third of light speed, dropping pumps as it goes. A hundred light years of road takes three to five centuries and the power of a small star system.
+3. **Laying is slow, and its price is time.** A new lane is laid by a fleet moving at about a fifth to a third of light speed. It drops seeds, not finished machines: a folded pump, a few kilograms for a thread or a few tonnes for a road, with a magnetic sail that brakes for free on the thin gas between stars (a real idea). Braking is strong at high speed and weak at low speed, so the last few hundred kilometres a second take years. Each seed lights when it's still enough. The cost is the energy to launch the seeds: for a thread to Alpha Centauri, about a quarter of a year of all human energy use in 2178. A road costs a thousand times more and takes three to five centuries per hundred light years. Trunks aren't laid; they're deepened from roads, with big pumps shipped down the road once it's lit.
 
 ### Hard limits
 
@@ -130,7 +138,7 @@ Three more costs:
 2. **Tended or gone.** An untended lane closes. Nobody owns a road forever; they own it while they keep it.
 3. **Away from stars.** Lanes stay clear of stars and end at landings in the outskirts. Inside galaxies, the churned thickness makes lanes dearer than in the empty plains, so the cheapest roads run between galaxies.
 4. **The line.** Thin past about a million times light speed and the lane drops. Nobody sensible tends a lane past thirty thousand.
-5. **Still roads only.** Any loop of still lanes respects one "now". A tilted lane allows one passage into another branch's past, then drops.
+5. **Still roads only.** Any loop of still lanes respects one "now". A lane whose pumps move faster than its margin is tilted, and a loop through it allows one passage into another branch's past, then drops with both its legs.
 6. **The headroom is shrinking.** As the thickness settles over billions of years, the gap between natural space and the line narrows. Lanes get slowly dearer, by about a tenth of a percent every ten million years. In some tens of billions of years, nobody will be able to thin at all.
 
 ---
@@ -172,8 +180,8 @@ Numbers 1 to 22 refer to Universe 5's list; 23 to 29 are Part 2 above.
 | 7 Fast radio bursts | Most are magnetars. Some are drops: stretches of lane flashing out their stored energy. A handful are tilted loops burning. | strong |
 | 8 Long-period radio transients | Most are white dwarfs and neutron stars. A few are big pumps whose strokes leak radio every twenty minutes to an hour. | partial |
 | 9 Wow! signal | A ship leaving a lane at a landing near a cold hydrogen cloud made a flash; the cloud's hydrogen flared, as the 2024 study proposes. | partial |
-| 10 Cosmic rays from empty sky | Particles inside a lane or a pool can reach far higher energies, because the local speed limit is higher. They leak out at the ends. The Amaterasu particle came from a surviving pool of the old river in the Local Void. | strong |
-| 11 The 220 PeV neutrino | Same: a lane end leaking. | partial |
+| 10 Cosmic rays from empty sky | The highest-energy particles lose energy to the afterglow over about 150 million light years, so they can't come from far away. A pool is a short cut: a particle from a far, bright source crosses it with little loss and comes out where the pool ends, in empty sky. The Amaterasu particle came through a surviving pool of the old river in the Local Void. | strong |
+| 11 The 220 PeV neutrino | Same: a short cut ending near us. | partial |
 | 12 Matter, not antimatter | Not explained. | none |
 | 13 511 keV glow | Not explained. | none |
 | 14 Galactic Centre excess | Not explained. | none |
@@ -191,7 +199,7 @@ Numbers 1 to 22 refer to Universe 5's list; 23 to 29 are Part 2 above.
 | 26 Gravity and light keep pace | Both travel through natural space at the natural speed. Only lanes differ. The theory passes this test. | a limit it respects |
 | 27 No speed bumps | Same: natural space is smooth. | a limit it respects |
 | 28 Superflares | No new physics. They matter because they cut power to pumps. | used, not explained |
-| 29 The Local Bubble and passing stars | Lanes run through bubbles of thin gas because gas silts. The Sun drifted into the Local Bubble about five million years ago, and toward a trunk that runs through it. | used, not explained |
+| 29 The Local Bubble and passing stars | Lanes run through bubbles of thin gas because gas silts. The Sun drifted into the Local Bubble about five million years ago, and now runs beside a trunk that crosses it. | used, not explained |
 
 Of the 22 shared anomalies, seven are explained fully or strongly, five in part, and ten not at all. That's a smaller share than Universe 5's theory explains. It's the honest share for this theory: the Thin Vacuum speaks to the dark things and the quiet sky, not to antimatter or black holes.
 
@@ -217,14 +225,14 @@ Of the 22 shared anomalies, seven are explained fully or strongly, five in part,
 6. **Stars are stones in the channel.** Every star drifts. When one wanders toward a road, the road's owner either pays more, reroutes, or finds someone at that star to make pay.
 7. **The frontier is a clock.** Every network grows at a fixed fraction of light speed. Peoples know, centuries ahead, exactly when a road will reach somewhere new.
 8. **Flashes are news.** A drop in a far galaxy is seen across the universe. Old peoples keep catalogues of every burst and know which are accidents, which are wars, and which are loops.
-9. **The ban on tilting.** Every people that learns to thin, learns, usually by disaster, that tilted roads make loops. The oldest law in every network is "keep the roads still". Its police check every pump's motion.
+9. **The ban on tilting.** Every people that learns to thin, learns, usually by disaster, that a tilt burns a neighbour's road along with your own. The oldest law in every network is "keep the roads still". Its police check every pump's motion against the margin. A second rule follows: a passage that arrives from another branch is seized and never acted on, because if arrivals were used, tilting would pay.
 
 ### Third order: over billions of years; this is where it looks like magic
 
 1. **The sky is quiet because a river died.** The silence of the stars is a drought, not an emptiness. A billion years ago, our region was a farm country of roads, and now it isn't.
 2. **The local universe swells because a farm was abandoned.** The Hubble tension is the vacuum growing back thick over fallow ground, like weeds over an old field.
 3. **Life changes the dark.** In the oldest farmed regions, billions of years of tending have left the plains measurably thinner than nature made them. Some of the oldest minds claim life accounts for about one percent of the weakening of dark energy since the universe was half its present age. Others call that pride. The argument is three billion years old.
-4. **Your sun is somebody's weather.** A star drifting toward a road changes the tending on it for a quarter of a million years. Inside the pump sims that do the tending, it rises in the sky as a "heavy star" and changes their harvests.
+4. **Your sun is somebody's weather.** Stars slide along trunks and drift slowly toward or away from them. Each one loads the stretch it passes for a few thousand years. Inside the pump sims that do the tending, it rises in the sky as a "heavy star", over twenty generations, and changes their harvests.
 5. **News outruns light by centuries.** Along a road, word of an event can arrive centuries before its light does. Old peoples know about explosions you won't see for a thousand years.
 6. **The oldest archive is mail from futures that never happened.** Every tilted loop sends one passage into another branch. The receivers keep what arrives. Over billions of years, the oldest minds have gathered millions of warnings, confessions and letters from futures their own world never had. They read them the way we read history, and they can never check any of them.
 7. **The universe is rotating its fields.** Rivers form, carry networks for billions of years, and die. Regions go fallow and grow back. Looked at from the top, the history of life in the universe is crop rotation.
@@ -255,8 +263,8 @@ Each column is one level of understanding. Each level thinks the one before it w
 Four kinds, from the ordinary to the forbidden.
 
 1. **Living forward.** Real relativity, cold sleep and pausing a mind, as in Universe 4. Unchanged.
-2. **Riding fast.** Inside a road, the local speed limit is a thousand times *c*. A ship that rides at nine-tenths of the local limit feels relativity's slowing of time, exactly as a near-light ship does in ordinary space. Couriers who ride hard age less than the people at home, by a factor of two or three. Limit: the faster the ride, the more it silts, so hard riders pay double tolls.
-3. **Living slow.** A pump station's sim can run slower than real time to save power. Copies inside live one day while ten pass outside. Coming out of a slow station is a jump forward, years at a time. Limit: it's only forward, and the people outside go on without you.
+2. **Riding fast.** Inside a road, a ship still moves under ordinary relativity; it just has less space to cross. A courier who rides at nine-tenths of light speed inside the lane ages less than the people at home, by a factor of two or three. Limit: the faster the ride, the more it silts, so hard riders pay double tolls.
+3. **Living slow.** A pump station's sim can run slower than real time. It saves little power. It saves wages: crews are paid for the hours they live, while the owner is credited for the hours the pump runs. Copies inside live one day while ten pass outside. Coming out of a slow station is a jump forward, years at a time. Limit: it's only forward, and the people outside go on without you.
 4. **The tilted loop.** One passage into the past of another branch, up to a few decades back, before the loop drops. Limit: it doesn't change the sender's world, it destroys the road, and it is the gravest crime in every network.
 
 The ban that covers everything: matter and messages never reach their own past. The loop reaches someone else's.
@@ -272,4 +280,4 @@ All real. None sends a signal faster than light by itself; the lanes do that.
 3. **Measurement leaves a mark.** Read a sealed quantum record and it shows *that* it was read, never by whom.
 4. **Entanglement plus a thread.** Entanglement alone sends nothing. With a classical message along a thread, a quantum state can be teleported between stars at road speed.
 5. **Branches at a loop.** Near a time loop, quantum mechanics stays consistent only if the traveller arrives on another branch (Deutsch, 1991).
-6. **The loop breaks no-cloning, once.** In Deutsch's model, a time loop can let a quantum state appear twice in one world, which nothing else can do ([Brun, Wilde and Winter, PRL 111, 190401 (2013)](https://arxiv.org/abs/1306.1795)). So two copies of one uncopiable key in the same branch are proof that one of them came back through a loop. It's the only proof that ever works, and the only crime that leaves it.
+6. **The loop breaks the quantum rules, once.** In Deutsch's model, a time loop can do what nothing else can, such as copy an unknown quantum state ([Brun, Wilde and Winter, PRL 111, 190401 (2013)](https://arxiv.org/abs/1306.1795)). The test that matters uses entanglement. One half of an entangled pair can be fully entangled with only one partner. If two keys in one branch both pass the test against the same unmeasured vault half, one of them came back through a loop. It's the only proof that ever works, and the only crime that leaves it. It can still be attacked: whoever made the vault could have rigged it.

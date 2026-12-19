@@ -8,7 +8,7 @@ Everything here was grown in `history.md`, tick by tick, from real Earth in 2026
 
 The Game of Thrones and Halo test:
 
-- Sides: Earth's powers and their Tending Office; human colonies along the road; the Wardens, who dug the road; the Tenders, who have kept it as tenants for four million years.
+- Sides: Earth's powers and their Tending Office; human colonies along the road; the Wardens, who dug the road; the Tenders, who have kept it as tenants for 4.3 million years.
 - Prize: the road itself, and who pays to keep it open.
 - Who we follow: in each story, one ordinary person standing where history breaks: a clock technician, a mission controller, a water engineer living inside an alien village, a pump inspector, a pilot who rides a forbidden road into the past.
 
@@ -36,7 +36,7 @@ How the deeper rule is revealed, in order:
 5. The people doing the tending live inside the machines and don't know it (2161).
 6. Our whole region of the universe is fallow ground, an abandoned farm whose river dried a billion years ago (2230s).
 7. A tilted road can send one passenger into the past, but only into someone else's (2738).
-8. The oldest archive in the universe is a mailbag of warnings from futures that never happened (2931).
+8. Warnings from other worlds' futures land in ours, and the road police keep them sealed and unused. One warned of a disaster nine years early, and they read it and filed it (2931).
 
 ## The iceberg
 
@@ -55,14 +55,15 @@ Every big institution has a humbler origin than the schoolbooks give it.
 - The Wardens' claim to the great trunks rests on a founding story their own scholars disproved 38 million years ago.
 - The Charter of Shares, which ended tenancy, was won by a crime: a tilted road and its flash.
 - Sol's spur, which every human history calls a consequence of the superflare of 2431, was set up by an order nobody on the crew gave.
+- The Long Reach drop of 2738, which started the tilt that ended the Tenants' War, was foretold in a letter the Still Watch received in 2729, read and filed.
 
 ### Bedrock (what changes how the player sees their own world)
 
-1. **The speed of light is a local custom.** It's how fast light moves through space at its natural thickness. Thin the space and light goes faster. Humans measured the custom and called it a law.
+1. **The speed of light is a local custom.** It's how fast light crosses space at its natural thickness. Thin the space along a line and the line gets shorter, so light and ships cross it sooner. Humans measured the custom and called it a law.
 2. **Dark matter is rough ground.** The invisible mass in every galaxy is the thickness of space, churned up by the galaxy itself. Every galaxy sits on a hill. The cheap roads run across the empty plains between them.
 3. **The sky is quiet because a river died.** About 1.1 billion years ago, a natural river of thin space ran through our part of the universe, and peoples farmed along it. It dried up. Our region went fallow. The silence of the stars is a drought.
 4. **We live on an abandoned farm.** The space around us grew back thicker than normal after the old canals were left. That's why the nearby universe expands faster than the early universe predicts. The Hubble tension is weeds over an old field.
-5. **Our Sun is a stone in someone's canal.** For 300,000 years the Sun has drifted toward an alien road, adding silt. Inside the pump nearest us, a village has watched it rise in their sky as "the heavy star" and blamed it for their bad harvests.
+5. **Our Sun is a stone in someone's canal.** The galaxy carries the Sun along an alien road at 250 kilometres a second, and it is closing on the road sideways at about ten. In twelve thousand years it would cross. Inside the pump nearest us, a village has watched it climb their sky as "the heavy star" for twenty generations and blamed it for their bad harvests.
 6. **The first faster-than-light discovery in human history was the sound of an alien harvest festival.**
 7. **Life has changed the dark.** In the oldest farmed regions of the universe, billions of years of tending have left space measurably thinner than nature made it.
 8. **The oldest archive is mail from futures that never happened.** Every tilted road sends one passage into another branch's past. The oldest minds have kept millions of them. None can be checked.
@@ -119,7 +120,7 @@ Wars here reach across the galaxy, but they're fought mostly by not tending. A r
 
 **Quarrels.** The Heirs, who hold the trunks and the old claim, against the Diggers, who push the Long Dig and side with tenants when it helps. Both against anyone who tilts.
 
-**An ordinary day.** A Digger board clerk at the Long Dig's front, 60 million light years out, checks the front's progress: 0.4 light years since last month, as predicted to the hour. She posts the next month's prediction, signed, as every Warden official must. She reads a Delta broadcast that left its source 400 million years ago, files it, and argues by thread with an Heir cousin about whether humans should get more shares.
+**An ordinary day.** A Digger board clerk at the Long Dig's front, 60 million light years out, checks the front's progress: 0.4 light years since last month, as predicted to the hour. She posts the next month's prediction, signed, as every Warden official must. She reads a Delta broadcast that left its source 1.2 billion years ago, files it, and argues by thread with an Heir cousin about whether humans should get more shares.
 
 **What they want.** The Heirs want the trunks, the rents and the veto. The Diggers want the Long Dig to reach the Delta, and know they need tenants' pumps to get there faster.
 
@@ -131,7 +132,7 @@ Wars here reach across the galaxy, but they're fought mostly by not tending. A r
 
 **Mind.** "True" means "steady". Their deepest question: which way does it blow? They built stone wind roads that let flyers work upwind, and honoured the keepers of those roads long after engines made them useless. A road, to a Tender, is something you keep.
 
-**History in brief.** Wind roads, then a long peace and a slow climb to space through thick air. About 4.3 million years ago their clocks began to jump. Their star had drifted toward a Warden trunk. They signed the standard tenancy. Their Copies Reform, meant to spare citizens the duty, made copies in stations the majority without a vote, until a station strike won them seats. The Wardens hired Tender crews everywhere. A superflare 600,000 years ago dropped their home stretch and wiped their only copy of the contract. Since then the Warden tables have crept up, and the Tenders couldn't prove it, until humans went into the Hare.
+**History in brief.** Wind roads, then a long peace and a slow climb to space through thick air. About 4.3 million years ago their clocks began to jump. Their star was sliding past a Warden trunk. They signed the standard tenancy, and kept it long after their star moved on, because by then the roads were their living. Their Copies Reform, meant to spare citizens the duty, made copies in stations the majority without a vote, until a station strike won them seats. The Wardens hired Tender crews everywhere. A superflare 600,000 years ago dropped their home stretch and took the head station that held their only copy of the contract. Since then the Heirs' table updates have crept up, and the Tenders couldn't prove it, until humans went into the Hare.
 
 **Quarrels.** Station-born against originals, for four million years. The assembly against the Heirs, for 600,000. And since 2268, a new one: whether humans are allies, or the next tenants to undercut them.
 
@@ -143,15 +144,15 @@ Wars here reach across the galaxy, but they're fought mostly by not tending. A r
 
 Tending needs minds that notice and answer. So every pump station runs a sim, and the minds inside it tend by living there. Tender sims are twilight valleys of wind-fields. Human sims, designed in 2125 by an Indonesian-led team, are terraced rice valleys, because water moving down terraces maps onto silt moving along a lane.
 
-Some stations are old, far from traffic, and run slow to save power. Their villages live a day while ten pass outside. Over hundreds of thousands of years, their records turn into songs, and their manuals into scripture. They forget they live in pumps. They don't forget how to tend, because tending is how they eat.
+Some stations are old and far from anywhere, and their owners run them slow. It saves almost no power. It saves wages: crews are paid for the hours they live, and the owner is credited for the hours the pump runs. Their villages live a day while ten pass outside. Over hundreds of thousands of years, their records turn into songs, and their manuals into scripture. They forget they live in pumps. They don't forget how to tend, because tending is how they eat.
 
-The Hare is one of these. It has kept its stretch of the Near Lane for two million years and run at a tenth of real time. Its people have watched our Sun rise in their sky as the heavy star for as long as their songs go back. Their dredge festival comes every four years of real time, and it is what Earth's clocks heard in 2041.
+The Hare is one of these. It has kept its stretch of the Near Lane for two million years and run at a tenth of real time. For twenty generations its people have watched our Sun climb their sky as the heavy star. Modern stations pump smoothly. The Hare, on its old manual, saves its dredging for one festival every four years of real time, and that festival is what Earth's clocks heard in 2041.
 
 ### The Delta (bedrock)
 
 The oldest network anyone knows of, about 1.3 billion light years away, past the edge of the fallow ground, where three living rivers meet. Its institutions are made of the copies and heirs of many peoples, some of whom began digging nine billion years ago. It isn't an empire. It's an old water board that decides which fallow fields to re-open and when.
 
-Nothing from the Delta can reach us faster than light across fallow ground. Its broadcasts reach the Long Dig's front slowly, and the Wardens relay them home. Its mailbag holds millions of passages that arrived through tilted roads over billions of years, from futures that never happened. It keeps them all, broadcasts a few as warnings, and has no way to check any of them.
+Nothing from the Delta can reach us faster than light across fallow ground, so everything it says is at least a billion years old. Its broadcasts reach the Long Dig's front slowly, and the Wardens relay them home. Its mailbag holds millions of passages that arrived through tilted roads over billions of years, from futures that never happened. It keeps them all, broadcasts a few as warnings, and has no way to check any of them.
 
 ### How the aliens are "far better" and still hard SF
 
@@ -165,7 +166,7 @@ Simulations here grow from one fact: roads need minds to tend them, for longer t
 |---|---|---|---|
 | Uploads | humans from 2089; Wardens and Tenders for ages | living longer, working faster, travelling by thread | are copies citizens where they run? (Settled by 2300: yes.) |
 | Station villages | every tenant people; humans from 2125 | minds must tend, and minds need a world to live in | are crews free to leave? Who pays for a crew's return to a body? |
-| Slow villages | old stations far from traffic | to save power | their people forget they're stations; may anyone tell them? |
+| Slow villages | old stations far from anywhere | to cut wages | their people forget they're stations; may anyone tell them? |
 | The Hare | a Tender station, two million years old, bought by Sol in 2431 | it tended the Sun's stretch; now it is kept out of debt and guilt | who it belongs to, and whether it can vote |
 | The Delta's mailbag | the Delta | not a simulation; letters from real other branches | whether any of it is true, and whether it counts as history |
 
@@ -182,27 +183,27 @@ Real effects, used as rules. None sends anything faster than light by itself. La
 3. **Reading a sealed record leaves a mark.** It shows *that* someone looked, never who. The Hare's scripture, sealed jointly by Wardens and Tenders two million years ago, shows it was never opened before 2163.
 4. **Entanglement plus a thread.** Entanglement alone sends nothing. With a classical message along a thread, a quantum state can be teleported between stars at road speed.
 5. **Branches at a loop.** Near a time loop, quantum mechanics stays consistent only if the traveller arrives on another branch (Deutsch, 1991). That's why a tilted road can't change the sender's world.
-6. **The one exception to no-cloning.** A time loop can let a quantum state exist twice in one branch (Brun, Wilde and Winter, 2013). So two copies of one uncopiable key in the same world are proof that one of them came back in time. It's the only proof that ever works, and the only crime that leaves it.
+6. **The one exception.** A time loop can break rules nothing else can (Brun, Wilde and Winter, 2013). One half of an entangled pair can be fully entangled with only one partner. If two keys in one world both pass the test against the same unmeasured vault half, one of them came back in time. It's the only proof that ever works, and the only crime that leaves it. Its weak point: whoever made the vault could have rigged it.
 
 ## Time travel
 
-Matter never reaches its own past. Along still roads, every trip respects one natural "now", the rest frame of the Big Bang's afterglow, so no loop of still roads can return before it left.
+Matter never reaches its own past. Along still roads, every trip respects one natural "now": inside a galaxy, the rest frame of its halo of dark matter, which doesn't spin. So no loop of still roads can return before it left. Pumps hover still in that frame while the galaxy's stars stream past them.
 
 Humans travel in time four ways.
 
 1. **Living forward.** Cold sleep, pausing an upload, and near-light flight, as in Universe 4.
-2. **Riding fast.** Inside a road the local speed limit is a thousand times *c* or more. Couriers who ride at nine-tenths of the local limit feel relativity's time-slowing and age less than the people at home, by a factor of two or three. It costs double tolls, because hard riding silts more.
+2. **Riding fast.** Inside a road, a ship still obeys ordinary relativity; it just has a thousandfold less space to cross. Couriers who ride at nine-tenths of light speed inside it age less than the people at home, by a factor of two or three. It costs double tolls, because hard riding silts more.
 3. **Living slow.** Enter a slow station's sim and live a day while ten pass outside. The Harvest crew spent sixteen months in the Hare and came out thirteen years later. It's the network's commonest form of time travel, and the one that splits families.
-4. **The tilted road.** Move a stretch's pumps together so the road carries a tilted "now", and close a loop through it. One passage goes back, up to a few decades, before the loop drops. It arrives in the past of another branch. The sender's world doesn't change. The receiver's world does.
+4. **The tilted road.** Move a stretch's pumps together, faster than its margin (about 20 km/s for a trunk), so the road carries a tilted "now", and close a loop through it. One passage goes back, a year to a few decades, before the loop drops. Both legs burn, and the still leg is usually someone else's road. The passage arrives in the past of another branch. The sender's world doesn't change. The receiver's world does. And other branches' passages land in ours.
 
 **What it does to a society.**
 
 - **Slow time is a job hazard.** Crews in slow stations come out to children older than they are. Contracts pay "outside years", not inside ones.
-- **News outruns light.** Word of an event can arrive along a road centuries before its light. Sol knew of the 2847 pandemic's spread before the light of its first case had moved a tenth of a light year.
-- **Every tilt is a flash.** The Still Watch catalogues every burst in the sky. A loop's flash has a signature; when one appears, everyone knows someone, somewhere, broke the oldest law.
+- **News outruns light.** Word of an event can arrive along a road centuries before its light. Sol knew of the 2847 pandemic's spread before the light of its first case had moved a quarter of a light year.
+- **Every tilt is a flash.** The Still Watch catalogues every burst in the sky. A loop's flash has a signature; when one appears, everyone knows someone, somewhere, broke the oldest law. Most are flash-cranks: loops too short to pass anything.
 - **History includes other worlds.** Since 2931, every faith and every court has had to decide what to do with letters from futures that didn't happen. Most courts refuse them as evidence. Most faiths can't.
 
-**Who polices it.** The Still Watch: a Warden-founded body, 150 million years old, that answers to no party and checks the motion of every pump on every road. Since 2741 its inspectors visit tenant threads too. Its one weapon is closing any road on which a tilt is found.
+**Who polices it.** The Still Watch: a Warden-founded body, 150 million years old, that answers to no party and checks every pump on every road against one frame standard, the Warden calendar office's old shared clock. Since 2741 its inspectors visit tenant threads too. Its one weapon is closing any road on which a tilt is found. It also seizes every passage that arrives from another branch and seals it unused, so that tilting never pays. Its sealed mailbag is the oldest secret in the galaxy.
 
 ## The powers of the present (3000)
 
@@ -215,7 +216,8 @@ Humans travel in time four ways.
 | Sol | Earth, the Moon and the old Tending Office | to matter again; a cheaper spur | nine billion people in bodies, the Hare, the oldest human seat on the Board |
 | The colonies | the Accord of Varuna (2318) | cheaper passage, more shares | two hundred worlds, most human shares |
 | The Free Threads | the Alpha Centauri thread (2200) | to own every road they use | human-dug lanes to a hundred nearby stars |
-| The Reopeners | human Board members and some Diggers, from 2960 | a deep trunk across the fallow ground | plans, money, human pump factories |
+| The Reopeners | human Board members and some Diggers, from 2960 | to chain the dead river's pools across the fallow ground | plans, money, human pump factories |
+| The Licensed | machine minds licensed to sign duty since the 2190s | full citizenship and better hours | the cheapest crews on the network; crews call them scabs |
 | The Tender assembly | the Tender home and its stations | honest counting; the old contract | the largest crews on the network |
 | The Delta | nine billion years of digging | to farm the fallow ground in rotation | a network past the edge of ours; the mailbag |
 
@@ -224,10 +226,10 @@ Humans travel in time four ways.
 - **2044, Delhi.** Meenakshi Iyer recalibrates the lab's optical clock after a power cut, then eats lunch at her bench while the radio argues about a minister whose 2012 emails just got decrypted. The 2041 jump is a framed printout on the wall, signed by her boss.
 - **2093, the Moon's far side.** A Bow technician runs the morning laser check, then spends her break on the forum where everyone is sharing the chip photo of the pump. Her mother on Earth calls to ask if it's dangerous. She says it's a machine, Ma, it's just sitting there.
 - **2130, a pump station on the Sun's stretch.** A copy of a Javanese farmhand walks the terraces of his sim at dawn, opens a sluice two notches, and watches the water. On the outside, a pump pushes back a little silt. He sends his hours home, where his original's family bought a fridge with them.
-- **2250, Varuna.** A colonist under an orange sun checks her toll statement and complains about the Office. Her grandmother came here as a body; she has never left as anything but a copy, and goes to Sol once a year to visit, by thread, for a weekend.
+- **2250, Varuna.** A colonist under an orange sun checks her toll statement and complains about the Office. Her grandmother came here as a body; she has never left as anything but a copy. Every few years she sends a copy to Sol for a season. When it comes home she argues with herself over which memories to merge.
 - **2431, Sol's stretch.** On day nine of the flare, a crew chief rations power across six stations and tells her terrace villages there will be a short harvest. They take it the way farmers take drought.
 - **2700, a striking station.** A Tender and a human share a night shift on a stretch held at minimum. They play a word game by thread with a station two hundred light years away, which, a century ago, they couldn't have reached without a Warden relay.
-- **2900, Shuilu.** A commuter goes to work in another star system as a copy, spends the day there, and merges home in the evening. Bodies stay home. Her grandmother calls it lazy.
+- **2900, Shuilu.** A contractor sends a copy to a job in another star system. It works there for a month, a week of that lost to the light-speed legs at each landing, then comes home to merge. Bodies stay home. Her grandmother calls it lazy.
 - **Any day, the Warden home moon.** An official publishes her prediction for next month's trunk silt, to the hour, and signs it.
 - **Any day, the Hare.** A village elder leads the evening song that says how much water each terrace may take. She doesn't know it's a pump schedule. The songs work.
 
@@ -250,17 +252,17 @@ Humanity, here, is something you do by keeping something. Wardens, Tenders and c
 |---|---|---|---|---|
 | Optical clock network | a timekeeping service | linked atomic clocks good to a part in a billion billion | national labs | hears field waves; can be spoofed |
 | The Bow | a laser cannon, or a space catapult | a phased laser array pushing gram-sized light-sail chips | a decade of lunar budgets | chips can't brake or carry much |
-| Pumps | alien engines, or lighthouses | machines that hold the thickness of space down around them | power forever; one every few light-hours | silted by stars, gas, traffic |
+| Pumps | alien engines, or lighthouses | machines that hold the thickness of space down around them, hovering still against the galaxy's halo | power forever; one every few light-hours | silted by stars, gas, traffic; must stay inside the margin |
 | Threads | faster-than-light radio | narrow lanes for messages and copies | about a megawatt per light year | only carry light; must be laid slowly first |
 | Roads and trunks | hyperspace highways | wide lanes at 1,000 to 30,000 times light speed | gigawatts to terawatts per light year | must avoid stars; tolls by the tonne |
 | Spurs and landings | ports | short lanes to a point far out from a star | expensive: stars silt hard | ships cover the last leg at sublight, in weeks to months |
 | Station sims | games, or prisons | worlds in which tending looks like farming, run for crews | the computing of the station | crews forget; slow ones forget faster |
-| Slow stations | time machines, to the young | sims run at a tenth of real time to save power | outside years | forward only |
+| Slow stations | time machines, to the young | sims run at a tenth of real time to cut wages | outside years | forward only |
 | Tending-hours | money | one mind-hour of station duty, or its power equivalent | work | can be padded, as the tables showed |
 | Uploads and copies | digital immortality | a scanned brain run as software | about a kilowatt a mind by 2500 | copies diverge once run |
 | Body printing | cloning, to the scared | clean grown bodies at landings, for copies who need to walk | weeks and fees | a mind must learn each new body |
 | Quantum seals and keys | unbreakable locks | no-cloning and measurement disturbance | carried by hand | can't be backed up; show *that*, not *who* |
-| The tilted road | a time machine | pumps moving together so a loop's "now" tilts | a crime, a burned road, a flash seen across the galaxy | one passage, into another branch; never your own past |
+| The tilted road | a time machine | pumps moving together, past the margin, so a loop's "now" tilts | a crime, two burned roads, a flash seen across the galaxy | one passage, into another branch; never your own past; nothing at all under a year |
 
 ## What's new compared with the nearest works
 
@@ -284,6 +286,7 @@ What's new at the root: faster-than-light travel as farming. It must be dug slow
 - Human money on the network is still counted in hours. (Colombo, 2124.)
 - "A heavy table" is a rigged bill. (The Harvest Proof, 2174; Tender folk songs, 600,000 years older.)
 - "Rerouted" means dumped. (2431.)
+- "Waiting for the Hare" means loyalty to something gone. (The last Sweep, 2432.)
 - "A tilt" is a desperate move. (2738.)
 - Warden officials sign a dated prediction to take any office. (The paddy succession crisis.)
 - The Wardens' oldest roads are still called "inheritances". (A disproven claim.)
@@ -297,11 +300,11 @@ What's new at the root: faster-than-light travel as farming. It must be dug slow
 
 **The Iyer line.** Meenakshi Iyer located the source in 2058. Her granddaughter, Revathi, designs the chips' ranging lasers in 2090. A descendant, Kiran Iyer, sits on the Board in 3000 and votes against the Reopening, citing the 2041 printout on his office wall.
 
-**The Wirawans.** Ni Luh Ayu Wirawan, a Balinese water engineer who went over to software at forty, led the Harvest crew. Her daughter Kadek was eleven when the crew went in and twenty-four when it came out. Kadek became the Office's first silt auditor. Ayu stayed on as a crew chief at Sol's stations for three centuries, and served at the Hare when Sol bought it.
+**The Wirawans.** Ni Luh Ayu Wirawan, a Balinese water engineer who went over to software at forty, when a heart condition left her a year to live, led the Harvest crew. Her daughter Kadek was eleven when the crew went in and twenty-four when it came out. Kadek became the Office's first silt auditor. Ayu stayed on as a crew chief at Sol's stations for three centuries, and served at the Hare when Sol bought it.
 
 **The two logs.** The Tenders' second log, unofficial for 600,000 years, became the Board's official one in 2741.
 
-**The key.** The pilot of the tilted road carried a quantum key whose twin was held in a Board vault. In the receiving branch, two copies of it existed at once. In the Delta's mailbag, a Tender letter of 2931 describes the same drop. Nobody can tell whose branch it came from.
+**The key and the letter.** The pilot of the tilted road carried a key entangled with a half held in the strikers' vault. In the branch she reached, her key and her younger self's both passed against that one vault half, which only a loop allows. In our own branch, a Tender letter warning of the same drop arrived in 2729 from some other world's loop. The Still Watch read it and filed it. It leaked in 2931. Nobody can tell whose branch it came from.
 
 ## The wrong history books
 
@@ -315,7 +318,8 @@ What's new at the root: faster-than-light travel as farming. It must be dug slow
 | The Harvest Proof (2174) | the Office's audit | the Tenders' second log and one slow village | the Office |
 | Varuna (2318) | a revolution | a move from one landlord to many | colonial pride; the Heirs |
 | The reroute (2431) | the flare's fault | an order nobody on the crew gave: the Office's director begged for a harder push, and an Heir official sent it knowing a drop would suit his board | the Heirs and the Office |
-| The Charter of Shares (2741) | won by negotiation | won by the flash of a tilted road | the Board |
+| The Long Reach drop (2738) | nobody could have known | the Still Watch had a warning in 2729, read it and filed it | the Watch |
+| The Charter of Shares (2741) | won by negotiation | won by the flash of a tilted road and the Heir trunk it burned | the Board |
 | The fast flu (2847) | a colony's carelessness | a market every world traded with | every other world |
 
 ## Rumours left by the dice
