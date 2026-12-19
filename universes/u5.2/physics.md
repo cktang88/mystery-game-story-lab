@@ -113,7 +113,7 @@ What the speeds mean:
 
 | Trip | Light | Road | Trunk |
 |---|---|---|---|
-| Along the Near Lane, the 0.41 light years from its nearest pump to the Sun's distance | 5 months | three and a half hours | under two minutes |
+| Along the Near Lane, the 0.41 light years from its nearest pump to the Sun's distance | 5 months | three and a half hours | about seven minutes |
 | Across 100 light years | 100 years | five weeks | 29 hours |
 | To the Wardens' home, 6,400 light years | 6,400 years | six and a half years | 78 days |
 | Across the Milky Way, 100,000 light years | 100,000 years | a century | three years and four months |

@@ -17,7 +17,7 @@ The physics is in `physics.md`. In one line: space can be thinned so light and s
 | Place | Through ordinary space | Along lanes | How humans reach it |
 |---|---|---|---|
 | The Hare: the pump on the Near Lane closest to the Sun | 0.41 light years, toward the constellation Lepus | it *is* the lane | chips from 2092; the Landing spur from 2131 |
-| The Landing, the end of the spur | 1,200 times Earth's distance from the Sun | three minutes from the trunk | a month from Earth by laser-pushed ship |
+| The Landing, the end of the spur | 1,200 times Earth's distance from the Sun | three and a half hours from the trunk, by spur | a month from Earth by laser-pushed ship |
 | Alpha Centauri | 4.37 light years | no lane until humans lay one | a human thread from 2200 |
 | Varuna, the first human colony | 340 light years | four days by trunk | from 2151 |
 | The Tender home | 2,100 light years, toward Cygnus | 26 days by trunk | from 2268 |
