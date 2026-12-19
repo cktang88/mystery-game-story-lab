@@ -157,3 +157,76 @@ The cold reader said ANOTHER ROUND (7 / 10). This round deals with every point i
 ### Score
 
 **8.5 out of 10.** Airtight: the catch physics now obeys the diffraction limit with a real, published mechanism; the outages, the one-night exodus and the hostage vault are gone or answered by law; every class power has a cost a reader can check. Natural: two pitches are led by a walker and a catcher doing their own work under their own codes, a third gives a catcher a co-lead, and Ifeoma and Shah thread the classes through four stories. It isn't a 9 because the Voices still star in nothing, and `tests.md` lags.
+
+## Round 3 (December 19, 2026)
+
+The second cold reader said ANOTHER ROUND, a short one (8 / 10). This round fixes its six must-fix points and every smaller point, takes the owner's push for main-character energy into the pitches, checks names against well-known works, and brings `tests.md` up to date with the classes.
+
+### The must-fix points
+
+| # | Point | Ruling | What changed |
+|---|---|---|---|
+| 2.1 | Bassi's nine-day draw contradicts the Lightsend's numbers | changed, keeping the nine days | The far end is a 25-km collector, small enough to hide against a dim red star. It catches about seven times less of the beam than a 1,000-km wall at Twins, so 1,200 people need about six days of 10 GW; Bassi ran nine for margin. The long draw is what Shah finds. Numbers row rewritten in `history.md`. |
+| 2.2 | Why does Shah need a walker? | accepted, the salvor rule | A salvor holds a derelict and may not change what it does: the farm is the bench's evidence. So it wakes the 1,200 as hidden minds whatever she does, and only a walker's key can register a hidden mind on the spot. Added to tick T2, H11, the pitch and the catchers' best feat. Shah calls Ifeoma before she launches, so the walk is her plan, not a rescue from outside. |
+| 2.3 | Bassi's motive and his probe | accepted, both | Motive: a private world. A host nobody owns answers to no law; he meant to wake the 1,200 as workers who think it's 2809, run them a hundred times fast and sell their labour, with his own copy as boss. Real analogues: offshore havens, company towns, and the Guests' own Kept. Probe: in 2760 a seed ship his father's yard built for Sol carried a second seed, listed as a survey probe, which fell to the red dwarf about 2827. No state-sized private launch. The 100× speed also gives the last night its clock. |
+| 2.4 | Taking the engineers leaves the scan | accepted | The scan shows the finished glass, not how to grow it: segment order, tolerances and standing-wave tuning, which Ceres kept in heads (the 2130 Tuesday) and the Lyran engineers worked out again in under twenty years. In the pitch and H11. |
+| 2.5 | The Voices' code contradicts their covert job | accepted | The band is also a **mark**: a few photons from the house's quantum token ride with every performance. Brokers check for it by habit; other peoples don't know to look. Code: *never in your own voice, never without the mark.* Ting took its band off; the 2578 refusal would have meant stripping the mark. In `classes.md`, `bible.md` and `physics.md` Part 8. The mark also becomes Aylin's proof in *The Ward*. |
+| 2.6 | No Voice acts on screen or wins | accepted, the reader's own suggestion | *Collateral* now has two playable tracks. Hush, a young Ear House Voice, stages a corridor to fool Sunil's party and loses the duel to his unmarked performance. Then the Old House lender orders the store erased, and Hush makes him overhear, under its mark, that the neutral lessees will seize every Broker lease if one mind dies. True, so he stands down. Hush wins the night, and 2459's corridor is believed because of it. Classes' first hour and famous member now point at this track. |
+
+### Ifeoma as the closer
+
+Ifeoma's final rescue stays in one pitch, *The Long Shot*, where the salvor rule now makes it necessary and Shah plans it from 2858. *The Ward* drops Ifeoma. Aylin wins it herself: she tells the Lyrans in her own voice that Sol sent a thief, then she and an engineer stage a conversation for the Taker to overhear, Varma's trick, and the Lyran keepers send it back to its room for the bench. A navigator with no key beats a Taker, which also shows the walkers' code isn't the only way to win. Bible thread, history H11, classes era table and pitch list updated.
+
+### The smaller points
+
+| # | Point | Ruling |
+|---|---|---|
+| 2.7 | Why nobody caught the Hall from 2600 to 3098 | accepted: in H11 and *The Lightsend*. After the spent reopening a catch proved only history at a year's wages an hour, and the Open Hand had no case until Leonor. |
+| 2.8 | "The first Seamwalker" | accepted: "the walker who founded the Quiet Door" in the pitch, classes and bible. |
+| 2.9 | Where were the Old Road's walkers? | accepted: every Guest abroad was pledged in the Guest debt call, so Broker hosts would pause them at the door; they trained the boarders at Twins. H9 and the pitch. |
+| 2.10 | The Brokers' Taker has no motive | accepted: once Leonor reaches Sol, Sol can shelter her as Ceres sheltered Ting and the claim dies, so they want her on a Broker host first. |
+| 2.11 | The Lyran secret held 400 years | accepted: the Office picks every traveller to Lyran machines and the Lyran Act makes unlicensed contact a crime; two Open Hand translators are in prison. Tenzin knows it in the lift. |
+| 2.12 | The Office's bet looks foolish | answered by 2.11 and 2.4: the guardian holds the road, and the scan alone was a century's work. |
+| 2.13 | Bassi's unused token | changed: "he could have ordered the collector to turn from the beam the day the ledger leaked, and didn't. Shah wonders why." The payoff is his copy in the beam. |
+| 2.14 | Two bible contradictions | accepted: the Broker clerk now sees Lyran traffic go flat (a clue to padding); the Tuesdays run 2700 before 2850. |
+| 2.15 | Walkers as apex overclaimed | accepted: nobody beats a walker at finding a door the law forces open; being slowed and sent back is the fight. C14 row and fix 11. |
+| 2.16 | The catcher's day is a judge's day | accepted: now a deserter's beam due at Centauri tonight and a Lamplighter's fake to beat. Seed-ship claims stay as weekly bread. |
+
+### Names checked against well-known works
+
+- **The Long Night** (the Roomwright scandal) is a major *Game of Thrones* term, and the brief cites that show. Renamed **the Lindqvist rooms**, after the firm, the way real scandals are named. It also thins the file's many "Long" names.
+- **Hush** is also a Batman villain. Kept: a common word, no shared idea, and it says what a Voice does.
+- **The Voices** echo the Bene Gesserit Voice in *Dune*. Kept: theirs commands, ours copies and stages leaks, and ICONS asks for plain names.
+- **Seamwalkers** sits near Magic's Planeswalkers in shape only. Kept.
+- **The Lamplighters** is also le Carré's name for surveillance watchers, and a character in *The Boys*. Kept: here it means people who light a staged scene, which the word says plainly. Flag for the owner if he dislikes it.
+- **The Deep** and **the Hundred** lodges share words with *The Boys* and *The 100*. Kept as plain lodge numbers and places.
+- Pitch titles *Collateral*, *The Ward* and *The Long Shot* are also film titles. All are common words; kept.
+
+### What changed in each file
+
+- **`stories.md`.** *Collateral*: two leads, Hush's track, the duel, the lender, the Old Road line, how it plays. *The Long Shot*: the small collector, the motive and the 2760 seed, the token line, the salvor rule, Shah's call to Ifeoma, the minute-by-minute last night. *The Lightsend*: why nobody caught the Hall, the Taker's motive. *The Ward*: what the engineers hold, the leak control, the mark as proof, Aylin's win. "How the stories join" updated.
+- **`history.md`.** T2: a salvor may not change what it holds. H9: the Old Road paused at Broker doors; Hush and the lender; Hush named at the Old Knot. H10: the Lindqvist rooms. H11: no catch for five centuries and why; the Brokers' Taker motive; Bassi's seed, farm and motive; why Shah needs a walker; what the scan lacks; the Lyran Act; Aylin refuses, Ifeoma removed. Numbers check: the Long Shot row.
+- **`classes.md`.** The mark (band, mechanism, staked and leaked, code, Ting, the 2578 refusal); Hush in the era table, first hour and famous member; catchers' best feat and day in the life; walkers' era table; the Lindqvist rooms; C13 to C16 rows; fixes 11 to 13; the classes in the pitches.
+- **`bible.md`.** Who we follow; the Brokers' mark; the clerk's flat traffic; the Tuesdays' order; the Voices' summary; Ifeoma's thread.
+- **`physics.md`.** Part 8, rule 1: the Voice houses' mark is a no-cloning token.
+- **`tests.md`.** A new table runs ten class rows (walkers, key, Flags, Takers, catchers, petals, Bassi's farm, Voices and the mark, Hush's night, the Lindqvist rooms) through T1 to T19. Twist rows: *The Long Shot* replaces *The Wall*, *Collateral*'s Voice twist added, *The Ward* updated. Fixes 18 to 22. Self-check rows for the classes and the pitches' play.
+
+### How the stories join, now
+
+Unchanged links stand. New: Hush runs from *Collateral* (2440) to the Old Knot (2459), and its mark is Aylin's proof in *The Ward*. Varma's staged conversation is Aylin's weapon. Ifeoma runs from *Collateral* to *The Long Shot*, called in by a catcher. The salvor rule and the finder's right tie the catchers' great hunt to the walkers' key.
+
+### The loop
+
+**Round 1.** The 100× farm clock was written as "three hours a minute"; at 100× it's under two. Fixed. Removing the waking bullet in *Collateral* had cut its time-travel pillar; restored in one line. The Long Shot's numbers row had the catch fraction off by one; recomputed (about seven times less than Twins, six days needed). "Hush pays" was added to the joins' list of rule-breakers without a cost on screen; taken out.
+**Round 2.** Do the 2440 and 2459 Hush lines agree across `history.md`, `classes.md` and `stories.md`? Yes, after naming Hush "the Voice from Varma's night" in H9. Does Ifeoma still appear in *The Ward* anywhere? Removed from the bible thread, H11, the classes era table and the joins. Does the walker class still appear in *The Ward*? Through its fallen order, the Taker.
+**Round 3.** Nothing serious. Banned-word search clean. Word counts against round 2: `stories.md` +17 per cent, `tests.md` +23 (the owner asked for the class tables), `classes.md` +4, `history.md` +3, `bible.md` and `physics.md` +1.
+
+### Left open
+
+- Hush's corridor (2459) is still a ready sixth pitch if the owner wants a Voice-only story.
+- The galaxy's toll economy is sketched.
+- *The Wall*, *The Knock* and *The Defector* stay open cracks.
+
+### Score
+
+**8.5 out of 10.** Airtight: every must-fix point now has a rule a player can check (the small collector's photon budget, the salvor rule, the mark), and Bassi has a motive a 14-year-old can say in one line. Natural: each class leads a pitch and wins on screen, the Voice duel puts the two sides' crafts face to face, and *The Ward* is won by its own lead with a trick the series taught. It isn't a 9 because *Collateral* now carries two tracks and a lot of turns in one night, and the new Voice track has only been pitched, not tested in an outline.
