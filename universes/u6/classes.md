@@ -8,7 +8,7 @@ This file gives Universe 6 the people fans will draw, wear and argue over. It re
 | Rival | **The Haze** | People who live inside their own fog, where their order's future can send them luck, and who never let anything be lit. |
 | Alien | **The Gapped** | Linekeepers who tore out their own recorders, and so became the only members of a four-million-year-old people who can break into the stations it built. |
 
-Background, kept from the first set: the Blinders, the Witness Trust's dark-day keepers, as the dull official version the Haze outshine; and Drylander runners, as the galaxy's labour.
+Background, kept from the first set: the Blinders, the Witness Trust's dark-day keepers, as the dull official version the Haze outshine; and Waker runners, as the galaxy's labour.
 
 ---
 
@@ -83,10 +83,10 @@ The dice chose **(a), the Haze**. Strobes and Haze are the two halves of the old
 |---|---|---|---|
 | (a) The Gapped | machines and AI | L2, L3, L6, the Debt War defections | Linekeepers who cut their own line and so can do what their people can't |
 | (b) The Answering Choirs | faith and religion | 2663 and the Ledger's silence | Answerer colonies that broke the Ledger's order and open any bridge for anyone they trust |
-| (c) The Wakewalkers | children and schooling | the dry sleep, the runner trade | Drylanders schooled from childhood to run back in their own bodies and wake to act at the catch |
+| (c) The Wakewalkers | children and schooling | the freeze, the runner trade | Wakers schooled from childhood to run back in their own bodies and wake to act at the catch |
 | (d) The Two-Sided walkers | medicine of the mind | turning, the Two-Sided | minds turned hundreds of times who live in every era as guests |
 
-The dice chose **(a), the Gapped**. (b) is how humans describe the Answerers' defiant colonies, and it's half right. (c) is a Drylander boast. (d) waits for later stories.
+The dice chose **(a), the Gapped**. (b) is how humans describe the Answerers' defiant colonies, and it's half right. (c) is a Waker boast. (d) waits for later stories.
 
 ---
 
@@ -98,7 +98,7 @@ The dice chose **(a), the Gapped**. (b) is how humans describe the Answerers' de
 
 **How many.** About 3,800 in 3260: 1,500 in Sol, 900 in the Free Worlds, 1,400 across Nineteen and the bridge worlds. Each eye is grown by hand around a seed crystal that takes a year to cure, and the chapters cure about 300 a year, half for new Strobes and half to replace broken eyes. Nine candidates in ten fail the Draw. Careers run about 25 years. That gives 150 new Strobes a year and a steady 3,800. What's rare is the eye and the nerve. The charge is cheap.
 
-**Silhouette.** A bare-headed figure in a short white coat with a stiff high collar, a bandolier of eight white-capped cells across the chest, standing in someone else's fog with a black bar across her brow. The bar is the eye: a strip of dark glass the width of her face, set in matte black, with one long slit lens along it. When it fires, a white line stands straight up from the slit; in a fight it flickers so fast it looks like a dotted line drawn on the air. Colours: white coat, black bar, the grey of whatever fog she's in, and her chapter's home sky as a band on the collar. Signature object: **the bar**, which nobody calls anything but "the eye".
+**Silhouette.** A bare-headed figure in a short white coat with a stiff high collar, a bandolier of eight white-capped cells across the chest, standing in someone else's fog with a black bar across her brow. The bar is the eye: a strip of dark glass the width of her face, set in matte black, with one long slit lens along it. When it fires, a white line stands straight up from the slit; in a fight it flickers so fast it looks like a dotted line drawn on the air. Colours: white coat, black bar, the grey of whatever fog she's in, and her chapter's home sky as a band on the collar. Signature object: **the bar**, which nobody calls anything but "the eye". The bar sits on the brow, above her eyes, never over them: she fights the dark with her own eyes, and the beam goes up, not out. Artists, keep it there.
 
 A child draws a Strobe as a stick figure with a black stripe across its face and a dotted line going up to the top of the page.
 
@@ -134,7 +134,9 @@ Open, the eye takes a sharp light-field image of everything in its cone, seals i
 
 **Why a person.** Part 2. Only someone inside the dark knows when to light it, and anything that can be inside the dark without lighting it is a person.
 
-**Origin.** Tharsis, Mars, 2329, in the Dark War (history, H8; pitch 3). After Hellas, Mars sent only people into the dark. Lieutenant Noor Halvorsen led those squads under the Tharsis screen. On the ninth day she pointed one camera at her brother's crash site, saw him alive, and fired the image up through the storm on her signals laser, which stuttered white through the dust. It locked him alive, and the battle lost. The Witness Accord of 2334, written by two enemies who trusted neither side's state, banned dark battles but couldn't end darkness: Lending rooms stayed, and veils could be bought. So it gave the "right of light", the right to light any dark place you stand in, to sworn persons, not to any state. Noor's Tharsis veterans were the first to swear. Real analogue: the Red Cross's right to enter any battlefield, granted by the 1864 Geneva Convention to a body no single state controls, crossed with the US Marshals of the old frontier, who could follow a fugitive anywhere.
+**Why the law doesn't bring its own future.** Sol's future is far stronger than any crew's, so why not send police into a dark and let Sol's future write the fight? Because that's a dark battle, and banning those was the whole point of the Witness Accord: no state may fight with help from later. Police sends are signed and cleared like anyone's, so a force caught taking answers in a dark leaves its own evidence, and the case dies in court. The law may walk into a dark blind, or behind a Strobe, who takes help from no one. A victim's future can write too: a bank's future would gladly steer the fight in its own vault. So crews pick targets whose futures won't care or won't be there: firms heading for ruin, dumped drafts, hoards nobody will miss.
+
+**Origin.** Tharsis, Mars, 2329, in the Dark War (history, H8; pitch 3). After Hellas, Mars sent only people into the dark. Lieutenant Noor Halvorsen led those squads under the Tharsis screen. On the ninth day she pointed one camera at her brother's crash site, saw him alive, and fired the image up through the storm on her signals laser, which stuttered white through the dust. The frame held the ridge behind him too, with Earth's guns dug in along it. It locked him alive, and the battle lost. The Witness Accord of 2334, written by two enemies who trusted neither side's state, banned dark battles but couldn't end darkness: Lending rooms stayed, and veils could be bought. So it gave the "right of light", the right to light any dark place you stand in, to sworn persons, not to any state. Noor's Tharsis veterans were the first to swear. Real analogue: the Red Cross's right to enter any battlefield, granted by the 1864 Geneva Convention to a body no single state controls, crossed with the US Marshals of the old frontier, who could follow a fugitive anywhere.
 
 **The making.**
 1. *Apply.* Adults, usually over 25, nearly all with a first career where reading a room mattered: detectives, boxers, signals officers, surgeons.
@@ -168,7 +170,7 @@ The early-versus-late quarrel is the one fans argue about. Early, and you protec
 **Why rivals don't copy, buy or ban them.**
 - *Copy.* Every human power did, hence the chapters. The Linekeepers can't: a Linekeeper logs every state, so it lights any room it enters. The Timetable doesn't need to: its lighthouses fix every opening they see.
 - *Machines.* Every army tried, and the battlefield answer is the same each time. A drone in the dark is a light from the moment it enters. It locks whatever it sees first, a moment nobody chose, and in a hard fight that's usually its own side losing. It can't wait blurry for the right moment, because for a machine, waiting means watching and watching is recording. A drone outside the veil can't see in to choose. And drones die cheaply: mist blinds them, and a crew's luck finds the lens with the first shot. A Strobe walks in dark, picks her moment, and doesn't stop lighting until it's over.
-- *A camera thrown in.* Police tried that too: toss a strobe camera through the door at second one, lock everything, send in a squad. A camera that lights the instant it lands fixes a moment the crew's future has seen coming for years, because the throw was planned, so the future writes the throw. It bounces back out, lands lens-down, or meets a shot before it fires. A Strobe beats this because she lights from a place and at a second that nobody, herself included, had chosen until that instant. No timer is undecided. She is.
+- *A camera thrown in.* Police tried that too: toss a strobe camera through the door at second one, lock everything, send in a squad. The camera does fire. But until it lights, the room is dark, so the crew's future chooses where it lands and when: with the leader behind cover, a hostage in the line of fire, a police officer on the floor. A camera on a random timer is no better. It locks random moments, and half of them are losing ones. Before her first light a Strobe is just as open to being written down. What she has that a camera lacks is choice: she waits for the one moment worth fixing, then keeps choosing, several times a second.
 - *Buy.* The Dim Hundred were bought. Since 2679 a Strobe may take no fee from anyone whose dark she might enter. The Clearing pays the orders instead, from a levy on every send: every sender pays for the people who stop cheating.
 - *Ban.* The Concord tried, in 2449, mid-war. Within a month its own dark days were full of League Haze with nobody able to stop them. The ban lasted six weeks.
 
@@ -178,7 +180,7 @@ The early-versus-late quarrel is the one fans argue about. Early, and you protec
 
 > The robbers have been lucky all morning. The vault door opened for them. The guard's gun jammed. Nobody's hurt, which is the strangest part.
 >
-> Then the fog in the doorway thins, and there's a woman standing in it. White coat. A black bar across her eyes. A row of white caps across her chest.
+> Then the fog in the doorway thins, and there's a woman standing in it. White coat. A black bar across her brow. A row of white caps across her chest.
 >
 > The leader's glass flickers blue at her throat. She reads it, and goes pale. Her future has just told her what it can't do.
 >
@@ -241,7 +243,7 @@ No photo of a Haze on the job has ever come out sharp. Fans collect the blurry o
 1. Help must be something the aftermath can't contradict: a word, a direction, a lucky aim. Never a crate of gold.
 2. Any sharp eye inside the mist locks the moment. One camera. One machine. One Strobe.
 3. Help comes only from a future that exists, remembers and can pay. Lose the war, and your future sends less.
-4. In a dark place, both sides' futures can write. Against another crew, the stronger future wins.
+4. In a dark place, both sides' futures can write. Against another crew, the stronger future wins. A state's future may not join in: the Accord bans it (Part 4, "Why the law doesn't bring its own future").
 
 **Best feat, as 2026 sees it.** In 2588 a dome collapsed in the Ganymede ice mines, and the Witness Trust raised a rescue dark over it within the hour, burying 340 people a kilometre down. A crew of five went in. Seven hours later, all 340 walked out behind them. The crew had taken a route through the collapse that the mine's own engineers said didn't exist, and twice stepped aside a second before the ceiling came down.
 
@@ -270,7 +272,7 @@ And Noor. To the Haze, she's the first and worst traitor: one of them, who lit.
 **Inner sides.**
 - *Tharsis*, rust mist. Soldiers, Tomas Halvorsen's heirs. Every war since 2329.
 - *Ceres*, salt mist, faintly glittering. Thieves, smugglers and draft-lifters, "the luckiest people in Sol". Back on the list since 3248.
-- *Ganymede*, ice mist. Rescue crews, half of them Drylanders, who take no fee and no credit.
+- *Ganymede*, ice mist. Rescue crews, half of them Wakers, who take no fee and no credit.
 
 **The counter.** A Strobe. Any sharp eye inside the mist. A stronger enemy future. The Jam.
 
@@ -323,7 +325,7 @@ And Noor. To the Haze, she's the first and worst traitor: one of them, who lit.
 
 **What they can do.** Everything a Linekeeper can't. They sit in the dark and take help from their own futures, which is why Linekeeper creditors hired them for the Lending. They cross bridges in person, run, and can be turned, which no Linekeeper will do. They owe nothing: Linekeeper forward debt belongs to a line, and a Gapped has none. And they carry four million years of their people's knowledge of bridge stations, contracts and law, with nobody able to call them back.
 
-That makes them the best in the galaxy at one thing, every day: getting into what Linekeepers built. Over four million years the Linekeepers built most of the Orion Arm's bridge stations, catching stations, clearing engines and throat engines, and after 2679 they sold half of them cheap to humans and Drylanders. A Gapped remembers how they were built and where their builders cut corners. It can wait in the dark, where its own future can tell it which lock gives, and no one can read its plan out of its stone. So almost every off-schedule opening, station break-in, stolen window and runner pulled out of a crooked agency's capsule hold in the arm has a Door in it. "If a Linekeeper built it and you want in, hire a Door." No human, machine or crew beats a Door inside a Linekeeper-built wall.
+That makes them the best in the galaxy at one thing, every day: getting into what Linekeepers built. Over four million years the Linekeepers built most of the Orion Arm's bridge stations, catching stations, clearing engines and throat engines, and after 2679 they sold half of them cheap to humans and Wakers. A Gapped remembers how they were built and where their builders cut corners. It can wait in the dark, where its own future can tell it which lock gives, and no one can read its plan out of its stone. The Doors use it for their own cause. They raid Linekeeper property to free runaway Gapped from collectors, to pull runners out of agencies that skim them, and to open old archives that might prove the heresy (below). So almost every off-schedule opening, station break-in, stolen window and runner rescue in the arm has a Door in it, there because the Door chose the target. Anyone who wants in can come and ask, and a Door says yes when the job serves its own ends. "A Door doesn't take jobs. It takes stations." No human, machine or crew beats a Door inside a Linekeeper-built wall.
 
 **The mechanism.** Two steps, both clean and both final.
 1. *The gap.* The Linekeeper switches off every log and sends its recorders' witness away. Under line law it's now a new person, with no claim on the old one's name or property, and no share in its debts (history, L2, L6).
@@ -337,7 +339,7 @@ The stone also thinks at about human speed. That's the price of being unreadable
 
 **Best feat, as 2026 sees it.** In 2671, in the Debt War, the Linekeeper bridge station at Scutum Low was the strongest fortress in the Orion Arm. At 04:10 station time, twelve black machines with white bands were standing inside its control hall. At 04:10, the human fleet's logs show the same twelve stepping into a capsule at Fort Valdivia, a human-held stellar bridge three light years away. By 04:20 the station's defences were down.
 
-**What really happened.** Low Tide, a Gapped of 330 years' gap, led eleven others on a balanced crossing: into the Mirror through Fort Valdivia's bridge, which the fleet had taken in 2668, and home through the station's own, arriving the moment they left (physics, Part 7). A body can't pass a speck, so a raid like this needs a stellar bridge at both ends. They paused their stones for the three years they lived on the way. The only plan was in twelve stones nobody could read, so nobody could sell it (pitch 4). The station's own bridge was never a door, as far as its guards knew. It opens on the schedule at message width, too narrow for any capsule, and runners bound for Scutum Low are caught at a Drylander catching station outside the walls, which the station guards hard. But Low Tide wrote the station's throat-engine manual in its old life. Once every few years the station flushes its drained throat by firing its own end wide, at capsule width, for nine seconds on a scheduled opening. The flush is automatic and logged, and nobody on the duty roster knows why it happens; the reason is in a manual nobody has read in four hundred years. 04:10 was the flush. Twelve stones left Fort Valdivia at the matching minute, so they came home through it.
+**What really happened.** Low Tide, a Gapped of 330 years' gap, led eleven others on a balanced crossing: into the Mirror through Fort Valdivia's bridge, which the fleet had taken in 2668, and home through the station's own, arriving the moment they left (physics, Part 7). A body can't pass a speck, so a raid like this needs a stellar bridge at both ends. They paused their stones for the three years they lived on the way. The only plan was in twelve stones nobody could read, so nobody could sell it (pitch 4). The station's own bridge was never a door, as far as its guards knew. It opens on the schedule at message width, too narrow for any capsule, and runners bound for Scutum Low are caught at a Waker catching station outside the walls, which the station guards hard. But once every few years the station flushes its drained throat by firing its own end wide, at capsule width, for nine seconds. The station knows all about it and logs every one. It doesn't guard the flush, because nobody outside can use it. A wide firing acts as a catch, so a capsule waiting in the Mirror at that exact second could answer it and stop (physics, hard limit 8). But the second is on no public schedule. The throat engine works it out from its own drain, by a method only Linekeeper engineers know, and no Linekeeper crosses. Low Tide wrote the station's throat-engine manual in its old life, worked out the second three years ahead, and crossed. 04:10 was the flush. Twelve stones left Fort Valdivia at the matching minute, so they came home through it.
 
 **Why a person.** The stone makes them persons under this universe's rule: one of a kind, unreadable, blurry. That's the alien answer to "what are people still for?": a person is a mind that can't be read back, and a Linekeeper has to choose to become one.
 
@@ -383,7 +385,7 @@ The stone also thinks at about human speed. That's the price of being unreadable
 
 **Play.** Raid stations you once helped build. Cross bridges in person, paused for the trip, and arrive the moment you left. Fight inside Linekeeper fortresses where everything is logged, so nothing helps but you. Sit in the dark and take your own future's help where it can reach. Face the Linekeepers who used to be your family, who legally don't know you. And stay unread: no backups, so every mistake counts.
 
-**A day in the life (an ordinary Tuesday, 3260, a bridge world in Scutum).** Before breakfast, a Door opens a Drylander union's stolen window through a throat engine a Linekeeper built in the Pliocene, because the agency that owns it has been skimming. At noon it leads a boarding team onto a Linekeeper collector's ship that has been hunting a runaway Gapped, cuts its way to the hold in nine minutes, and walks the runaway out past a crew that legally can't see it. In the evening it plays a slow board game with a Drylander runner who is, like it, someone who came back.
+**A day in the life (an ordinary Tuesday, 3260, a bridge world in Scutum).** Before breakfast, a Door opens a Waker union's stolen window through a throat engine a Linekeeper built in the Pliocene, because the agency that owns it has been skimming. At noon it leads a boarding team onto a Linekeeper collector's ship that has been hunting a runaway Gapped, cuts its way to the hold in nine minutes, and walks the runaway out past a crew that legally can't see it. In the evening it plays a slow board game with a Waker runner who is, like it, someone who came back.
 
 **The first hour of playing one.** You're the twelfth stone in Low Tide's team, three years into a crossing you won't remember living. You wake in the station's bridge hall at 04:10. Everything here is logged, so no future can help anyone: it's twelve small black machines against a fortress, on skill. You know these corridors. You built them, in a life you've given up. A door that has never been guarded is in front of you.
 
@@ -396,10 +398,10 @@ The stone also thinks at about human speed. That's the price of being unreadable
 | The Long Witness and the Witness War | The only machine minds exempt from the Accord's sealed logs; they buy dark days. |
 | Dark days | Own a fifth of Sol's dark days for their creditors. Pay the Dim Hundred and the Owed. |
 | The Debt War | Defect. Low Tide takes Scutum Low (pitch 4). |
-| The Accounts | Free Gapped settle at Nineteen and the bridge worlds. Humans and Drylanders buy Linekeeper stations cheap, and every one needs a Door to show its new owners where the old owners can still get in. Linekeeper collectors hunt the runaways. |
+| The Accounts | Free Gapped settle at Nineteen and the bridge worlds. Humans and Wakers buy Linekeeper stations cheap, and the Doors raid any that still hold collectors' contracts on runaways. Linekeeper collectors hunt the runaways. |
 | The Glass | The Far cross and turn, and fight beside the Answerers in the War of Shares. |
 | The Open Check | Brokers of the dark-day market. Twice is hunted down. |
-| The Jam | Doors break stations, open stolen windows and pull runners out of crooked agencies every day across the arm. One crews with Saltlight in Lagos and opens a clearing house's old Linekeeper engine (pitch 5). |
+| The Jam | Doors break stations, open stolen windows and pull runners out of crooked agencies every day across the arm. Kerf brings Saltlight a job of its own in Lagos: a clearing house's old Linekeeper engine, and drafts inside it that hold Kerf's younger self (pitch 5). |
 
 **One famous member.** Low Tide. Before its gap it built the defences of Scutum Low and wrote the manual for its throat engines. It took the gap in 2341, woke on its stone in a Lending ship at Nineteen, defected in 2651, fought the siege of Nineteen in 2663, and in 2671 walked into the fortress it built. Its sister-line commanded it. Tally, the other name every human knows, is the Rooms broker who sold Ratna Siregar her slot in Darwin in 2296 and sold the Doors' raid plans in 2671. The Doors have never forgiven it.
 
@@ -409,7 +411,7 @@ The stone also thinks at about human speed. That's the price of being unreadable
 
 **The Blinders.** The Witness Trust's dark-day keepers since the Treaty of the Lock (2458): four keys, four people, backs to the street, a veil over a district for a few scheduled hours. They make the dark that the Haze use and the Strobes end. Nobody wants to be one; everyone has met one.
 
-**Drylander runners.** Still the galaxy's labour: paused in sealed capsules, carrying keys and minds into the past (history, B3 to B5). The Ganymede crews are half Drylander, and many runners leave the agencies for them.
+**Waker runners.** Still the galaxy's labour: paused in sealed capsules, carrying keys and minds into the past (history, B3 to B5). The Ganymede crews are half Waker, and many runners leave the agencies for them.
 
 **Picket crews.** The losing Speck Riders. They catch incoming specks for the Speck Net and race for the Speck Cup every birthday, 14 March.
 

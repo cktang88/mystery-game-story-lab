@@ -261,19 +261,19 @@ Each level thinks the one below is naive. Each is honest given what it knows.
 
 - **2026 humans:** real physics.
 - **Present humans:** humans around 3260, the latest era in `history.md`.
-- **The Drylanders:** a young star-faring people, about 3,500 years into using bridges.
+- **The Wakers:** a young star-faring people, about 3,500 years into using bridges.
 - **The Linekeepers:** machine minds about four million years into using bridges.
 - **The Timetable:** the oldest institution on our side, about 8.6 billion years old.
 - **The Two-Sided:** minds who have been turned many times and have lived in both universes.
 
-| Effect | 2026 humans | Present humans | Drylanders | Linekeepers | The Timetable | The Two-Sided |
+| Effect | 2026 humans | Present humans | Wakers | Linekeepers | The Timetable | The Two-Sided |
 |---|---|---|---|---|---|---|
 | Black holes | ends; information lost | bridges to the Mirror | ports with timetables | home; every person's beginning | the galaxy's plumbing | one bridge seen from two sides |
 | Antimatter | a puzzle | Mirror matter; fuel | dangerous cargo | the other side's ordinary stuff | half of everything | matter seen from the wrong side of time |
 | Dark matter | an unknown particle | specks | ferries | old lighthouses | infrastructure laid down in the first second | the Bang's own fingerprints |
 | Faster than light | impossible | balanced routes, with tolls and law | what runners are paid for | sublight in person; their messages go by bridge | a tax on the Budget | there's no such thing as "far" |
 | The past | fixed | fixed where recorded, open where not | a workplace | an asset to manage | the Budget's ledger | the other half of the present |
-| Time travellers | fiction | runners: workers, paused, mostly Drylander | themselves | hired hands; no Linekeeper runs | a hazard to be cleared | ordinary life |
+| Time travellers | fiction | runners: workers, paused, mostly Waker | themselves | hired hands; no Linekeeper runs | a hazard to be cleared | ordinary life |
 | Simulations | maybe we're in one | drafts: clearing tools, with legal fights about the people in them | a career | daily bookkeeping | the heart of the institution | where most people who've ever lived are |
 | Dark energy | a constant, maybe weakening | the throats; a public debate | someone else's problem | a power source | a slow emergency | the choice about how the universe ends |
 | The lithium gap | a stellar-physics puzzle | the Budget; nobody may measure it finely | a curse word | a figure in every contract | the one number that rules everything | a record of every failure, ever |

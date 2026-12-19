@@ -10,7 +10,7 @@ Said through the people fans will follow: **two sworn orders fight over the past
 
 The Game of Thrones and Halo test:
 
-- **Sides:** two sworn human orders, the Strobes, who light the dark, and the Haze, who live in it, cutting across every other side: Earth's great powers and the worlds they founded; the Linekeepers, machine minds who lend and collect, and the Gapped, their free outcasts and the galaxy's best station-breakers; the Drylanders, a young people whose workers do the galaxy's time travel; the Timetable, the oldest institution in the galaxy; and the peoples of the Mirror, on the far side of the Bang.
+- **Sides:** two sworn human orders, the Strobes, who light the dark, and the Haze, who live in it, cutting across every other side: Earth's great powers and the worlds they founded; the Linekeepers, machine minds who lend and collect, and the Gapped, their free outcasts and the galaxy's best station-breakers; the Wakers, a young people whose workers do the galaxy's time travel; the Timetable, the oldest institution in the galaxy; and the peoples of the Mirror, on the far side of the Bang.
 - **Prize:** the right to send into the past. That means slots on the bridges, dark days nobody records, and shares of the one fixed total of failure that history can hold.
 - **Who we follow:** in each story, someone standing where history breaks: a data engineer; a clearing clerk; the officer who becomes the first Strobe and the brother who becomes the first Haze; a Gapped raider who walks into the fortress it built; a Strobe hunting through a city that may be a draft, and the Haze crew she's hunting.
 
@@ -42,7 +42,7 @@ The levels, in the order the player meets them:
 
 ### The surface (what every player sees)
 
-By 3260, humans live in Sol, at Nineteen (a black hole 19 light years away) and on sixty worlds reached by bridge across the Orion Arm. People travel along balanced routes, half the trip forward through our space and half backward through the Mirror, arriving the moment they left: as light from places with only specks, like Sol, and as paused minds in sealed capsules from stellar bridges like Nineteen. A Sol traveller's original stays home; the copy who wakes far away is a new person, the Sent, with a new key. Messages to yesterday cost about as much as a phone bill. Drylander runners, tall dry-skinned workers who can sleep for years, crew the time traffic. The Linekeepers, ancient machine minds, are a fallen creditor power, and the Gapped, the few who cut their own line, are the galaxy's best station-breakers. A Joint Council of two universes divides the Budget. In every dark place, from dark-day vaults to battlefields, two sworn orders meet: Haze crews in their own fog, winning by luck their order's future sends them, and Strobes in white coats with a black bar across the brow, who light the dark again and again, until nobody's future can touch the fight, and then win it by hand. Fans pick a side. And for twenty years, everything near a time machine has been breaking. People call it the Jam.
+By 3260, humans live in Sol, at Nineteen (a black hole 19 light years away) and on sixty worlds reached by bridge across the Orion Arm. People travel along balanced routes, half the trip forward through our space and half backward through the Mirror, arriving the moment they left: as light from places with only specks, like Sol, and as paused minds in sealed capsules from stellar bridges like Nineteen. A Sol traveller's original stays home; the copy who wakes far away is a new person, the Sent, with a new key. Messages to yesterday cost about as much as a phone bill. Waker runners, tall desert people who can freeze solid for years and thaw unharmed, crew the time traffic. The Linekeepers, ancient machine minds, are a fallen creditor power, and the Gapped, the few who cut their own line, are the galaxy's best station-breakers. A Joint Council of two universes divides the Budget. In every dark place, from dark-day vaults to battlefields, two sworn orders meet: Haze crews in their own fog, winning by luck their order's future sends them, and Strobes in white coats with a black bar across the brow, who light the dark again and again, until nobody's future can touch the fight, and then win it by hand. Fans pick a side. And for twenty years, everything near a time machine has been breaking. People call it the Jam.
 
 ### One layer down (what a curious player finds)
 
@@ -83,8 +83,8 @@ Science speeds up visibly, and each leap is owed to the one before. The great ju
 | The Winter | 2104 to 2158 | Rinjani's eruption (2104); Nineteen found (2117); failed feeding attempts (2110s on); Paillalef's copy (2158) | the Grid, a volcano, grief |
 | The Lending | 2158 to 2230 | open data (2160); the Linekeeper message (2192); the Lending (2196); the first bridge (2199); the Speck War; first message from the future (2214); loop computers (2224); compact fusion (2236) | open data, the schedule |
 | The Mirror Fuel | 2230 to 2318 | Mirror-matter harvest (2240); first mind sent back as light (2251); Nineteen ship launched (2262) | windows, fusion, loop search |
-| The Witness | 2318 to 2458 | the Dark War; Nineteen opened (2326); Drylanders met; first capsule runner (2331); balanced travel (2340s); the Long Witness (2336 to 2371); Draft Rights (2384); the Witness War; dark days | Mirror fuel, the Accord |
-| The Debt | 2458 to 2679 | the dark-day market; the Refusal (2649); the Debt War; the far side answers (2663); the Clearing of 2679 | dark days, Drylander unions |
+| The Witness | 2318 to 2458 | the Dark War; Nineteen opened (2326); Wakers met; first capsule runner (2331); balanced travel (2340s); the Long Witness (2336 to 2371); Draft Rights (2384); the Witness War; dark days | Mirror fuel, the Accord |
+| The Debt | 2458 to 2679 | the dark-day market; the Refusal (2649); the Debt War; the far side answers (2663); the Clearing of 2679 | dark days, Waker unions |
 | The Accounts | 2679 to 2790 | Timetable membership; the lithium taboo learned (2693); human ports across the Orion Arm | the Clearing |
 | The Glass | 2790 to 2929 | the turning glass (2799); first human turned (2797); the Quiet Rule exposed; the War of Shares; the Accord of Both Sides (2929) | the Answerers, phase-conjugate optics |
 | The Open Check | 2929 to 3240 | open clearing engines (3010s); ten billion sends a year | the Accord |
@@ -101,26 +101,26 @@ Each peace plants the next war. Details are in `history.md`, Part 5.
 | The Speck War | 2201 to 2209 | Earth's four powers | the Slot Treaty | Mars and the Belt with no slots and alien rooms they couldn't record |
 | The Dark War | 2318 to 2334 | the Free Worlds against the Slot powers | the Witness Accord; the Long Witness | a Sol so recorded that darkness became a political gift |
 | The Witness War | 2441 to 2458 | the Slot powers against each other | the Treaty of the Lock; dark days | a market in darkness that creditors bought up |
-| The Debt War | 2651 to 2679 | humanity and the Drylander unions against the Linekeepers | the Clearing; the Accounts | shares for one universe in a Budget shared by two |
+| The Debt War | 2651 to 2679 | humanity and the Waker unions against the Linekeepers | the Clearing; the Accounts | shares for one universe in a Budget shared by two |
 | The War of Shares | 2904 to 2929 | young peoples of both universes against the old | the Accord of Both Sides; open clearing | cheap sends, and the Jam |
 
 The wars climb in scale from Earth to the Solar System to the galaxy to two universes. Every one is still a fight over a few points: a speck, a recorder, a dark day, a bridge.
 
 ## The alien civilisations
 
-### The Drylanders (the young people: level 3 on the ladder)
+### The Wakers (the young people: level 3 on the ladder)
 
-**World.** A cold, dry planet around an orange dwarf, 2,100 light years away. High deserts, salt pans, oases along faults, droughts that last years.
+**World.** A cold, dry planet around an orange dwarf, 2,100 light years away. High deserts, salt pans, oases along faults, droughts that last years, and mountains whose deep caves stay below freezing all year.
 
-**Bodies.** Tall, slender, long-legged walkers with layered skin that seals in water. Their great trick is the dry sleep: when water fails, a Drylander dries down and waits, for up to six years, like an African lungfish in mud. They look like long-limbed herons carved from sandstone, and they move slowly until they need to move fast.
+**Bodies.** Tall, slender, long-legged walkers with layered skin that seals in water. Their great trick is the freeze. When an oasis can't feed its town, part of the town walks into the cold houses, deep caves below freezing, and lets itself freeze solid: sugar floods its cells, ice fills the spaces round its organs, and its heart stops. It can wait like that for up to six years, then thaw and walk out. Real analogue: the wood frog, which freezes solid every winter and thaws in spring with its heart starting again. They look like long-limbed herons carved from sandstone, and they move slowly until they need to move fast.
 
-**Mind.** Their word for a person means "someone who comes back". Gaps don't frighten them; every Drylander has slept through whole seasons of its family's life. They count their lives in wakes.
+**Mind.** Their word for a person means "someone who comes back". Gaps don't frighten them; every Waker has slept through whole seasons of its family's life. They count their lives in wakes, and humans named them for it.
 
-**History in brief.** Salt-glass mirror towers linked the oases and made the first state, which scheduled whole towns to sleep in rotation through droughts. A failing empire seized a lighthouse feeder riding a speck through its system in about 1200 BCE (Earth dates) and copied it for seventy years. The copy already held the schedule, so their first bridge, in 240 BCE, opened on the first try. Within weeks came the Timetable's greeting, then the Linekeepers, hiring. Drylanders can be paused cheaply and don't mind gaps, so they became the galaxy's runners: the workers who live backward in sealed capsules to carry keys, minds and messages into the past. Real analogue: the seafarers of the Philippines, who crew much of the world's shipping and send their wages home.
+**History in brief.** Salt-glass mirror towers linked the oases and made the first state, which scheduled whole towns to freeze in shifts through droughts. A failing empire seized a lighthouse feeder riding a speck through its system in about 1200 BCE (Earth dates) and copied it for seventy years. The copy already held the schedule, so their first bridge, in 240 BCE, opened on the first try. Within weeks came the Timetable's greeting, then the Linekeepers, hiring. Wakers can be paused cheaply and don't mind gaps, so they became the galaxy's runners: the workers who live backward in sealed capsules to carry keys, minds and messages into the past. Real analogue: the seafarers of the Philippines, who crew much of the world's shipping and send their wages home.
 
 **Quarrels.** Unions against agencies. Runners who come home against runners who don't. The home world against the diaspora. And the small, mocked sect that wants to run all the way back to the Bang.
 
-**An ordinary day.** A runner at Nineteen wakes from a four-year job in which she lived three years backward for a client she never saw. She checks her pay in wakes, finds the agency skimmed a tenth, files a union complaint, and calls her brother, who has aged eleven months. He's been sick with the dry fever. He tells her not to come home. She books passage home.
+**An ordinary day.** A runner at Nineteen wakes from a four-year job in which she lived three years backward for a client she never saw. She checks her pay in wakes, finds the agency skimmed a tenth, files a union complaint, and calls her brother, who has aged eleven months. He has spent the year scraping snow mould off the sleepers in his town's cold house. He tells her not to come home. She books passage home.
 
 **What they want.** Their home cured. Fair pay. A seat at the Joint Council that isn't a human's gift.
 
@@ -132,7 +132,7 @@ The wars climb in scale from Earth to the Solar System to the galaxy to two univ
 
 **Mind.** A person is an unbroken record. Their name for themselves means "those who keep the line". Every Linekeeper logs its every state, always. A mind with a gap is a new person.
 
-**History in brief.** A long flare season drove them underground and made the family tally of seasons survived into credit. Their elites copied themselves into machines and lied that the copies were exact; the scandal made the line law stricter. They opened their own black hole 4.2 million years ago and joined the Timetable. Their law needs an outside witness to every moment, and nothing on the far side can record a traveller from ours, so a Linekeeper who crossed would come home a stranger. They never cross in person. They spread across the galaxy below light speed, send only messages, and hire Drylanders for everything that must cross. Cheap clearing made messages to one's own past routine, so their courts ruled that a person is their whole line, including what their future self will owe. They borrowed against their futures for three million years. In the human 2100s, their futures began messaging back: *we will not pay*. Bankrupt, needing dark places their own creditors couldn't watch, they went looking for a young people to rent darkness from, and found humanity. To sit in the dark they send the Gapped: Linekeepers paid to switch off their logs, which makes each one a new person in law, and to move onto a quiet stone, a crystal mind that can't be copied or read. A Gapped thinks at human speed, owes no line's debts, can cross a bridge in person, and can die.
+**History in brief.** A long flare season drove them underground and made the family tally of seasons survived into credit. Their elites copied themselves into machines and lied that the copies were exact; the scandal made the line law stricter. They opened their own black hole 4.2 million years ago and joined the Timetable. Their law needs an outside witness to every moment, and nothing on the far side can record a traveller from ours, so a Linekeeper who crossed would come home a stranger. They never cross in person. They spread across the galaxy below light speed, send only messages, and hire Wakers for everything that must cross. Cheap clearing made messages to one's own past routine, so their courts ruled that a person is their whole line, including what their future self will owe. They borrowed against their futures for three million years. In the human 2100s, their futures began messaging back: *we will not pay*. Bankrupt, needing dark places their own creditors couldn't watch, they went looking for a young people to rent darkness from, and found humanity. To sit in the dark they send the Gapped: Linekeepers paid to switch off their logs, which makes each one a new person in law, and to move onto a quiet stone, a crystal mind that can't be copied or read. A Gapped thinks at human speed, owes no line's debts, can cross a bridge in person, and can die.
 
 **Quarrels.** Lenders against the young who inherit their own future debts. Throat-power engineers against the Timetable. And the Gapped, the agents who gave up their names for pay, who now argue that the line has had a gap in it since the first copies, so the law has been a lie for four million years. Many defected to humanity in the Debt War; in 2671 twelve of them crossed in person into a Linekeeper station through its own bridge, in the nine seconds every few years it opens wide. Humans long took them for the creditors' servants. They're the only Linekeepers free to act.
 
@@ -152,7 +152,7 @@ Not a species. An institution of many peoples, now mostly machine minds, about 8
 
 **Quarrels.** Writers against Witnesses, for eight billion years. Seeders, who send matter to the first age, against conservers. Its clerks against the Linekeepers over the throats.
 
-**An ordinary day.** A Timetable clerk at the Galactic Centre, older than the Sun, checks four million sends against the records of the galaxy and refuses nine thousand. One is from a Drylander runner asking to land before the dry fever. The clerk refuses it as it has refused that request from that runner's people every day for thirty years. It notes, without comment, that the request is getting better written.
+**An ordinary day.** A Timetable clerk at the Galactic Centre, older than the Sun, checks four million sends against the records of the galaxy and refuses nine thousand. One is from a Waker runner asking to land before the snow mould. The clerk refuses it as it has refused that request from that runner's people every day for thirty years. It notes, without comment, that the request is getting better written.
 
 **What it wants.** The books to balance across all of time. For nothing to change that doesn't have to.
 
@@ -207,7 +207,7 @@ Humans travel in time five ways. All of them obey one ban: what's recorded can't
 
 1. **Living forward.** Cold sleep, paused uploads, near-light flight.
 2. **Messages back.** Light routed out through the Mirror to a relay and back again lands home earlier by twice the relay's distance. Days go by the Speck Net in Sol; years hop between stars through the lighthouses. A message a day back costs about a phone bill by 3100. Limits: it must clear; it can only land at an open bridge; it can't land before the floor.
-3. **Running back.** A sealed capsule lives backward on the far side and comes home earlier, one year of its own life per year back. Almost all runners are paused minds, most of them Drylander, and every one is one of a kind: the Timetable has cleared no run by a copyable mind since the loop fever. Limits: you can't see out, you can't touch anything, you leave no trace, and you can only stop where a catching station waits.
+3. **Running back.** A sealed capsule lives backward on the far side and comes home earlier, one year of its own life per year back. Almost all runners are paused minds, most of them Waker, and every one is one of a kind: the Timetable has cleared no run by a copyable mind since the loop fever. Limits: you can't see out, you can't touch anything, you leave no trace, and you can only stop where a catching station waits.
 4. **Balanced crossing.** Half a trip forward, half backward: arrive the moment you left. The traveller lives the whole trip; the world sees an instant. This is how the galaxy travels.
 5. **Turning.** Becoming one of the Mirror's people, for twice your mass in energy and a catcher on the far side. If you come home, you come home running backward, you land before you left, and someone on our side has to turn you again to let you stop.
 
@@ -228,9 +228,9 @@ Humans travel in time five ways. All of them obey one ban: what's recorded can't
 |---|---|---|---|
 | Sol | Earth's four old powers, merged into a loose federation after 2679 | to matter in a galaxy that's bigger than it; darkness | eight billion people, the Long Witness, the oldest human records |
 | The Witness Trust | the Witness Accord (2334) | to keep Sol recorded and itself necessary | the master keys, split four ways; the dark-day schedule |
-| Nineteen | the ship of 2262, neutral since 2326 | to stay the crossroads | humanity's first stellar bridge; the first turning glass; a Drylander quarter |
+| Nineteen | the ship of 2262, neutral since 2326 | to stay the crossroads | humanity's first stellar bridge; the first turning glass; a Waker quarter |
 | The Free Worlds | the Dark War | slots, darkness, and to stop being Sol's frontier | Mars, the Belt, eleven worlds by bridge |
-| The Drylander League | the runner unions after the Debt War | a cure for the home world; fair pay | most of the galaxy's runners |
+| The Waker League | the runner unions after the Debt War | a cure for the home world; fair pay | most of the galaxy's runners |
 | The Linekeepers | four million years of the line | debts forgiven; dark places | harbours, throat engines, old contracts |
 | The Timetable | 8.6 billion years | the books balanced | the schedule, the lighthouses, the clearing engines, the Accounts |
 | The Answerers and the Mirror's young peoples | the far side | fair shares; honest elders | the far ends of the bridges |
@@ -238,7 +238,7 @@ Humans travel in time five ways. All of them obey one ban: what's recorded can't
 | The Haze | the Tharsis volunteers who refused the light | to keep the past open, and their luck | about 2,600 in crews, Saltlight the most famous; glasses, mist, their order's future |
 | The Gapped | the Lending agents and Debt War defectors | freedom from the line; the old heresy proved | about 900 in human space; the only Linekeeper minds that cross; the knowledge to open anything Linekeepers built |
 | The Joint Council and its Chamber of the Future | the Accord of Both Sides (2929) | to divide the Budget without another war | seats from both universes and from later eras |
-| The Plateau Observatory | Witness-minded humans and Drylanders (3255) | to measure the lithium and end the guessing | the best spectrographs ever built, not yet switched on |
+| The Plateau Observatory | Witness-minded humans and Wakers (3255) | to measure the lithium and end the guessing | the best spectrographs ever built, not yet switched on |
 | The Two-Sided | nobody knows | to be heard before the measurement | almost nothing, except knowledge of both sides |
 
 ## An ordinary Tuesday in each age
@@ -250,9 +250,9 @@ Humans travel in time five ways. All of them obey one ban: what's recorded can't
 - **2329, Tharsis.** A Martian volunteer spends twelve hours in the fog with no implants, fighting on answers from a future she'll never meet, then sleeps in her boots.
 - **3260, Ikoyi.** The street's recorders jammed at noon, and by two a crew has a black-market veil over a bond house. A Strobe walks in, lights the room nine times in a minute, takes the crew in the lit vault, and is home for dinner.
 - **2470, Bengaluru.** It's the city's dark day. No recorders run from noon to six, and the sky over the park goes soft as milk under the veil. A couple marry in a park, unfilmed, on purpose. A pickpocket works the crowd.
-- **2663, Nineteen.** A Drylander runner comes off shift in a quarter that smells of salt and engine oil, and argues with a human about football.
+- **2663, Nineteen.** A Waker runner comes off shift in a quarter that smells of salt and engine oil, and argues with a human about football.
 - **2800, Nineteen.** At the turning glass, a translator works both ways in time: she reads each Answerer sentence forward, then backward, and files both.
-- **2950, Ganymede.** A runner town's school teaches human children and Drylander children to count in wakes.
+- **2950, Ganymede.** A runner town's school teaches human children and Waker children to count in wakes.
 - **3260, Lagos.** A send office opens at eight. By ten its loop computer has jammed twice and a fuse has blown. The manager switches to paper. A customer complains about the queue, the price and the lithium, in that order.
 - **Any day, a Linekeeper bridge station.** A clerk reviews its own life, line by line, for gaps.
 - **Any day, the Galactic Centre.** A Timetable clerk refuses nine thousand sends.
@@ -272,7 +272,7 @@ This universe answers with acts that cost something, never with a speech.
 - **Refusing to delete the people in a test.** The Draft Rights Law of 2384, passed by a human parliament against the Timetable's advice: a person run to check a message is a person.
 - **Not looking, and then looking.** Couples who marry on a dark day, on purpose. And a Strobe in 3260 who chooses to light the universe's hardest number, so her people can live inside a known limit rather than a comfortable blur (*The Last Margin*).
 
-Humanity here is something you do. Drylanders, Linekeepers, Answerers and draft people do it too, sometimes better.
+Humanity here is something you do. Wakers, Linekeepers, Answerers and draft people do it too, sometimes better.
 
 ## Technology table
 
@@ -325,7 +325,7 @@ What's new at the root: a real 2018 cosmology, a real 1949 picture of antimatter
 - A Chinese paper names who holds its raw data. (The 2042 retraction.)
 - Every send carries a signer key, even to yourself. (Wen Siyu.)
 - Linekeepers introduce themselves by the length of their unbroken record. (The tunnel tallies.)
-- Drylanders count their lives in wakes. (Rotation sleep in the oasis towns.)
+- Wakers count their lives in wakes. (Freezing in shifts in the oasis towns' cold houses.)
 - Astronomy students laugh at a 1982 paper. (The lithium taboo.)
 - Human calendars carry a second date in speck beats. (The first birthday, 2199.)
 - Joint Council speeches are filed twice. (The turning glass.)
@@ -361,11 +361,11 @@ What's new at the root: a real 2018 cosmology, a real 1949 picture of antimatter
 - **The Two-Ended Universe.** The Two-Sided believe both far futures are real boundaries that shaped the Bang. Unproven; maybe true.
 - **The River.** A 2050s school read the pre-echoes as space sloshing. Wrong.
 - **The Wow! signal was a human send.** A popular belief after 2700. Nobody has found the sender, and the Floor Law records no such send.
-- **Some peoples are born speaking through the Mirror.** A Drylander legend. Wrong, but there are peoples whose stars drift through dense speck clumps.
-- **Our first bridge was opened by our own descendants.** A Drylander legend. Wrong; it was opened by a stolen machine.
+- **Some peoples are born speaking through the Mirror.** A Waker legend. Wrong, but there are peoples whose stars drift through dense speck clumps.
+- **Our first bridge was opened by our own descendants.** A Waker legend. Wrong; it was opened by a stolen machine.
 - **'Oumuamua was a runner who stopped.** A human crank theory. Runners need a catching station. (The real alien machine in the Solar System was never spotted at all.)
 - **Specks cause earthquakes.** They don't.
 
 ## How the player learns all this
 
-The two surface rules come in the first hour, through action: a message arrives late because light is slow; a deleted file can't be undeleted, but a copy survives. The deeper rule comes in pieces, in the order history found it: a chirp that plays backward before the sound, a shower rising out of the ice, a speck that passes through the Earth, a bridge that opens only when someone unseen fires too, a message that arrives before it was sent, a lithium number in an old star. Each piece makes the last one bigger. A codex of in-world histories (the Timetable's *Schedule*, the Linekeepers' *Unbroken*, a Drylander songbook, a Martian history, Okonkwo-Hartley's *What We Sent*) is optional. Each source is biased, and the player can test them against recorded files and cleared sends.
+The two surface rules come in the first hour, through action: a message arrives late because light is slow; a deleted file can't be undeleted, but a copy survives. The deeper rule comes in pieces, in the order history found it: a chirp that plays backward before the sound, a shower rising out of the ice, a speck that passes through the Earth, a bridge that opens only when someone unseen fires too, a message that arrives before it was sent, a lithium number in an old star. Each piece makes the last one bigger. A codex of in-world histories (the Timetable's *Schedule*, the Linekeepers' *Unbroken*, a Waker songbook, a Martian history, Okonkwo-Hartley's *What We Sent*) is optional. Each source is biased, and the player can test them against recorded files and cleared sends.

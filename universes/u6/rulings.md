@@ -243,3 +243,18 @@ New links: Linekeeper-built doors (Low Tide's flush in 4; Kerf's engine and vaul
 
 8.5 out of 10. The Strobes now look like nothing else in comics: a black stripe and a dotted line, four home skies, a noon oath. All three classes act on their own reasons in the pitches: Tomas against the voice, Saltlight on its own job and vote, a Door at every Linekeeper lock. The one hole a fan would find in week one, the unguarded bridge, is now a buried manual and nine seconds. What keeps it from 9 is still the term load and the length of pitch 5.
 
+
+## Closing patch, 19 December 2026
+
+From the final cold read (`coldread.md`). No change to the root, the eras or any pitch's shape.
+
+- **N1, the law's own future.** The Witness Accord bans any state, police included, from fighting in a dark with help from later; police sends are signed, so a force caught at it leaves its own evidence. The law goes in blind or behind a Strobe, and crews pick targets whose futures won't care. Classes (Strobes, Haze limit 4), history H8.
+- **N2, the 3BP echo.** The dry sleep is now the freeze, rolled from four options (`dice.log`): Wakers freeze solid in mountain cold houses through droughts, like the wood frog, and towns freeze in shifts. The Drylanders are renamed the Wakers; the dry fever is now the snow mould. Bible, history Part 3 and B5, classes, physics, tests.
+- **N3, the flush.** The station knows and logs every flush and guards none, because only a Linekeeper can work out the second and no Linekeeper crosses. Low Tide does. Pitch 4, classes, history H10, tests.
+- **N4, *Keep This*.** Ratna builds the words: the files kept counts per millisecond, and the timing inside each millisecond was never saved. Pitch 2.
+- **N5, Noor's frame.** The frame holds the ridge behind Tomas with Earth's guns on it, so it locks the battle as lost. Pitch 3, classes, history H8.
+- **N6, the Doors.** "A Door doesn't take jobs. It takes stations." The Doors raid for their own cause, and Kerf brings Saltlight the job, because some of the four thousand drafts hold its younger self. Classes, pitch 5.
+- **P1.** Lombok evacuates and the world stockpiles grain. Pitch 2.
+- **P2.** Mai wrote the report two days after the meeting, matching the file date. Pitch 1.
+- **P3.** The arrival puts the bar across her brow; the silhouette tells artists to keep it above the eyes. Classes.
+- **P5b.** The thrown camera fires, but at a moment the crew's future arranged; a Strobe's edge is choice. Classes, tests.
