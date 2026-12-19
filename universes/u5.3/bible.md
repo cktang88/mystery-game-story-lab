@@ -235,10 +235,10 @@ Real effects, used as rules the player learns.
 
 ## The three kinds of person everyone has to deal with
 
-Machines and copies fly, carry and guard. But a copied mind can be caught, sent home through a link in a second and run against you in a fast pocket overnight, and minds fit for a road war take years of real time to train, so armies copy a few. Nor can anyone drive a drone at a mouth from home. Its control link closes a ring with the roads it came by, a few hundred metres from a mouth that ring has a microsecond of margin, and any enemy with a line to the pilot's base burns it with a round off the rack. Every captured drone hands over such a line. Radio is jammed and lasers are cut, and a drone left to think for itself can be rehearsed. So the decisive move at a mouth goes to someone whose mind exists once. The Partition's Named Hand rule (2871) made it law: a road act counts only if a named body did it at the mouth. Three classes live on that rule (`classes.md`).
+Machines and copies fly, carry and guard. But a copied mind can be caught, sent home through a link in a second and run against you in a fast pocket overnight, and minds fit for a road war take years of real time to train, so armies copy a few. Nor can anyone drive a drone at a mouth from home. Its control link closes a ring with the roads it came by, a few hundred metres from a mouth that ring has a microsecond of margin, and any enemy with a line to the pilot's base burns it with a round off the rack. Every captured drone hands over such a line. So the decisive move at a mouth goes to someone whose mind exists once. The Partition's Named Hand rule (2871) made it law: a road act counts only if a named body did it at the mouth. Three classes live on that rule (`classes.md`).
 
-- **The Whole.** Never copied. A frosted glass bracer on the left arm holds a heart that opens a fist-wide door home above the wrist, for a frozen drone swarm or twelve million minds. Any gate in three trees must pass them warm and swap their hearts, so theirs are the only worn doors that work everywhere. A Whole who walks into a mouth room with its key works that mouth until nightfall. They cross twice a week and can really die.
-- **The Ringers.** Gunslingers of the road war since 2641. A frosted vial snapped into a socket burns a road a thousand light years away, and every shot is called an hour ahead so the mouth room can clear. They split in the Cascade War and still fight about it.
+- **The Whole.** Never copied. A frosted glass bracer on the left arm splits open like a seed pod round a fist-size ball of daylight, a door home, for a frozen drone swarm or twelve million minds. Any gate in three trees must pass them warm and swap their hearts, so theirs are the only worn doors that work everywhere. A Whole who walks into a mouth room with its key works that mouth until the harbour's nightfall, and may not shut it. They cross twice a week and can really die.
+- **The Ringers.** Gunslingers of the road war since 2641. A frosted vial snapped into a socket burns a road a thousand light years away, and every road shot is called an hour ahead so the mouth room can clear. Most weeks they also fire small shots, cutting drones off their pilots near a mouth. They split in the Cascade War and still fight about it.
 - **The Out-sent.** Inside runners twice a human's height, with a pocket on their backs. They step aside out of the world, live a month a night, and come to every meeting having already had it.
 
 Fans argue whether a Whole or a Ringer would win. The Out-sent have rehearsed it.
@@ -334,7 +334,7 @@ Like Game of Thrones, the universe has lines that run through many eras and meet
 
 **The House of the Seventh Shelf.** A Climber range family on the Trust. It frames the Rahimi copies in its 2254 to set Sol against the Range, holds the foreign votes through the Harbour War, then switches sides to end it, for a hereditary chair. Weshet, its last member, crosses into Seaward's past in 3516.
 
-**The Whole.** Shen Yanbo climbs the Ninth Shelf in the harbour's 2169. Soraya Rahimi crosses into its 2254 to save her father's copies. Sagar's Whole fly the Range its roads. Saanvi Halvorsen carries four million minds out of Ward Nine in 2843. Meera Solberg, booked to take the Hidden Moon gate, is kept out for six hours in 3510, and takes it in 3530.
+**The Whole.** Shen Yanbo climbs the Ninth Shelf in the harbour's 2169. Soraya Rahimi crosses into its 2254 to save her father's copies. Sagar's Whole fly the Range its roads. Saanvi Halvorsen carries four million minds out of Ward Nine in 2843. Meera Solberg answers Weshet's call to take the Hidden Moon gate, is kept out for six hours in 3510, hunts the killers for eight years, and takes it in 3530.
 
 **Yusuf Rahimi, nine times.** A Mars-born welder who sold nine copies of himself to houses at the Climbers' harbour in 2271. One of them comes home in 2290 under the Hired Accords. One is still running in a Ward in 3530.
 
@@ -355,7 +355,7 @@ Like Game of Thrones, the universe has lines that run through many eras and meet
 | The Open Ledger (2581) | the reform that made rings safe | the map that made rings weapons | Sol's reformers |
 | The Cascade War (2810) | the Inside started it | everyone grew too fast for the Count | the Outside |
 | The Food Law (3200 BCE) | a foreign plot | the coasts asked for it | the Range |
-| Weshet's death (3510) | a fall; Sol "wants neither" claimant | Seaward's governor held the road shut so the Whole she booked couldn't take her key, had her killed, and kept the key | Sol |
+| Weshet's death (3510) | a fall; Sol "wants neither" claimant | Seaward's governor held the road shut so the Whole she called couldn't take her key, had her killed, and kept the key | Sol |
 | The Count's two million years | one unbroken office | the same house names over many captures and refoundings | the Tellers |
 
 ## Rumours left by the dice
